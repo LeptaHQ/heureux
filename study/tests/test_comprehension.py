@@ -221,6 +221,21 @@ class ComprehensionContentTests(SimpleTestCase):
             )
         )
 
+    def test_reading_evidence_follows_the_question_when_a_passage_is_reused(self):
+        tests = {test.slug: test for test in content.load_comprehension_tests()}
+        food = "les beignets à la crème avaient passé la journée au soleil"
+        advice = "le bon sens du consommateur doit prévaloir"
+        for slug, number, expected, unrelated in (
+            ("ce-test-10", 15, food, advice),
+            ("ce-test-19", 31, advice, food),
+        ):
+            with self.subTest(slug=slug, number=number):
+                question = next(q for q in tests[slug].questions if q.number == number)
+                self.assertIn(unrelated, question.passage_fr)
+                evidence = " ".join(text for text, marked in question.reading["evidence"] if marked)
+                self.assertIn(expected, evidence)
+                self.assertNotIn(unrelated, evidence)
+
     def test_legacy_reading_cards_match_both_editions_and_the_reviewed_transcriptions(self):
         questions = {
             q.content_key: q
@@ -1366,8 +1381,9 @@ class ComprehensionImportTests(TestCase):
         answer.full_clean()
         results = self.client.get(reverse("study:comprehension_results", args=[test.slug, attempt.pk]))
         for page in (feedback, results, self.client.get(feedback["Content-Location"])):
-            self.assertContains(page, "<mark>Faites connaissance avec des gens du monde entier</mark>")
-            self.assertContains(page, "<mark>découvrez d’autres cultures</mark>")
+            self.assertContains(
+                page, "<mark>Faites connaissance avec des gens du monde entier</mark> et découvrez d’autres cultures",
+            )
             self.assertContains(page, "<em>“Faites connaissance avec des gens du monde entier”</em>")
             self.assertContains(page, "<strong>meet people from other countries</strong>")
             self.assertContains(page, "Traduction anglaise")

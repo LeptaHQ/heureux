@@ -66,7 +66,7 @@ In Q26, Q36 and Q38, stop at *comme si*, *et pourtant* or *à mon sens erroné*.
 
 Le tourisme en France a longtemps été perçu comme un filon, mais il pourrait à l’avenir se transformer en calamité : celle du « surtourisme ». ==Ce phénomène résulte d’une mauvaise gestion de foules sans cesse plus nombreuses== qui pourraient bientôt toucher la France, où ==nombre de sites mythiques sont inadaptés à une affluence en forte croissance==, le Louvre et la tour Eiffel, à Paris, en tête.
 
-« L’objectif de 100 millions de touristes par an pourrait bien être atteint, précise un directeur d’agence organisant des séjours en France. ==Mais, en l’absence de tout aménagement et alors que 20 % du pays accueillent 80 % des touristes, cela pourrait devenir un danger.== »
+« L’objectif de 100 millions de touristes par an pourrait bien être atteint, précise un directeur d’agence organisant des séjours en France. Mais, ==en l’absence de tout aménagement== et alors que 20 % du pays accueillent 80 % des touristes, ==cela pourrait devenir un danger==. »
 
 **Question 39.** Qu’apprend-on au sujet du « surtourisme » ?
 
@@ -133,7 +133,7 @@ Tourism in France was long seen as a gold mine, but in future it could turn into
 
 Quand j’ai ouvert ce blog il y a bientôt trois ans, je lisais partout sur Internet que le journalisme professionnel était mort dès lors que chacun pouvait devenir journaliste, au sens de diffuseur d’informations.
 
-==Ce point de vue, à mon sens erroné, tend à disparaître.== Il disparaît à mesure que ==se dessine sur Internet la différence entre faits et opinions, entre travail professionnel et amateur, entre capacité à aller chercher l’information et simple possibilité technique de la diffuser==.
+Ce point de vue, à mon sens erroné, tend à disparaître. Il disparaît à mesure que ==se dessine sur Internet la différence== entre faits et opinions, ==entre travail professionnel et amateur==, entre capacité à aller chercher l’information et simple possibilité technique de la diffuser.
 
 Tout le monde n’est pas devenu journaliste avec Internet, en revanche, nous sommes de plus en plus nombreux à accéder au statut de membres actifs du système médiatique.
 
@@ -203,11 +203,11 @@ The Internet hasn’t turned everyone into a journalist. On the other hand, more
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Jadis pourchassées pour hérésie ou cantonnées aux seconds rôles dans les contes de fées, ==les sorcières, ces figures de pouvoir et de liberté, reprennent du service==, notamment ==dans les fictions, essais et ouvrages historiques==.
+Jadis pourchassées pour hérésie ou cantonnées aux seconds rôles dans les contes de fées, ==les sorcières, ces figures de pouvoir et de liberté, reprennent du service==, notamment dans les fictions, essais et ouvrages historiques.
 
-Après le best-seller de Mona Chollet, « Sorcières, la puissance invaincue des femmes », écoulé à plus de 136 000 exemplaires depuis sa sortie, en 2018, ==les éditeurs ont su s’emparer du filon==. Si ce succès est indéniablement lié au féminisme, le déclencheur vient d’abord d’un petit sorcier, Harry Potter. Il a marqué le retour en grâce de la magie, estime Mickael Palvin, directeur marketing d’Albin Michel.
+Après le best-seller de Mona Chollet, « Sorcières, la puissance invaincue des femmes », écoulé à plus de 136 000 exemplaires depuis sa sortie, en 2018, les éditeurs ont su s’emparer du filon. Si ce succès est indéniablement lié au féminisme, le déclencheur vient d’abord d’un petit sorcier, Harry Potter. Il a marqué le retour en grâce de la magie, estime Mickael Palvin, directeur marketing d’Albin Michel.
 
-Pendant des années, on a cantonné la sorcellerie au rayon ésotérisme. ==Mais, depuis quelques mois, on assiste à sa consécration dans la littérature== que les éditeurs mettent en avant à la rentrée littéraire.
+Pendant des années, on a cantonné la sorcellerie au rayon ésotérisme. Mais, ==depuis quelques mois, on assiste à sa consécration dans la littérature== que les éditeurs mettent en avant à la rentrée littéraire.
 
 **Question 37.** Qu’explique ce journaliste sur les sorcières dans la littérature ?
 
@@ -277,9 +277,9 @@ For years, witchcraft was confined to the esoteric section of bookshops. But in 
 
 Les chutes d’attention et le relâchement musculaire signalent un besoin des plus naturels : dormir. Interrompre sa journée pour ce moment réparateur, c’est compenser les nuits trop courtes et éviter que ce manque de sommeil ne grignote la santé physique et mentale.
 
-Mais pourquoi ce remède ancestral est-il à ce point sous-estimé ? En fait, ==la sieste n’est pas tant incomprise que redoutée==. En effet, ==travailler exige de répondre à des impératifs extérieurs parfois au détriment des besoins intérieurs ou physiologiques et faire la sieste devient une transgression==.
+Mais pourquoi ce remède ancestral est-il à ce point sous-estimé ? En fait, la sieste n’est pas tant incomprise que redoutée. En effet, travailler exige de répondre à des impératifs extérieurs parfois au détriment des besoins intérieurs ou physiologiques et ==faire la sieste devient une transgression==.
 
-Rituel de l’été, ==le petit somme reste inacceptable au travail où le maître mot est la productivité== ==et pourtant, en aidant à rétablir l’équilibre physique, ne pourrait-il pas y contribuer ?==
+Rituel de l’été, ==le petit somme reste inacceptable au travail== où le maître mot est la productivité et pourtant, en aidant à rétablir l’équilibre physique, ne pourrait-il pas y contribuer ?
 
 **Question 36.** Que suggère l’auteur au sujet de la sieste ?
 
@@ -418,7 +418,7 @@ Joël Pommerat nous offre un très court spectacle dont à la fois la pureté fo
 
 De ces confidences relatives aux tensions qu’elles connaissent dans leurs rapports, soit avec leurs parents, soit avec leurs enfants, Pommerat a tiré une suite de brèves séquences qui composent ==une tragédie intense de la souffrance familiale, et particulièrement de la souffrance de la femme==.
 
-Son regard sur la détresse humaine est d’une bienveillance et d’une tendresse infinies. ==Il ne nous livre aucun message moral et à peine un message social ; il fait simplement appel à notre sensibilité.==
+Son regard sur la détresse humaine est d’une bienveillance et d’une tendresse infinies. Il ne nous livre aucun message moral et à peine un message social ; ==il fait simplement appel à notre sensibilité==.
 
 **Question 34.** Dans quel objectif Joël Pommerat a-t-il créé son spectacle ?
 
@@ -486,7 +486,7 @@ His view of human distress is infinitely kind and tender. He does not offer a mo
 
 Un nouveau mot se banalise sur les campus américains : « microagression ». Qualifiant les blessures subtiles qui affectent les individus exposés à une forme de dévalorisation par le langage, il alimente le débat sur ==la liberté d’expression==.
 
-Forgé dans les années 1970, le terme a été développé à partir de 2007 par Derald Wing Sue qui le définit ainsi : ==des insultes ou attitudes intentionnelles ou non qui communiquent des messages hostiles ou méprisants envers des personnes sur la seule base de leur appartenance à un groupe marginalisé==.
+Forgé dans les années 1970, le terme a été développé à partir de 2007 par Derald Wing Sue qui le définit ainsi : des insultes ou attitudes intentionnelles ou non qui communiquent des messages hostiles ou méprisants envers des personnes sur la seule base de leur appartenance à un groupe marginalisé.
 
 ==Des universités ont mis en place des mécanismes de prévention et de dénonciation== de ces microagressions ==mais certains redoutent que l’excès de précaution ne vienne tuer le débat d’idées==.
 
@@ -555,11 +555,11 @@ Some universities have set up ways to prevent and report these microaggressions,
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Selon plusieurs scientifiques, les nouvelles solutions « écologiques », comme la voiture électrique, tendent en fait à accroître l’activité économique et ne pourront pas préserver notre modèle de développement.
+Selon plusieurs scientifiques, les nouvelles solutions « écologiques », comme la voiture électrique, ==tendent en fait à accroître l’activité économique et ne pourront pas préserver notre modèle de développement==.
 
-Au-delà du double écueil de la fabrication des voitures électriques qui est énergivore et génère beaucoup de déchets, ==le problème des technologies dites « vertes » est principalement dû à l’effet rebond, c’est-à-dire l’augmentation de l’activité globale qu’entraîne toute découverte ou amélioration technologique.==
+Au-delà du double écueil de la fabrication des voitures électriques qui est énergivore et génère beaucoup de déchets, ==le problème des technologies dites « vertes » est principalement dû à l’effet rebond==, c’est-à-dire ==l’augmentation de l’activité globale qu’entraîne toute découverte ou amélioration technologique==.
 
-Ainsi, ==une véritable approche écologique devrait obligatoirement comporter une part de sobriété, grâce à laquelle le progrès technique servirait une réduction de la consommation==.
+Ainsi, une véritable approche écologique devrait obligatoirement comporter une part de sobriété, grâce à laquelle le progrès technique servirait une réduction de la consommation.
 
 **Question 32.** Que pense l’auteur des nouvelles solutions écologiques ?
 
@@ -627,9 +627,9 @@ A genuinely green approach would therefore have to include some restraint in how
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Lors des premiers pas de l’art urbain (connu aussi sous le nom de street art), il y a plus cinquante ans, personne ne portait vraiment intérêt à cette expression artistique éphémère. ==Les tags étaient destinés à disparaître mais avec le temps, cela a changé== : ==désormais on va jusqu’à découper les murs pour les vendre aux enchères et en garder une trace== car la conservation des œuvres d’art urbain dans l’espace public pose de sérieux défis.
+Lors des premiers pas de l’art urbain (connu aussi sous le nom de street art), il y a plus cinquante ans, personne ne portait vraiment intérêt à cette expression artistique éphémère. Les tags étaient destinés à disparaître mais avec le temps, cela a changé : ==désormais on va jusqu’à découper les murs pour les vendre aux enchères et en garder une trace== car la conservation des œuvres d’art urbain dans l’espace public pose de sérieux défis.
 
-==Il faut les protéger des agressions du temps, de la température, des dégradations humaines.== On peut mettre une protection en plexiglas, ==mais un jour le mur finira aussi peut-être par tomber==.
+==Il faut les protéger des agressions du temps, de la température, des dégradations humaines==. On peut mettre une protection en plexiglas, mais un jour le mur finira aussi peut-être par tomber.
 
 **Question 31.** Qu’explique l’auteur à propos des œuvres d’art urbain ?
 
@@ -694,7 +694,7 @@ The works need protection from the ravages of time, temperature and damage cause
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Selon la conception de Descartes, le corps est perçu comme séparé de l’esprit à éduquer. ==Cette idée selon laquelle le corps ne serait que naturel et biologique a été déconstruite par le sociologue Marcel Mauss== en 1934.
+Selon la conception de Descartes, le corps est perçu comme séparé de l’esprit à éduquer. Cette idée selon laquelle le corps ne serait que naturel et biologique a été déconstruite par le sociologue Marcel Mauss en 1934.
 
 Dans ses travaux, il montre que ==le corps est le résultat d’une construction sociale==, un matériau dans lequel s’impriment ==les marques d’une culture donnée dans une société donnée==.
 
@@ -765,7 +765,7 @@ On this view, there is no “natural” way for the human body to develop, move 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’individualisme a souvent mauvaise presse dans les discours actuels. On a tendance à lui imputer tous les maux de nos sociétés : égoïsme, compétition, exclusion, communautarisme, voire déliquescence morale… Erreur, explique le sociologue François de Singly dans un petit essai percutant. ==On assimile l’individualisme à ces réactions adolescentes du type « j’ai bien le droit de faire ce que je veux », alors qu’il est tout le contraire.==
+L’individualisme a souvent mauvaise presse dans les discours actuels. On a tendance à lui imputer tous les maux de nos sociétés : égoïsme, compétition, exclusion, communautarisme, voire déliquescence morale… Erreur, explique le sociologue François de Singly dans un petit essai percutant. On assimile l’individualisme à ces réactions adolescentes du type « j’ai bien le droit de faire ce que je veux », alors qu’il est tout le contraire.
 
 ==Fruit d’une pensée élaborée depuis la Renaissance==, ==l’individualisme est un projet de société dans lequel chacun devrait trouver les meilleures conditions de son épanouissement==.
 
@@ -977,9 +977,9 @@ In terms of vitality, Aix can hold its own against Marseille, just a few kilomet
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Ces dernières années, les nouvelles versions de films à succès se sont multipliées et ce mouvement ne semble pas près de s’arrêter, ==comme si l’industrie cinématographique ne parvenait plus à inventer de nouvelles histoires==, de nouveaux concepts qui pourraient éveiller la curiosité d’un large public.
+Ces dernières années, les nouvelles versions de films à succès se sont multipliées et ce mouvement ne semble pas près de s’arrêter, comme si l’industrie cinématographique ne parvenait plus à inventer de nouvelles histoires, de nouveaux concepts qui pourraient éveiller la curiosité d’un large public.
 
-==Pourtant, de nouvelles idées, de nouvelles sensibilités, il y en aura toujours==, encore faut-il qu’elles trouvent un relais financier pour voir le jour. Et ==l’industrie cinématographique hésite à investir dans du « neuf », alors elle se tourne vers les valeurs sûres des succès passés==.
+Pourtant, de nouvelles idées, de nouvelles sensibilités, il y en aura toujours, encore faut-il qu’elles trouvent un relais financier pour voir le jour. Et ==l’industrie cinématographique hésite à investir dans du « neuf », alors elle se tourne vers les valeurs sûres des succès passés==.
 
 **Question 26.** Quelle constatation ce journaliste fait-il sur le cinéma contemporain ?
 
@@ -1043,9 +1043,9 @@ Yet there will always be new ideas and fresh perspectives. The catch is that the
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Dans une société qui ne tolère plus l’attente, est-il possible d’éviter la frustration lorsqu’on patiente à la caisse d’un supermarché ? ==La question préoccupe les grandes chaînes commerciales.== ==Il existe plusieurs systèmes pour optimiser l’organisation des files d’attente et, pour les départager, il faut faire appel à la stratégie.==
+Dans une société qui ne tolère plus l’attente, est-il possible d’éviter la frustration lorsqu’on patiente à la caisse d’un supermarché ? ==La question préoccupe les grandes chaînes commerciales==. ==Il existe plusieurs systèmes pour optimiser l’organisation des files d’attente et, pour les départager, il faut faire appel à la stratégie==.
 
-Si une seule file très longue peut être décourageante, ==proposer plusieurs files plus courtes présente un autre inconvénient : celui de devoir en choisir une.== Or, se trouver en situation de ==devoir faire un choix peut générer de l’incertitude, du stress et de la colère==.
+Si une seule file très longue peut être décourageante, proposer plusieurs files plus courtes présente un autre inconvénient : celui de devoir en choisir une. Or, se trouver en situation de devoir faire un choix peut générer de l’incertitude, du stress et de la colère.
 
 **Question 25.** Qu’apprend-on sur les files d’attente ?
 
@@ -1109,7 +1109,7 @@ While a single very long queue can be discouraging, offering several shorter lin
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-En France, ce sont majoritairement ==les enfants des classes sociales favorisées qui accèdent aux études supérieures, quand ceux des classes moyennes et modestes en sont largement écartés==, diminuant ainsi leurs chances d’accès aux postes à responsabilités et aux salaires qui en découlent.
+En France, ce sont majoritairement les enfants des classes sociales favorisées qui accèdent aux études supérieures, quand ceux des classes moyennes et modestes en sont largement écartés, diminuant ainsi leurs chances d’accès aux postes à responsabilités et aux salaires qui en découlent.
 
 Si l’école ne peut être tenue pour responsable de cette situation, il n’en demeure pas moins qu’==elle ne permet pas aux élèves des classes modestes de compenser les faiblesses de l’environnement social et familial== dont on connaît l’impact majeur sur la réussite scolaire.
 
@@ -1186,7 +1186,7 @@ Vous assurerez les cours de français pour tous niveaux. Le public se compose d�
 
 Rémunération : à débattre, en fonction de l’expérience.
 
-==Profil : titulaire d’un diplôme d’enseignement de français langue étrangère==, dynamique et motivé(e). Capacité à travailler en équipe. ==Une expérience auprès d’enfants serait un plus==.
+==Profil : titulaire d’un diplôme d’enseignement de français langue étrangère==, dynamique et motivé(e). Capacité à travailler en équipe. Une expérience auprès d’enfants serait un plus.
 
 **Question 23.** Quelles sont les conditions d’embauche ?
 
@@ -1254,7 +1254,7 @@ Profile: you hold a qualification in teaching French as a foreign language, and 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Avec la technologie actuelle, il faut six à neuf mois pour un vol de la Terre à Mars. ==Pour connaître les effets de l’isolement spatial de longue durée==, ==six volontaires ont joué les astronautes dans un dôme de 90 m2 installé sur un volcan à Hawaï et qui faisait office de base martienne==.
+Avec la technologie actuelle, il faut six à neuf mois pour un vol de la Terre à Mars. Pour connaître les effets de l’isolement spatial de longue durée, ==six volontaires ont joué les astronautes dans un dôme de 90 m2 installé sur un volcan à Hawaï et qui faisait office de base martienne==.
 
 Ils en sont ressortis dimanche, épuisés mais heureux de respirer l’air frais et de converser avec d’autres humains. Pendant un an, ils sont restés ensemble en milieu fermé (avec quelques rares sorties en combinaison spatiale), ont mangé une nourriture déshydratée et effectué des expériences pour améliorer les systèmes autonomes.
 
@@ -1389,9 +1389,9 @@ The hero’s development alongside that of his readers allowed them to identify 
 
 Ralentissement du traitement de l’information, ==baisse de l’attention et de notre mémorisation à court terme==…
 
-Avec l’âge, le vieillissement du cerveau semble inévitable. ==Pourtant, notre santé cognitive dépend aussi de notre mode de vie.==
+Avec l’âge, le vieillissement du cerveau semble inévitable. Pourtant, ==notre santé cognitive dépend aussi de notre mode de vie==.
 
-Il est ainsi primordial, après la soixantaine, de ==conserver une vie active==, physiquement par une pratique sportive régulière et aussi intellectuellement ==en sollicitant nos fonctions mentales par un apprentissage permanent==. Pour cela, il est essentiel de garder une vie sociale riche d’interactions avec les autres et également de cultiver des activités, associatives ou sportives, par exemple.
+Il est ainsi primordial, après la soixantaine, de conserver une vie active, physiquement par une pratique sportive régulière et aussi intellectuellement ==en sollicitant nos fonctions mentales par un apprentissage permanent==. Pour cela, il est essentiel de garder une vie sociale riche d’interactions avec les autres et également de cultiver des activités, associatives ou sportives, par exemple.
 
 **Question 20.** Quel est l’objectif des conseils donnés dans cet article ?
 
@@ -1461,7 +1461,7 @@ Que pensent les Français de la mobilité territoriale ?
 
 Si la mobilité n’est ni bonne, ni mauvaise en soi, elle peut être perçue de manière radicalement différente en fonction des circonstances dans lesquelles elle se réalise et ==surtout du fait d’être choisie ou non==.
 
-Des mobilités personnelles, professionnelles et spatiales, ==voulues et recherchées, peuvent être un facteur d’épanouissement individuel et professionnel pour certains groupes favorisés==, ==alors qu’elles peuvent être un facteur de précarité pour les groupes défavorisés==, ==notamment si elles sont subies==.
+Des mobilités personnelles, professionnelles et spatiales, ==voulues et recherchées, peuvent être un facteur d’épanouissement individuel et professionnel pour certains groupes favorisés==, alors qu’elles peuvent être un facteur de précarité pour les groupes défavorisés, notamment si elles sont subies.
 
 **Question 19.** Quand une mobilité territoriale est-elle bien vécue ?
 
@@ -1528,9 +1528,9 @@ Changes in personal life, work or location that people want and actively seek ca
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Parcourir les routes d’Europe l’été, beaucoup de touristes le font ==sans forcément connaître les règles en vigueur dans chacun des pays==. ==Ce qu’il faut savoir, c’est qu’il existe des différences qui peuvent être notables selon les législations==.
+Parcourir les routes d’Europe l’été, beaucoup de touristes le font sans forcément connaître les règles en vigueur dans chacun des pays. ==Ce qu’il faut savoir, c’est qu’il existe des différences qui peuvent être notables selon les législations==.
 
-Alors que la vitesse maximale sur autoroute est de ==130 km/h en France==, ==elle n’est que de 120 km/h en Belgique, en Espagne ou au Portugal==. Quant au ==taux d’alcoolémie toléré, il varie de 0,8 g/l en Irlande à zéro en République tchèque==.
+Alors que la vitesse maximale sur autoroute est de 130 km/h en France, elle n’est que de 120 km/h en Belgique, en Espagne ou au Portugal. Quant au taux d’alcoolémie toléré, il varie de 0,8 g/l en Irlande à zéro en République tchèque.
 
 **Question 18.** Que fait l’auteur de cet article ?
 
@@ -1596,7 +1596,7 @@ While the motorway speed limit is 130 km/h in France, it’s only 120 km/h in Be
 
 Il nous est tous arrivé de parler à voix haute alors que nous sommes seuls. Mais pourquoi nous mettons-nous à nous exprimer ainsi et ne nous contentons-nous pas de penser silencieusement dans notre tête ?
 
-==À l’oral, tout ne peut pas être dit en même temps==, contrairement à ce qui se passe ==dans la tête, où les pensées viennent simultanément et peuvent s’exclure les unes les autres==. ==À l’oral, il faut choisir les mots, énoncer les choses dans l’ordre, les mettre à plat pour organiser notre réflexion==, comme l’explique le psychologue Sébastien Dupont.
+==À l’oral, tout ne peut pas être dit en même temps==, contrairement à ce qui se passe dans la tête, où ==les pensées viennent simultanément et peuvent s’exclure les unes les autres==. À l’oral, ==il faut choisir les mots, énoncer les choses dans l’ordre, les mettre à plat pour organiser notre réflexion==, comme l’explique le psychologue Sébastien Dupont.
 
 **Question 17.** D’après ce psychologue, pourquoi se parle-t-on à voix haute ?
 
@@ -1725,7 +1725,7 @@ A comfortable interior, a sense of adventure, waking up to the sounds of nature:
 <details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-==FAITES VOS COURSES SUR MONMAGASIN.COM ET GAGNEZ DU TEMPS POUR VOS LOISIRS.==
+==FAITES VOS COURSES SUR MONMAGASIN.COM ET GAGNEZ DU TEMPS POUR VOS LOISIRS==.
 
 MODE D’EMPLOI :
 
@@ -1733,13 +1733,13 @@ Connectez-vous sur www.monmagasin.com
 
 Faites votre choix parmi les 5 000 références proposées sur le site du magasin.
 
-==Réglez votre commande en ligne== et cumulez des points sur tous vos achats.
+Réglez votre commande en ligne et cumulez des points sur tous vos achats.
 
 CHOISISSEZ VOTRE MODE DE RETRAIT :
 
-– Livraison à domicile le lendemain (==frais de livraison offerts avec la carte fidélité==).
+– Livraison à domicile le lendemain (frais de livraison offerts avec la carte fidélité).
 
-– Retrait en magasin (==choisissez votre horaire sur les plannings proposés et récupérez vos courses en toute simplicité==).
+– Retrait en magasin (choisissez votre horaire sur les plannings proposés et récupérez vos courses en toute simplicité).
 
 **Question 15.** Quel est l’intérêt de ce service ?
 
@@ -1815,9 +1815,9 @@ Choose how to get your order:
 <details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-==PENDANT TOUTES LES VACANCES, VOTRE PISCINE RESTE OUVERTE.==
+==PENDANT TOUTES LES VACANCES==, VOTRE PISCINE RESTE OUVERTE.
 
-RETROUVEZ-VOUS EN FAMILLE À LA PISCINE DE TALENCE. ==POUR DIX ENTRÉES ACHETÉES, UN BONNET DE BAIN EST OFFERT.==
+RETROUVEZ-VOUS EN FAMILLE À LA PISCINE DE TALENCE. ==POUR DIX ENTRÉES ACHETÉES, UN BONNET DE BAIN EST OFFERT==.
 
 PENSEZ À APPORTER VOTRE MAILLOT DE BAIN ET VOTRE SERVIETTE.
 
@@ -1948,9 +1948,9 @@ Switching from one language to another gives us a mental workout. It also puts o
 
 FÉLICITATIONS !
 
-Vous avez gagné Une carte cadeau de 50 €. ==Vous pouvez l’utiliser pour acheter tous nos produits de beauté.==
+Vous avez gagné Une carte cadeau de 50 €. ==Vous pouvez l’utiliser pour acheter tous nos produits de beauté==.
 
-Attention, ==vous ne pouvez pas l’échanger contre de l’argent ou la donner à une autre personne==. Si vous la perdez, vous n’êtes pas remboursé.
+Attention, vous ne pouvez pas l’échanger contre de l’argent ou la donner à une autre personne. Si vous la perdez, vous n’êtes pas remboursé.
 
 **Question 12.** Qu’est-ce qu’on peut faire avec cette carte ?
 
@@ -2017,7 +2017,7 @@ Please note that you can’t exchange it for cash or give it to someone else. If
 
 Dimanche 21 mai, ==Venez faire connaissance avec Les HABITANTS DU QUARTIER== !!
 
-L’association « Immeubles en fête » vous donne rendez-vous ==vers midi==. ==Apportez un plat et une boisson et partageons-les ensemble !==
+L’association « Immeubles en fête » vous donne rendez-vous vers midi. ==Apportez un plat et une boisson et partageons-les ensemble== !
 
 Animation : tennis de table à 15 h, place de la Victoire
 
@@ -2085,11 +2085,11 @@ Activity: table tennis at 3 p.m. in Place de la Victoire.
 <details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-SAMEDI 29 JUIN, ==VENEZ COURIR 10 KM POUR AIDER L’ASSOCIATION== « TOUS ENSEMBLE POUR LA PAIX ».
+SAMEDI 29 JUIN, ==VENEZ COURIR 10 KM== POUR AIDER L’ASSOCIATION « TOUS ENSEMBLE POUR LA PAIX ».
 
 RENDEZ-VOUS À 10 H, AU PARC DE VINCENNES
 
-AMBIANCE SYMPATHIQUE ET ==REPAS OFFERT POUR LES SPORTIFS==, VENEZ NOMBREUX !
+AMBIANCE SYMPATHIQUE ET REPAS OFFERT POUR LES SPORTIFS, VENEZ NOMBREUX !
 
 **Question 10.** Qu’est-ce que cette annonce propose ?
 
@@ -2154,13 +2154,13 @@ A friendly atmosphere and a free meal for participants. We hope lots of you will
 <details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-==Chère Mamie==,
+Chère Mamie,
 
-==Cet été, j’ai pris le bateau pour l’ile d’Arz, en Bretagne.==
+==Cet été, j’ai pris le bateau pour l’ile d’Arz, en Bretagne==.
 
 ==J’y ai fait du camping==, j’ai profité des belles plages et j’ai mangé des crêpes bretonnes délicieuses !
 
-J’ai rencontré Benjamin et ses copains. ==Nous avons fait du vélo ensemble, c’était super !==
+J’ai rencontré Benjamin et ses copains. ==Nous avons fait du vélo ensemble==, c’était super !
 
 Je t’embrasse !
 
@@ -2238,7 +2238,7 @@ Laura
 
 Ne dites plus dépendance, dites autonomie
 
-Les mots changent, le problème demeure. Ce problème est celui d’==une population qui vit de plus en plus longtemps==, grâce aux progrès de la médecine ==mais dont les dernières années nécessitent très souvent une assistance à domicile ou un hébergement en maison de retraite médicalisée==.
+Les mots changent, le problème demeure. Ce problème est celui d’une population qui vit de plus en plus longtemps, grâce aux progrès de la médecine mais ==dont les dernières années nécessitent très souvent une assistance à domicile ou un hébergement en maison de retraite médicalisée==.
 
 **Question 8.** Selon ce texte, quelle difficulté rencontrent les personnes âgées ?
 
@@ -2304,7 +2304,7 @@ The words change, but the problem remains. It’s the problem of a population th
 
 Martine
 
-Je ne connaissais pas www.lamode.com mais ==sur un forum, j’ai lu des avis positifs==. Alors, ==je suis allée sur le site et j’ai trouvé une jolie robe== pas chère du tout. ==Je l’ai commandée et je la portais 5 jours après.== Je suis ravie !
+Je ne connaissais pas www.lamode.com mais sur un forum, j’ai lu des avis positifs. Alors, ==je suis allée sur le site et j’ai trouvé une jolie robe== pas chère du tout. ==Je l’ai commandée== et je la portais 5 jours après. Je suis ravie !
 
 **Question 7.** Qu’explique cette personne ?
 
@@ -2430,7 +2430,7 @@ Today, Galeries Lafayette is the most visited place in Paris after the Louvre Mu
 <summary>Document et question</summary>
 
 Les silences du Général
-Découvrez les secrets de la vie du général de Gaulle ==sur Politike, la chaîne de la vie politique française, vendredi à 20 h.== ==Un documentaire étonnant, suivi de la diffusion du film== L’Armée des ombres réalisé par Jean-Pierre Melville.
+Découvrez les secrets de la vie du général de Gaulle ==sur Politike, la chaîne de la vie politique française==, vendredi à 20 h. ==Un documentaire étonnant, suivi de la diffusion du film== L’Armée des ombres réalisé par Jean-Pierre Melville.
 
 **Question 5.** Quel média va donner des informations sur le général de Gaulle ?
 
@@ -2494,9 +2494,9 @@ ASSOCIATION En route pour l’école
 
 Pour 92 euros, ==aidez des enfants à aller à l’école== !
 
-Pour beaucoup d’entre eux ==le collège est très loin== : ils se lèvent très tôt et rentrent tard. ==Avec une bicyclette, ils pourraient y aller plus facilement==.
+Pour beaucoup d’entre eux le collège est très loin : ils se lèvent très tôt et rentrent tard. Avec une bicyclette, ils pourraient y aller plus facilement.
 
-==Faites un don à notre association pour leur offrir une bicyclette== !
+Faites un don à notre association ==pour leur offrir une bicyclette== !
 
 **Question 4.** Qu’est-ce que cette association voudrait faire ?
 
@@ -2697,7 +2697,7 @@ The exhibition of César’s sculptures ended yesterday. For the first time, vis
 
 Bonjour Madame Grange,
 
-Je vous confirme notre rendez-vous de demain. ==Je viendrai vous chercher à l’aéroport.== ==Nous irons ensuite manger au restaurant.== ==Enfin, nous rencontrerons les responsables de l’entreprise à 14 h pour signer le contrat.==
+==Je vous confirme notre rendez-vous de demain==. ==Je viendrai vous chercher à l’aéroport.== ==Nous irons ensuite manger au restaurant.== ==Enfin, nous rencontrerons les responsables de l’entreprise à 14 h pour signer le contrat.==
 
 À demain,
 

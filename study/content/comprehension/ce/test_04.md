@@ -62,7 +62,7 @@ Read Q33 and Q39 together. What happens when someone else supplies the activity 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-J’ai la naïveté de penser qu’un peu d’imagination n’est pas totalement absurde lorsqu’on écrit des romans. Or, à mon sens, ==l’imagination est le fruit de deux choses fondamentales== : l’ennui, à qui on donne trop souvent un mauvais rôle, et l’observation, qui n’est pas seulement un terme médical. Il s’avère que ==le téléphone intelligent, ce charmant objet, si nécessaire, si vital, fait peu à peu disparaître ces deux activités== de fainéants du cerveau humain que sont ==l’ennui et l’observation==. Pourquoi s’ennuyer quand on peut regarder des vidéos de chaton ou des notifications Facebook ==de la plus haute importance dans une salle d’attente== ? En somme, grâce à ce téléphone intelligent, vous pouvez regarder ==en permanence== le résultat de l’imagination brillante des autres (==au détriment de la vôtre==).
+J’ai la naïveté de penser qu’un peu d’imagination n’est pas totalement absurde lorsqu’on écrit des romans. Or, à mon sens, ==l’imagination est le fruit de deux choses fondamentales== : l’ennui, à qui on donne trop souvent un mauvais rôle, et l’observation, qui n’est pas seulement un terme médical. Il s’avère que le téléphone intelligent, ce charmant objet, si nécessaire, si vital, ==fait peu à peu disparaître ces deux activités== de fainéants du cerveau humain que sont ==l’ennui et l’observation==. Pourquoi s’ennuyer quand on peut regarder des vidéos de chaton ou des notifications Facebook de la plus haute importance dans une salle d’attente ? En somme, grâce à ce téléphone intelligent, vous pouvez regarder ==en permanence le résultat de l’imagination brillante des autres== (==au détriment de la vôtre==).
 
 **Question 39.** Quelle est l’attitude de l’auteur vis-à-vis du téléphone intelligent ?
 
@@ -123,7 +123,7 @@ I’m naïve enough to think that a little imagination isn’t entirely absurd w
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Inexorablement, la cravate perd de sa superbe. Un abandon progressif constaté par Serge Carreira, maître de conférences à Sciences Po Paris et spécialiste du luxe et de la mode : on l’impose de moins en moins de manière systématique à tout le monde au sein d’une entreprise. Toutefois, il existe des secteurs qui résistent à la tendance. ==Dans le monde de la finance, dans la haute administration, la cravate reste quelque chose de statutaire==, estime Serge Carreira. C’est ==un symbole d’autorité et de respect vis-à-vis de ses interlocuteurs, de ses clients==... Un formalisme qui n’est pas toujours très bien compris par les principaux intéressés : Josselin travaille pour une banque d’entreprise, il n’est pas en contact avec les clients et pourtant il doit se plier à la règle.
+Inexorablement, la cravate perd de sa superbe. Un abandon progressif constaté par Serge Carreira, maître de conférences à Sciences Po Paris et spécialiste du luxe et de la mode : on l’impose de moins en moins de manière systématique à tout le monde au sein d’une entreprise. Toutefois, il existe des secteurs qui résistent à la tendance. Dans le monde de la finance, dans la haute administration, la cravate reste quelque chose de statutaire, estime Serge Carreira. C’est un symbole d’autorité et de ==respect vis-à-vis de ses interlocuteurs, de ses clients==... Un formalisme qui n’est pas toujours très bien compris par les principaux intéressés : Josselin travaille pour une banque d’entreprise, il n’est pas en contact avec les clients et pourtant il doit se plier à la règle.
 
 **Question 38.** Pourquoi certains continuent-ils à porter la cravate au travail ?
 
@@ -186,9 +186,9 @@ Inevitably, the tie is losing its former prestige. Serge Carreira, a lecturer at
 
 L’avenir est dans la formation de la jeunesse, dans l’innovation, dans la recherche. Pour prendre pleinement ses responsabilités, l’université de Nantes propose un nouveau modèle universitaire en France, décloisonné, qui rassemble les acteurs de l’enseignement supérieur et de la recherche (grandes écoles, organismes de recherche, centre hospitalier universitaire...).
 
-Ce nouveau modèle remet au centre des préoccupations la question de ==l’accès à un enseignement supérieur qualitatif pour le plus grand nombre==. Il a l’ambition de créer ==les conditions de réussite et d’épanouissement pour tous ses étudiants== et de permettre des innovations majeures.
+Ce nouveau modèle remet au centre des préoccupations la question de ==l’accès à un enseignement supérieur qualitatif pour le plus grand nombre==. Il a l’ambition de créer les conditions de réussite et d’épanouissement pour tous ses étudiants et de permettre des innovations majeures.
 
-Au travers de ce projet de nouvelle université, le président et son équipe défendent une vision innovante et proposent un nouveau modèle qui conjugue exigence et main tendue, ==excellence et lien social==.
+Au travers de ce projet de nouvelle université, le président et son équipe défendent une vision innovante et proposent un nouveau modèle qui conjugue exigence et main tendue, excellence et lien social.
 
 **Question 37.** Quel est l’objectif de cette université ?
 
@@ -253,7 +253,7 @@ Through this new university project, the president and his team champion an inno
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Sexistes, les jeux vidéos ? Peut-être que oui, peut être que non. En tout cas, à parcourir les allées de la Paris Games Week, l’œil avisé aura lui-même ==bien du mal à trouver un personnage principal féminin== de jeu vidéo. ==Il y a bien la célébrissime Lara Croft== du jeu vidéo Tomb Raider, aux attributs particulièrement imposants, conçus presque sur mesure pour plaire à un certain nombre de joueurs masculins. Pour le reste, circulez, ==il n’y a - presque - rien d’autre à voir==, si l’on balaye d’un coup de manette de jeu, au mieux, ==les princesses à sauver==, au pire les call-girls de mafioso. Pourtant, l’industrie du jeu vidéo a pris conscience ces dernières années du potentiel du marché des joueuses.
+Sexistes, les jeux vidéos ? Peut-être que oui, peut être que non. En tout cas, à parcourir les allées de la Paris Games Week, l’œil avisé aura lui-même ==bien du mal à trouver un personnage principal féminin== de jeu vidéo. ==Il y a bien la célébrissime Lara Croft== du jeu vidéo Tomb Raider, aux attributs particulièrement imposants, conçus presque sur mesure pour plaire à un certain nombre de joueurs masculins. Pour le reste, circulez, ==il n’y a - presque - rien d’autre à voir==, si l’on balaye d’un coup de manette de jeu, au mieux, les princesses à sauver, au pire les call-girls de mafioso. Pourtant, l’industrie du jeu vidéo a pris conscience ces dernières années du potentiel du marché des joueuses.
 
 **Question 36.** Quel constat est dressé sur les jeux vidéo ?
 
@@ -314,7 +314,7 @@ Are video games sexist? Maybe yes, maybe no. In any case, even a sharp-eyed visi
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Plutôt que de multiplier les tests et les mises en situation, certaines entreprises choisissent de ==déléguer la responsabilité du recrutement... à leurs - salariés== ! « Personnellement, je suis très favorable à la cooptation, affirme ce responsable. ==Si vous avez un bon élément dans votre équipe, vous avez une excellente chance qu’il vous amène un autre bon élément==, ==ça permet de limiter les risques==. » Signe des temps, la cooptation » est aujourd’hui acceptée et revendiquée par tous. Dans certaines entreprises, elle est même encouragée par une prime : 4 000 euros sont versés à tout employé ayant recommandé un candidat recruté à son tour.
+Plutôt que de multiplier les tests et les mises en situation, certaines entreprises choisissent de déléguer la responsabilité du recrutement... à leurs - salariés ! « Personnellement, je suis très favorable à la cooptation, affirme ce responsable. Si vous avez un bon élément dans votre équipe, vous avez une excellente chance qu’il vous amène un autre bon élément, ==ça permet de limiter les risques==. » Signe des temps, la cooptation » est aujourd’hui acceptée et revendiquée par tous. Dans certaines entreprises, elle est même encouragée par une prime : 4 000 euros sont versés à tout employé ayant recommandé un candidat recruté à son tour.
 
 **Question 35.** En adoptant la cooptation pour le recrutement, que recherchent les entreprises ?
 
@@ -377,7 +377,7 @@ Rather than multiplying tests and simulated exercises, some companies choose to 
 
 SUR LE CHEMIN DE LA BIO-CONSTRUCTION
 
-Depuis quelque temps, la conscience écologique s’est considérablement aiguisée. ==Les particuliers ont même une idée précise de ce qu’ils veulent comme habitat==. En conséquence, les projets de logements 100 % écologiques deviennent l’obsession de tous les cabinets d’architectes : construction basse consommation, rénovation énergétique, maison passive... ==Il s’agit maintenant d’adapter l’offre du marché et d’élargir les domaines de compétences des professionnels==, ==notamment au sein des entreprises de construction==. D’autant plus que, selon un grand nombre de spécialistes, la construction bio quand elle est mise en œuvre - représente un gain pour tout le monde, pour le promoteur comme pour l’acheteur.
+Depuis quelque temps, la conscience écologique s’est considérablement aiguisée. Les particuliers ont même une idée précise de ce qu’ils veulent comme habitat. En conséquence, les projets de logements 100 % écologiques deviennent l’obsession de tous les cabinets d’architectes : construction basse consommation, rénovation énergétique, maison passive... Il s’agit maintenant d’adapter l’offre du marché et d’==élargir les domaines de compétences des professionnels==, ==notamment au sein des entreprises de construction==. D’autant plus que, selon un grand nombre de spécialistes, la construction bio quand elle est mise en œuvre - représente un gain pour tout le monde, pour le promoteur comme pour l’acheteur.
 
 **Question 34.** Selon l’auteur, quel est le défi de la bio-construction ?
 
@@ -440,7 +440,7 @@ Environmental awareness has sharpened considerably in recent times. Individuals 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Il est important d’alimenter l’imagination des enfants. Dans cette perspective, ==les matériaux les moins finis sont plus intéressants que les jouets sophistiqués==, car ==ils laissent à l’enfant l’espace nécessaire pour tenter de les transformer== et pour développer ses capacités créatives. Il importe également de tenir compte du caractère de chaque enfant. Certains sont entreprenants, d’autres plus contemplatifs. Cela ne signifie pas qu’ils ont un monde intérieur moins riche, mais que leur créativité s’exprime davantage dans la rêverie que dans l’action.
+Il est important d’alimenter l’imagination des enfants. Dans cette perspective, ==les matériaux les moins finis sont plus intéressants que les jouets sophistiqués, car ils laissent à l’enfant l’espace nécessaire pour tenter de les transformer et pour développer ses capacités créatives==. Il importe également de tenir compte du caractère de chaque enfant. Certains sont entreprenants, d’autres plus contemplatifs. Cela ne signifie pas qu’ils ont un monde intérieur moins riche, mais que leur créativité s’exprime davantage dans la rêverie que dans l’action.
 
 Alimenter l’imagination des enfants, c’est ==leur ménager des moments d’ennui où ils auront à se remplir de leur inspiration==.
 
@@ -566,7 +566,7 @@ At the start of adolescence, around age 11 or 12, children long for independence
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-"Il faut te le dire en quelle langue ?" Cette question, que des milliers de mères posent à leur enfant lorsqu’elles veulent se faire écouter, est en fait très sensée (comme tout ce que disent les mères). Des travaux scientifiques récents ont en effet démontré une réalité étonnante ==nous réfléchissons et prenons des décisions différemment== lorsque nous traitons l’information dans une autre langue que notre langue maternelle. ==Nous comprenons tout aussi bien l’idée ou le problème== mais, ==lorsque nous utilisons une autre langue, le résultat est plus réfléchi, moins dicté par les émotions, plus orienté vers l’utilité==.
+"Il faut te le dire en quelle langue ?" Cette question, que des milliers de mères posent à leur enfant lorsqu’elles veulent se faire écouter, est en fait très sensée (comme tout ce que disent les mères). Des travaux scientifiques récents ont en effet démontré une réalité étonnante nous réfléchissons et prenons des décisions différemment lorsque nous traitons l’information dans une autre langue que notre langue maternelle. Nous comprenons tout aussi bien l’idée ou le problème mais, ==lorsque nous utilisons une autre langue, le résultat est plus réfléchi, moins dicté par les émotions==, plus orienté vers l’utilité.
 
 **Question 31.** Que permet l’utilisation d’une langue autre que la langue maternelle ?
 
@@ -627,7 +627,7 @@ At the start of adolescence, around age 11 or 12, children long for independence
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les recherches actuelles sur la motivation indiquent que la confiance en ses capacités permet d’agir efficacement et joue un rôle crucial dans l’engagement et les performances d’un élève. Cette confiance peut varier d’un domaine à l’autre ainsi que d’une matière scolaire à l’autre. Tout comme on peut se sentir très à l’aise avec des instruments de musique mais maladroit sur un terrain de basket, on peut se sentir très compétent en français mais peu brillant en mathématiques. Les recherches ont montré que ==les élèves confiants en leurs capacités dans une matière choisissent de préférence des activités présentant pour eux un défi== et ==leur donnant l’occasion de développer leurs habiletés==. ==Inversement, ils ont tendance à se désintéresser des activités dans lesquelles ils se sentent peu efficaces==.
+Les recherches actuelles sur la motivation indiquent que la confiance en ses capacités permet d’agir efficacement et joue un rôle crucial dans l’engagement et les performances d’un élève. Cette confiance peut varier d’un domaine à l’autre ainsi que d’une matière scolaire à l’autre. Tout comme on peut se sentir très à l’aise avec des instruments de musique mais maladroit sur un terrain de basket, on peut se sentir très compétent en français mais peu brillant en mathématiques. Les recherches ont montré que ==les élèves confiants en leurs capacités dans une matière choisissent de préférence des activités présentant pour eux un défi== et leur donnant l’occasion de développer leurs habiletés. Inversement, ils ont tendance à se désintéresser des activités dans lesquelles ils se sentent peu efficaces.
 
 **Question 30.** Comment réagissent les élèves qui sont à l’aise dans certaines disciplines ?
 
@@ -690,7 +690,7 @@ Current research on motivation indicates that confidence in one’s abilities en
 
 - En tant que philosophe, que répondez-vous à ceux qui s’inquiètent de voir évoluer les jeunes dans l’univers virtuel des nouvelles technologies?
 
-- Rendez-vous compte que la culture est à la portée de chacun ! Quel progrès ! On sait que ==les nouvelles technologies n’activent pas les mêmes régions du cerveau que les livres==. ==Cet organe évolue==, de la même façon qu’il avait déjà révélé ==des capacités nouvelles lorsqu’on est passé de l’oral à l’écrit==. Que faisaient nos neurones avant l’invention de l’écriture ? ==Les facultés cognitives ne sont pas stables== chez l’homme, c’est très intéressant.
+- Rendez-vous compte que la culture est à la portée de chacun ! Quel progrès ! On sait que ==les nouvelles technologies n’activent pas les mêmes régions du cerveau que les livres==. ==Cet organe évolue==, de la même façon qu’il avait déjà révélé des capacités nouvelles lorsqu’on est passé de l’oral à l’écrit. Que faisaient nos neurones avant l’invention de l’écriture ? ==Les facultés cognitives ne sont pas stables== chez l’homme, c’est très intéressant.
 
 C’est ma réponse aux vieux grognons qui accusent les jeunes de ne plus avoir de mémoire. Ils jugent avec les facultés cognitives qui sont les leurs, sans admettre que ==le cerveau évolue==.
 
@@ -757,7 +757,7 @@ That’s my answer to the old grouches who accuse young people of no longer havi
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’alpinisme reste une affaire de mâles : ==les femmes sont très minoritaires en haute montagne== et ==se cantonnent souvent au rôle de second de cordée==. Mais au royaume de la testostérone, de la puissance physique et de l’héroïsation, ==une génération de femmes alpinistes est en train de bouleverser la donne==.
+L’alpinisme reste une affaire de mâles : les femmes sont très minoritaires en haute montagne et se cantonnent souvent au rôle de second de cordée. Mais au royaume de la testostérone, de la puissance physique et de l’héroïsation, ==une génération de femmes alpinistes est en train de bouleverser la donne==.
 
 En Himalaya, une des performances les plus importantes est l’ascension du Nanga Parbat par Elisabeth Revol. Si son exploit a été éclipsé par une tragédie à la descente, ==elle n’en reste pas moins la première femme à avoir gravi un tel sommet en hiver et en style alpin==. Le message est limpide : ==les femmes ont leur place dans l’élite de l’himalayisme==.
 
@@ -822,7 +822,7 @@ In the Himalayas, one of the most significant achievements is Elisabeth Revol’
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Pourrait-on nourrir les 9 milliards d’humains que comptera la Terre en 2050 uniquement par l’agriculture biologique ? ==Oui, répondent certains chercheurs==. Mais selon eux, la tâche sera difficile car pour se défaire des pesticides, des engrais de synthèse et des OGM, ==il faudrait absolument diminuer la consommation de viande et le gaspillage alimentaire==. Et ==même à ces conditions, il resterait encore des obstacles au « tout bio »==. Alors, ==agriculture biologique ou conventionnelle== ? ==Les incertitudes scientifiques demeurent quant à leurs réels impacts sur les rendements== et ==les prédictions sur ce sujet sont encore floues==.
+Pourrait-on nourrir les 9 milliards d’humains que comptera la Terre en 2050 uniquement par l’agriculture biologique ? Oui, répondent certains chercheurs. Mais selon eux, la tâche sera difficile car pour se défaire des pesticides, des engrais de synthèse et des OGM, il faudrait absolument diminuer la consommation de viande et le gaspillage alimentaire. Et ==même à ces conditions, il resterait encore des obstacles au « tout bio »==. Alors, ==agriculture biologique ou conventionnelle== ? ==Les incertitudes scientifiques demeurent quant à leurs réels impacts sur les rendements== et ==les prédictions sur ce sujet sont encore floues==.
 
 **Question 27.** Sur quoi insiste l’auteur de ce texte ?
 
@@ -885,7 +885,7 @@ Could the nine billion people who will inhabit Earth in 2050 be fed solely by or
 
 Supplique pour trouver Brassens au Cimetière marin !
 
-Non, malgré sa chanson bien connue, ==Georges Brassens n’est pas enterré au Cimetière marin==. ==Il repose sous un pin, au cimetière Le Py==. Cela a été dit, écrit des centaines de fois, mais visiblement, les touristes ont du mal à enregistrer l’information. « ==Au Cimetière marin, nous avons une cinquantaine de personnes== toutes les demi-journées qui viennent voir les tombes des hommes célèbres. Et sur ce nombre, ==les trois-quarts nous demandent où se trouve la tombe de Brassens== », dit Michel Cappettat, conservateur des cimetières sétois.
+Non, malgré sa chanson bien connue, ==Georges Brassens n’est pas enterré au Cimetière marin==. ==Il repose sous un pin, au cimetière Le Py==. Cela a été dit, écrit des centaines de fois, mais visiblement, les touristes ont du mal à enregistrer l’information. « ==Au Cimetière marin==, nous avons une cinquantaine de personnes toutes les demi-journées qui viennent voir les tombes des hommes célèbres. Et sur ce nombre, ==les trois-quarts nous demandent où se trouve la tombe de Brassens== », dit Michel Cappettat, conservateur des cimetières sétois.
 
 **Question 26.** Que décrit Michel Cappettat ?
 
@@ -1009,7 +1009,7 @@ I’m a Parisian born and bred. I was born there in 1840, under good King Louis-
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==On les appelle « farfadets »== ou encore « sylphes rouges». Les spécialistes les rangent parmi les ==phénomènes lumineux éphémères==. Et ces apparitions trompent leur monde. On les prenait, à tort, pour des lueurs émises par des ovnis. Or, selon les recherches menées par une équipe de jeunes diplômés, ==ces lueurs proviendraient d’orages== grondant dans la haute atmosphère entre 50 et 120 kilomètres d’altitude. Ceux-ci engendreraient, l’espace de ==quelques millisecondes==, ==des phénomènes de fluorescence optique== « dansant » dans l’espace.
+==On les appelle « farfadets »== ou encore « sylphes rouges». Les spécialistes les rangent parmi les ==phénomènes lumineux éphémères==. Et ces apparitions trompent leur monde. On les prenait, à tort, pour des lueurs émises par des ovnis. Or, selon les recherches menées par une équipe de jeunes diplômés, ==ces lueurs proviendraient d’orages== grondant dans la haute atmosphère entre 50 et 120 kilomètres d’altitude. Ceux-ci engendreraient, l’espace de quelques millisecondes, des phénomènes de fluorescence optique « dansant » dans l’espace.
 
 **Question 24.** À quoi fait référence le terme de « farfadets » extrait ?
 
@@ -1070,7 +1070,7 @@ They are called “sprites” or “red sprites.” Specialists classify them as
 <details lang="fr" markdown="1" data-layout="book">
 <summary>Document et question</summary>
 
-Un jour, en réfléchissant aux raisons qui m’avaient ==éloigné d’une carrière universitaire== pourtant bien partie afin de ==me consacrer à mon travail de médecin praticien==, j’ai compris que mon choix tenait en partie au fait que l’==on riait beaucoup plus au contact des êtres humains plongés dans la vie qu’au contact des chercheurs==. Comme un animal qui migre vers le sud en hiver, j’avais suivi le soleil de cette vibration ==qui fabrique du bonheur, du lien==, de la santé.
+Un jour, en réfléchissant aux raisons qui m’avaient éloigné d’une carrière universitaire pourtant bien partie afin de me consacrer à mon travail de médecin praticien, j’ai compris que mon choix tenait en partie au fait que l’==on riait beaucoup plus au contact des êtres humains plongés dans la vie qu’au contact des chercheurs==. Comme un animal qui migre vers le sud en hiver, j’avais suivi le soleil de cette vibration ==qui fabrique du bonheur, du lien==, de la santé.
 
 Je ne l’ai jamais regretté.
 
@@ -1196,7 +1196,7 @@ This morning Barbara’s colleagues may be lucky enough to have croissants waiti
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le passage à l’heure d’hiver est beaucoup mieux vécu que celui à l’heure d’été parce qu’il donne l’occasion de dormir une heure supplémentaire et qu’il se déroule pendant une période de vacances scolaires. Mais ==s’il donne l’occasion de se lever plus tard, il amène logiquement à se coucher plus tard si l’on veut respecter son rythme==. De ce fait, ce sont ==ceux dont l’organisme est naturellement réglé qui sont le plus gênés==.
+Le passage à l’heure d’hiver est beaucoup mieux vécu que celui à l’heure d’été parce qu’il donne l’occasion de dormir une heure supplémentaire et qu’il se déroule pendant une période de vacances scolaires. Mais ==s’il donne l’occasion de se lever plus tard, il amène logiquement à se coucher plus tard si l’on veut respecter son rythme==. De ce fait, ce sont ceux dont l’organisme est naturellement réglé qui sont le plus gênés.
 
 **Question 21.** Que dit-on du passage à l’heure d’hiver ?
 
@@ -1259,7 +1259,7 @@ The switch to winter time is much easier to handle than the switch to summer tim
 
 Quelle est la principale ressource qui manque aux chercheurs ? Le temps.
 
-« ==Informatiser les données de l’herbier== du Muséum d’histoire naturelle aurait pris cinq cents ans à un chercheur », explique Marc Pignal, botaniste au Muséum. Le Muséum a donc trouvé une alternative : ==une plate-forme sur laquelle les internautes sont invités à retranscrire les informations répertoriées sur les étiquettes des plantes== et que l’apprenti botaniste, après avoir ouvert un compte, retrouve sur ==une photo d’une page de l’herbier national==.
+« ==Informatiser les données de l’herbier== du Muséum d’histoire naturelle aurait pris cinq cents ans à un chercheur », explique Marc Pignal, botaniste au Muséum. Le Muséum a donc trouvé une alternative : ==une plate-forme sur laquelle les internautes sont invités à retranscrire les informations répertoriées sur les étiquettes des plantes== et que l’apprenti botaniste, après avoir ouvert un compte, retrouve sur une photo d’une page de l’herbier national.
 
 **Question 20.** Qu’a décidé de faire en ligne le Muséum d’histoire naturelle ?
 
@@ -1322,7 +1322,7 @@ What main resource do researchers lack? Time.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La peur de se tromper est excessivement élevée chez les jeunes Français. En témoigne leur comportement face aux QCM : alors qu’ils maîtrisent les connaissances mieux que la moyenne des candidats de toutes nationalités, ==ils préfèrent ne rien répondre plutôt que risquer de mal répondre==.
+La peur de se tromper est excessivement élevée chez les jeunes Français. En témoigne leur comportement face aux QCM : alors qu’ils maîtrisent les connaissances mieux que la moyenne des candidats de toutes nationalités, ils préfèrent ne rien répondre plutôt que risquer de mal répondre.
 
 C’est bien que ==l’erreur est trop peu valorisée dans leur formation== et même considérée comme un drame. Il faudrait leur rappeler combien les génies, les savants mais aussi les artistes se sont trompés. Leur faire découvrir ==tout ce qu’ils ont compris en se penchant sur leurs erreurs==, ==tout ce qu’ils n’auraient jamais compris s’ils ne s’étaient pas trompés==.
 
@@ -1452,7 +1452,7 @@ Complete your entry form and send it to: special.ete@monsupermarche.com
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Par correspondance les produits de beauté sont souvent moins chers, car vous pouvez bénéficier de cadeaux gratuits. Attention, toutefois : ==vérifiez toujours que le montant du cadeau ou de la réduction est supérieur aux frais de port exigés==. ==Sinon, votre achat risque de vous coûter plus cher que vous ne le pensiez==. Certains laboratoires ont des offres particulièrement intéressantes (jusqu’à 50% de réduction ou 2 produits pour le prix d’un, ce qui revient au même !) De plus, ==à partir d’un certain montant d’achats vous ne payez pas de frais de port== : alors, pensez à grouper vos achats avec des amis !
+Par correspondance les produits de beauté sont souvent moins chers, car vous pouvez bénéficier de cadeaux gratuits. Attention, toutefois : ==vérifiez toujours que le montant du cadeau ou de la réduction est supérieur aux frais de port exigés==. ==Sinon, votre achat risque de vous coûter plus cher que vous ne le pensiez==. Certains laboratoires ont des offres particulièrement intéressantes (jusqu’à 50% de réduction ou 2 produits pour le prix d’un, ce qui revient au même !) De plus, à partir d’un certain montant d’achats vous ne payez pas de frais de port : alors, pensez à grouper vos achats avec des amis !
 
 **Question 17.** Pourquoi faut-il se méfier en achetant des produits beauté par correspondance ?
 
@@ -1513,7 +1513,7 @@ By mail order, beauty products are often cheaper because you can get free gifts.
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Tout le personnel est vivement invité à participer à la réunion du vendredi 4 mai à 10h entre les délégués syndicaux et les différents responsables du service. Plusieurs points seront abordés ==pour tenter de désamorcer les tensions== qui, depuis quelques jours, gênent la bonne marche de l’entreprise, à savoir : ==la non-prise en compte de la pénibilité du travail==, ==les problèmes croissants de sécurité==. ==Un terrain d’entente doit être trouvé rapidement==.
+Tout le personnel est vivement invité à participer à la réunion du vendredi 4 mai à 10h entre les délégués syndicaux et les différents responsables du service. Plusieurs points seront abordés ==pour tenter de désamorcer les tensions== qui, depuis quelques jours, gênent la bonne marche de l’entreprise, à savoir : ==la non-prise en compte de la pénibilité du travail==, ==les problèmes croissants de sécurité==. Un terrain d’entente doit être trouvé rapidement.
 
 **Question 16.** Quel est l’objectif de cette réunion ?
 
@@ -1704,7 +1704,7 @@ The national anti-fraud directorate nevertheless reports encouraging results. Fe
 <details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-Bonjour, j’ai commandé une robe (réf. 35100) sur votre site « mamode.com » il y a deux mois. ==Je devais la recevoir le 5 octobre==. Or ==nous sommes le 5 novembre== et, malgré mes nombreuses réclamations, ==je ne l’ai toujours pas reçue==. ==Je vous demande de me rembourser== le plus rapidement possible. Un geste commercial sous la forme d’un cadeau serait bienvenu. Merci.
+Bonjour, j’ai commandé une robe (réf. 35100) sur votre site « mamode.com » il y a deux mois. Je devais la recevoir le 5 octobre. Or nous sommes le 5 novembre et, malgré mes nombreuses réclamations, je ne l’ai toujours pas reçue. ==Je vous demande de me rembourser== le plus rapidement possible. Un geste commercial sous la forme d’un cadeau serait bienvenu. Merci.
 
 **Question 13.** Que veut la cliente ?
 
@@ -1765,7 +1765,7 @@ Hello, I ordered a dress (reference 35100) on your website “mamode.com” two 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-On savait déjà que le chocolat était bon pour la tension. Les scientifiques affirment maintenant qu’« ==une consommation de chocolat pourrait être une stratégie efficace de protection contre les rayons du soleil== ». Pour cela, il n’est pas nécessaire de recouvrir son corps de cacao: d’après les chercheurs, ==il suffirait de consommer trois carrés par jour== pour bénéficier des bienfaits du chocolat. ==Cela n’empêche pas de se protéger avec de la crème solaire== et d’avoir une bonne alimentation.
+On savait déjà que le chocolat était bon pour la tension. Les scientifiques affirment maintenant qu’« ==une consommation de chocolat pourrait être une stratégie efficace de protection contre les rayons du soleil== ». Pour cela, il n’est pas nécessaire de recouvrir son corps de cacao: d’après les chercheurs, ==il suffirait de consommer trois carrés par jour== pour bénéficier des bienfaits du chocolat. Cela n’empêche pas de se protéger avec de la crème solaire et d’avoir une bonne alimentation.
 
 **Question 12.** Que conseillent ces chercheurs pour se protéger du soleil ?
 
@@ -1830,7 +1830,7 @@ Le département d’études anglo-américaines, en collaboration avec l’univer
 
 ==Les étudiant(e)s intéressé(e)s peuvent faire un exposé sur un film au choix==.
 
-==Le meilleur exposé sera publié== dans le journal de l’université partenaire.
+Le meilleur exposé sera publié dans le journal de l’université partenaire.
 
 Inscrivez-vous au secrétariat.
 
@@ -1900,7 +1900,7 @@ Register at the department office.
 
 Madame,
 
-==Suite à votre appel téléphonique==, je vous informe que ==nous pourrons nous rencontrer mardi prochain afin de parler des problèmes scolaires de Guillaume==. J’aurai les informations concernant les autres matières.
+==Suite à votre appel téléphonique==, je vous informe que ==nous pourrons nous rencontrer mardi prochain== afin de parler des problèmes scolaires de Guillaume. J’aurai les informations concernant les autres matières.
 
 Cordialement,
 
@@ -1974,7 +1974,7 @@ De : Jean.Roussel@epicesexotiques.com
 
 À : georges.Rouault@epicesexotiques.com
 
-Georges, ==je reste à Montélimar une semaine de plus parce que les ventes sur les marchés sont très bonnes==. Est-ce que ==tu peux rencontrer les gens des magasins Biotopia à ma place== ? Appelle-moi si tu as besoin.
+Georges, ==je reste à Montélimar une semaine de plus parce que les ventes sur les marchés sont très bonnes==. Est-ce que tu peux rencontrer les gens des magasins Biotopia à ma place ? Appelle-moi si tu as besoin.
 
 Jean
 
@@ -2044,7 +2044,7 @@ Jean
 
 Pour la fête de fin d’année, les enfants du club de théâtre vous offrent un spectacle musical extraordinaire et très drôle !
 
-==Participez à la fête : venez avec des gâteaux, des boissons== et votre bonne humeur !
+Participez à la fête : ==venez avec des gâteaux==, des boissons et votre bonne humeur !
 
 **Question 8.** Que peuvent apporter les parents ?
 
@@ -2176,7 +2176,7 @@ De : cannelle@lilo.com
 
 Salut Elke,
 
-C’est bientôt la fête de nos 20 ans de mariage ! ==Beaucoup d’invités viendront avec leurs enfants==. Comme ==tu adores les petits==, ==pourrais-tu t’occuper d’eux en journée== ? ==Quand ils seront couchés==, nous pourrons danser tous ensemble !
+C’est bientôt la fête de nos 20 ans de mariage ! Beaucoup d’invités viendront avec ==leurs enfants==. Comme tu adores ==les petits==, ==pourrais-tu t’occuper d’eux en journée== ? Quand ils seront couchés, nous pourrons danser tous ensemble !
 
 Merci, bisous.
 
@@ -2250,7 +2250,7 @@ Cannelle
 <details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-==Salon gastronomique== le 17 mars.
+Salon gastronomique le 17 mars.
 
 Venez à la rencontre des ==agriculteurs, producteurs et chefs de votre région== ! Vous pourrez discuter avec eux et ==goûter leurs délicieux produits : pommes, fromages, beurre, miel==, etc. !
 
@@ -2462,7 +2462,7 @@ Nouveau message
 
 Mathilde,
 
-==Je t’attends devant l’entrée du stade== rue Victor Hugo. ==Fais vite, le match va commencer== !
+Je t’attends ==devant l’entrée du stade== rue Victor Hugo. Fais vite, ==le match va commencer== !
 
 Laura
 
@@ -2530,7 +2530,7 @@ Laura
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Vous êtes étudiant, ==vous cherchez un logement==, et vous aimez aider les autres ?
+Vous êtes étudiant, vous cherchez un logement, et vous aimez aider les autres ?
 
 ==Pourquoi ne pas vivre chez une personne âgée pendant vos études== ?
 

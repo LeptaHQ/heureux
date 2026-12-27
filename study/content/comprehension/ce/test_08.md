@@ -64,11 +64,11 @@ In Q31 and Q35, try giving the people in the text a choice. Who decides how to d
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==L’expression « management des savoirs » peut paraître paradoxale.== Tout d’abord, ==les savoirs, comparativement aux ressources matérielles, semblent moins contrôlables parce que plus évanescents==. ==Comment en effet parvenir à gérer une chose aussi insaisissable que le savoir== ?
+L’expression « management des savoirs » peut paraître paradoxale. Tout d’abord, ==les savoirs, comparativement aux ressources matérielles, semblent moins contrôlables parce que plus évanescents==. ==Comment en effet parvenir à gérer une chose aussi insaisissable que le savoir== ?
 
-Ensuite, le management évoque des règles et procédés organisationnels alors que les savoirs sont plutôt en position de force et, en tout état de cause, ==refuseraient d’être dirigés et contraints dans des règles standard==.
+Ensuite, le management évoque des règles et procédés organisationnels alors que les savoirs sont plutôt en position de force et, en tout état de cause, refuseraient d’être dirigés et contraints dans des règles standard.
 
-==Pourtant, il est de plus en plus communément admis que les savoirs doivent être gérés comme les ressources matérielles== : ==c’est même là que réside désormais la clé [de la] compétitivité des entreprises==.
+==Pourtant, il est de plus en plus communément admis que les savoirs doivent être gérés== comme les ressources matérielles : ==c’est même là que réside désormais la clé [de la] compétitivité des entreprises==.
 
 **Question 39.** Quelle est la particularité de l’expression « management des savoirs » ?
 
@@ -135,11 +135,11 @@ Yet it is increasingly accepted that knowledge must be managed like material res
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Ça pourrait être une tragédie, avec les meilleurs ingrédients du genre : rencontres hasardeuses de ==personnages abîmés par un lourd passé==, malheurs successifs et révélations inattendues…
+Ça pourrait être une tragédie, avec les meilleurs ingrédients du genre : rencontres hasardeuses de personnages abîmés par un lourd passé, malheurs successifs et révélations inattendues…
 
 Sauf qu’entre le jeune pompier Roméo et l’infirmière Juliette, victime de la cruauté de son compagnon, le chemin tracé par Agnès Ledig dans son roman Pars avec lui est plein de pudeur, riche de personnages ordinaires, mais surprenants, vrais, mais imprévisibles, dans une France provinciale qu’on décrit trop peu.
 
-==Il y a chez eux une envie de dire, d’avouer ce qui fut trop longtemps caché.== ==Ainsi l’histoire se fait-elle peu à peu libération et rédemption.== Avec un art direct et familier de conteuse, ==l’auteure offre à ses personnages un espoir, un bonheur encore possible==.
+==Il y a chez eux une envie de dire, d’avouer ce qui fut trop longtemps caché==. ==Ainsi l’histoire se fait-elle peu à peu libération et rédemption==. Avec un art direct et familier de conteuse, l’auteure offre à ses personnages un espoir, un bonheur encore possible.
 
 **Question 38.** D’après la critique, quel est l’atout principal du roman d’Agnès Ledig ?
 
@@ -206,9 +206,9 @@ They feel a desire to speak, to admit what has been hidden for too long. Little 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La bataille de Bouvines, remportée le 27 juillet 1214 par le roi de France Philippe Auguste sur un empereur allemand, est l’un des actes fondateurs de la dynastie capétienne et l’un des épisodes les plus célèbres du « roman national » français. Du XIIIe siècle à nos jours, elle a été à l’origine ==de multiples légendes que le spécialiste du monde médiéval, Dominique Barthélemy, confronte à la réalité des faits==.
+La bataille de Bouvines, remportée le 27 juillet 1214 par le roi de France Philippe Auguste sur un empereur allemand, est l’un des actes fondateurs de la dynastie capétienne et l’un des épisodes les plus célèbres du ==« roman national » français==. Du XIIIe siècle à nos jours, elle a été à l’origine de multiples légendes que le spécialiste du monde médiéval, Dominique Barthélemy, confronte à la réalité des faits.
 
-À l’issue d’une enquête approfondie, il décrit ==un affrontement plus modeste et moins épique que celui construit et enrichi au gré des nécessités politiques==. ==Ainsi, il nous invite à poursuivre la réflexion sur l’idée que les Français se font d’eux-mêmes.==
+À l’issue d’une enquête approfondie, il décrit ==un affrontement plus modeste et moins épique== que celui ==construit et enrichi au gré des nécessités politiques==. Ainsi, il nous invite à poursuivre la réflexion sur ==l’idée que les Français se font d’eux-mêmes==.
 
 **Question 37.** Selon l’article, que fait Dominique Barthélemy ?
 
@@ -276,7 +276,7 @@ Les champs de mise en œuvre des robots sont légion : production, services, ges
 
 Un univers professionnel où tout serait régi par des robots ? Voilà qui est encore loin de la réalité.
 
-==Si l’automatisation a fait disparaître des emplois, elle en a aussi créé d’autres==. ==Surtout, elle a bouleversé le fonctionnement de l’entreprise==, ==faisant peser une forte pression sur les salariés==, ==tenus de maintenir la continuité de la production dans des processus toujours plus complexes==.
+Si l’automatisation a fait disparaître des emplois, elle en a aussi créé d’autres. ==Surtout, elle a bouleversé le fonctionnement de l’entreprise==, faisant peser une forte pression sur ==les salariés, tenus de maintenir la continuité de la production dans des processus toujours plus complexes==.
 
 **Question 36.** Quelle est la conséquence de la robotisation dans le monde professionnel ?
 
@@ -346,7 +346,7 @@ Que pensent les Français de la mobilité territoriale ?
 
 Si la mobilité n’est ni bonne, ni mauvaise en soi, elle peut être perçue de manière radicalement différente en fonction des circonstances dans lesquelles elle se réalise et ==surtout au fait d’être choisie ou non==.
 
-Des mobilités personnelles, professionnelles et spatiales, ==voulues et recherchées, peuvent être un facteur d’épanouissement individuel et professionnel pour certains groupes favorisés==, ==alors qu’elles peuvent être un facteur de précarité pour les groupes défavorisés==, ==notamment si elles sont subies==.
+Des mobilités personnelles, professionnelles et spatiales, ==voulues et recherchées, peuvent être un facteur d’épanouissement individuel et professionnel pour certains groupes favorisés==, alors qu’elles peuvent être un facteur de précarité pour les groupes défavorisés, notamment si elles sont subies.
 
 **Question 35.** Quand une mobilité territoriale est-elle bien vécue ?
 
@@ -415,11 +415,11 @@ Changes in personal life, work or location that people want and actively seek ca
 
 SUR LE CHEMIN DE LA BIO-CONSTRUCTION
 
-Depuis quelque temps, la conscience écologique s’est considérablement aiguisée. ==Les particuliers ont même une idée précise de ce qu’ils veulent comme habitat.==
+Depuis quelque temps, la conscience écologique s’est considérablement aiguisée. Les particuliers ont même une idée précise de ce qu’ils veulent comme habitat.
 
 En conséquence, les projets de logement 100 % écologiques deviennent l’obsession de tous les cabinets d’architectes : construction basse consommation, rénovation énergétique, maison passive…
 
-==Il s’agit maintenant d’adapter l’offre du marché et d’élargir les domaines de compétences des professionnels, notamment au sein des entreprises de construction.== D’autant plus que, selon un grand nombre de spécialistes, la construction…
+==Il s’agit maintenant d’adapter l’offre du marché et d’élargir les domaines de compétences des professionnels, notamment au sein des entreprises de construction==. D’autant plus que, selon un grand nombre de spécialistes, la construction…
 
 **Question 34.** Selon l’auteur, quel est le défi principal dans le développement de la bioconstruction ?
 
@@ -560,7 +560,7 @@ This space is thought to let through the light essential for photosynthesis and 
 
 Depuis un an, l’association du Théâtre de la Poudrerie, située à Sevran, à quelques kilomètres de Paris, organise des représentations gratuites à domicile d’une pièce inédite. Pour cela, l’association a convié une auteure professionnelle à venir en résidence pour l’écrire. Elle a recueilli le témoignage d’une trentaine d’habitantes sur le thème du pouvoir féminin, puis écrit son texte à partir de cette matière première.
 
-==L’enjeu pour cette association est que les spectateurs s’approprient la pièce== : ==quand il y a un phénomène d’identification, la parole se libère lors de la rencontre qui suit la représentation==. Ce phénomène est amplifié par ==ce cadre intimiste qui favorise le rapprochement des spectateurs et des comédiens==.
+L’enjeu pour cette association est que les spectateurs s’approprient la pièce : ==quand il y a un phénomène d’identification, la parole se libère lors de la rencontre qui suit la représentation==. Ce phénomène est amplifié par ==ce cadre intimiste qui favorise le rapprochement des spectateurs et des comédiens==.
 
 **Question 32.** Quel objectif poursuit cette association avec ce projet ?
 
@@ -697,9 +697,9 @@ When working with employees who associate well-being at work with connectedness,
 
 Depuis plus de deux siècles, les violons fabriqués par le célèbre artisan Antonio Stradivari sont réputés pour la supériorité de leur sonorité.
 
-Des spécialistes ont voulu le vérifier par une petite expérience : ils ont demandé à des participants de ==fermer les yeux== et d’écouter des musiciens jouer sur des violons : ==trois étaient modernes et trois avaient été fabriqués par Stradivari==.
+Des spécialistes ont voulu le vérifier par une petite expérience : ils ont demandé à des participants de fermer les yeux et d’écouter des musiciens jouer sur des violons : ==trois étaient modernes et trois avaient été fabriqués par Stradivari==.
 
-==Que les participants aient ou non une expérience dans le domaine musical, tous ont préféré la sonorité des premiers.==
+Que les participants aient ou non une expérience dans le domaine musical, ==tous ont préféré la sonorité des premiers==.
 
 **Question 30.** À quelle conclusion aboutit cette expérience ?
 
@@ -837,7 +837,7 @@ Food was nothing but shapes and colours: red, white, green, orange. Their eyes h
 
 Initiée dans les années 1960, la bataille contre les mauvaises herbes n’a jamais cessé. Depuis, les sols, en plus d’être labourés à outrance, sont aspergés de pesticides qui se propagent sur les terres et dans les eaux voisines…
 
-Claude Bourguignon, ingénieur agricole, milite depuis plus de vingt ans pour tenter de ==convaincre les agriculteurs que le labourage intensif et les pesticides causent la perte de la matière organique terrestre==. Présente sur la couche supérieure de la terre, elle est composée de microbes, d’insectes et de champignons et ==elle fournit des nutriments qui sont essentiels pour les sols==.
+Claude Bourguignon, ingénieur agricole, milite depuis plus de vingt ans pour tenter de ==convaincre les agriculteurs que le labourage intensif et les pesticides causent la perte de la matière organique terrestre==. Présente sur la couche supérieure de la terre, elle est composée de microbes, d’insectes et de champignons et elle fournit des nutriments qui sont essentiels pour les sols.
 
 **Question 28.** Quel est l’objectif de Claude Bourguignon ?
 
@@ -902,7 +902,7 @@ Claude Bourguignon, an agricultural engineer, has been campaigning for more than
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-C’est vrai qu’une forme d’intensité a marqué ma filmographie. ==Je suis assez épuisée par le fait de jouer des drames.== ==Cela traverse le corps, le champ émotionnel, ça abîme.== ==C’est pour ça que j’essaie de ne pas faire plus d’un ou deux films par an.==
+C’est vrai qu’une forme d’intensité a marqué ma filmographie. ==Je suis assez épuisée par le fait de jouer des drames==. ==Cela traverse le corps, le champ émotionnel, ça abîme==. C’est pour ça que j’essaie de ne pas faire plus d’un ou deux films par an.
 
 Cette intensité est projetée sur moi, mais moi, j’aime aussi l’oisiveté, parfois la futilité et, avant tout, que ce soit vivant. J’aime ce qui est fou.
 
@@ -974,11 +974,11 @@ There’s an overly conventional idea going around of what an actress should be,
 
 Dans l’ensemble des espaces verts de la ville de Toulouse, ==les pelouses tondues régulièrement laissent place à 150 hectares de prairies urbaines, plus sauvages==.
 
-« En coupant l’herbe, on stoppe le cycle des végétaux. Or ==si on ne la coupe qu’une fois par an, c’est bon pour l’écosystème== et ça permet l’intégration de nouvelles espèces », explique la conseillère municipale en charge des espaces verts.
+« En coupant l’herbe, on stoppe le cycle des végétaux. Or si on ne la coupe qu’une fois par an, c’est bon pour l’écosystème et ça permet l’intégration de nouvelles espèces », explique la conseillère municipale en charge des espaces verts.
 
 Seul inconvénient, ==le résultat est nettement moins esthétique==.
 
-« ==Au début, c’était mal compris car les gens pensaient que c’était sale==, reconnaît l’élue. ==Mais aujourd’hui, on voit des petites fleurs réapparaître et je ne reçois plus de courriers== ».
+« ==Au début, c’était mal compris car les gens pensaient que c’était sale==, reconnaît l’élue. Mais aujourd’hui, on voit des petites fleurs réapparaître et je ne reçois plus de courriers ».
 
 **Question 26.** Pourquoi les gens écrivaient-ils à la mairie à propos des espaces verts ?
 
@@ -1046,7 +1046,7 @@ The only drawback is that the result looks considerably less attractive.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Avec la technologie actuelle, il faut six à neuf mois pour un vol de la Terre à Mars. ==Pour connaître les effets de l’isolement spatial de longue durée==, ==six volontaires ont joué les astronautes dans un dôme de 90 m² installé sur un volcan à Hawaï et qui faisait office de base martienne==.
+Avec la technologie actuelle, il faut six à neuf mois pour un vol de la Terre à Mars. Pour connaître les effets de l’isolement spatial de longue durée, ==six volontaires ont joué les astronautes dans un dôme de 90 m² installé sur un volcan à Hawaï et qui faisait office de base martienne==.
 
 Ils en sont ressortis dimanche, épuisés, mais heureux de respirer l’air frais et de converser avec d’autres humains. Pendant un an, ils sont restés ensemble en milieu fermé (avec quelques rares sorties en combinaison spatiale), ont mangé une nourriture déshydratée et effectué des expériences pour améliorer les systèmes autonomes.
 
@@ -1114,9 +1114,9 @@ They came out on Sunday, exhausted but happy to breathe fresh air and talk to ot
 
 Les économistes ne sont pas tous d’accord sur les effets du vieillissement de la population sur la consommation. Certains annoncent une chute possible, dans les années à venir, de la consommation des baby-boomers (la génération de ceux qui sont nés dans les années 50 et 60).
 
-Cette réflexion s’appuie sur le fait que les baby-boomers n’ont pas assez épargné pour leur retraite. Par ailleurs, ==des baisses significatives des pensions de retraite sont probables d’ici quelques années puisque les pays industrialisés sont en train de réformer leurs systèmes de retraite.==
+Cette réflexion s’appuie sur le fait que les baby-boomers n’ont pas assez épargné pour leur retraite. Par ailleurs, ==des baisses significatives des pensions de retraite sont probables== d’ici quelques années puisque les pays industrialisés sont en train de réformer leurs systèmes de retraite.
 
-==S’ils prennent conscience de l’ampleur des effets de ces réformes sur leur futur niveau de vie, les baby-boomers pourraient limiter leur consommation pour se constituer une épargne pour leurs vieux jours.==
+==S’ils prennent conscience de l’ampleur des effets de ces réformes sur leur futur niveau de vie, les baby-boomers pourraient limiter leur consommation pour se constituer une épargne pour leurs vieux jours==.
 
 **Question 24.** Qu’explique l’auteur sur les baby-boomers ?
 
@@ -1331,9 +1331,9 @@ This is about eating meat that bears no remaining reference to the animal. In fa
 
 LA NÉO-RURALITÉ EST DEVENUE UN PHÉNOMÈNE DE SOCIÉTÉ.
 
-Cette dénomination date des années 70 : c’est « ==le retour à la terre== ».
+Cette dénomination date des années 70 : c’est « le retour à la terre ».
 
-Alors que la désertification des campagnes se poursuit, un mouvement de population inverse s’opère. Il concerne des personnes jeunes, sans enfant, portant les valeurs contestataires de mai 68. Issues de toutes les classes sociales, ==elles ne recherchent pas spécialement le confort==. ==Elles veulent avant tout vivre une expérience==, ce qui les différencie de la population locale et ne facilite pas leur intégration.
+Alors que la désertification des campagnes se poursuit, un mouvement de population inverse s’opère. Il concerne des personnes jeunes, sans enfant, portant les valeurs contestataires de mai 68. Issues de toutes les classes sociales, elles ne recherchent pas spécialement le confort. ==Elles veulent avant tout vivre une expérience==, ce qui les différencie de la population locale et ne facilite pas leur intégration.
 
 **Question 21.** Que veulent les néo-ruraux ?
 
@@ -1398,9 +1398,9 @@ As the countryside continues to empty out, some people are moving in the opposit
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==L’anglais est arrivé, au vingtième siècle, à la première place du palmarès des langues internationales.== Près de la moitié de l’humanité est concernée par cette langue, car elle est quasi obligatoire dans de nombreux secteurs d’activité.
+L’anglais est arrivé, au vingtième siècle, à ==la première place du palmarès des langues internationales==. Près de la moitié de l’humanité est concernée par cette langue, car elle est quasi obligatoire dans de nombreux secteurs d’activité.
 
-==Pourtant, cette situation a des limites et l’anglais devra faire face à la progression d’autres langues dans les années à venir.== Les raisons sont la montée en puissance économique et industrielle de grands pays émergents, le développement d’échanges régionaux et ceux entre pays voisins.
+Pourtant, ==cette situation a des limites et l’anglais devra faire face à la progression d’autres langues== dans les années à venir. Les raisons sont la montée en puissance économique et industrielle de grands pays émergents, le développement d’échanges régionaux et ceux entre pays voisins.
 
 **Question 20.** Que dit-on de la langue anglaise dans ce texte ?
 
@@ -1468,9 +1468,9 @@ La Ligue de Football Professionnel vient d’annoncer que l’assistance vidéo 
 
 « ==Quand il y aura un but dans un stade, les gens devront attendre== », s’inquiète un ancien défenseur de première ligue.
 
-Pour lui, « ==on oublie l’essence même du football, qui est la joie, la folie.== ==On ne va même plus profiter des buts== ».
+Pour lui, « ==on oublie l’essence même du football, qui est la joie, la folie==. ==On ne va même plus profiter des buts== ».
 
-Généralement, ==un arrêt de jeu ne doit pas dépasser 30 secondes, or « actuellement on est souvent à 50 secondes== parce que le système n’est pas encore tout à fait performant ».
+Généralement, un arrêt de jeu ne doit pas dépasser 30 secondes, or « actuellement on est souvent à 50 secondes parce que le système n’est pas encore tout à fait performant ».
 
 D’après : capital.fr
 
@@ -1542,9 +1542,9 @@ Adapted from capital.fr
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Ces dernières années, les nouvelles versions de films à succès se sont multipliées et ce mouvement ne semble pas près de s’arrêter, ==comme si l’industrie cinématographique ne parvenait plus à inventer de nouvelles histoires==, de nouveaux concepts qui pourraient éveiller la curiosité d’un large public.
+Ces dernières années, les nouvelles versions de films à succès se sont multipliées et ce mouvement ne semble pas près de s’arrêter, comme si l’industrie cinématographique ne parvenait plus à inventer de nouvelles histoires, de nouveaux concepts qui pourraient éveiller la curiosité d’un large public.
 
-==Pourtant, de nouvelles idées, de nouvelles sensibilités, il y en aura toujours==, encore faut-il qu’elles trouvent un relais financier pour voir le jour. Et ==l’industrie cinématographique hésite à investir dans du « neuf », alors elle se tourne vers les valeurs sûres des succès passés==.
+Pourtant, de nouvelles idées, de nouvelles sensibilités, il y en aura toujours, encore faut-il qu’elles trouvent un relais financier pour voir le jour. Et ==l’industrie cinématographique hésite à investir dans du « neuf », alors elle se tourne vers les valeurs sûres des succès passés==.
 
 **Question 18.** Quelle constatation ce journaliste fait-il sur le cinéma contemporain ?
 
@@ -1680,11 +1680,11 @@ In terms of vitality, Aix can hold its own against Marseille, just a few kilomet
 
 Cher Monsieur Argon,
 
-==Nous vous rappelons que la réunion des parents d’élèves se tiendra vendredi prochain.== Elle sera suivie d’entretiens individuels entre parents et professeurs, qui permettront de faire le point sur la progression de votre enfant. ==La rencontre avec les professeurs est obligatoire avant les vacances d’hiver.==
+==Nous vous rappelons que la réunion des parents d’élèves se tiendra vendredi prochain==. Elle sera suivie d’entretiens individuels entre parents et professeurs, qui permettront de faire le point sur la progression de votre enfant. ==La rencontre avec les professeurs est obligatoire avant les vacances d’hiver==.
 
 Nous vous remercions de nous confirmer votre présence en remplissant le formulaire ci-joint.
 
-==S’il ne vous est pas possible de vous déplacer ce vendredi, merci d’y préciser vos disponibilités afin de fixer un autre rendez-vous.==
+S’il ne vous est pas possible de vous déplacer ce vendredi, merci d’y préciser vos disponibilités afin de fixer un autre rendez-vous.
 
 Cordialement,
 
@@ -1762,7 +1762,7 @@ The teaching team
 
 Le profil du colocataire a évolué. En France, ==les actifs sont désormais plus nombreux que les étudiants à opter pour ce type d’habitat==, selon une récente étude du site Appartager.com, premier site de colocation dans le monde. Leur part atteint 46 %, dépassant celle des étudiants (40 %).
 
-Les raisons d’un tel succès ? « ==Pour beaucoup de salariés, la colocation est devenue un véritable mode de vie, qui séduit de plus en plus==, tout en restant ==une alternative moins onéreuse que de vivre dans un logement seul et d’en payer le loyer==, surtout en temps de crise », précise l’étude.
+Les raisons d’un tel succès ? « ==Pour beaucoup de salariés, la colocation est devenue un véritable mode de vie, qui séduit de plus en plus==, tout en restant une alternative moins onéreuse que de vivre dans un logement seul et d’en payer le loyer, surtout en temps de crise », précise l’étude.
 
 D’après bfmbusiness.bfmtv.com
 
@@ -1904,9 +1904,9 @@ WE HOPE TO SEE LOTS OF YOU THERE!
 
 Notre entreprise vous propose une formule simple : rendez-vous sur notre site Internet où nous évaluons la valeur de votre téléphone portable.
 
-Si l’estimation du prix de votre téléphone vous convient, ==vous nous l’envoyez par la poste et, en échange, vous recevez la somme correspondante==.
+Si l’estimation du prix de votre téléphone vous convient, vous nous l’envoyez par la poste et, en échange, vous recevez la somme correspondante.
 
-50 000 téléphones ont ainsi été repris au prix moyen de 58 euros. ==Ceux qui fonctionnent bien sont remis sur le marché, en France et ailleurs.== La preuve qu’une deuxième vie est possible.
+50 000 téléphones ont ainsi été repris au prix moyen de 58 euros. ==Ceux qui fonctionnent bien sont remis sur le marché, en France et ailleurs==. La preuve qu’une deuxième vie est possible.
 
 **Question 13.** Que fait cette entreprise avec les portables ?
 
@@ -1971,9 +1971,9 @@ We’ve taken back 50,000 phones this way at an average price of €58. Those in
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Du 30 décembre au 15 janvier, dans les magasins Jouons à tous les âges, ==les produits des rayons vélos et jeux vidéo sont à −50 %==.
+Du 30 décembre au 15 janvier, dans les magasins Jouons à tous les âges, les produits des rayons vélos et jeux vidéo sont à −50 %.
 
-==Pour chaque achat, 2 euros seront donnés à Apprendre mieux à l’école, une association qui s’occupe d’enfants== de 6 à 15 ans.
+==Pour chaque achat, 2 euros seront donnés à Apprendre mieux à l’école==, ==une association== qui s’occupe d’enfants de 6 à 15 ans.
 
 **Question 12.** Qu’est-ce que cette publicité annonce ?
 
@@ -2035,7 +2035,7 @@ For each purchase, €2 will be donated to Apprendre mieux à l’école, an ass
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Ne jetez plus vos bouteilles en plastique à la poubelle, donnez-les à votre ville== et ==elle va en faire des bicyclettes== !
+==Ne jetez plus vos bouteilles en plastique à la poubelle, donnez-les à votre ville== et elle va en faire des bicyclettes !
 
 Avec dix millions de bouteilles, on peut faire 1 bicyclette !
 
@@ -2105,7 +2105,7 @@ Find out more on your town hall’s website!
 
 Rendez-vous samedi pour ==un repas de quartier devant notre immeuble==.
 
-==Apportez vos chaises (il y aura des tables sur place), à boire et un plat salé ou sucré.==
+Apportez vos chaises (il y aura des tables sur place), à boire et un plat salé ou sucré.
 
 Mireille et Pierre (3e étage à gauche) organisent l’événement et peuvent répondre à vos questions.
 
@@ -2175,7 +2175,7 @@ Vous avez une expérience dans l’éducation ?
 
 Vous avez du temps libre, et vous avez envie d’==aider des élèves en difficulté== ?
 
-==Offrez vos services de soutien scolaire dans notre association de quartier !==
+==Offrez vos services de soutien scolaire== dans notre association de quartier !
 
 Écrivez-nous à avotreservice@mandarine.fr
 
@@ -2243,9 +2243,9 @@ Write to us at avotreservice@mandarine.fr.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==La France est le pays d’Europe où il y a le plus d’animaux par habitant.==
+==La France est le pays d’Europe où il y a le plus d’animaux par habitant==.
 
-Chien, chat, poisson, cheval ou même serpent, ==les Français adorent s’occuper d’eux, les nourrir, les sortir et vivre à leurs côtés==.
+Chien, chat, poisson, cheval ou même serpent, les Français adorent s’occuper d’eux, les nourrir, les sortir et vivre à leurs côtés.
 
 **Question 8.** Qu’apprend-on sur les Français et les animaux ?
 
@@ -2381,7 +2381,7 @@ For more information, contact us on 03 45 85 74 38 or come and see us at recepti
 
 Nouveau !
 
-==Le Centre culturel met à la disposition de ses élèves un service de petites annonces pour trouver un travail temporaire== (garde d’enfants, cours de langue…).
+Le Centre culturel ==met à la disposition de ses élèves un service de petites annonces== pour trouver un travail temporaire (garde d’enfants, cours de langue…).
 
 **Question 6.** À qui ce service est-il utile ?
 
@@ -2444,7 +2444,7 @@ The cultural centre is making a classified ads service available to its students
 
 Salon gastronomique le 17 mars.
 
-==Venez à la rencontre des agriculteurs, producteurs et chefs de votre région !==
+Venez à la rencontre des ==agriculteurs, producteurs et chefs de votre région== !
 
 Vous pourrez discuter avec eux et ==goûter leurs délicieux produits : pommes, fromages, beurre, miel==, etc. !
 
@@ -2516,7 +2516,7 @@ Enter the competition for the best recipe!
 
 Salut Lisa,
 
-Je n’ai pas oublié ma promesse de l’été dernier. Tu peux venir passer quelques jours de vacances chez moi, à Paris, au mois d’août. ==Donne-moi vite une réponse==.
+Je n’ai pas oublié ma promesse de l’été dernier. Tu peux venir passer quelques jours de vacances chez moi, à Paris, au mois d’août. Donne-moi vite une réponse.
 
 Je t’embrasse, ton amie Caroline.
 
@@ -2738,7 +2738,7 @@ Total for all items: 88
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-« ==La bibliothèque ferme ses portes à 19 h 00.== Merci de ==quitter la salle de lecture avant 18 h 50==. »
+« La bibliothèque ==ferme ses portes à 19 h 00==. Merci de ==quitter la salle de lecture avant 18 h 50==. »
 
 **Question 1.** Quelle information est communiquée ?
 

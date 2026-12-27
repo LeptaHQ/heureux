@@ -68,7 +68,7 @@ Read Q30 and Q39 for two different kinds of evidence. Which word shows a scienti
 
 – On aurait tort de croire que la traduction ne permet pas l’invention.
 
-Les deux ne sont pas du tout antinomiques. Traduire induit un autre genre de contrainte, vous force à chaque phrase à inventer des stratagèmes pour coller à l’esprit de l’auteur, tout en restant compréhensible par le lecteur. ==La traduction est une lecture poussée à l’extrême et elle influe fatalement sur mon style==. ==Je suis une éponge influencée par ce qu’elle transcrit==. En revanche, ==je ne veux pas écrire et traduire en même temps car je suis trop parasité==.
+Les deux ne sont pas du tout antinomiques. Traduire induit un autre genre de contrainte, vous force à chaque phrase à inventer des stratagèmes pour coller à l’esprit de l’auteur, tout en restant compréhensible par le lecteur. La traduction est une lecture poussée à l’extrême et ==elle influe fatalement sur mon style==. ==Je suis une éponge influencée par ce qu’elle transcrit==. En revanche, ==je ne veux pas écrire et traduire en même temps car je suis trop parasité==.
 
 **Question 39.** Qu’explique cet auteur et traducteur au sujet de la traduction ?
 
@@ -139,7 +139,7 @@ The two are by no means incompatible. Translating imposes a different kind of co
 <details lang="fr" markdown="1" data-layout="book">
 <summary>Document et question</summary>
 
-Depuis toute petite, je me suis habituée à m’identifier à ==des personnages qui ne me ressemblent pas==. ==Je n’avais pas le choix==, c’est ce que proposent encore en grande majorité les livres jeunesse. C’est aussi ==cette absence qui m’a poussée à écrire== plutôt qu’à lire. Et quand on pointe du doigt ces manquements, on est taxé de communautarisme. On nous accuse de refuser de nous identifier à des personnages qui ne nous ressemblent pas. ==Or c’est ce qu’on fait depuis toujours==. La littérature jeunesse n’est pas universaliste, elle se contente juste de nous proposer ==un certain visage comme universel==. Il en va de la responsabilité de la littérature de ==contrecarrer ces imaginaires qui cristallisent les stéréotypes==.
+Depuis toute petite, je me suis habituée à m’identifier à ==des personnages qui ne me ressemblent pas==. ==Je n’avais pas le choix==, c’est ce que proposent encore en grande majorité les livres jeunesse. C’est aussi cette absence qui m’a poussée à écrire plutôt qu’à lire. Et quand on pointe du doigt ces manquements, on est taxé de communautarisme. On nous accuse de refuser de nous identifier à des personnages qui ne nous ressemblent pas. Or c’est ce qu’on fait depuis toujours. La littérature jeunesse n’est pas universaliste, elle se contente juste de nous proposer ==un certain visage comme universel==. Il en va de la responsabilité de la littérature de ==contrecarrer ces imaginaires qui cristallisent les stéréotypes==.
 
 **Question 38.** Qu’est-ce que cette autrice souhaite voir émerger dans la littérature ?
 
@@ -210,7 +210,7 @@ Les mini-forêts d’Akira Miyawaki.
 
 Si nous donnions à nos villes un bol d’air frais en y plantant des forêts ? Désireux de ==redonner vie aux forêts naturelles de son pays==, le botaniste japonais Akira Miyawaki a conçu une méthode pour ==faire pousser une forêt native en un temps record sur des terrains urbanisés ou dégradés par l’homme==.
 
-Les ingrédients de son succès ? La sélection d’un grand nombre d’==essences autochtones qui existaient avant l’intervention de l’homme== sur le site de plantation et la densité de plantation. Les forêts Miyawaki doivent cependant rester fermées au public pour éviter piétinement et tassement des sols. Et elles sont réservées aux espaces éloignés des habitations, les essences locales étant souvent allergisantes.
+Les ingrédients de son succès ? La sélection d’un grand nombre d’essences autochtones qui existaient avant l’intervention de l’homme sur le site de plantation et la densité de plantation. Les forêts Miyawaki doivent cependant rester fermées au public pour éviter piétinement et tassement des sols. Et elles sont réservées aux espaces éloignés des habitations, les essences locales étant souvent allergisantes.
 
 **Question 37.** Quel est l’objectif de ce botaniste ?
 
@@ -281,7 +281,7 @@ The secrets of his success? Choosing a wide variety of native tree species that 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-De nombreuses théories du complot circulent sur Internet. ==Plutôt que de purement les contredire==, la première saison de « Mécaniques du complotisme » — nouveau podcast de France Culture — ==en décortique l’origine et les ramifications==. Le présentateur, Roman Bornstein, nous explique : « Nous avons voulu autopsier un délire collectif et montrer qu’il ne s’agissait pas simplement de délires d’adolescents passionnés d’informatique dans une cave. Le complotisme n’est jamais innocent et ==son histoire explique beaucoup de notre époque== ». En s’appuyant sur un site Internet de surveillance des théories du complot, ==il raconte leur propagation==, dans un discours efficace, mené à la manière d’un roman d’espionnage.
+De nombreuses théories du complot circulent sur Internet. Plutôt que de purement les contredire, la première saison de « Mécaniques du complotisme » — nouveau podcast de France Culture — ==en décortique l’origine== et les ramifications. Le présentateur, Roman Bornstein, nous explique : « Nous avons voulu autopsier un délire collectif et montrer qu’il ne s’agissait pas simplement de délires d’adolescents passionnés d’informatique dans une cave. Le complotisme n’est jamais innocent et ==son histoire explique beaucoup de notre époque== ». En s’appuyant sur un site Internet de surveillance des théories du complot, il raconte leur propagation, dans un discours efficace, mené à la manière d’un roman d’espionnage.
 
 **Question 36.** Quel est le but de cette émission sur les théories du complot ?
 
@@ -340,9 +340,9 @@ Many conspiracy theories circulate online. Rather than simply refuting them, the
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Omniprésent dans notre société, le plastique est de plus en plus pointé du doigt, accusé d’être ==un danger pour l’environnement mais aussi pour la santé==.
+Omniprésent dans notre société, le plastique est de plus en plus pointé du doigt, accusé d’être un danger pour l’environnement mais aussi pour la santé.
 
-Il existe ==différentes catégories de plastique, plus ou moins toxiques==, toutes employées dans l’industrie agroalimentaire : bouteilles d’eau, pots de yaourt, plats préparés… Heureusement, on peut savoir laquelle on a entre les mains grâce à ==un système de marquage présent sur chaque emballage==. En effet, en regardant le contenant de plus près, on trouvera ==un pictogramme indiquant à quelle sorte de plastique on a affaire==.
+Il existe ==différentes catégories de plastique, plus ou moins toxiques==, toutes employées dans l’industrie agroalimentaire : bouteilles d’eau, pots de yaourt, plats préparés… Heureusement, on peut savoir laquelle on a entre les mains grâce à un système de marquage présent sur chaque emballage. En effet, en regardant le contenant de plus près, on trouvera ==un pictogramme indiquant à quelle sorte de plastique on a affaire==.
 
 **Question 35.** Pourquoi est-il intéressant de pouvoir identifier les différents types de plastique ?
 
@@ -413,9 +413,9 @@ There are different types of plastic, some more toxic than others, all used in t
 
 La démocratie semble, dans son principe, une façon séduisante d’organiser le pouvoir dans une société. Le peuple se gouverne lui-même ou par ses représentants et chacun, étant à la fois gouverné et gouvernant, apprend à tenir compte de l’intérêt général aussi bien que de ses intérêts individuels.
 
-Un tel apprentissage n’a pas été facile : il a fallu ==beaucoup d’approximations et d’échecs avant de parvenir aux démocraties actuelles==. Face aux difficultés, ces constructions complexes et fragiles se sont montrées incroyablement résilientes, peut-être parce que leur légitimité s’enracine au plus profond des « passions du cœur de l’homme ».
+Un tel apprentissage n’a pas été facile : ==il a fallu beaucoup d’approximations et d’échecs avant de parvenir aux démocraties actuelles==. Face aux difficultés, ces constructions complexes et fragiles se sont montrées incroyablement résilientes, peut-être parce que leur légitimité s’enracine au plus profond des « passions du cœur de l’homme ».
 
-« ==Structurellement inachevée== », la démocratie surprend par ==sa capacité à se transformer== tout en restant fidèle à son ambition première. En dépit des critiques et des attaques, elle a su ==évoluer au gré des siècles== et affronte ==aujourd’hui de nouveaux défis==. Polymorphe, elle diffère également selon les pays, ==chaque expérience nationale ou régionale étant le fruit d’une histoire== qui dépend avant tout des peuples qui l’écrivent.
+« Structurellement inachevée », la démocratie surprend par sa capacité à se transformer tout en restant fidèle à son ambition première. En dépit des critiques et des attaques, ==elle a su évoluer au gré des siècles== et affronte aujourd’hui de nouveaux défis. Polymorphe, elle diffère également selon les pays, chaque expérience nationale ou régionale étant le fruit d’une histoire qui dépend avant tout des peuples qui l’écrivent.
 
 **Question 34.** Quelle est l’idée principale de cet article ?
 
@@ -480,7 +480,7 @@ This learning process has not been easy: it took many tentative attempts and fai
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le linguiste Alain Rey explique le sentiment de honte à l’idée de faire une faute par le fait qu’==avoir une bonne orthographe fait partie des comportements attendus== : la mauvaise orthographe est devenue problématique à partir du moment où tout le monde est allé à l’école. ==On peut tolérer une orthographe incertaine dans les lettres privées ou dans les SMS==, ==mais une faute dans le milieu professionnel a plus de conséquences== : ==on risque de donner une mauvaise image de soi et donc d’être mal jugé==.
+Le linguiste Alain Rey explique le sentiment de honte à l’idée de faire une faute par le fait qu’==avoir une bonne orthographe fait partie des comportements attendus== : la mauvaise orthographe est devenue problématique à partir du moment où tout le monde est allé à l’école. On peut tolérer une orthographe incertaine dans les lettres privées ou dans les SMS, mais une faute dans le milieu professionnel a plus de conséquences : ==on risque de donner une mauvaise image de soi et donc d’être mal jugé==.
 
 **Question 33.** Comment Alain Rey explique-t-il l’importance d’avoir une bonne orthographe ?
 
@@ -547,9 +547,9 @@ Linguist Alain Rey explains that people feel ashamed at the thought of making a 
 
 Dans le monde de l’entreprise, les jeunes et les seniors éprouvent des sentiments analogues d’éviction et de dévalorisation.
 
-Pourtant, des actions de mentorat, ==menées par des seniors pour guider les jeunes sur le marché du travail== ou lors de la création de leur entreprise, existent depuis de nombreuses années. Plus étonnant, est apparu récemment ==le mentorat renversé, où les jeunes habitués aux outils numériques initient les seniors à leur usage==. ==Les seniors y gagnent de nouvelles compétences, et les jeunes élargissent leur réseau==.
+Pourtant, ==des actions de mentorat, menées par des seniors pour guider les jeunes== sur le marché du travail ou lors de la création de leur entreprise, existent depuis de nombreuses années. Plus étonnant, est apparu récemment le mentorat renversé, où ==les jeunes habitués aux outils numériques initient les seniors à leur usage==. ==Les seniors y gagnent de nouvelles compétences, et les jeunes élargissent leur réseau==.
 
-En période de crise, cette coopération peut constituer un moyen de désamorcer les tensions sociales. Favoriser les échanges intergénérationnels, c’est contribuer à établir des relations où ==chacun prend conscience qu’il peut apporter quelque chose à l’autre==.
+En période de crise, cette coopération peut constituer un moyen de désamorcer les tensions sociales. Favoriser les échanges intergénérationnels, c’est contribuer à établir ==des relations où chacun prend conscience qu’il peut apporter quelque chose à l’autre==.
 
 **Question 32.** Quel est l’intérêt des mentorats décrits ?
 
@@ -683,7 +683,7 @@ The time for subordination is over; the time for cooperation has arrived. In eve
 <summary>Document et question</summary>
 
 LES REQUINS N’ONT PAS FINI DE NOUS SURPRENDRE !
-Tapis dans les fonds océaniques d’Amérique du Nord, les requins-houle possèdent une peau marron ou grisâtre à deux tons, l’un foncé et l’autre clair. Une équipe de chercheurs américains a découvert une molécule fabriquée exclusivement dans les zones claires de leur peau : ==elle absorbe la lumière bleue== — la seule à subsister à une telle profondeur — ==pour émettre du vert==. Les requins se parent alors, dans le noir des profondeurs, de ==motifs vert fluorescent auxquels ils sont particulièrement sensibles==. « Comme ==leur vision se limite précisément aux couleurs bleu et vert==, ==ce phénomène pourrait aider les individus à s’identifier== », présume Jason Crawford, de l’université de Yale.
+Tapis dans les fonds océaniques d’Amérique du Nord, les requins-houle possèdent une peau marron ou grisâtre à deux tons, l’un foncé et l’autre clair. Une équipe de chercheurs américains a découvert une molécule fabriquée exclusivement dans les zones claires de leur peau : elle absorbe la lumière bleue — la seule à subsister à une telle profondeur — pour émettre du vert. Les requins se parent alors, dans le noir des profondeurs, de ==motifs vert fluorescent auxquels ils sont particulièrement sensibles==. « Comme ==leur vision se limite précisément aux couleurs bleu et vert==, ==ce phénomène pourrait aider les individus à s’identifier== », présume Jason Crawford, de l’université de Yale.
 
 **Question 30.** Quelle hypothèse font les chercheurs sur les requins-houle ?
 
@@ -744,7 +744,7 @@ Lurking in the ocean depths off North America, swell sharks have brownish or gra
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Plus de 40 % des espèces d’insectes sont en déclin et un tiers sont menacées. Leur taux de mortalité est huit fois plus rapide que celui des mammifères. À ce rythme, s’inquiètent les scientifiques, ==les insectes pourraient disparaître d’ici un siècle==. Cette prévision est préoccupante car ils sont essentiels au bon fonctionnement de tous les écosystèmes. Ils pollinisent les plantes, recyclent les nutriments et servent de nourriture aux autres animaux. Leur disparition « aura des conséquences catastrophiques à la fois pour les écosystèmes de la planète et pour la survie de l’humanité ». « ==Si les modes de production alimentaire ne changent pas, les insectes dans leur ensemble s’engageront sur la voie de l’extinction== dans quelques décennies », écrivent les chercheurs.
+Plus de 40 % des espèces d’insectes sont en déclin et un tiers sont menacées. Leur taux de mortalité est huit fois plus rapide que celui des mammifères. À ce rythme, s’inquiètent les scientifiques, les insectes pourraient disparaître d’ici un siècle. Cette prévision est préoccupante car ils sont essentiels au bon fonctionnement de tous les écosystèmes. Ils pollinisent les plantes, recyclent les nutriments et servent de nourriture aux autres animaux. Leur disparition « aura des conséquences catastrophiques à la fois pour les écosystèmes de la planète et pour la survie de l’humanité ». « ==Si les modes de production alimentaire ne changent pas, les insectes dans leur ensemble s’engageront sur la voie de l’extinction== dans quelques décennies », écrivent les chercheurs.
 D’après lemonde.fr
 
 **Question 29.** D’après l’article, qu’est-ce qui est à l’origine de la disparition des insectes ?
@@ -805,7 +805,7 @@ More than 40% of insect species are in decline and a third are threatened. Their
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Au sein du groupe des 16 — un rassemblement regroupant syndicats enseignants et représentants de parents d’élèves — l’idée d’==une journée de grève n’a pas fait l’unanimité==. Même si la dernière mobilisation a été bonne, les enseignants regardent désormais à deux fois dans leur portefeuille, avant de ==sacrifier une journée de salaire==. « On a ==la crainte de ne pas être assez nombreux== », reconnaît le co-secrétaire général du Syndicat national des enseignements du second degré.
+Au sein du groupe des 16 — un rassemblement regroupant syndicats enseignants et représentants de parents d’élèves — l’idée d’==une journée de grève n’a pas fait l’unanimité==. Même si la dernière mobilisation a été bonne, les enseignants regardent désormais à deux fois dans leur portefeuille, avant de sacrifier une journée de salaire. « On a la crainte de ne pas être assez nombreux », reconnaît le co-secrétaire général du Syndicat national des enseignements du second degré.
 
 Résultat, ==une autre forme d’action est à l’étude== comme « Les jeudis de l’éducation » : ==un rendez-vous hebdomadaire qui associerait familles et enseignants== autour d’une réflexion sur le devenir de l’école.
 
@@ -873,7 +873,7 @@ As a result, another form of action is under consideration, such as “Education
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Prenant acte des bilans économiques moroses qui se succèdent, et plus particulièrement d’un résultat catastrophique pour le chiffre d’affaires des libraires l’an dernier - au point que l’on a même entendu un éditeur suggérer de mettre fin à cette authentique institution qu’est la rentrée littéraire en France… -, ==l’édition a décidé, cette année, d’opter pour la sobriété== : ==524 nouveaux romans paraîtront== entre la mi-août et octobre parmi lesquels 336 romans français et 188 romans traduits.
+Prenant acte des bilans économiques moroses qui se succèdent, et plus particulièrement d’un résultat catastrophique pour le chiffre d’affaires des libraires l’an dernier - au point que l’on a même entendu un éditeur suggérer de mettre fin à cette authentique institution qu’est la rentrée littéraire en France… -, l’édition a décidé, cette année, d’opter pour la sobriété : ==524 nouveaux romans paraîtront== entre la mi-août et octobre parmi lesquels 336 romans français et 188 romans traduits.
 
 On est certes encore loin de la diète, et même de la simple frugalité, mais il s’agit tout de même de ==la rentrée française la plus modeste en nombre de titres depuis vingt ans==.
 
@@ -940,7 +940,7 @@ Admittedly, this is hardly a starvation diet, or even particularly frugal. Even 
 <summary>Document et question</summary>
 
 LE PARTAGE, UN NOUVEAU MODE DE CONSOMMATION
-La consommation collaborative, basée sur l’échange, le partage, la location plutôt que la possession, ==n’est plus l’apanage de pionniers engagés==. « Nous faisons face à ==un mouvement de fond==, analyse le sociologue Erwan Lecoeur. Partager n’est pas nouveau. Mais cet acte, longtemps le fait d’une minorité, est récupéré par des acteurs intermédiaires : entreprises, grandes associations, institutions. Par exemple, ==les parkings-relais se multiplient pour favoriser le covoiturage==. De telles initiatives légitiment ces pratiques. » Faut-il y voir un effet de la crise ? « Non, répond cet observateur, ==la consommation collaborative vient juste conforter une nouvelle façon d’appréhender la consommation==. »
+La consommation collaborative, basée sur l’échange, le partage, la location plutôt que la possession, ==n’est plus l’apanage de pionniers engagés==. « Nous faisons face à ==un mouvement de fond==, analyse le sociologue Erwan Lecoeur. Partager n’est pas nouveau. Mais cet acte, longtemps le fait d’une minorité, est récupéré par des acteurs intermédiaires : entreprises, grandes associations, institutions. Par exemple, les parkings-relais se multiplient pour favoriser le covoiturage. De telles initiatives légitiment ces pratiques. » Faut-il y voir un effet de la crise ? « Non, répond cet observateur, ==la consommation collaborative vient juste conforter une nouvelle façon d’appréhender la consommation==. »
 D’après lemonde.fr
 
 **Question 26.** Que constate Erwan Lecoeur sur la consommation collaborative ?
@@ -1004,7 +1004,7 @@ Collaborative consumption, based on exchange, sharing, and renting rather than o
 
 Le son aigu des petites voix résonne au rythme des couverts.
 
-Chaque midi, les enfants de l’école maternelle Rochechouart à Paris s’asseyent autour des tables du restaurant scolaire avec une nouvelle habitude : ==trier leurs déchets à l’issue du déjeuner==. Pour instaurer ce nouveau geste, les enfants ont appris ce qu’étaient les biodéchets. ==Ils deviennent ainsi des ambassadeurs du tri==. ==Les parents risquent désormais de se faire rappeler à l’ordre s’ils ne trient pas leurs déchets à la maison==. Plus on vieillit, plus il est difficile de changer ses habitudes, d’où l’intérêt de commencer dès le plus jeune âge.
+Chaque midi, les enfants de l’école maternelle Rochechouart à Paris s’asseyent autour des tables du restaurant scolaire avec une nouvelle habitude : trier leurs déchets à l’issue du déjeuner. Pour instaurer ce nouveau geste, les enfants ont appris ce qu’étaient les biodéchets. ==Ils deviennent ainsi des ambassadeurs du tri==. ==Les parents risquent désormais de se faire rappeler à l’ordre s’ils ne trient pas leurs déchets à la maison==. Plus on vieillit, plus il est difficile de changer ses habitudes, d’où l’intérêt de commencer dès le plus jeune âge.
 
 **Question 25.** Que constate-t-on quand les enfants très jeunes apprennent à trier leurs déchets ?
 
@@ -1130,7 +1130,7 @@ In France, the state decided to introduce a simple label, the Nutri-Score, which
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==En dix ans, le nombre de sources lumineuses sur la voie publique== — panneaux publicitaires, lampadaires — ==a progressé en France de 30 %==. Première conséquence de cette consommation électrique : ==50 % de la population ne peut plus voir les étoiles==. Seconde conséquence : ==la disparition des papillons, moustiques et autres insectes==, qui tournent jusqu’à épuisement la nuit sous les lampadaires ou meurent grillés.
+==En dix ans, le nombre de sources lumineuses sur la voie publique== — panneaux publicitaires, lampadaires — ==a progressé en France de 30 %==. Première conséquence de cette consommation électrique : 50 % de la population ne peut plus voir les étoiles. Seconde conséquence : la disparition des papillons, moustiques et autres insectes, qui tournent jusqu’à épuisement la nuit sous les lampadaires ou meurent grillés.
 
 **Question 23.** Que déplore l’auteur du texte ?
 
@@ -1190,7 +1190,7 @@ In ten years, the number of light sources in public spaces in France—advertisi
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Faire des horaires à rallonge, venir travailler même malade... Depuis quelques années, ==le présentéisme — une présence excessive au travail== — s’étend dans les entreprises. En cause : une idée typiquement française selon laquelle la valeur de son travail dépend du nombre d’heures qu’on y passe.
+Faire des horaires à rallonge, venir travailler même malade... Depuis quelques années, le présentéisme — une présence excessive au travail — s’étend dans les entreprises. En cause : une idée typiquement française selon laquelle la valeur de son travail dépend du nombre d’heures qu’on y passe.
 Favorisé par la crainte de perdre son emploi, le présentéisme est un phénomène difficile à repérer, mais qui représente un vrai danger pour les salariés et les entreprises. Contrairement à ce que l’on croit souvent, ==un salarié trop présent risque d’être moins efficace==, car ==il s’épuisera avec des horaires trop importants, perdra sa concentration et sera démotivé==.
 
 **Question 22.** Qu’apprend-on sur le présentéisme ?
@@ -1255,7 +1255,7 @@ Fueled by fear of losing one’s job, presenteeism is difficult to detect, but p
 
 C’est une tendance qui a envahi Lyon ces derniers mois. ==Dorénavant, les végétariens (voire végétaliens) peuvent sortir dans des restaurants et commander des plats originaux et goûteux==. ==Terminé le remplacement des viandes par une poêlée de légumes sans âme==.
 
-« Maintenant, un végétarien peut vraiment manger à Lyon qui a longtemps été une ville viandante ! ==Il existe de véritables alternatives aux plats carnés== » assure Stéphanie Iguna, spécialiste des tendances en matière de nourriture à Lyon. Le point d’orgue de cette évolution réside probablement dans le ==succès du restaurant Culina Hortus==, qui a ouvert il y a un peu plus d’un an. Ce ==restaurant gastronomique végétarien== pourrait concourir à l’obtention d’une étoile sans rougir. Un grand pas dans une ville qui ==ne jure historiquement que par la cochonnaille==.
+« Maintenant, un végétarien peut vraiment manger à Lyon qui a longtemps été une ville viandante ! ==Il existe de véritables alternatives aux plats carnés== » assure Stéphanie Iguna, spécialiste des tendances en matière de nourriture à Lyon. Le point d’orgue de cette évolution réside probablement dans le succès du restaurant Culina Hortus, qui a ouvert il y a un peu plus d’un an. Ce restaurant gastronomique végétarien pourrait concourir à l’obtention d’une étoile sans rougir. Un grand pas dans une ville qui ne jure historiquement que par la cochonnaille.
 
 **Question 21.** Que constate l’auteur concernant la nouvelle tendance de la restauration lyonnaise ?
 
@@ -1391,7 +1391,7 @@ However, the very high cost of producing lab-grown meat is seen as an obstacle t
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La société vieillit, les employés aussi… mais dans les entreprises, on semble toujours aussi défavorable à cette évolution. ==Les seniors restent mal aimés, victimes de stéréotypes toujours solides== : ==ils sont contre les changements, notamment technologiques==, et ==par conséquent moins productifs==. ==Pour bon nombre d’employeurs, l’âge est avant tout perçu comme un handicap==. La France se place en tête des pays les plus méfiants vis-à-vis de ses travailleurs âgés, selon une étude publiée par une autorité administrative.
+La société vieillit, les employés aussi… mais dans les entreprises, on semble toujours aussi défavorable à cette évolution. Les seniors restent mal aimés, ==victimes de stéréotypes toujours solides== : ==ils sont contre les changements, notamment technologiques==, et par conséquent moins productifs. Pour bon nombre d’employeurs, l’âge est avant tout perçu comme un handicap. La France se place en tête des pays les plus méfiants vis-à-vis de ses travailleurs âgés, selon une étude publiée par une autorité administrative.
 
 **Question 19.** De quel préjugé sont victimes les seniors dans les entreprises françaises ?
 
@@ -1460,7 +1460,7 @@ Society is getting older, and so are employees… but companies seem just as opp
 
 ==Partez à la découverte d’un Paris méconnu==, celui des ==passages secrets, des curiosités historiques, des panoramas étonnants==, et même des beautés naturelles en pleine ville.
 
-Redressez le dos, levez la tête, admirez le ciel, les toits et l’horizon ! Petits et grands, femmes et hommes, sportifs et paresseux, bébés en poussette, handicapés en fauteuil… ==venez nous rejoindre== ! ==Vous êtes tous invités ce dimanche== à une matinée en famille, entre amis, ou même seuls aux côtés d’inconnus qui ne demandent qu’à faire connaissance.
+Redressez le dos, levez la tête, admirez le ciel, les toits et l’horizon ! Petits et grands, femmes et hommes, sportifs et paresseux, bébés en poussette, handicapés en fauteuil… venez nous rejoindre ! Vous êtes tous invités ce dimanche à une matinée en famille, entre amis, ou même seuls aux côtés d’inconnus qui ne demandent qu’à faire connaissance.
 
 ==Rendez-vous place de la Bastille à 7 heures 30==.
 
@@ -1606,11 +1606,11 @@ FORUMS DES COLLÉGIENS ==POUR UNE ORIENTATION RÉUSSIE==
 
 C’EST QUOI ?
 
-Pour des collégiens se destinant à des ==filières professionnelles==, ==une information de qualité est gage d’une orientation pertinente==. Cela vise autant ==une approche du métier envisagé== qu’==une bonne connaissance des filières==.
+Pour des collégiens se destinant à des filières professionnelles, ==une information de qualité est gage d’une orientation pertinente==. Cela vise autant ==une approche du métier envisagé== qu’==une bonne connaissance des filières==.
 
 Chaque année, quatre forums accueillant quelque 8 000 collégiens sont organisés dans cette perspective. Ils s’inscrivent dans des dispositifs mis en place ou soutenus par le Conseil Général dans le domaine des actions éducatives.
 
-Les élèves préparent ces rendez-vous avec leurs professeurs ou les conseillers d’orientation pour tirer le meilleur profit de ==rencontres avec des professionnels==.
+Les élèves préparent ces rendez-vous avec leurs professeurs ou les conseillers d’orientation pour tirer le meilleur profit de rencontres avec des professionnels.
 
 **Question 16.** Que permettent ces forums aux collégiens ?
 
@@ -1686,7 +1686,7 @@ Pupils prepare for these events with their teachers or guidance counsellors so t
 Cédric Klapisch
 vient de réaliser Paris, un film construit sur des stéréotypes de la capitale française.
 
-« ==Je n’ai pas voulu éviter ces stéréotypes==. ==J’ai tenu à montrer Notre-Dame, la tour Eiffel, la rue de Rivoli==. Tous ces lieux qui font des cartes postales dès qu’on y installe une caméra. Et je m’amuse avec ça. Quand je filme la tour Eiffel ou un personnage en boulangère, autre cliché s’il en est, ==je suis dans le stéréotype, mais également dans le réel==. Si je vais au bord de la mer et que je vois le soleil se coucher sur la ligne d’horizon, ==je ne vais pas tourner le dos uniquement pour être original==. »
+« ==Je n’ai pas voulu éviter ces stéréotypes==. ==J’ai tenu à montrer Notre-Dame, la tour Eiffel, la rue de Rivoli==. Tous ces lieux qui font des cartes postales dès qu’on y installe une caméra. Et je m’amuse avec ça. Quand je filme la tour Eiffel ou un personnage en boulangère, autre cliché s’il en est, ==je suis dans le stéréotype, mais également dans le réel==. Si je vais au bord de la mer et que je vois le soleil se coucher sur la ligne d’horizon, je ne vais pas tourner le dos uniquement pour être original. »
 
 **Question 15.** Quelle idée défend le réalisateur à propos des stéréotypes ?
 
@@ -1821,7 +1821,7 @@ When we speak, we can’t say everything at once, unlike what happens in our hea
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Attention : ==la bibliothèque sera fermée l’après-midi pour un mois pendant les travaux==. Les réservations de livres sont possibles en ligne sur labiblio.fr. ==Vous pouvez venir sur place seulement pour chercher ou déposer vos livres entre 9 h et 12 h 30==. Les inscriptions ne seront pas possibles.
+Attention : ==la bibliothèque sera fermée l’après-midi pour un mois pendant les travaux==. Les réservations de livres sont possibles en ligne sur labiblio.fr. Vous pouvez venir sur place seulement pour chercher ou déposer vos livres ==entre 9 h et 12 h 30==. Les inscriptions ne seront pas possibles.
 La direction
 
 **Question 13.** Qu’est-ce qui est annoncé ?
@@ -1884,7 +1884,7 @@ Management
 
 CuisineAZ.com ==vous propose de gagner des appareils de cuisine== qui facilitent la vie !
 
-N’hésitez pas, ==allez sur notre site, c’est gratuit== !
+N’hésitez pas, allez sur notre site, c’est gratuit !
 
 ==Bonne chance== !
 
@@ -1952,7 +1952,7 @@ Good luck!
 
 La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous « Avenir jeunesse ». Comme tous les ans, ==son objectif a été de favoriser la rencontre entre les entreprises qui recrutent et les élèves==.
 
-Ces derniers ont pu ==se renseigner sur les différents secteurs d’activité== et ==déposer leur candidature pour les postes qui les intéressent==. Des ateliers conseil étaient animés par des professionnels.
+Ces derniers ont pu se renseigner sur les différents secteurs d’activité et ==déposer leur candidature pour les postes qui les intéressent==. Des ateliers conseil étaient animés par des professionnels.
 
 **Question 11.** Quel était le but de l’événement « Avenir jeunesse » ?
 
@@ -2021,7 +2021,7 @@ Nouveau Message
 
 Monsieur Belveau,
 
-==Vous quittez l’appartement que vous louez dans notre résidence universitaire samedi prochain==. Pouvez-vous passer samedi après-midi à mon bureau pour ==rendre votre clé et signer un document== ?
+==Vous quittez l’appartement que vous louez== dans notre résidence universitaire samedi prochain. Pouvez-vous passer samedi après-midi à mon bureau pour ==rendre votre clé== et signer un document ?
 
 Cordialement,
 Marc Drevet
@@ -2103,7 +2103,7 @@ De : René Duroc
 Objet : M. Lambera
 Message : Salut Louise !
 
-==J’ai bien reçu ton mot==. ==Pas de problème, on pourra vérifier ensemble le dossier de M. Lambera avant ton rendez-vous avec le directeur==. On en reparlera à midi à la cantine.
+J’ai bien reçu ton mot. ==Pas de problème, on pourra vérifier ensemble le dossier de M. Lambera== avant ton rendez-vous avec le directeur. On en reparlera à midi à la cantine.
 
 Cordialement,
 
@@ -2182,16 +2182,16 @@ René Duroc.
 
 Madame Charnet,
 
-Je vous prie de bien vouloir ==vous présenter au lieu, à la date et à l’heure indiqués== ci-dessous.
+Je vous prie de bien vouloir vous présenter au lieu, à la date et à l’heure indiqués ci-dessous.
 Merci de vous munir de ==cette convocation et d’une pièce d’identité qui vous seront demandées au début de l’épreuve==.
 
 Lycée Balzac,
 5, boulevard Heurteloup,
 37 000 Tours.
-==Certificat de langue française==
-==Salle 301==.
-==Lundi 25 mai à 8 h 30==.
-==Durée 1 h 30==.
+Certificat de langue française
+Salle 301.
+Lundi 25 mai à 8 h 30.
+Durée 1 h 30.
 
 Mme Soubrov
 Recteur de l’académie Orléans-Tours.
@@ -2338,7 +2338,7 @@ Michel, your hairdresser
 <summary>Document et question</summary>
 
 Sophie,
-==Viens me chercher au stade à 16 h après mon match de foot==. J’ai fini mes devoirs, on peut aller au cinéma.
+Viens me chercher ==au stade à 16 h après mon match de foot==. J’ai fini mes devoirs, on peut aller au cinéma.
 Marc
 
 **Question 6.** Que fait Marc jusqu’à 16 h ?
@@ -2403,9 +2403,9 @@ Marc
 
 Bonjour Monsieur Duhamel,
 
-J’ai un rendez-vous chez le docteur demain matin et ==Madame Belmont est en congés==. ==Vous serez seul au magasin==. ==Les prix sont marqués et tout est rangé==. N’oubliez pas : ==pas de paiement par chèque ou à crédit== !
+J’ai un rendez-vous chez le docteur demain matin et Madame Belmont est en congés. ==Vous serez seul au magasin==. ==Les prix sont marqués et tout est rangé==. N’oubliez pas : ==pas de paiement par chèque ou à crédit== !
 
-==En cas de problème, appelez-moi==.
+En cas de problème, appelez-moi.
 
 À demain après-midi,
 
@@ -2485,7 +2485,7 @@ Laetitia Villerette
 
 Cher Adrien,
 
-Je te souhaite une bonne et heureuse année. Moi, c’est décidé, ==cette année, j’essaye de changer mes habitudes== : ==du sport tous les jours, plus de fruits et légumes, moins de viande==. Mon problème, c’est le portable. Le soir, je n’arrive pas à l’éteindre donc ==je ne dors pas assez et je suis fatiguée le lendemain==.
+Je te souhaite une bonne et heureuse année. Moi, c’est décidé, ==cette année, j’essaye de changer mes habitudes== : ==du sport tous les jours, plus de fruits et légumes, moins de viande==. Mon problème, c’est le portable. Le soir, je n’arrive pas à l’éteindre donc je ne dors pas assez et je suis fatiguée le lendemain.
 
 Amitiés et à bientôt,
 
@@ -2562,7 +2562,7 @@ Pauline
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Pour vos fêtes de famille pensez à ==commander vos gâteaux== pour votre repas !
+Pour vos fêtes de famille pensez à commander vos gâteaux pour votre repas !
 
 ==Vous pouvez trouver et compléter le bon de commande en ligne==.
 

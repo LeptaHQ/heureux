@@ -62,7 +62,7 @@ Compare *plutôt que* in Q36 with *non seulement… mais aussi* in Q33. In which
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’histoire des sociétés humaines tourne autour de la recherche d’un monde plus juste. Les idéologies religieuses et politiques ont toujours visé une certaine forme de justice et d’égalité. Les êtres humains ont besoin de donner un sens à leur existence, notamment sociale : ils se soucient forcément de la vie des autres et veulent trouver une raison d’être à l’état de la société. ==Aucune élite ne peut se contenter de posséder davantage d’argent ou de pouvoir que les autres de façon explicitement arbitraire==. ==De ce fait, l’organisation sociale est expliquée et== ==justifiée par un discours sophistiqué==. Ce discours doit être ==un minimum plausible== et repose souvent sur ==un mélange de sincérité et d’hypocrisie==.
+L’histoire des sociétés humaines tourne autour de la recherche d’un monde plus juste. Les idéologies religieuses et politiques ont toujours visé une certaine forme de justice et d’égalité. Les êtres humains ont besoin de donner un sens à leur existence, notamment sociale : ils se soucient forcément de la vie des autres et veulent trouver une raison d’être à l’état de la société. ==Aucune élite ne peut se contenter de posséder davantage d’argent ou de pouvoir que les autres de façon explicitement arbitraire==. De ce fait, l’organisation sociale est expliquée et ==justifiée par un discours sophistiqué==. Ce discours doit être ==un minimum plausible== et repose souvent sur ==un mélange de sincérité et d’hypocrisie==.
 
 **Question 39.** Qu'explique l'auteur sur les inégalités ?
 
@@ -123,7 +123,7 @@ The history of human societies revolves around the search for a fairer world. Re
 <summary>Document et question</summary>
 
 La révolution numérique aura, selon le philosophe Michel Serres, des effets au moins aussi considérables qu’en leur temps l’invention de l’écriture, puis celle de l’imprimerie. Les notions de temps et d’espace en sont transformées et les façons d’accéder à la connaissance profondément modifiées.
-À cet égard, ==chaque grande rupture dans l’histoire de l’humanité== conduit à ==priver l’homme de facultés== (« ==il perd== »), mais chaque révolution ==lui en apporte de nouvelles== (« ==il gagne== »). Pour chaque perte d’une part de ==mémoire et de capacité de traitement de l’information== liée à la diffusion des technologies numériques, l’homme gagne ==une possibilité nouvelle de mise en relation== (==entre les individus et entre les savoirs==) ainsi qu’==une faculté décuplée d’invention et de création==.
+À cet égard, chaque grande rupture dans l’histoire de l’humanité conduit à ==priver l’homme de facultés== (« ==il perd== »), mais chaque révolution ==lui en apporte de nouvelles== (« ==il gagne== »). Pour chaque ==perte d’une part de mémoire et de capacité de traitement de l’information== liée à la diffusion des technologies numériques, ==l’homme gagne une possibilité nouvelle de mise en relation== (entre les individus et entre les savoirs) ainsi qu’==une faculté décuplée d’invention et de création==.
 
 **Question 38.** Sur quoi Michel Serres attire-t-il l'attention ?
 
@@ -184,7 +184,7 @@ In this respect, every major turning point in human history deprives people of s
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La bataille de Bouvines, remportée le 27 juillet 1214 par le roi de France Philippe Auguste sur un empereur allemand, est l’un des actes fondateurs de la dynastie capétienne et l’un des épisodes les plus célèbres du ==« roman national » français==. Du XIIIe siècle à nos jours, elle a été à l’origine ==de multiples légendes== que le spécialiste du monde médiéval, Dominique Barthélemy, ==confronte à la réalité des faits==. À l’issue d’une enquête approfondie, il décrit ==un affrontement plus modeste et moins épique== que celui ==construit et enrichi au gré des nécessités politiques==. Ainsi, il nous invite à poursuivre la réflexion sur ==l’idée que les Français se font d’eux-mêmes==.
+La bataille de Bouvines, remportée le 27 juillet 1214 par le roi de France Philippe Auguste sur un empereur allemand, est l’un des actes fondateurs de la dynastie capétienne et l’un des épisodes les plus célèbres du ==« roman national » français==. Du XIIIe siècle à nos jours, elle a été à l’origine de multiples légendes que le spécialiste du monde médiéval, Dominique Barthélemy, confronte à la réalité des faits. À l’issue d’une enquête approfondie, il décrit ==un affrontement plus modeste et moins épique== que celui ==construit et enrichi au gré des nécessités politiques==. Ainsi, il nous invite à poursuivre la réflexion sur ==l’idée que les Français se font d’eux-mêmes==.
 
 **Question 37.** Selon l'article, que fait Dominique Barthélemy ?
 
@@ -243,7 +243,7 @@ The Battle of Bouvines, won on 27 July 1214 by the French king Philip Augustus a
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-De nombreuses théories du complot circulent sur Internet. ==Plutôt que de purement les contredire==, la première saison de « Mécaniques du complotisme » — nouveau podcast de France Culture — ==en décortique l’origine et les ramifications==. Le présentateur, Roman Bornstein, nous explique : « Nous avons voulu autopsier un délire collectif et montrer qu’il ne s’agissait pas simplement de délires d’adolescents passionnés d’informatique dans une cave. Le complotisme n’est jamais innocent et ==son histoire explique beaucoup de notre époque== ». En s’appuyant sur un site Internet de surveillance des théories du complot, ==il raconte leur propagation==, dans un discours efficace, mené à la manière d’un roman d’espionnage.
+De nombreuses théories du complot circulent sur Internet. Plutôt que de purement les contredire, la première saison de « Mécaniques du complotisme » — nouveau podcast de France Culture — ==en décortique l’origine== et les ramifications. Le présentateur, Roman Bornstein, nous explique : « Nous avons voulu autopsier un délire collectif et montrer qu’il ne s’agissait pas simplement de délires d’adolescents passionnés d’informatique dans une cave. Le complotisme n’est jamais innocent et ==son histoire explique beaucoup de notre époque== ». En s’appuyant sur un site Internet de surveillance des théories du complot, il raconte leur propagation, dans un discours efficace, mené à la manière d’un roman d’espionnage.
 
 **Question 36.** Quel est le but de cette émission sur le complotisme ?
 
@@ -304,7 +304,7 @@ Many conspiracy theories circulate online. Rather than simply refuting them, the
 
 Côté BD
 Adaptée d’un polar de Pierre Siniac, la bande dessinée « Le secret de l’étrangleur » de Jacques Tardi est un succès sa version en feuilleton, cet été, sous la forme de cinq journaux, tirés à 50.000 exemplaires chacun, avait intrigué les premiers lecteurs, âgés de 15 à 35 ans.
-L’album, déjà vendu à 130.000 exemplaires, est remarquable par son originalité. En effet, il faut ==découper les dernières pages du livre pour en connaître la fin== sachant que ==plusieurs dénouements sont possibles==.
+L’album, déjà vendu à 130.000 exemplaires, est remarquable par son originalité. En effet, il faut découper les dernières pages du livre pour en connaître la fin sachant que ==plusieurs dénouements sont possibles==.
 
 **Question 35.** Quelle est la particularité de cette BD ?
 
@@ -365,7 +365,7 @@ The book, which has already sold 130,000 copies, is notable for its originality.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Une surenchère médiatique accable le tourisme d’activité sympathique, il devient une cible à abattre. Pourtant, depuis la généralisation des congés payés, le tourisme représente une expression positive de la société de consommation. Il a permis à des millions de personnes de visiter d’autres territoires. Il n’y a pas de « surtourisme ». Il n’y a que des personnes qui ne savent pas gérer les équilibres de leurs territoires. ==La cause ? L’appât du gain==. ==Tous les maillons de la chaîne sont concernés== : ==élus qui votent des plans de développement massifs==, ==professionnels qui veulent leur part du gâteau sans penser à la saturation==, ==habitants qui profitent de la flambée immobilière pour vendre leur bien à prix d’or==.
+Une surenchère médiatique accable le tourisme d’activité sympathique, il devient une cible à abattre. Pourtant, depuis la généralisation des congés payés, le tourisme représente une expression positive de la société de consommation. Il a permis à des millions de personnes de visiter d’autres territoires. Il n’y a pas de « surtourisme ». Il n’y a que des personnes qui ne savent pas gérer les équilibres de leurs territoires. ==La cause ? L’appât du gain==. ==Tous les maillons de la chaîne sont concernés== : élus qui votent des plans de développement massifs, ==professionnels qui veulent leur part du gâteau sans penser à la saturation==, ==habitants qui profitent de la flambée immobilière pour vendre leur bien à prix d’or==.
 D’après lemonde.fr
 
 **Question 34.** Que déplore l'auteur de cet article ?
@@ -426,7 +426,7 @@ Escalating media criticism has turned tourism from a pleasant activity into a ta
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le désintérêt pour la lecture d’un grand nombre d’enfants a plusieurs facteurs d’explication. D’abord, beaucoup d’enfants délaissent la lecture quand ils s’aperçoivent que d’autres élèves sont meilleurs qu’eux. Ensuite, c’est lorsque l’on demande à l’enfant ==non seulement de déchiffrer mais aussi de comprendre==, qu’==il lâche prise==. ==Absence de compréhension rime en général avec manque de plaisir==. Selon certains psychologues, ==si les enfants peinent à comprendre, c’est parce qu’ils ont des lacunes de culture générale==. Or, celle-ci s’acquiert justement en lisant.
+Le désintérêt pour la lecture d’un grand nombre d’enfants a plusieurs facteurs d’explication. D’abord, beaucoup d’enfants délaissent la lecture quand ils s’aperçoivent que d’autres élèves sont meilleurs qu’eux. Ensuite, c’est lorsque l’on demande à l’enfant ==non seulement de déchiffrer mais aussi de comprendre==, qu’==il lâche prise==. ==Absence de compréhension rime en général avec manque de plaisir==. Selon certains psychologues, si les enfants peinent à comprendre, c’est parce qu’ils ont des lacunes de culture générale. Or, celle-ci s’acquiert justement en lisant.
 Comment sortir de ce cercle vicieux ? Les psychologues conseillent de mettre des livres en évidence à la maison et d’introduire, à l’école, des temps de lecture « plaisir », où chaque enfant peut se plonger dans l’ouvrage de son choix.
 
 **Question 33.** Selon ce texte, quelle est l'une des raisons qui découragent les enfants de lire ?
@@ -487,7 +487,7 @@ How can this vicious circle be broken? Psychologists recommend displaying books 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Mon souci a toujours été d’inciter mes étudiants à ==ne pas s’enfermer dans une seule vision du monde==. Parce que finalement chacun vit dans sa prison. C’est à la fin de mon livre : « Il faut parler deux langues au moins pour savoir qu’on en parle une, que c’est une langue que l’on parle ». J’ai toujours dit à mes étudiants que le monde ne se limitait pas à notre manière de vivre. ==Accepter de n’exister qu’avec une langue, qu’avec une culture, c’est se priver de liberté==. ==En choisissant d’étudier une autre langue==, on se donne une chance inouïe : tout d’un coup, ==on voit apparaître cette prison dans laquelle on vivait sans forcément s’en rendre compte==.
+Mon souci a toujours été d’inciter mes étudiants à ==ne pas s’enfermer dans une seule vision du monde==. Parce que finalement chacun vit dans sa prison. C’est à la fin de mon livre : « Il faut parler deux langues au moins pour savoir qu’on en parle une, que c’est une langue que l’on parle ». J’ai toujours dit à mes étudiants que le monde ne se limitait pas à notre manière de vivre. Accepter de n’exister qu’avec une langue, qu’avec une culture, c’est se priver de liberté. ==En choisissant d’étudier une autre langue==, on se donne une chance inouïe : tout d’un coup, ==on voit apparaître cette prison dans laquelle on vivait sans forcément s’en rendre compte==.
 
 **Question 32.** Qu'explique cette personne sur l'apprentissage d'une langue étrangère ?
 
@@ -612,7 +612,7 @@ The time for subordination is over; the time for cooperation has arrived. In eve
 <summary>Document et question</summary>
 
 LES REQUINS N’ONT PAS FINI DE NOUS SURPRENDRE !
-Tapis dans les fonds océaniques d’Amérique du Nord, les requins-houle possèdent une peau marron ou grisâtre à deux tons, l’un foncé et l’autre clair. Une équipe de chercheurs américains a découvert une molécule fabriquée exclusivement dans les zones claires de leur peau : ==elle absorbe la lumière bleue== — la seule à subsister à une telle profondeur — ==pour émettre du vert==. Les requins se parent alors, dans le noir des profondeurs, de ==motifs vert fluorescent auxquels ils sont particulièrement sensibles==. « Comme ==leur vision se limite précisément aux couleurs bleu et vert==, ==ce phénomène pourrait aider les individus à s’identifier== », présume Jason Crawford, de l’université de Yale.
+Tapis dans les fonds océaniques d’Amérique du Nord, les requins-houle possèdent une peau marron ou grisâtre à deux tons, l’un foncé et l’autre clair. Une équipe de chercheurs américains a découvert une molécule fabriquée exclusivement dans les zones claires de leur peau : elle absorbe la lumière bleue — la seule à subsister à une telle profondeur — pour émettre du vert. Les requins se parent alors, dans le noir des profondeurs, de ==motifs vert fluorescent auxquels ils sont particulièrement sensibles==. « Comme ==leur vision se limite précisément aux couleurs bleu et vert==, ==ce phénomène pourrait aider les individus à s’identifier== », présume Jason Crawford, de l’université de Yale.
 
 **Question 30.** Quelle hypothèse font les chercheurs sur les requins-houle ?
 
@@ -673,7 +673,7 @@ Lurking in the ocean depths off North America, swell sharks have brownish or gra
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Plus de 40% des espèces d’insectes sont en déclin et un tiers sont menacées. Leur taux de mortalité est huit fois plus rapide que celui des mammifères. À ce rythme, s’inquiètent les scientifiques, ==les insectes pourraient disparaître d’ici un siècle==. Cette prévision est préoccupante car ils sont essentiels au bon fonctionnement de tous les écosystèmes. Ils pollinisent les plantes, recyclent les nutriments et servent de nourriture aux autres animaux. Leur disparition « aura des conséquences catastrophiques à la fois pour les écosystèmes de la planète et pour la survie de l’humanité ». « ==Si les modes de production alimentaire ne changent pas, les insectes dans leur ensemble s’engageront sur la voie de l’extinction== dans quelques décennies », écrivent les chercheurs.
+Plus de 40% des espèces d’insectes sont en déclin et un tiers sont menacées. Leur taux de mortalité est huit fois plus rapide que celui des mammifères. À ce rythme, s’inquiètent les scientifiques, les insectes pourraient disparaître d’ici un siècle. Cette prévision est préoccupante car ils sont essentiels au bon fonctionnement de tous les écosystèmes. Ils pollinisent les plantes, recyclent les nutriments et servent de nourriture aux autres animaux. Leur disparition « aura des conséquences catastrophiques à la fois pour les écosystèmes de la planète et pour la survie de l’humanité ». « ==Si les modes de production alimentaire ne changent pas, les insectes dans leur ensemble s’engageront sur la voie de l’extinction== dans quelques décennies », écrivent les chercheurs.
 D’après lemonde.fr
 
 **Question 29.** D'après l'article, qu'est-ce qui est à l'origine de la disparition des insectes ?
@@ -734,7 +734,7 @@ More than 40% of insect species are in decline and a third are threatened. Their
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Au sein du groupe des 16 — un rassemblement regroupant syndicats enseignants et représentants de parents d’élèves — l’idée d’une ==journée de grève n’a pas fait l’unanimité==. Même si la dernière mobilisation a été bonne, les enseignants regardent désormais à deux fois dans leur portefeuille, avant de sacrifier une journée de salaire. « ==On a la crainte de ne pas être assez nombreux== », reconnaît le co-secrétaire général du Syndicat national des enseignements au second degré. Résultat, ==une autre forme d’action est à l’étude== comme « Les jeudis de l’éducation » : ==un rendez-vous hebdomadaire qui associerait familles et enseignants== autour d’une réflexion sur le devenir de l’école.
+Au sein du groupe des 16 — un rassemblement regroupant syndicats enseignants et représentants de parents d’élèves — l’idée d’une ==journée de grève n’a pas fait l’unanimité==. Même si la dernière mobilisation a été bonne, les enseignants regardent désormais à deux fois dans leur portefeuille, avant de sacrifier une journée de salaire. « On a la crainte de ne pas être assez nombreux », reconnaît le co-secrétaire général du Syndicat national des enseignements au second degré. Résultat, ==une autre forme d’action est à l’étude== comme « Les jeudis de l’éducation » : ==un rendez-vous hebdomadaire qui associerait familles et enseignants== autour d’une réflexion sur le devenir de l’école.
 
 **Question 28.** Sur quoi les avis de ces acteurs de l'éducation divergent-ils ?
 
@@ -793,7 +793,7 @@ Within the Group of 16, a coalition of teachers’ unions and parent representat
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Prenant acte des bilans économiques moroses qui se succèdent, et plus particulièrement d’un résultat catastrophique pour le chiffre d’affaires des libraires l’an dernier — au point que l’on a même entendu un éditeur suggérer de mettre fin à cette authentique institution qu’est la rentrée littéraire en France… —, ==l’édition a décidé, cette année, d’opter pour la sobriété== : ==524 nouveaux romans paraîtront== entre la mi-août et octobre parmi lesquels 336 romans français et 188 romans traduits.
+Prenant acte des bilans économiques moroses qui se succèdent, et plus particulièrement d’un résultat catastrophique pour le chiffre d’affaires des libraires l’an dernier — au point que l’on a même entendu un éditeur suggérer de mettre fin à cette authentique institution qu’est la rentrée littéraire en France… —, l’édition a décidé, cette année, d’opter pour la sobriété : ==524 nouveaux romans paraîtront== entre la mi-août et octobre parmi lesquels 336 romans français et 188 romans traduits.
 On est certes encore loin de la diète, et même de la simple frugalité, mais il s’agit tout de même de ==la rentrée française la plus modeste en nombre de titres depuis vingt ans==.
 
 **Question 27.** Quelle est la particularité de la nouvelle rentrée littéraire ?
@@ -856,7 +856,7 @@ The industry is hardly on a strict diet, or even showing much restraint, but it 
 <summary>Document et question</summary>
 
 LE PARTAGE, UN NOUVEAU MODE DE CONSOMMATION
-La consommation collaborative, basée sur l’échange, le partage, la location plutôt que la possession, ==n’est plus l’apanage de pionniers engagés==. « Nous faisons face à ==un mouvement de fond==, analyse le sociologue Erwan Lecoeur. Partager n’est pas nouveau. Mais cet acte, longtemps le fait d’une minorité, est récupéré par des acteurs intermédiaires : entreprises, grandes associations, institutions. Par exemple, ==les parkings-relais se multiplient pour favoriser le covoiturage==. De telles initiatives légitiment ces pratiques. » Faut-il y voir un effet de la crise ? « Non, répond cet observateur, ==la consommation collaborative vient juste conforter une nouvelle façon d’appréhender la consommation==. »
+La consommation collaborative, basée sur l’échange, le partage, la location plutôt que la possession, ==n’est plus l’apanage de pionniers engagés==. « Nous faisons face à ==un mouvement de fond==, analyse le sociologue Erwan Lecoeur. Partager n’est pas nouveau. Mais cet acte, longtemps le fait d’une minorité, est récupéré par des acteurs intermédiaires : entreprises, grandes associations, institutions. Par exemple, les parkings-relais se multiplient pour favoriser le covoiturage. De telles initiatives légitiment ces pratiques. » Faut-il y voir un effet de la crise ? « Non, répond cet observateur, ==la consommation collaborative vient juste conforter une nouvelle façon d’appréhender la consommation==. »
 D’après lemonde.fr
 
 **Question 26.** Que constate Erwan Lecoeur sur la consommation collaborative ?
@@ -918,7 +918,7 @@ Collaborative consumption, based on exchange, sharing, and renting rather than o
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le son aigu des petites voix résonne au rythme des couverts. Chaque midi, les enfants de l’école maternelle Rochechouart à Paris s’asseyent autour des tables du restaurant scolaire avec une nouvelle habitude : ==trier leurs déchets à l’issue du déjeuner==. Pour instaurer ce nouveau geste, les enfants ont appris ce qu’étaient les biodéchets. ==Ils deviennent ainsi des ambassadeurs du tri==. ==Les parents risquent désormais de se faire rappeler à l’ordre s’ils ne trient pas leurs déchets à la maison==. Plus on vieillit, plus il est difficile de changer ses habitudes, d’où l’intérêt de commencer dès le plus jeune âge.
+Le son aigu des petites voix résonne au rythme des couverts. Chaque midi, les enfants de l’école maternelle Rochechouart à Paris s’asseyent autour des tables du restaurant scolaire avec une nouvelle habitude : trier leurs déchets à l’issue du déjeuner. Pour instaurer ce nouveau geste, les enfants ont appris ce qu’étaient les biodéchets. ==Ils deviennent ainsi des ambassadeurs du tri==. ==Les parents risquent désormais de se faire rappeler à l’ordre s’ils ne trient pas leurs déchets à la maison==. Plus on vieillit, plus il est difficile de changer ses habitudes, d’où l’intérêt de commencer dès le plus jeune âge.
 
 **Question 25.** Que constate-t-on quand les enfants apprennent à trier leurs déchets ?
 
@@ -1038,7 +1038,7 @@ This is the daily challenge for consumers who care about what they eat: how can 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==En dix ans, le nombre de sources lumineuses sur la voie publique== — panneaux publicitaires, lampadaires — ==a progressé en France de 30 %==. Première conséquence de cette consommation électrique : ==50 % de la population ne peut plus voir les étoiles==. Seconde conséquence : ==la disparition des papillons, moustiques et autres insectes==, qui tournent jusqu’à épuisement la nuit sous les lampadaires ou meurent grillés.
+==En dix ans, le nombre de sources lumineuses sur la voie publique== — panneaux publicitaires, lampadaires — ==a progressé en France de 30 %==. Première conséquence de cette consommation électrique : 50 % de la population ne peut plus voir les étoiles. Seconde conséquence : la disparition des papillons, moustiques et autres insectes, qui tournent jusqu’à épuisement la nuit sous les lampadaires ou meurent grillés.
 
 **Question 23.** Que déplore l'auteur du texte ?
 
@@ -1098,7 +1098,7 @@ In ten years, the number of light sources in public spaces in France—advertisi
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Faire des horaires à rallonge, venir travailler même malade… Depuis quelques années, ==le présentéisme — une présence excessive au travail== — s’étend dans les entreprises. En cause : une idée typiquement française selon laquelle la valeur de son travail dépend du nombre d’heures qu’on y passe.
+Faire des horaires à rallonge, venir travailler même malade… Depuis quelques années, le présentéisme — une présence excessive au travail — s’étend dans les entreprises. En cause : une idée typiquement française selon laquelle la valeur de son travail dépend du nombre d’heures qu’on y passe.
 Favorisé par la crainte de perdre son emploi, le présentéisme est un phénomène difficile à repérer, mais qui représente un vrai danger pour les salariés et les entreprises. Contrairement à ce que l’on croit souvent, ==un salarié trop présent risque d’être moins efficace==, car ==il s’épuisera avec des horaires trop importants, perdra sa concentration et sera démotivé==.
 
 **Question 22.** Qu'apprend-on sur le présentéisme ?
@@ -1162,7 +1162,7 @@ Encouraged by the fear of losing one’s job, presenteeism is difficult to detec
 
 Paris, le 13 mars
 Madame, Monsieur,
-Ce courrier fait suite à mon achat d’un téléphone le 5 mars dernier. Après réflexion, ==je souhaiterais le rendre== car j’ai finalement décidé d’acheter un appareil avec messagerie intégrée. Ainsi, je vous prie de bien vouloir ==me restituer la somme de 80 euros, correspondant à la somme versée le 5 mars== par chèque. Dans l’attente de votre réponse, je vous transmets, Madame, Monsieur, mes meilleures salutations.
+Ce courrier fait suite à mon achat d’un téléphone le 5 mars dernier. Après réflexion, ==je souhaiterais le rendre== car j’ai finalement décidé d’acheter un appareil avec messagerie intégrée. Ainsi, ==je vous prie de bien vouloir me restituer la somme de 80 euros, correspondant à la somme versée== le 5 mars par chèque. Dans l’attente de votre réponse, je vous transmets, Madame, Monsieur, mes meilleures salutations.
 André Cellier
 
 **Question 21.** Quel est l'objet de la lettre de monsieur ?
@@ -1225,7 +1225,7 @@ André Cellier
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-C’est une tendance qui a envahi Lyon ces derniers mois. ==Dorénavant, les végétariens (voire végétaliens) peuvent sortir dans des restaurants et commander des plats originaux et goûteux==. ==Terminé le remplacement des viandes par une poêlée de légumes sans âme==. « Maintenant, un végétarien peut vraiment manger à Lyon qui a longtemps été une ville viandante ! ==Il existe de véritables alternatives aux plats carnés== » assure Stéphanie Iguna, spécialiste des tendances en matière de nourriture à Lyon. Le point d’orgue de cette évolution réside probablement dans le ==succès du restaurant Culina Hortus==, qui a ouvert il y a un peu plus d’un an. Ce ==restaurant gastronomique végétarien== pourrait concourir à l’obtention d’une étoile sans rougir. Un grand pas dans une ville qui ==ne jure historiquement que par la cochonnaille==.
+C’est une tendance qui a envahi Lyon ces derniers mois. ==Dorénavant, les végétariens (voire végétaliens) peuvent sortir dans des restaurants et commander des plats originaux et goûteux==. ==Terminé le remplacement des viandes par une poêlée de légumes sans âme==. « Maintenant, un végétarien peut vraiment manger à Lyon qui a longtemps été une ville viandante ! ==Il existe de véritables alternatives aux plats carnés== » assure Stéphanie Iguna, spécialiste des tendances en matière de nourriture à Lyon. Le point d’orgue de cette évolution réside probablement dans le succès du restaurant Culina Hortus, qui a ouvert il y a un peu plus d’un an. Ce restaurant gastronomique végétarien pourrait concourir à l’obtention d’une étoile sans rougir. Un grand pas dans une ville qui ne jure historiquement que par la cochonnaille.
 
 **Question 20.** Que constate l'auteur concernant la nouvelle tendance dans la restauration lyonnaise ?
 
@@ -1284,7 +1284,7 @@ A trend has swept through Lyon in recent months. Vegetarians (and even vegans) c
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==La ville de Clermont-Ferrand fait maintenant partie des « villes apprenantes » de l’UNESCO==. Cette organisation apporte son aide aux projets pour ==une éducation de qualité tout au long de la vie==. Clermont-Ferrand devient ainsi la première cité française de cette association mondiale réunissant 177 autres villes, situées dans 41 pays, ==qui partagent leur expérience sur ce type d’apprentissage==.
+La ville de Clermont-Ferrand fait maintenant partie des « villes apprenantes » de l’UNESCO. Cette organisation ==apporte son aide aux projets pour une éducation de qualité tout au long de la vie==. Clermont-Ferrand devient ainsi la première cité française de cette association mondiale réunissant 177 autres villes, situées dans 41 pays, qui partagent leur expérience sur ce type d’apprentissage.
 
 **Question 19.** Que cherche à promouvoir la ville ?
 
@@ -1348,7 +1348,7 @@ Agence Immo Paris
 Tél. : 01 48 55 21 36
 
 Chers locataires,
-Comme chaque année, ==nous vous demandons de bien vouloir nous adresser votre nouvelle attestation d’assurance responsabilité civile locataire== pour l’année à venir. ==Ce document nous permettra de mettre à jour votre dossier==. ==Si toutefois vous nous l’avez déjà adressée, merci de ne pas tenir compte de ce courrier==. Vous remerciant par avance, nous vous prions d’accepter nos sincères salutations.
+Comme chaque année, ==nous vous demandons de bien vouloir nous adresser votre nouvelle attestation d’assurance responsabilité civile locataire== pour l’année à venir. Ce document nous permettra de mettre à jour votre dossier. Si toutefois vous nous l’avez déjà adressée, merci de ne pas tenir compte de ce courrier. Vous remerciant par avance, nous vous prions d’accepter nos sincères salutations.
 
 Aline Vaquet
 
@@ -1419,8 +1419,8 @@ Aline Vaquet
 
 DU 4 AU 26 JUIN, ==VENEZ VISITER LE SALON DE L’AGRICULTURE== À STRASBOURG
 
-==Ateliers pour les adultes, balades avec des animaux pour les enfants==.
-==Stands de nourriture et boissons== sur place.
+Ateliers pour les adultes, balades avec des animaux pour les enfants.
+Stands de nourriture et boissons sur place.
 Tarif spécial pour les groupes et enfants de moins de 12 ans.
 Informations sur salon-agriculture-strasbourg.fr
 
@@ -1485,7 +1485,7 @@ Information at salon-agriculture-strasbourg.fr.
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-La Ville de Paris ==lance un concours mondial de créations urbaines innovantes==. ==Ouvert à tous, professionnel ou citoyen, du moment qu’un architecte est associé au projet==, le concours a pour objectif d’==imaginer le Paris de demain== en innovant.
+La Ville de Paris ==lance un concours mondial de créations urbaines innovantes==. ==Ouvert à tous, professionnel ou citoyen, du moment qu’un architecte est associé au projet==, le concours a pour objectif d’imaginer le Paris de demain en innovant.
 
 « Faire autrement, explique l’adjoint en charge de l’urbanisme, c’est utiliser plus de matière grise pour consommer moins de matière première, sélectionner les bons matériaux, tendre vers le zéro déchet, produire localement, ==co-construire la ville avec les citoyens en s’inspirant des idées des riverains==. »
 
@@ -1549,7 +1549,7 @@ The City of Paris is launching a worldwide competition for innovative urban desi
 
 LA TROISIÈME ÉDITION DU GRAND CULTURO AURA LIEU LE PREMIER DIMANCHE DE MAI.
 
-Le Grand Culturo c’est ==l’échange entre particuliers== ==de livres, de bandes dessinées, de disques, de DVD==, de petits objets design, ==de jeux vidéo, d’affiches, de tableaux ou d’instruments de musique==... ==Les échanges se font sans intermédiaire et sans argent==. Un rendez-vous culturel ouvert à tous et entièrement gratuit.
+Le Grand Culturo c’est ==l’échange entre particuliers de livres, de bandes dessinées, de disques, de DVD, de petits objets design, de jeux vidéo, d’affiches, de tableaux ou d’instruments de musique==... Les échanges se font sans intermédiaire et sans argent. Un rendez-vous culturel ouvert à tous et entièrement gratuit.
 
 **Question 15.** Que peut-on faire à cet événement ?
 
@@ -1610,7 +1610,7 @@ The Grand Culturo is an exchange between individuals of books, comic books, reco
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Attention : ==la bibliothèque sera fermée l’après-midi pour un mois pendant les travaux==. Les réservations de livres sont possibles en ligne sur labiblio.fr. ==Vous pouvez venir sur place seulement pour chercher ou déposer vos livres entre 9 h et 12 h 30==. Les inscriptions ne seront pas possibles.
+Attention : ==la bibliothèque sera fermée l’après-midi pour un mois pendant les travaux==. Les réservations de livres sont possibles en ligne sur labiblio.fr. Vous pouvez venir sur place seulement pour chercher ou déposer vos livres ==entre 9 h et 12 h 30==. Les inscriptions ne seront pas possibles.
 La direction
 
 **Question 14.** Qu'est-ce qui est annoncé ?
@@ -1671,7 +1671,7 @@ Management
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Un projet surprenant : José, 13 ans, a gagné le Prix du Climat l’an dernier. ==Il a imaginé une banque écologique== dans son pays. ==Si chaque mois, un enfant ramasse une certaine quantité de déchets== (plastique, carton...), ==on lui donne une monnaie qu’il peut échanger contre de l’argent réel==.
+Un projet surprenant : José, 13 ans, a gagné le Prix du Climat l’an dernier. ==Il a imaginé une banque écologique== dans son pays. ==Si chaque mois, un enfant ramasse une certaine quantité de déchets== (==plastique, carton==...), ==on lui donne une monnaie qu’il peut échanger contre de l’argent réel==.
 
 **Question 13.** De quoi parle cet article ?
 
@@ -1730,7 +1730,7 @@ A surprising project: José, 13, won the Climate Prize last year. He came up wit
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Vous travaillez à la mairie de Rouen, ==vous êtes musicien== et ==vous jouez d’un instrument depuis plusieurs années== ? ==Rejoignez l’orchestre des agents de la ville de Rouen== ! ==Les répétitions reprennent en septembre== (à la fin des congés d’été) et ont lieu les jeudis entre 12h et 13h30 au conservatoire de la ville.
+Vous travaillez à la mairie de Rouen, vous êtes musicien et vous jouez d’un instrument depuis plusieurs années ? ==Rejoignez l’orchestre des agents de la ville de Rouen== ! Les répétitions reprennent en septembre (à la fin des congés d’été) et ont lieu les jeudis entre 12h et 13h30 au conservatoire de la ville.
 
 **Question 12.** Qu'est-ce qui est proposé aux agents ?
 
@@ -1853,7 +1853,7 @@ For information, call 06 35 75 67 80.
 Nouveau message
 
 Bonjour Alice,
-==Votre facture d’électricité du mois de novembre est disponible sur Internet==. Pour ==vous connecter à votre compte==, ==consulter et régler votre facture==, utilisez votre numéro de client et le mot de passe reçu par message téléphonique.
+Votre facture d’électricité du mois de novembre est ==disponible sur Internet==. Pour ==vous connecter à votre compte==, consulter et ==régler votre facture==, utilisez votre numéro de client et le mot de passe reçu par message téléphonique.
 
 Cordialement.
 L’entreprise Electrica.
@@ -1925,7 +1925,7 @@ Electrica company.
 Objet : Formation à l’informatique
 
 Mademoiselle Brun,
-==Nous avons bien enregistré votre dossier en ligne==. Pour votre participation à notre prochain stage de formation, ==nous vous attendons donc le 12 octobre== à 9 heures. Nous vous rappelons que ==la présentation de vos diplômes est obligatoire==.
+Nous avons bien enregistré votre dossier en ligne. Pour votre participation à notre prochain stage de formation, nous vous attendons donc le 12 octobre à 9 heures. Nous vous rappelons que ==la présentation de vos diplômes est obligatoire==.
 
 Cordialement,
 Muriel Simonet
@@ -1995,7 +1995,7 @@ Muriel Simonet
 <summary>Document et question</summary>
 
 PREMIER FESTIVAL « TOUT EN MUSIQUE » DE STRASBOURG
-==Une compétition de danse traditionnelle== est organisée par la mairie de notre belle ville. Nous invitons les personnes intéressées à aller au centre culturel pour les inscriptions. ==Les gagnants partiront une semaine à Berlin==.
+==Une compétition de danse traditionnelle== est organisée par la mairie de notre belle ville. Nous invitons les personnes intéressées à aller au centre culturel pour les inscriptions. Les gagnants partiront une semaine à Berlin.
 
 **Question 8.** Qu'est-ce que cette affiche propose ?
 
@@ -2056,7 +2056,7 @@ A traditional dance competition is being organized by the town hall of our beaut
 
 Dimanche 21 mai,
 ==venez faire connaissance avec les habitants du quartier== !!
-L’association « Immeubles en fête » vous donne rendez-vous ==vers midi==. ==Apportez un plat et une boisson et partageons-les ensemble== !
+L’association « Immeubles en fête » vous donne rendez-vous vers midi. ==Apportez un plat et une boisson et partageons-les ensemble== !
 Animation : Tennis de Table à 15 h, Place de la Victoire.
 
 **Question 7.** Qu'est-ce que l'association « Immeubles en fête » propose ?
@@ -2120,7 +2120,7 @@ Activity: table tennis at 3 p.m., Place de la Victoire.
 <summary>Document et question</summary>
 
 Salut Samira,
-==La fête du cinéma commence samedi prochain==, ça t’intéresse ? Viens chez moi après le travail vendredi, ==on choisira ce qu’on ira voir samedi ou dimanche==. Réponds-moi vite !
+==La fête du cinéma== commence samedi prochain, ça t’intéresse ? Viens chez moi après le travail vendredi, ==on choisira ce qu’on ira voir== samedi ou dimanche. Réponds-moi vite !
 Lali
 
 **Question 6.** Que veut faire Lali ?
@@ -2182,7 +2182,7 @@ Lali
 <summary>Document et question</summary>
 
 Les silences du Général
-Découvrez les secrets de la vie du général de Gaulle ==sur Politike, la chaîne de la vie politique française==, ==vendredi à 20 h==. ==Un documentaire étonnant, suivi de la diffusion du film== L’Armée des ombres réalisé par Jean-Pierre Melville.
+Découvrez les secrets de la vie du général de Gaulle ==sur Politike, la chaîne de la vie politique française==, vendredi à 20 h. ==Un documentaire étonnant, suivi de la diffusion du film== L’Armée des ombres réalisé par Jean-Pierre Melville.
 
 **Question 5.** Quel média va donner des informations sur de Gaulle ?
 
@@ -2243,7 +2243,7 @@ Discover the secrets of General de Gaulle’s life on Politike, the French polit
 <summary>Document et question</summary>
 
 Vous n’avez pas pu voyager pendant la grève ?
-Vous pouvez ==demander le remboursement de votre billet de train sur notre site Internet== à l’adresse : « www.montrain.fr ». Vous recevrez ==un virement sur votre compte en banque==. ==Pour un remboursement en espèces, allez à un guichet dans une gare==. ==Il n’y aura pas de remboursement par chèques ou par carte bancaire==.
+Vous pouvez ==demander le remboursement de votre billet de train sur notre site Internet== à l’adresse : « www.montrain.fr ». Vous recevrez ==un virement sur votre compte en banque==. ==Pour un remboursement en espèces, allez à un guichet dans une gare==. Il n’y aura pas de remboursement par chèques ou par carte bancaire.
 
 **Question 4.** Quel est l'objectif de cette annonce ?
 
@@ -2305,7 +2305,7 @@ You can request a refund for your train ticket on our website at “www.montrain
 
 ==Ne jetez pas vos vieux jouets, livres, ou vêtements d’enfants== !
 L’association « Un Noël pour tous » ==les offre en cadeau à des enfants== pour les fêtes de fin d’année.
-==Vous pouvez les apporter== tous les mercredis matin à la mairie.
+Vous pouvez les apporter tous les mercredis matin à la mairie.
 
 **Question 3.** Que propose ce texte ?
 
@@ -2431,7 +2431,7 @@ Gabin.
 
 Sophie,
 Tu es jolie, intelligente, merveilleuse.
-==Je t’aime== ! ==Marions-nous== !
+Je t’aime ! ==Marions-nous== !
 Robert
 
 **Question 1.** Pourquoi Robert écrit à Sophie ?

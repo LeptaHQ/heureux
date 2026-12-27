@@ -66,7 +66,7 @@ Try explaining Q29, Q32 and Q35 to a friend. How can a report be dramatic but sa
 
 Depuis l’adolescence, je fréquente assidûment les dictionnaires.
 
-Chaque fois que je bute sur un mot, que je suis dans le flou culturel, ==ils m’apportent la réponse et ouvrent de nouveaux horizons à ma curiosité en me renvoyant souvent à d’autres ouvrages==. J’en possède une centaine et chacun est une bibliothèque à lui seul. Tous sont autant de béquilles de ma culture. Par exemple, quand vous cherchez le mot juste, rien de tel qu’un dictionnaire des synonymes ! On ouvre un dictionnaire pour se renseigner sur une question précise comme on lirait la notice d’un produit pharmaceutique destiné à soigner ceci ou cela. C’est le self-service de la pensée.
+Chaque fois que je bute sur un mot, que je suis dans le flou culturel, ils m’apportent la réponse et ==ouvrent de nouveaux horizons à ma curiosité en me renvoyant souvent à d’autres ouvrages==. J’en possède une centaine et chacun est une bibliothèque à lui seul. Tous sont autant de béquilles de ma culture. Par exemple, quand vous cherchez le mot juste, rien de tel qu’un dictionnaire des synonymes ! On ouvre un dictionnaire pour se renseigner sur une question précise comme on lirait la notice d’un produit pharmaceutique destiné à soigner ceci ou cela. C’est le self-service de la pensée.
 
 **Question 39.** Pourquoi Jean-Claude aime-t-il les dictionnaires ?
 
@@ -135,7 +135,7 @@ Whenever I get stuck on a word or I’m hazy about a cultural reference, they gi
 
 Les méfiances à l’égard de la gratuité des transports collectifs demeurent fortes. Sans surprise, l’Union des transports publics affiche son hostilité. ==Trop onéreuse==, ne facilitant pas le report de la voiture vers les transports collectifs, menaçant la qualité de service, ==la gratuité pour tous== ne répondrait pas aux objectifs de développement d’un réseau de transport.
 
-Selon l’UTP, la gratuité est une « fausse bonne idée » qui « induit des déplacements inutiles, encourage l’étalement urbain et ==prive de ressources le système de transport au moment où la clientèle augmente et où les recettes fiscales des collectivités diminuent== ». Elle lui préfère le système de tarification spéciale pour les jeunes, les sans-emplois ou les familles nombreuses.
+Selon l’UTP, la gratuité est une « fausse bonne idée » qui « induit des déplacements inutiles, encourage l’étalement urbain et prive de ressources le système de transport au moment où la clientèle augmente et où les recettes fiscales des collectivités diminuent ». Elle lui préfère le système de tarification spéciale pour les jeunes, les sans-emplois ou les familles nombreuses.
 
 **Question 38.** Pourquoi la gratuité des transports publics est-elle critiquée ?
 
@@ -205,7 +205,7 @@ According to the UTP, free travel is “an idea that only sounds good” and “
 
 Dans leur nouvelle collection, les éditions Nil invitent des auteurs à se livrer à un exercice épistolaire intime en écrivant une lettre pour dire l’indicible. Le modèle est celui que Kafka rédigea à l’intention de son père et qu’il préféra ranger dans un tiroir tant l’accusation portée était peu amène.
 
-Avec L’Autre fille, ==missive adressée à sa sœur aînée, morte avant sa naissance==, Annie Ernaux inaugure brillamment le concept, fidèle à son écriture tranchante et analytique. Rejetant le terme d’autofiction, l’écrivaine se dit fascinée par la réalité, partant ==à la recherche d’une vérité sur une mort que ses parents lui ont toujours cachée==. ==En demandant à des auteurs de se libérer d’un vieux tourment==, la collection souhaite réhabiliter un genre littéraire oublié.
+Avec L’Autre fille, missive adressée à sa sœur aînée, morte avant sa naissance, Annie Ernaux inaugure brillamment le concept, fidèle à son écriture tranchante et analytique. Rejetant le terme d’autofiction, l’écrivaine se dit fascinée par la réalité, partant ==à la recherche d’une vérité sur une mort que ses parents lui ont toujours cachée==. En demandant à des auteurs de ==se libérer d’un vieux tourment==, la collection souhaite réhabiliter un genre littéraire oublié.
 
 **Question 37.** À quel résultat la participation à cette collection conduit-elle Annie Ernaux ?
 
@@ -270,7 +270,7 @@ With *The Other Daughter*, a letter to her older sister, who died before she was
 
 Un vingt-sixième album de François Hardy, « La pluie sans parapluie », est forcément un événement. On sait que le public qui achète encore des disques passe volontiers à la caisse, pour montrer sa fidélité, ou simplement son envie de vibrer avec cette voix unique et si familière, avec laquelle elle semble d’ailleurs plus en confiance que jamais. Elle module, appuie, interprète, joue avec souplesse de son phrasé, alors que les aficionados se contenteraient juste de ce grain unique et révéré.
 
-==C’est un album pour ceux qui ont le temps, qui ne consomment pas la musique en tant qu’application sonore de la vie actuelle==. ==Il faut se retrancher pour en saisir la saveur et la goûter==. Un disque comme autrefois, avec ==un son soigné et de l’émotion==. ==Mais surtout une élégance comme on n’en fait plus==.
+==C’est un album pour ceux qui ont le temps==, qui ne consomment pas la musique en tant qu’application sonore de la vie actuelle. Il faut se retrancher pour ==en saisir la saveur et la goûter==. Un disque comme autrefois, avec ==un son soigné== et de l’émotion. Mais surtout ==une élégance comme on n’en fait plus==.
 
 **Question 36.** Selon le journaliste, quel type de public pourrait s’intéresser au dernier album de F. Hardy ?
 
@@ -334,9 +334,9 @@ This is an album for people who take their time, who do not consume music merely
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Il faut se rendre à l’évidence : le « jour » n’est plus l’unité de temps d’un journal. ==Un quotidien papier ne peut pas rivaliser avec la vitesse== à laquelle les sites, les blogs, les réseaux sociaux, les journaux en ligne, les radios et télés, les « news » des grands serveurs diffusent les nouvelles du jour.
+Il faut se rendre à l’évidence : le « jour » n’est plus l’unité de temps d’un journal. ==Un quotidien papier== ne peut pas rivaliser avec la vitesse à laquelle les sites, les blogs, les réseaux sociaux, les journaux en ligne, les radios et télés, les « news » des grands serveurs diffusent les nouvelles du jour.
 
-Aussi, ==au moment où il est en kiosques, se condamne-t-il à apparaître comme « le journal de la veille »==, perdant progressivement ==ses lecteurs qui, bombardés de scoops tous azimuts, sont déçus de n’y trouver que ce qu’ils savent déjà==.
+Aussi, ==au moment où il est en kiosques, se condamne-t-il à apparaître comme « le journal de la veille »==, perdant progressivement ses lecteurs qui, bombardés de scoops tous azimuts, ==sont déçus de n’y trouver que ce qu’ils savent déjà==.
 
 **Question 35.** Quelle est la position de l’auteur de l’article ?
 
@@ -406,7 +406,7 @@ So by the time it reaches the newsstands, it’s doomed to look like “yesterda
 
 Quel visage Paris pourrait-il prendre en 2100 ? C’est ce que le collectif d’architectes « Et alors » a imaginé au travers de vingt cartes postales géantes, exposées à Paris. Ce qui donne un résultat surprenant, parfois utopique, parfois réaliste.
 
-Ainsi ==l’idée d’une centrale hydrothermique pour chauffer et refroidir tout un quartier, projet de la compagnie parisienne du chauffage urbain==. Des potagers « partagés » au pied des immeubles en plein centre-ville, cela ressemble plus à un clin d’œil malicieux… Le vélo a également la part belle : les architectes imaginent des voies rapides sur les toits de Paris, au milieu de toitures végétalisées et de jardins.
+Ainsi ==l’idée d’une centrale hydrothermique pour chauffer et refroidir tout un quartier==, projet de la compagnie parisienne du chauffage urbain. Des potagers « partagés » au pied des immeubles en plein centre-ville, cela ressemble plus à un clin d’œil malicieux… Le vélo a également la part belle : les architectes imaginent des voies rapides sur les toits de Paris, au milieu de toitures végétalisées et de jardins.
 
 **Question 34.** Quel projet est présenté comme réaliste ?
 
@@ -473,7 +473,7 @@ Take the idea of a hydrothermal plant to heat and cool an entire neighbourhood, 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Des taxes « vertes » ou taxes carbone sont envisagées ==pour faire face aux financements nécessaires d’énergies non polluantes==. Les mécanismes prévus dans le protocole de Kyoto concernent notamment un crédit carbone qui représente un volume d’émission de gaz à effet de serre (GES) évité et des permis d’émission négociables. ==Le crédit carbone est doté d’une valeur marchande et s’échange entre pays industrialisés==. ==Un pays n’arrivant pas à atteindre son objectif de réduction des GES pourrait acheter des crédits carbone à un autre qui aurait dépassé son objectif==. Ce système a été parfois qualifié de « ==permis à polluer== », car ==un pays riche pourrait « acheter » le droit de polluer à un autre ayant réellement réduit ses émissions==.
+Des taxes « vertes » ou taxes carbone sont envisagées pour faire face aux financements nécessaires d’énergies non polluantes. Les mécanismes prévus dans le protocole de Kyoto concernent notamment un crédit carbone qui représente un volume d’émission de gaz à effet de serre (GES) évité et des permis d’émission négociables. Le crédit carbone est doté d’une valeur marchande et s’échange entre pays industrialisés. ==Un pays n’arrivant pas à atteindre son objectif de réduction des GES pourrait acheter des crédits carbone== à un autre qui aurait dépassé son objectif. Ce système a été parfois qualifié de « permis à polluer », car ==un pays riche pourrait « acheter » le droit de polluer== à un autre ayant réellement réduit ses émissions.
 
 **Question 33.** Quel est le paradoxe de la taxe carbone ?
 
@@ -538,7 +538,7 @@ Des taxes « vertes » ou taxes carbone sont envisagées ==pour faire face aux f
 
 Pas de clash ni de portes qui claquent. À l’issue de la deuxième conférence sociale, le gouvernement peut au moins se réjouir de ce résultat. Les représentants du patronat et des syndicats n’ont pas applaudi à tout rompre l’intervention du premier ministre, mais il n’y avait pas non plus eu de fâcherie comme celle qui avait marqué la première conférence.
 
-Si certains se sont dits déçus par ==la minceur des annonces que le premier ministre a dévoilées== ou par ==les zones de flou qui règnent sur plusieurs dossiers brûlants== – les retraites en tête –, personne n’a non plus eu vent de colères. Il faut dire que pendant deux jours, ==ministres et conseillers se sont échinés à repousser les points qui fâchent à plus tard==.
+Si certains se sont dits déçus par ==la minceur des annonces que le premier ministre a dévoilées== ou par les zones de flou qui règnent sur plusieurs dossiers brûlants – les retraites en tête –, personne n’a non plus eu vent de colères. Il faut dire que pendant deux jours, ==ministres et conseillers se sont échinés à repousser les points qui fâchent à plus tard==.
 
 **Question 32.** Quel a été l’aboutissement de la conférence ?
 
@@ -606,11 +606,11 @@ Although some expressed disappointment at how little the prime minister had anno
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Après avoir été fermée au public pendant douze ans, ==la grotte préhistorique d’Altamira, située en Espagne, doit rouvrir ses portes mais de manière expérimentale==.
+Après avoir été fermée au public pendant douze ans, ==la grotte préhistorique d’Altamira==, située en Espagne, ==doit rouvrir ses portes mais de manière expérimentale==.
 
-Il s’agit d’==une expérience réservée à un groupe de cinq personnes tirées au hasard parmi les visiteurs du musée du site==, qui vont pouvoir contempler les peintures rupestres originales.
+Il s’agit d’une expérience ==réservée à un groupe de cinq personnes tirées au hasard== parmi les visiteurs du musée du site, qui vont pouvoir contempler les peintures rupestres originales.
 
-Cette expérience se déroulera ==une fois par semaine pendant huit mois== afin de permettre à une équipe de scientifiques d’==évaluer l’impact des visites sur l’ensemble du site et de donner son avis sur une réouverture complète==.
+Cette expérience se déroulera ==une fois par semaine== pendant huit mois afin de permettre à une équipe de scientifiques d’==évaluer l’impact des visites sur l’ensemble du site== et de donner son avis sur une réouverture complète.
 
 **Question 31.** Qu’évoque-t-on dans cet article ?
 
@@ -677,9 +677,9 @@ The visits will take place once a week for eight months so that a team of scient
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Trouver un logement dans une ville étudiante est un parcours du combattant pour un grand nombre d’inscrits dans l’enseignement supérieur. La barrière est parfois infranchissable. ==Non seulement les loyers sont élevés==, ==mais la sélection des candidats par les propriétaires est très dure, souvent basée sur le niveau de revenus des garants==.
+Trouver un logement dans une ville étudiante est un parcours du combattant pour un grand nombre d’inscrits dans l’enseignement supérieur. La barrière est parfois infranchissable. Non seulement les loyers sont élevés, mais ==la sélection des candidats par les propriétaires est très dure, souvent basée sur le niveau de revenus des garants==.
 
-==Pour lever ce frein, la caution locative étudiante (CLE) vient d’être généralisée== à l’ensemble du territoire national après avoir été expérimentée dans quatre régions pendant un an. Avec ce dispositif, ==c’est l’État qui se porte garant du versement des loyers des étudiants en cas de non-paiement==.
+Pour lever ce frein, la caution locative étudiante (CLE) vient d’être généralisée à l’ensemble du territoire national après avoir été expérimentée dans quatre régions pendant un an. Avec ce dispositif, c’est l’État qui se porte garant du versement des loyers des étudiants en cas de non-paiement.
 
 **Question 30.** Quel est le principal obstacle à l’accès au logement des étudiants selon cette analyse ?
 
@@ -816,7 +816,7 @@ This practice raises another question as well: where does it leave the person be
 
 L’institution scolaire devra sans cesse être défendue, ne serait-ce que parce que la « société civile » n’aura de cesse de vouloir assujettir l’école à ses demandes particulières. Il faut sans cesse rappeler, par exemple, que les règles de l’école ne sont pas celles de la maison. Car l’enfant n’y est plus seulement un enfant, il y est un élève.
 
-À l’école, on ne se préoccupe plus du confort et de l’affection pour l’enfant. On s’adresse à l’intelligence de l’élève. Le rapport maître/élève n’est d’ailleurs pas un rapport affectif : ==on ne demande pas à un professeur d’être sympathique==. ==On lui demande d’être exigeant et juste==.
+À l’école, on ne se préoccupe plus du confort et de l’affection pour l’enfant. On s’adresse à l’intelligence de l’élève. Le rapport maître/élève n’est d’ailleurs pas un rapport affectif : on ne demande pas à un professeur d’être sympathique. ==On lui demande d’être exigeant et juste==.
 
 **Question 28.** Quelle est l’opinion de l’auteur ?
 
@@ -883,9 +883,9 @@ At school the concern is no longer with providing comfort and affection for the 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Depuis plusieurs années, Thierry Marx, un grand chef français, intervient pour ==donner des cours de cuisine en prison==.
+Depuis plusieurs années, Thierry Marx, un grand chef français, intervient pour donner des cours de cuisine en prison.
 
-==Faire découvrir à ce public, contraint de vivre en milieu fermé, qu’une profession, quelle qu’elle soit, peut être épanouissante==, est une tâche qui le passionne et nécessite très naturellement une grande énergie. Le désir de ==rallumer cette lueur d’espoir==, de ==montrer « qu’après », il peut y avoir une réinsertion réussie== et que chacun la porte en lui est un moteur pour relever ce défi.
+==Faire découvrir à ce public==, contraint de vivre en milieu fermé, ==qu’une profession, quelle qu’elle soit, peut être épanouissante==, est une tâche qui le passionne et nécessite très naturellement une grande énergie. Le désir de rallumer cette lueur d’espoir, de montrer « qu’après », il peut y avoir une réinsertion réussie et que chacun la porte en lui est un moteur pour relever ce défi.
 
 **Question 27.** Pourquoi Thierry Marx intervient-il dans les prisons ?
 
@@ -949,9 +949,9 @@ Showing people who have to live in confinement that a profession, whatever it ma
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Longtemps délaissées, les algues semblent peu à peu séduire les consommateurs==
+Longtemps délaissées, les algues semblent peu à peu séduire les consommateurs
 
-En raison de leur confusion avec les algues vertes qui polluent le littoral, ces légumes de mer sont parfois mal considérés. Pourtant, si les algues ne font pas encore partie de notre univers culturel alimentaire, ==leur consommation est en progression==. « Les Occidentaux sont-ils prêts à en faire un produit courant ? » questionne le docteur Arnaud Cocaul. Pas sûr. « Malgré leurs bienfaits nutritionnels, ==leur consommation restera sans doute limitée== », estime ce nutritionniste.
+En raison de leur confusion avec les algues vertes qui polluent le littoral, ces légumes de mer sont parfois mal considérés. Pourtant, si les algues ne font pas encore partie de notre univers culturel alimentaire, ==leur consommation est en progression==. « Les Occidentaux sont-ils prêts à en faire un produit courant ? » questionne le docteur Arnaud Cocaul. Pas sûr. « Malgré leurs bienfaits nutritionnels, leur consommation restera sans doute limitée », estime ce nutritionniste.
 
 **Question 26.** Quelle place occupent les algues en France ?
 
@@ -1018,7 +1018,7 @@ These sea vegetables sometimes have a poor reputation because they’re confused
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Sandrine Mercier et Michel Fonovich ont le voyage dans la peau. Les deux journalistes ont longtemps exploré le monde avant d’écrire un livre ensemble. Ils sont partis vivre ailleurs est constitué des histoires d’==une trentaine d’expatriés et d’autant de destins et de trajectoires==. ==Les auteurs sont allés chercher des personnages tous très différents== mais toujours touchants et sincères en racontant leurs parcours lointains – l’appel du large, les premiers pas, les déceptions, le rapport à la France, la découverte des autres... C’est certainement ce qui unit tous ces Français du bout du monde, par-delà leurs différences et leurs expériences : une ouverture d’esprit, une volonté de partager et, au final, une richesse et une joie de vivre communicative.
+Sandrine Mercier et Michel Fonovich ont le voyage dans la peau. Les deux journalistes ont longtemps exploré le monde avant d’écrire un livre ensemble. Ils sont partis vivre ailleurs est constitué ==des histoires d’une trentaine d’expatriés et d’autant de destins et de trajectoires==. Les auteurs sont allés chercher ==des personnages tous très différents== mais toujours touchants et sincères en racontant leurs parcours lointains – l’appel du large, les premiers pas, les déceptions, le rapport à la France, la découverte des autres... C’est certainement ce qui unit tous ces Français du bout du monde, par-delà leurs différences et leurs expériences : une ouverture d’esprit, une volonté de partager et, au final, une richesse et une joie de vivre communicative.
 
 **Question 25.** D’après l’auteur de cet article, quelle est la particularité de cet ouvrage ?
 
@@ -1083,7 +1083,7 @@ Le château de la Bussière est une demeure du 17e siècle, située dans le Loir
 
 Les propriétaires ont déjà lancé ==une campagne de restauration== mais le champignon s’attaque aussi à d’autres parties du domaine.
 
-==Les maîtres des lieux souhaitent que le bâtiment retrouve son éclat en sollicitant les internautes==. ==À partir de 15 €, les contributeurs pourront recevoir des entrées gratuites==, l’inscription de leur nom sur une plaque dans le château ou bien encore un dîner avec les propriétaires.
+==Les maîtres des lieux souhaitent que le bâtiment retrouve son éclat en sollicitant les internautes.== ==À partir de 15 €, les contributeurs== pourront recevoir des entrées gratuites, l’inscription de leur nom sur une plaque dans le château ou bien encore un dîner avec les propriétaires.
 
 **Question 24.** D’après l’article, à quoi les internautes sont-ils encouragés ?
 
@@ -1150,7 +1150,7 @@ The owners are appealing to internet users to help restore the building to its f
 
 Savoir opter pour la bonne route n’est pas tout. ==L’ultime clé pour gagner la course de la Route du Rhum, c’est la connaissance de soi et tout particulièrement de ses rythmes de sommeil==. C’est un des aspects les plus méconnus de la voile de compétition. Mais ==c’est sur la faculté de récupération que peut se jouer un podium==.
 
-Ainsi, ==Alain Gautier reconnaît avoir perdu la dernière Route du Rhum parce qu’il n’a pas su, dès les premiers jours de la course, gérer correctement ses phases de repos==. « ==À la fin, j’ai manqué de lucidité et j’ai commis des erreurs== », avoue-t-il après sa défaite.
+Ainsi, Alain Gautier reconnaît avoir perdu la dernière Route du Rhum parce qu’il n’a pas su, dès les premiers jours de la course, gérer correctement ses phases de repos. « À la fin, j’ai manqué de lucidité et j’ai commis des erreurs », avoue-t-il après sa défaite.
 
 **Question 23.** Quel conseil donne le journaliste pour remporter la course ?
 
@@ -1217,7 +1217,7 @@ Erasmus
 
 ==Le programme d’échange d’étudiants entre les universités européennes a du plomb dans l’aile==. Au point qu’en France ==près de quatre mille bourses n’ont pas trouvé preneur==. Ce phénomène n’est pas spécifique à la France puisqu’==une baisse de dix pour cent aurait été enregistrée dans une dizaine de pays==.
 
-Toutes les études traduisent une absence de désir de mobilité chez les jeunes. Parmi les explications avancées, le coût mais surtout ==une préférence marquée pour les stages en entreprise==. Voilà le grand concurrent d’Erasmus depuis quelques années : l’attention portée à l’insertion professionnelle.
+Toutes les études traduisent une absence de désir de mobilité chez les jeunes. Parmi les explications avancées, le coût mais surtout une préférence marquée pour les stages en entreprise. Voilà le grand concurrent d’Erasmus depuis quelques années : l’attention portée à l’insertion professionnelle.
 
 **Question 22.** Qu’explique le texte au sujet du programme Erasmus ?
 
@@ -1284,7 +1284,7 @@ All the studies suggest that young people have little desire to go abroad. Possi
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Théo, ==la poupée== « inter-affective ».
+Théo, la poupée « inter-affective ».
 
 ==Théo a deux ans==. Il mesure 52 cm et communique spontanément avec sa maman. Lancé par Berchet, ce robot est bourré d’électronique et de capteurs pour interagir avec l’enfant.
 
@@ -1355,7 +1355,7 @@ Théo sleeps when it’s dark, wakes at daybreak, asks for food or a drink and e
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le piment d’Espelette, qui célèbre actuellement sa fête, est probablement aujourd’hui le produit le plus emblématique du Pays basque. Il a pourtant failli devenir un produit banal, c’est-à-dire le contraire absolu de ce qu’il est vraiment. Au début des années 90, ==on trouvait en effet et on produisait du piment, dit d’Espelette, en Afrique du Nord, en Corse, en Espagne==. Bref, partout où on aime ce goût puissant et peu piquant qui fait sa légitime réputation. Or les Basques n’aiment pas se faire voler leurs traditions. ==Ils ont donc obtenu en juin 2000 l’appellation d’origine contrôlée (AOC) interdisant tout plagiat==. Aujourd’hui le diamant rouge d’Espelette est particulièrement apprécié de certains grands chefs qui l’utilisent pour faire « exploser » les saveurs.
+Le piment d’Espelette, qui célèbre actuellement sa fête, est probablement aujourd’hui le produit le plus emblématique du Pays basque. Il a pourtant failli devenir un produit banal, c’est-à-dire le contraire absolu de ce qu’il est vraiment. Au début des années 90, on trouvait en effet et on produisait du piment, dit d’Espelette, en Afrique du Nord, en Corse, en Espagne. Bref, partout où on aime ce goût puissant et peu piquant qui fait sa légitime réputation. Or les Basques n’aiment pas se faire voler leurs traditions. Ils ont donc obtenu en juin 2000 ==l’appellation d’origine contrôlée (AOC) interdisant tout plagiat==. Aujourd’hui le diamant rouge d’Espelette est particulièrement apprécié de certains grands chefs qui l’utilisent pour faire « exploser » les saveurs.
 
 **Question 20.** L’appellation d’origine contrôlée accordée au piment d’Espelette permet aux Basques…
 
@@ -1550,7 +1550,7 @@ The interviews aren’t for a specific position. Their aim is to build a pool of
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Courir les 42,195 km du marathon de Paris ne s’improvise pas. C’est une course qui nécessite de s’entraîner régulièrement et d’être capable de surmonter le « mur de douleur » qui survient chez tous les marathoniens entre le 32e et le 37e kilomètre. « Pour espérer terminer l’épreuve, ==il faut courir depuis au moins un an et, dans les dernières semaines, faire trois à quatre heures d’entraînement hebdomadaires réparties en autant de séances== », insiste un organisateur de stages de préparation.
+Courir les 42,195 km du marathon de Paris ne s’improvise pas. C’est une course qui nécessite de s’entraîner régulièrement et d’être capable de surmonter le « mur de douleur » qui survient chez tous les marathoniens entre le 32e et le 37e kilomètre. « Pour espérer terminer l’épreuve, ==il faut courir== depuis au moins un an et, dans les dernières semaines, ==faire trois à quatre heures d’entraînement hebdomadaires réparties en autant de séances== », insiste un organisateur de stages de préparation.
 
 **Question 17.** Quel est le conseil de cet organisateur avant de participer au marathon ?
 
@@ -1614,7 +1614,7 @@ You can’t run the 42.195 kilometres of the Paris Marathon on the spur of the m
 
 Pas facile de trouver le juste équilibre entre respect et liberté.
 
-Le principal du lycée Charles-de-Gaulle a décidé de demander à ses élèves de ==ne plus porter de vêtements de sport en cours==. ==Le principal estime que c’est une question de respect et de propreté==. Un survêtement, ce n’est pas assez habillé pour venir au lycée. Les élèves qui n’étaient pas du même avis n’ont pas été acceptés en cours.
+Le principal du lycée Charles-de-Gaulle a décidé de demander à ses élèves de ne plus porter de vêtements de sport en cours. Le principal estime que ==c’est une question de respect et de propreté==. Un survêtement, ce n’est pas assez habillé pour venir au lycée. Les élèves qui n’étaient pas du même avis n’ont pas été acceptés en cours.
 
 **Question 16.** Pourquoi la direction de cet établissement interdit-elle la tenue de sport en classe ?
 
@@ -1751,7 +1751,7 @@ To keep motorists travelling underneath it safe, lights on the underside of the 
 
 Chaque année, c’est environ un million de tonnes de courriers non adressés qui arrivent dans les boîtes aux lettres des Français. Ces courriers sont des publicités de supermarchés ou des journaux gratuits. Or, il vaudrait mieux limiter la production de papier inutile.
 
-La meilleure méthode consiste à ==poser un autocollant « Stop Pub », disponible gratuitement sur le site du ministère de l’Écologie==. ==Lorsqu’il s’agit de courrier adressé à votre nom, vous pouvez solliciter la liste Robinson pour demander de ne plus recevoir de courrier envoyé par les listes de marketing==.
+==La meilleure méthode consiste à poser un autocollant « Stop Pub »==, disponible gratuitement sur le site du ministère de l’Écologie. Lorsqu’il s’agit de courrier adressé à votre nom, ==vous pouvez solliciter la liste Robinson pour demander de ne plus recevoir de courrier envoyé par les listes de marketing==.
 
 **Question 14.** Quel est l’objectif de l’article de « L’internaute.fr » ?
 
@@ -2028,7 +2028,7 @@ Céline and Redah
 
 Madame, Monsieur,
 
-En raison de travaux rue Paul Vaillant, ==l’accès à la piscine municipale se fera côté boulevard Camélinat, du 15 au 26 mars inclus==. Veuillez nous excuser pour la gêne occasionnée.
+En raison de travaux rue Paul Vaillant, ==l’accès à la piscine municipale se fera côté boulevard Camélinat==, du 15 au 26 mars inclus. Veuillez nous excuser pour la gêne occasionnée.
 
 Le service municipal.
 
@@ -2228,7 +2228,7 @@ Jardin de la Fontaine
 
 Ouverture – Fermeture
 
-==Du 1er septembre au 31 mars : 7 h 30 – 18 h 30==.
+Du 1er septembre au 31 mars : 7 h 30 – 18 h 30.
 ==Du 1er avril au 30 juin : 7 h 30 – 20 h 30==.
 Du 1er juillet au 31 août : 7 h 00 – 22 h 30.
 
@@ -2298,7 +2298,7 @@ July 1 to August 31: 7 a.m.–10:30 p.m.
 
 Le Forum de Paris s’adresse aux jeunes de moins de trente ans, avec ou sans diplôme.
 
-==Des milliers d’offres sont disponibles dans près de 300 métiers==.
+Des milliers d’offres sont disponibles dans près de 300 métiers.
 
 Chaque année, ==un grand nombre de jeunes signent un contrat de travail lors du salon==.
 
@@ -2366,7 +2366,7 @@ Every year, many young people sign an employment contract at the fair.
 <summary>Document et question</summary>
 
 ==François==,
-==Pouvons-nous nous rencontrer dans ton bureau== demain matin ?
+==Pouvons-nous nous rencontrer== dans ton bureau demain matin ?
 
 Ariane.
 
@@ -2557,7 +2557,7 @@ I’ve made it home safely. I’ll call you tomorrow so we can arrange to go and
 
 Faites confiance à l’entreprise pour tous vos envois urgents.
 
-==Nous prenons vos paquets à domicile ou dans les bureaux de poste et nous les envoyons dans le monde entier==.
+==Nous prenons vos paquets== à domicile ou dans les bureaux de poste et ==nous les envoyons dans le monde entier==.
 
 **Question 2.** Que propose cette entreprise ?
 
@@ -2621,7 +2621,7 @@ We collect your parcels at your home or at post offices and send them all over t
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Vous voulez découvrir d’autres cultures ? Vous voulez ==parler anglais, français, espagnol== ?
+Vous voulez découvrir d’autres cultures ? Vous voulez parler anglais, français, espagnol ?
 
 ==Leçons à la maison ou au centre== Bemardisilmo.
 Information au 01 03 02 06 65.

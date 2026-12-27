@@ -64,7 +64,7 @@ In Q30 and Q34, write down what people used to believe. Now look at what the lis
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-De plus en plus d’agriculteurs sont la cible d’accusations sévères de la part de leur voisinage ou d’organisations de défense des animaux. ==La plupart reconnaissent que la critique est légitime et que leurs modes d’exploitation sont perfectibles==.
+De plus en plus d’agriculteurs sont la cible d’accusations sévères de la part de leur voisinage ou d’organisations de défense des animaux. La plupart reconnaissent que la critique est légitime et que leurs modes d’exploitation sont perfectibles.
 
 ==Mais ils sont mis en cause de manière massive et généralisée, ce qui revient à contester en bloc leurs façons de travailler, leur utilité sociale et leur existence==.
 
@@ -137,7 +137,7 @@ Young and old, the well-off and the more vulnerable, those who have chosen organ
 
 Le trois-mâts d’exploration La Boudeuse va reprendre le large pour une nouvelle mission à caractère scientifique.
 
-==Le voilier va mettre le cap en septembre prochain sur l’Amérique du Sud et ses grands fleuves==. ==Il se consacrera « aux études scientifiques et humaines concernant la biosphère, le réchauffement climatique et le développement durable »==, selon la « lettre de mission » adressée à son commandant, signée du ministre d’État aux Transports et à l’Écologie.
+==Le voilier va mettre le cap en septembre prochain sur l’Amérique du Sud et ses grands fleuves==. Il se consacrera « aux ==études scientifiques et humaines concernant la biosphère==, le réchauffement climatique et le développement durable », selon la « lettre de mission » adressée à son commandant, signée du ministre d’État aux Transports et à l’Écologie.
 
 Cette « lettre de mission » de la République assigne à l’équipage un audacieux programme concernant la protection de l’environnement.
 
@@ -206,11 +206,11 @@ This “mission letter” from the French Republic gives the crew an ambitious p
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La bataille de Bouvines, remportée le 27 juillet 1214 par le roi de France Philippe Auguste sur un empereur allemand, est l’un des actes fondateurs de la dynastie capétienne et l’un des épisodes les plus célèbres du « roman national » français.
+La bataille de Bouvines, remportée le 27 juillet 1214 par le roi de France Philippe Auguste sur un empereur allemand, est l’un des actes fondateurs de la dynastie capétienne et l’un des épisodes les plus célèbres du ==« roman national » français==.
 
-Du XIIIe siècle à nos jours, elle a été à l’origine ==de multiples légendes que le spécialiste du monde médiéval, Dominique Barthélemy, confronte à la réalité des faits==.
+Du XIIIe siècle à nos jours, elle a été à l’origine de multiples légendes que le spécialiste du monde médiéval, Dominique Barthélemy, confronte à la réalité des faits.
 
-À l’issue d’une enquête approfondie, il décrit ==un affrontement plus modeste et moins épique que celui construit et enrichi au gré des nécessités politiques==. ==Ainsi, il nous invite à poursuivre la réflexion sur l’idée que les Français se font d’eux-mêmes==.
+À l’issue d’une enquête approfondie, il décrit ==un affrontement plus modeste et moins épique== que celui ==construit et enrichi au gré des nécessités politiques==. Ainsi, il nous invite à poursuivre la réflexion sur ==l’idée que les Français se font d’eux-mêmes==.
 
 **Question 37.** Selon l’article, que fait Dominique Barthélemy ?
 
@@ -347,9 +347,9 @@ Yet in recent years the video game industry has become aware of the potential ma
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Il faut se rendre à l’évidence : le « jour » n’est plus l’unité de temps d’un journal. ==Un quotidien papier== ne peut pas rivaliser avec la vitesse à laquelle les sites web, les blogs, les réseaux sociaux, les journaux en ligne, les radios et télés, les « news » des grands serveurs diffusent les nouvelles du jour.
+Il faut se rendre à l’évidence : le « jour » n’est plus l’unité de temps d’un journal. ==Un quotidien papier ne peut pas rivaliser avec la vitesse== à laquelle les sites web, les blogs, les réseaux sociaux, les journaux en ligne, les radios et télés, les « news » des grands serveurs diffusent les nouvelles du jour.
 
-Aussi, ==au moment où il est en kiosques, se condamne-t-il à apparaître comme « le journal de la veille »== — perdant progressivement ses lecteurs qui, bombardés de scoops tous azimuts, ==sont déçus de n’y trouver que ce qu’ils savent déjà==.
+Aussi, ==au moment où il est en kiosques==, se condamne-t-il à apparaître comme ==« le journal de la veille »== — perdant progressivement ses lecteurs qui, bombardés de scoops tous azimuts, sont ==déçus de n’y trouver que ce qu’ils savent déjà==.
 
 **Question 35.** Quelle est la position de l’auteur de l’article ?
 
@@ -416,7 +416,7 @@ So by the time it reaches the newsstands, it’s doomed to look like “yesterda
 
 De plus en plus de scientifiques s’intéressent au fonctionnement du cerveau des tout-petits. En effet, comprendre le développement normal du cerveau permettra d’aider les bébés touchés par des troubles. Au-delà, ==l’ambition est de découvrir les racines de l’intelligence humaine== : pourquoi l’homme, à la différence des autres espèces animales, peut parler, compter et même envoyer des fusées dans l’espace.
 
-Pendant longtemps, ==ces capacités uniques ont été attribuées à la taille de notre encéphale==. ==Une idée finalement battue en brèche== : ==le cerveau du bébé est bien moins gros que le nôtre ou que celui de nombreux animaux==. ==Et pourtant, les tout-petits apprennent beaucoup de choses, bien plus vite et bien plus facilement que n’importe quel animal ou même que les adultes==.
+Pendant longtemps, ==ces capacités uniques ont été attribuées à la taille de notre encéphale==. ==Une idée finalement battue en brèche== : le cerveau du bébé est bien moins gros que le nôtre ou que celui de nombreux animaux. Et pourtant, les tout-petits apprennent beaucoup de choses, bien plus vite et bien plus facilement que n’importe quel animal ou même que les adultes.
 
 **Question 34.** Qu’apprend-on sur le cerveau humain ?
 
@@ -484,7 +484,7 @@ For a long time, these unique abilities were attributed to the size of our brain
 
 Peu répandu, le programme Erasmus+ pour les enseignants bénéficie depuis quelques années d’un grand appel d’air. La demande progresse, et l’offre de mobilité aussi. Le système éducatif finlandais et les formations en anglais attirent beaucoup.
 
-==Si le programme Erasmus+ pour les enseignants semble très apprécié de ceux qui y participent, il souffre néanmoins d’un vrai déficit de notoriété==. ==On le découvre souvent par hasard ou à la faveur d’une rencontre==.
+Si ==le programme Erasmus+ pour les enseignants== semble très apprécié de ceux qui y participent, ==il souffre néanmoins d’un vrai déficit de notoriété==. ==On le découvre souvent par hasard ou à la faveur d’une rencontre==.
 
 Franck Le Cars, délégué académique, confirme que le bouche-à-oreille entre enseignants est le meilleur moyen de développer le dispositif. Il souligne également que ces mobilités à l’étranger restent complexes à mettre en œuvre car très chronophages.
 
@@ -701,7 +701,7 @@ Depuis plus de deux siècles, les violons fabriqués par le célèbre artisan An
 
 Des spécialistes ont voulu le vérifier par une petite expérience. Ils ont demandé à des participants de fermer les yeux et d’écouter des musiciens jouer sur des violons : ==trois étaient modernes et trois avaient été fabriqués par Stradivari==.
 
-==Que les participants aient ou non une expérience dans le domaine musical, tous ont préféré la sonorité des premiers==.
+Que les participants aient ou non une expérience dans le domaine musical, ==tous ont préféré la sonorité des premiers==.
 
 **Question 30.** À quelle conclusion aboutit cette expérience ?
 
@@ -771,7 +771,7 @@ Dans les villes françaises, les arbres ont poussé tout l’hiver ! Insatiables
 
 Depuis des années, l’Organisation Mondiale de la Santé recommande un verdissement maximum des villes, insistant sur l’action de la nature quant à la réduction potentielle de l’exposition à la pollution de l’air, au bruit et à la chaleur excessive.
 
-==Mais sur le terrain, la mise en œuvre de tels programmes ne coule pas de source==. ==Le temps des politiques n’est pas le temps de l’arbre==. ==Pour qu’il rende pleinement les services qu’on attend de lui, il lui faut des dizaines d’années==, un accès à l’eau, de l’espace, des congénères, un environnement écologique…
+Mais sur le terrain, la mise en œuvre de tels programmes ne coule pas de source. ==Le temps des politiques n’est pas le temps de l’arbre==. ==Pour qu’il rende pleinement les services qu’on attend de lui, il lui faut des dizaines d’années==, un accès à l’eau, de l’espace, des congénères, un environnement écologique…
 
 **Question 29.** Que pense ce journaliste de l’arborisation des villes ?
 
@@ -839,7 +839,7 @@ But in practice, putting such programmes into effect is anything but straightfor
 
 Initiée dans les années 1960, la bataille contre les mauvaises herbes n’a jamais cessé. Depuis, les sols, en plus d’être labourés à outrance, sont aspergés de pesticides qui se propagent sur les terres et dans les eaux voisines…
 
-==Claude Bourguignon, ingénieur agricole, milite depuis plus de vingt ans pour tenter de convaincre les agriculteurs que le labourage intensif et les pesticides causent la perte de la matière organique terrestre==. Présente sur la couche supérieure de la terre, elle est composée de microbes, d’insectes et de champignons et ==elle fournit des nutriments qui sont essentiels pour les sols==.
+Claude Bourguignon, ingénieur agricole, milite depuis plus de vingt ans pour tenter de ==convaincre les agriculteurs que le labourage intensif et les pesticides causent la perte de la matière organique terrestre==. Présente sur la couche supérieure de la terre, elle est composée de microbes, d’insectes et de champignons et elle fournit des nutriments qui sont essentiels pour les sols.
 
 **Question 28.** Quel est l’objectif de Claude Bourguignon ?
 
@@ -904,11 +904,11 @@ Claude Bourguignon, an agricultural engineer, has campaigned for more than twent
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Paris veut réduire de 30 % l’exposition aux ondes des antennes-relais pour devenir la métropole la plus protectrice d’Europe==.
+==Paris veut réduire de 30 % l’exposition aux ondes des antennes-relais== pour devenir la métropole la plus protectrice d’Europe.
 
-Maîtriser l’exposition des Parisiens aux ondes, tout en continuant à faire de Paris une capitale numérique, c’est le double objectif de la nouvelle charte de téléphonie mobile que la maire soumettra fin mars au Conseil de Paris.
+==Maîtriser l’exposition des Parisiens aux ondes==, tout en continuant à faire de Paris une capitale numérique, c’est le double objectif de la nouvelle charte de téléphonie mobile que la maire soumettra fin mars au Conseil de Paris.
 
-Il s’agit de trouver ==un équilibre entre préoccupations de santé publique et bonne qualité du service de téléphonie mobile==.
+Il s’agit de trouver un équilibre entre ==préoccupations de santé publique== et bonne qualité du service de téléphonie mobile.
 
 **Question 27.** Quel est l’objectif de la ville de Paris ?
 
@@ -978,7 +978,7 @@ C’est un fait majeur dans l’histoire du français : la France est devenue mi
 
 En revanche, nous allons devoir abandonner certaines de nos postures traditionnelles. Et ce pour une raison simple : ==le français ne dépend pas seulement d’une élite intellectuelle, écrivains, enseignants ou académiciens, mais surtout de ses locuteurs==.
 
-Aussi la langue va-t-elle nécessairement s’ouvrir davantage. Il semble acquis en tout cas que ==l’origine de la norme va se déplacer des rives de la Seine au vaste monde==, sachant qu’il s’agit là d’==un enrichissement et non d’une perte==.
+Aussi la langue va-t-elle nécessairement s’ouvrir davantage. Il semble acquis en tout cas que ==l’origine de la norme va se déplacer des rives de la Seine au vaste monde==, sachant qu’il s’agit là d’un enrichissement et non d’une perte.
 
 **Question 26.** Comment l’auteur voit-il l’évolution du français ?
 
@@ -1118,7 +1118,7 @@ Plus de trente monnaies locales circulent en France, la plupart sont créées et
 
 Ces nouveaux moyens de paiement complémentaires de l’euro se veulent aussi des outils de réappropriation de l’économie locale par les habitants.
 
-==Si leurs effets sur l’environnement sont moins mesurables que les impacts économiques et sociaux, les monnaies locales restent des outils intéressants pour encourager l’adoption de comportements plus écologiques==. ==Elles orientent ainsi le consommateur vers des acteurs économiques plus respectueux de la planète==.
+Si leurs effets sur l’environnement sont moins mesurables que les impacts économiques et sociaux, ==les monnaies locales restent des outils intéressants pour encourager l’adoption de comportements plus écologiques==. ==Elles orientent ainsi le consommateur vers des acteurs économiques plus respectueux de la planète==.
 
 **Question 24.** Selon cet article, quel intérêt présentent les monnaies locales ?
 
@@ -1259,7 +1259,7 @@ This former surgeon gave up the bloody feast of the operating theatre for the jo
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : coiffés d’un casque spécial, ==les participants doivent se remémorer une histoire personnelle durant trente à soixante secondes==.
+En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : coiffés d’un casque spécial, ==les participants doivent se remémorer une histoire personnelle== durant trente à soixante secondes.
 
 Des données ressortent alors sous forme d’algorithmes et sont analysées par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur.
 
@@ -1330,7 +1330,7 @@ In this way, virtual paintings are created from each person’s emotions. And si
 
 Ralentissement du traitement de l’information, ==baisse de l’attention et de notre mémorisation à court terme==…
 
-Avec l’âge, le vieillissement du cerveau semble inévitable. ==Pourtant, notre santé cognitive dépend aussi de notre mode de vie==.
+Avec l’âge, le vieillissement du cerveau semble inévitable. Pourtant, ==notre santé cognitive dépend aussi de notre mode de vie==.
 
 Il est ainsi primordial, après la soixantaine, de conserver une vie active, physiquement par une pratique sportive régulière et aussi intellectuellement ==en sollicitant nos fonctions mentales par un apprentissage permanent==. Pour cela, il est essentiel de garder une vie sociale riche d’interactions avec les autres et également de cultiver des activités associatives ou sportives par exemple.
 
@@ -1470,7 +1470,7 @@ Every year, the project involves 10 to 15 employees in a work integration progra
 
 Il y a quelque chose de rare dans « Normandie nue » : ==ce film est résolument léger, tout en ayant du fond==.
 
-À travers une histoire qui sert de fil conducteur cocasse et insolite — celle d’un artiste américain qui veut photographier des paysans dévêtus —, ==« Normandie nue » aborde la crise des éleveurs avec beaucoup d’humanité==, notamment grâce au maire du village qui voit dans la venue du photographe l’occasion de faire valoir sa cause aux yeux de la planète.
+À travers une histoire qui sert de fil conducteur cocasse et insolite — celle d’un artiste américain qui veut photographier des paysans dévêtus —, « Normandie nue » ==aborde la crise des éleveurs== avec beaucoup d’humanité, notamment grâce au maire du village qui voit dans la venue du photographe l’occasion de faire valoir sa cause aux yeux de la planète.
 
 Parfois un peu maladroite, cette comédie amuse en caricaturant gentiment les médias, les artistes et les bobos parisiens en mal de verdure.
 
@@ -1685,15 +1685,15 @@ LE VAL D’OISE C’EST NOUS
 
 LE MAGAZINE DU CONSEIL GÉNÉRAL
 
-FORUMS DES COLLÉGIENS POUR UNE ORIENTATION RÉUSSIE
+FORUMS DES COLLÉGIENS ==POUR UNE ORIENTATION RÉUSSIE==
 
 C’EST QUOI ?
 
-==Pour des collégiens se destinant à des filières professionnelles, une information de qualité est gage d’une orientation pertinente==. Cela vise autant ==une approche du métier envisagé qu’une bonne connaissance des filières==.
+Pour des collégiens se destinant à des filières professionnelles, ==une information de qualité est gage d’une orientation pertinente==. Cela vise autant ==une approche du métier envisagé== qu’==une bonne connaissance des filières==.
 
 Chaque année, quatre forums accueillant quelque 8 000 collégiens sont organisés dans cette perspective. Ils s’inscrivent dans des dispositifs mis en place ou soutenus par le Conseil Général dans le domaine des actions éducatives.
 
-Les élèves préparent ces rendez-vous avec leurs professeurs ou les conseillers d’orientation pour tirer le meilleur profit de ==rencontres avec des professionnels==.
+Les élèves préparent ces rendez-vous avec leurs professeurs ou les conseillers d’orientation pour tirer le meilleur profit de rencontres avec des professionnels.
 
 **Question 16.** Que permettent ces forums aux collégiens ?
 
@@ -1831,7 +1831,7 @@ I couldn’t cope with the stress and aggression I constantly face without delib
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Les vacanciers français ont trouvé cet été le bonheur chez eux, avec une nette préférence pour les côtes ensoleillées==, tandis que les étrangers européens ou non, qui n’avaient pas choisi la France l’an dernier, sont revenus.
+==Les vacanciers français ont trouvé cet été le bonheur chez eux==, avec une nette préférence pour les côtes ensoleillées, tandis que les étrangers européens ou non, qui n’avaient pas choisi la France l’an dernier, sont revenus.
 
 Globalement, la fréquentation touristique a légèrement progressé, selon des données statistiques recueillies. La montagne a connu une belle saison aussi avec des taux de réservation dans les résidences de tourisme en hausse de 4 % en Savoie et Haute-Savoie, dans les Alpes.
 
@@ -1896,7 +1896,7 @@ Overall, tourist numbers rose slightly, according to the statistics collected. T
 <details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-Pierre, ==je suis sorti pour une urgence==. ==Tu peux m’attendre au café au coin de la rue==, c’est le plus sympa du quartier. ==Je serai de retour à la maison vers 19 h==. Désolé.
+Pierre, je suis sorti pour une urgence. ==Tu peux m’attendre== au café au coin de la rue, c’est le plus sympa du quartier. ==Je serai de retour à la maison vers 19 h==. Désolé.
 
 Dominique
 
@@ -1967,9 +1967,9 @@ P.S. My phone is broken!
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-CuisineAZ.com vous propose de ==gagner des appareils de cuisine== qui facilitent la vie !
+CuisineAZ.com ==vous propose de gagner des appareils de cuisine== qui facilitent la vie !
 
-N’hésitez pas, ==allez sur notre site, c’est gratuit== !
+N’hésitez pas, allez sur notre site, c’est gratuit !
 
 ==Bonne chance== !
 
@@ -2102,7 +2102,7 @@ Dogs, like people, don’t like it when it’s very hot. When it is, you need to
 
 Semaine du 6 au 10 septembre :
 
-==Le restaurant universitaire vous propose des recettes régionales variées au tarif normal==.
+Le restaurant universitaire vous propose ==des recettes régionales variées== au tarif normal.
 
 Rendez-vous de 11 h 15 à 13 h dans la salle du premier étage.
 
@@ -2246,7 +2246,7 @@ Ms. Dire
 
 Pour la fête de fin d’année, les enfants du club de théâtre vous offrent un spectacle musical extraordinaire et très drôle !
 
-Participez à la fête : ==venez avec des gâteaux, des boissons== et votre bonne humeur !
+Participez à la fête : ==venez avec des gâteaux==, des boissons et votre bonne humeur !
 
 **Question 8.** Que peuvent apporter les parents ?
 
@@ -2681,7 +2681,7 @@ Customer Service
 
 ==Le musée cherche un guide==. Vous aimez la peinture, la sculpture et ==vous êtes disponible le week-end entre 14 h et 20 h==.
 
-Pour plus d’informations, allez sur notre site Internet. Si vous êtes intéressé(e), ==envoyez votre CV== à direction@musee.maville.com.
+Pour plus d’informations, allez sur notre site Internet. Si vous êtes intéressé(e), envoyez votre CV à direction@musee.maville.com.
 
 **Question 2.** Qu’est-ce que cette annonce propose ?
 
@@ -2745,7 +2745,7 @@ For more information, visit our website. If you’re interested, send your résu
 
 Salut Hamza,
 
-Ça y est ! ==J’ai commencé mon tour du monde== ! ==Je viens d’arriver à Montréal==, il fait très beau et l’hôtel est génial ! ==Je pars aux États-Unis jeudi== !
+Ça y est ! ==J’ai commencé mon tour du monde== ! Je viens d’arriver à Montréal, il fait très beau et l’hôtel est génial ! Je pars aux États-Unis jeudi !
 
 J’espère que tout va bien au bureau.
 

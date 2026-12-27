@@ -577,7 +577,9 @@ such as `ce-test-1`, its catalogue number, `expected_question_count` (normally
 - Mark all phrases needed to justify the answer with paired `==` markers,
   including any negation, condition or comparison that changes the meaning.
   For example, `==Dès mardi==, la bibliothèque ouvrira à midi.` answers
-  “When do the hours change?” Highlight only what the text supports.
+  “When do the hours change?” Keep only clues that help establish the correct
+  answer. Leave details that merely rule out another option unmarked and
+  discuss them in that option’s explanation instead.
   The reader shows the highlights in corrections and results, not during the test.
 - Follow with the English translation and numbered prompt, bilingual choices
   A–D, one answer and four explanations. Keep the answer and rationale specific

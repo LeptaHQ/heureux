@@ -653,16 +653,16 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(card).to_have_css("font-size", size)
         expect(self.page.locator(".co-feedback")).to_have_count(0)
         self.page.locator("button.co-choice").first.tap()
-        expect(card.locator("mark")).to_have_text([
-            "Faites connaissance avec des gens du monde entier", "découvrez d’autres cultures",
-        ])
+        expect(card.locator("mark")).to_have_text(["Faites connaissance avec des gens du monde entier"])
         expect(self.page.locator(".co-verdict")).to_contain_text("Votre choix : A · Bonne réponse : D")
         expect(self.page.locator(".co-why")).to_contain_text("Pourquoi pas A ?")
         self.page.get_by_role("button", name="Question suivante").tap()
         expect(breadcrumb.locator('[aria-current="page"]')).to_have_text("Question 2")
         expect(card.locator("mark")).to_have_count(0)
         self.page.get_by_role("button", name="Voir la réponse").tap()
-        expect(card.locator("mark").first).to_contain_text("par Internet")
+        expect(card.locator("mark")).to_have_text([
+            "sans aller en classe", "suivre vos cours par Internet", "depuis chez vous ou de votre bureau",
+        ])
         expect(self.page.locator(".co-verdict")).to_contain_text("Réponse consultée · A")
         self.page.get_by_role("button", name="Sommaire").tap()
         self.page.get_by_role("button", name="Quick review").tap()
@@ -16850,7 +16850,9 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.locator("[data-highlight-selection]").tap()
         expect(card.locator(".user-highlight")).to_have_text(phrase)
         self.page.get_by_role("button", name="Voir la réponse").click()
-        expect(card.locator("mark:not(.user-highlight)")).to_have_count(2)
+        expect(card.locator("mark:not(.user-highlight)")).to_have_text([
+            "Faites connaissance avec des gens du monde entier",
+        ])
         expect(card.locator("mark .user-highlight")).to_have_text(phrase)
         self.assertEqual(card.inner_text(), passage)
         expect(self.page.locator(".co-verdict p em")).to_have_text(
@@ -16926,7 +16928,12 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(self.page.locator(".ce-results-hero")).to_contain_text("36/699 pts")
         expect(self.page.locator(".ce-results-hero")).to_contain_text("37 sans réponse")
         self.page.locator("#question-1 > summary").click()
-        expect(self.page.locator("#question-1 .ce-reading-card mark")).to_have_count(2)
+        expect(self.page.locator("#question-1 .ce-reading-card mark")).to_have_text([
+            "Faites connaissance avec des gens du monde entier",
+        ])
+        expect(self.page.locator("#question-18 .ce-reading-card mark")).to_have_text([
+            "ils parlent plus de leurs activités avec leurs parents",
+        ])
         expect(self.page.locator("#question-1 .ce-document button")).to_have_count(0)
         self.assert_no_horizontal_overflow()
 

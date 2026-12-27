@@ -140,11 +140,11 @@ Our new life is tremendously exciting, dizzyingly so. But that’s precisely why
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Ça pourrait être une tragédie, avec les meilleurs ingrédients du genre : rencontres hasardeuses de ==personnages abîmés par un lourd passé==, malheurs successifs et révélations inattendues…
+Ça pourrait être une tragédie, avec les meilleurs ingrédients du genre : rencontres hasardeuses de personnages abîmés par un lourd passé, malheurs successifs et révélations inattendues…
 
 Sauf qu’entre le jeune pompier Roméo et l’infirmière Juliette victime de la cruauté de son compagnon, le chemin tracé par Agnès Ledig dans son roman Pars avec lui est plein de pudeur, riche de personnages ordinaires, mais surprenants, vrais, mais imprévisibles, dans une France provinciale qu’on décrit trop peu.
 
-==Il y a chez eux une envie de dire, d’avouer ce qui fut trop longtemps caché.== ==Ainsi l’histoire se fait-elle peu à peu libération et rédemption.== Avec un art direct et familier de conteuse, ==l’auteure offre à ses personnages un espoir, un bonheur encore possible==.
+==Il y a chez eux une envie de dire, d’avouer ce qui fut trop longtemps caché==. ==Ainsi l’histoire se fait-elle peu à peu libération et rédemption==. Avec un art direct et familier de conteuse, l’auteure offre à ses personnages un espoir, un bonheur encore possible.
 
 **Question 38.** D’après la critique, quel est l’atout principal du roman d’Agnès Ledig ?
 
@@ -213,9 +213,9 @@ They long to speak out, to admit what’s been hidden for too long. Little by li
 
 L’avenir est dans la formation de la jeunesse, dans l’innovation, dans la recherche. Pour prendre pleinement ses responsabilités, l’université de Nantes propose un nouveau modèle universitaire en France, décloisonné, qui rassemble les acteurs de l’enseignement supérieur et de la recherche (grandes écoles, organismes de recherche, centre hospitalier universitaire...).
 
-Ce nouveau modèle remet au centre des préoccupations la question de ==l’accès à un enseignement supérieur qualitatif pour le plus grand nombre==. Il a l’ambition de ==créer les conditions de réussite et d’épanouissement pour tous ses étudiants== et de permettre des innovations majeures.
+Ce nouveau modèle remet au centre des préoccupations la question de ==l’accès à un enseignement supérieur qualitatif pour le plus grand nombre==. Il a l’ambition de créer les conditions de réussite et d’épanouissement pour tous ses étudiants et de permettre des innovations majeures.
 
-Au travers de ce projet de nouvelle université, le président et son équipe défendent une vision innovante et proposent un nouveau modèle qui conjugue exigence et main tendue, ==excellence et lien social==.
+Au travers de ce projet de nouvelle université, le président et son équipe défendent une vision innovante et proposent un nouveau modèle qui conjugue exigence et main tendue, excellence et lien social.
 
 **Question 37.** Quel est l’objectif de cette université ?
 
@@ -282,7 +282,7 @@ Through this new university project, the president and his team champion an inno
 
 J’ai commencé ma vie comme je la finirai sans doute : au milieu des livres. ==Dans le bureau de mon grand-père==, il y en avait partout ; défense était faite de les épousseter sauf une fois l’an, avant la rentrée d’octobre.
 
-==Je ne savais pas encore lire== que, déjà, je les révérais. ==Je les touchais en cachette pour honorer mes mains de leur poussière==, mais je ne savais trop qu’en faire.
+==Je ne savais pas encore lire== que, déjà, je les révérais. Je les touchais en cachette pour honorer mes mains de leur poussière, mais je ne savais trop qu’en faire.
 
 Mon grand-père maniait ces objets culturels avec une dextérité d’officiant. ==Je l’ai vu mille fois se lever== d’un air absent, faire le tour de sa table, traverser la pièce en deux enjambées, prendre un volume sans hésiter, le feuilleter en regagnant son fauteuil puis, à peine assis, l’ouvrir d’un coup sec à la bonne page.
 
@@ -356,9 +356,9 @@ La génération Y, ce sont les 20-30 ans qui ont grandi avec les nouvelles techn
 
 Une autre caractéristique les rassemble, la précarité au travail : 25 % des jeunes sont au chômage, d’autres ont des emplois temporaires. Conséquence : on les présente comme sans illusions, peu impliqués au travail, individualistes et réfractaires à l’autorité.
 
-==Pourtant, cette précarité aurait du bon== : ==elle pousserait la génération Y à se prendre en charge plus que ses aînés, en créant ses propres entreprises==.
+Pourtant, cette précarité aurait du bon : ==elle pousserait la génération Y à se prendre en charge plus que ses aînés, en créant ses propres entreprises==.
 
-==Cependant, des sociologues ont montré qu’il est très difficile de distinguer l’effet d’âge de l’effet période économique== sur les attitudes au travail.
+Cependant, des sociologues ont montré qu’il est très difficile de distinguer l’effet d’âge de l’effet période économique sur les attitudes au travail.
 
 **Question 35.** D’après ce texte, de quelle qualité serait dotée la génération Y ?
 
@@ -429,11 +429,11 @@ However, sociologists have shown that it’s very difficult to tell how much peo
 
 L’apprentissage en Europe
 
-==À l’heure actuelle, l’utilisation des nouvelles technologies de l’information et de la communication (TIC) dans les salles de classe est rare.== ==Les établissements travaillent encore selon un modèle ancien de l’éducation.==
+À l’heure actuelle, l’utilisation des nouvelles technologies de l’information et de la communication (TIC) dans les salles de classe est rare. ==Les établissements travaillent encore selon un modèle ancien de l’éducation==.
 
 Cela signifie que les établissements n’ont pas pu se détacher d’une structure trop rigide : ils fondent leurs ressources d’enseignement sur des manuels, ont peu recours aux connaissances mises à leur portée grâce à la mondialisation et travaillent au sein d’espaces d’apprentissage très spécifiques.
 
-Les établissements appliquent toujours une philosophie plus caractéristique du XIXe siècle (industriel) que du XXIe siècle (informationnel). ==L’enseignement se caractérise actuellement par des établissements du XIXe siècle dans lesquels des enseignants du XXe siècle travaillent auprès d’étudiants du XXIe siècle.==
+Les établissements appliquent toujours une philosophie plus caractéristique du XIXe siècle (industriel) que du XXIe siècle (informationnel). ==L’enseignement se caractérise actuellement par des établissements du XIXe siècle dans lesquels des enseignants du XXe siècle travaillent auprès d’étudiants du XXIe siècle==.
 
 **Question 34.** Que présente l’auteur de l’article ?
 
@@ -502,9 +502,9 @@ Schools still follow a philosophy more typical of the industrial 19th century th
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Certains économistes spécialisés dans la politique en matière de mobilité estiment que la gratuité des transports en commun n’est pas souhaitable. Pour eux, ==la question de savoir qui va les financer est un peu simpliste== :
+Certains économistes spécialisés dans la politique en matière de mobilité estiment que la gratuité des transports en commun n’est pas souhaitable. Pour eux, la question de savoir qui va les financer est un peu simpliste :
 
-« La gratuité existe déjà dans notre pays. Il y a une quinzaine de réseaux en dehors de l’Île-de-France qui le font déjà totalement. Le problème actuel est celui des ressources. En effet, ==les réseaux des grandes métropoles ne sont pas formatés pour pouvoir absorber ce supplément de fréquentation==. Et donc de ce point de vue, il n’est pas possible de se poser la question de la gratuité, ==avant de savoir quelle offre sera proposée aux usagers== qui voyagent sur le réseau. »
+« La gratuité existe déjà dans notre pays. Il y a une quinzaine de réseaux en dehors de l’Île-de-France qui le font déjà totalement. Le problème actuel est celui des ressources. En effet, ==les réseaux des grandes métropoles ne sont pas formatés pour pouvoir absorber ce supplément de fréquentation==. Et donc de ce point de vue, il n’est pas possible de se poser la question de la gratuité, avant de savoir quelle offre sera proposée aux usagers qui voyagent sur le réseau. »
 
 **Question 33.** D’après ces spécialistes, quel est le fond du problème de la gratuité des transports ?
 
@@ -570,7 +570,7 @@ Some economists who specialize in transport policy think making public transport
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Au début de l’adolescence, vers 11-12 ans, les enfants aspirent à l’autonomie. C’est à cette période que les écrans jouent un rôle important au niveau de leur intégration sociale mais aussi que les risques d’excès se profilent. « ==Les parents doivent abandonner leur position de prescription et passer à une position d’accompagnement== ». ==Le docteur Huerre leur recommande donc d’explorer avec leur enfant les jeux qui l’intéressent et la manière qu’il a de circuler sur la toile, afin de faciliter les échanges.== « Au lieu d’avoir peur des jeux vidéo, ==demandez-lui de vous les montrer et n’hésitez pas à jouer avec lui==. Certains procurent un réel plaisir visuel et esthétique » conseille-t-il.
+Au début de l’adolescence, vers 11-12 ans, les enfants aspirent à l’autonomie. C’est à cette période que les écrans jouent un rôle important au niveau de leur intégration sociale mais aussi que les risques d’excès se profilent. « ==Les parents doivent abandonner leur position de prescription et passer à une position d’accompagnement== ». Le docteur Huerre leur recommande donc d’==explorer avec leur enfant les jeux qui l’intéressent et la manière qu’il a de circuler sur la toile==, afin de faciliter les échanges. « Au lieu d’avoir peur des jeux vidéo, ==demandez-lui de vous les montrer et n’hésitez pas à jouer avec lui==. Certains procurent un réel plaisir visuel et esthétique » conseille-t-il.
 
 **Question 32.** Que préconise le médecin aux parents ?
 
@@ -631,7 +631,7 @@ At the start of adolescence, around age 11 or 12, children long for independence
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Il ne viendrait à personne l’idée d’entrer dans un cinéma ou un théâtre sans payer sa place, ==ni à ces industries de ne pas rémunérer leurs auteurs==.
+Il ne viendrait à personne l’idée d’entrer dans un cinéma ou un théâtre sans payer sa place, ni à ces industries de ne pas rémunérer leurs auteurs.
 
 De nombreux festivals ou lieux dédiés à la photographie se targuent pourtant de la gratuité de leurs expositions. D’autant plus que, ==dans la majorité des cas, il est admis qu’aucun budget ni aucun droit d’auteur ne soient prévus pour le photographe==.
 
@@ -702,7 +702,7 @@ Ne pas assez dormir plusieurs nuits de suite perturbe, tout le monde s’en rend
 
 Des scientifiques ont montré que ==le manque de sommeil modifiait l’intensité de l’activité de plus de 700 gènes==, parmi eux ceux liés au stress et à la lutte contre les maladies.
 
-==Mais ils ne peuvent encore dire si ces modifications des gènes sont une réponse de court terme et sans danger à un sommeil de mauvaise qualité, un signe d’adaptation du corps à la privation de sommeil, ou un danger potentiel pour la santé.==
+Mais ils ne peuvent encore dire si ces modifications des gènes sont une réponse de court terme et sans danger à un sommeil de mauvaise qualité, un signe d’adaptation du corps à la privation de sommeil, ou un danger potentiel pour la santé.
 
 **Question 30.** Qu’est-ce que les scientifiques ont découvert concernant le manque de sommeil ?
 
@@ -772,9 +772,9 @@ But they can’t yet say whether these changes in gene activity are a harmless s
 
 - En tant que philosophe, que répondez-vous à ceux qui s’inquiètent de voir évoluer les jeunes dans l’univers virtuel des nouvelles technologies?
 
-- Rendez-vous compte que la culture est à la portée de chacun ! Quel progrès ! On sait que ==les nouvelles technologies n’activent pas les mêmes régions du cerveau que les livres==. ==Cet organe évolue, de la même façon qu’il avait déjà révélé des capacités nouvelles lorsqu’on est passé de l’oral à l’écrit==. Que faisaient nos neurones avant l’invention de l’écriture ? ==Les facultés cognitives ne sont pas stables chez l’homme==, c’est très intéressant.
+- Rendez-vous compte que la culture est à la portée de chacun ! Quel progrès ! On sait que ==les nouvelles technologies n’activent pas les mêmes régions du cerveau que les livres==. ==Cet organe évolue==, de la même façon qu’il avait déjà révélé des capacités nouvelles lorsqu’on est passé de l’oral à l’écrit. Que faisaient nos neurones avant l’invention de l’écriture ? ==Les facultés cognitives ne sont pas stables== chez l’homme, c’est très intéressant.
 
-C’est ma réponse aux vieux grognons qui accusent les jeunes de ne plus avoir de mémoire. Ils jugent avec les facultés cognitives qui sont les leurs, ==sans admettre que le cerveau évolue==.
+C’est ma réponse aux vieux grognons qui accusent les jeunes de ne plus avoir de mémoire. Ils jugent avec les facultés cognitives qui sont les leurs, sans admettre que ==le cerveau évolue==.
 
 **Question 29.** Quel est l’avis de ce philosophe concernant les nouvelles technologies ?
 
@@ -839,7 +839,7 @@ That’s my answer to the old grouches who accuse young people of no longer havi
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Elle écrivait récemment sa dernière chronique, lancée comme un appel à la résistance. « Je m’en vais et je pense que vous devriez me rejoindre… » La journaliste Kelly H. annonçait trois choses : qu’==elle démissionnait== après une longue carrière dans un prestigieux quotidien, qu’==elle devenait professeure de mathématiques== et qu’==elle créait une fondation pour encourager d’anciens entrepreneurs à devenir enseignant==. « Vous avez eu une carrière à succès. ==Maintenant faites quelque chose de plus important ! Enseignez !== »
+Elle écrivait récemment sa dernière chronique, lancée comme un appel à la résistance. « Je m’en vais et je pense que vous devriez me rejoindre… » La journaliste Kelly H. annonçait trois choses : qu’elle démissionnait après une longue carrière dans un prestigieux quotidien, qu’==elle devenait professeure de mathématiques== et qu’==elle créait une fondation pour encourager d’anciens entrepreneurs à devenir enseignant==. « Vous avez eu une carrière à succès. ==Maintenant faites quelque chose de plus important ! Enseignez== ! »
 
 En tant que journaliste, elle avait effectué des enquêtes sur la vie des cadres supérieurs en ridiculisant le plus souvent l’engouement pour les concepts managériaux en vogue et en soulignant les crises existentielles des cadres.
 
@@ -908,9 +908,9 @@ As a journalist, she had investigated the lives of senior executives, usually po
 
 Prendre le métro à Lyon est devenu compliqué pour ==celui qui ne veut pas se faire racoler==. En découvrant l’écran publicitaire géant installé à la station Bellecour, ==j’ai été sidéré==.
 
-Le publicitaire, qui a reçu la bénédiction des élus pour installer cet écran géant et près de cent écrans de télévision de 2 m² sur les quais, ==peut être fier de lui==. Il se félicite d’ailleurs, sur son site Internet, de « ==susciter encore plus d’émotion== ».
+Le publicitaire, qui a reçu la bénédiction des élus pour installer cet écran géant et près de cent écrans de télévision de 2 m² sur les quais, peut être fier de lui. Il se félicite d’ailleurs, sur son site Internet, de « susciter encore plus d’émotion ».
 
-==Générer des sentiments, de la peur ou de la joie, c’est s’assurer que le message publicitaire aura plus d’impact==. ==Il pourra alors vendre plus cher aux marques le droit d’accaparer toujours plus notre attention==.
+Générer des sentiments, de la peur ou de la joie, c’est s’assurer que le message publicitaire aura plus d’impact. ==Il pourra alors vendre plus cher aux marques le droit d’accaparer toujours plus notre attention==.
 
 **Question 27.** Quelle est l’attitude de l’auteur vis-à-vis de cette campagne publicitaire ?
 
@@ -977,11 +977,11 @@ Arousing feelings, whether fear or joy, is a way to make sure an advertising mes
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Selon plusieurs scientifiques, les nouvelles solutions « écologiques », comme la voiture électrique, tendent en fait à accroître l’activité économique et ne pourront pas préserver notre modèle de développement.
+Selon plusieurs scientifiques, les nouvelles solutions « écologiques », comme la voiture électrique, ==tendent en fait à accroître l’activité économique et ne pourront pas préserver notre modèle de développement==.
 
-Au-delà du double écueil de la fabrication des voitures électriques qui est énergivore et génère beaucoup de déchets, ==le problème des technologies dites « vertes » est principalement dû à l’effet rebond, c’est-à-dire l’augmentation de l’activité globale qu’entraîne toute découverte ou amélioration technologique.==
+Au-delà du double écueil de la fabrication des voitures électriques qui est énergivore et génère beaucoup de déchets, ==le problème des technologies dites « vertes » est principalement dû à l’effet rebond==, c’est-à-dire ==l’augmentation de l’activité globale qu’entraîne toute découverte ou amélioration technologique==.
 
-Ainsi, ==une véritable approche écologique devrait obligatoirement comporter une part de sobriété, grâce à laquelle le progrès technique servirait une réduction de la consommation==.
+Ainsi, une véritable approche écologique devrait obligatoirement comporter une part de sobriété, grâce à laquelle le progrès technique servirait une réduction de la consommation.
 
 **Question 26.** Que pense l’auteur des nouvelles solutions écologiques ?
 
@@ -1053,9 +1053,9 @@ Le ministère de l’Éducation nationale prépare une campagne promotionnelle a
 
 En effet, s’il a supprimé des milliers de postes ces dernières années, il peine cependant à embaucher des professeurs. La présidente de la première organisation syndicale enseignante du pays ne décolère pas.
 
-« Le ministère prend le problème à l’envers. ==Ce n’est pas en faisant de la communication que nous rendrons le métier d’enseignant attractif==, proteste la syndicaliste. Comment donner envie aux étudiants de devenir enseignant quand on leur supprime leur formation ? »
+« Le ministère prend le problème à l’envers. Ce n’est pas en faisant de la communication que nous rendrons le métier d’enseignant attractif, proteste la syndicaliste. Comment donner envie aux étudiants de devenir enseignant quand on leur supprime leur formation ? »
 
-==Pour elle, l’attractivité du métier passe aussi par une revalorisation de la paie.== ==Or, le gouvernement a annoncé un gel des salaires== dans la Fonction publique.
+==Pour elle, l’attractivité du métier passe aussi par une revalorisation de la paie==. Or, le gouvernement a annoncé un gel des salaires dans la Fonction publique.
 
 **Question 25.** Comment rendre le métier d’enseignant plus attirant ?
 
@@ -1128,7 +1128,7 @@ Plus de trente monnaies locales circulent en France, la plupart sont créées et
 
 Ces nouveaux moyens de paiement complémentaires de l’euro se veulent aussi des outils de réappropriation de l’économie locale par les habitants.
 
-==Si leurs effets sur l’environnement sont moins mesurables que les impacts économiques et sociaux==, ==les monnaies locales restent des outils intéressants pour encourager l’adoption de comportements plus écologiques.== ==Elles orientent ainsi le consommateur vers des acteurs économiques plus respectueux de la planète.==
+Si leurs effets sur l’environnement sont moins mesurables que les impacts économiques et sociaux, ==les monnaies locales restent des outils intéressants pour encourager l’adoption de comportements plus écologiques==. ==Elles orientent ainsi le consommateur vers des acteurs économiques plus respectueux de la planète==.
 
 **Question 24.** Selon cet article, quel intérêt présentent les monnaies locales ?
 
@@ -1201,11 +1201,11 @@ Marins au long cours depuis le XVIIIe siècle, les hommes d’Ouessant embarquai
 
 La légende populaire a doté d’une sinistre réputation cette « île d’épouvante », qui faisait trembler les capitaines tant les tempêtes y sont violentes, les eaux traîtresses et les écueils sournois.
 
-==Pour protéger les côtes, furent institués les fameux rails au large d’Ouessant.==
+==Pour protéger les côtes, furent institués les fameux rails au large d’Ouessant==.
 
-==Édifiée au début des années 80, la tour-radar assure la surveillance de ces autoroutes maritimes.==
+==Édifiée au début des années 80, la tour-radar assure la surveillance de ces autoroutes maritimes==.
 
-Et fort heureusement, ==la carte des naufrages a perdu de son actualité==.
+Et fort heureusement, la carte des naufrages a perdu de son actualité.
 
 **Question 23.** À quelle évolution le texte fait-il référence ?
 
@@ -1349,11 +1349,11 @@ What’s more, wolves may have other benefits. As opportunistic predators, they 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Théo, ==la poupée== « inter-affective ».
+Théo, la poupée « inter-affective ».
 
-==Théo a deux ans.== Il mesure 52 cm et communique spontanément avec sa maman. Lancé par Berchet, ce robot est bourré d’électronique et de capteurs pour interagir avec l’enfant.
+==Théo a deux ans==. Il mesure 52 cm et communique spontanément avec sa maman. Lancé par Berchet, ce robot est bourré d’électronique et de capteurs pour interagir avec l’enfant.
 
-Ainsi, Théo dort lorsqu’il fait nuit, se réveille au lever du jour, réclame à manger ou à boire et même à aller au pot. ==Sa voix numérisée est d’un naturel confondant.== Surtout, il s’adapte aux capacités de jeux de chaque enfant : plus il manifestera son désir de jouer, plus le jouet sera réactif.
+Ainsi, Théo dort lorsqu’il fait nuit, se réveille au lever du jour, réclame à manger ou à boire et même à aller au pot. ==Sa voix numérisée est d’un naturel confondant==. Surtout, il s’adapte aux capacités de jeux de chaque enfant : plus il manifestera son désir de jouer, plus le jouet sera réactif.
 
 **Question 21.** La voix numérisée de Théo est d’un « naturel confondant », ce qui signifie qu’elle :
 
@@ -1652,7 +1652,7 @@ Large boxes go with household waste. The bins are emptied every Tuesday.
 
 Vous n’avez plus le courage d’ouvrir un magazine, vous ne prenez plus le temps de lire, votre emploi du temps est surchargé, vous passez du temps dans les transports…
 
-Alors, retrouvez le plaisir de la lecture différemment. ==Socrate Éditions transforme la presse écrite en presse audio et garantit la qualité de la lecture grâce à des comédiens.== ==Vous suivez ainsi l’actualité et vous continuez à vous informer.==
+Alors, retrouvez le plaisir de la lecture différemment. ==Socrate Éditions transforme la presse écrite en presse audio et garantit la qualité de la lecture grâce à des comédiens==. Vous suivez ainsi l’actualité et vous continuez à vous informer.
 
 Retrouvez nos offres sur notre site Internet.
 
@@ -1720,9 +1720,9 @@ Find our offers on our website.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-C’est en France que se tient le salon du raisin biologique. Avec 600 professionnels venus de quarante pays, ==c’est le salon bio le plus important en Europe==.
+C’est en France que se tient le salon du raisin biologique. Avec 600 professionnels venus de quarante pays, c’est le salon bio le plus important en Europe.
 
-==Pourtant, si l’Europe produit la plus grande part de raisin bio, avec 88 % des surfaces biologiques dans le monde, la France n’est pas championne en la matière !==
+==Pourtant, si l’Europe produit la plus grande part de raisin bio, avec 88 % des surfaces biologiques dans le monde, la France n’est pas championne en la matière== !
 
 L’année dernière, ==l’agriculture biologique concernait seulement 4 % de la production française==… On parle toujours plus du bio qu’on ne le consomme.
 
@@ -1859,7 +1859,7 @@ Martine,
 
 C’est d’accord, nous pouvons faire une fête chez moi samedi prochain. Il y aura 15 personnes. C’est dommage, Ali ne peut pas venir, il est parti à la montagne.
 
-==Est-ce que tu peux acheter les boissons ?== ==Je m’occupe des desserts.== Viens vers 19 heures, les autres arriveront à partir de 20 heures.
+==Est-ce que tu peux acheter les boissons== ? Je m’occupe des desserts. Viens vers 19 heures, les autres arriveront à partir de 20 heures.
 
 Merci, à samedi.
 
@@ -1938,7 +1938,7 @@ Un salon automobile est un lieu de rêve, mais pas le salon de cette année.
 Voici mon classement des ==modèles les plus laids== :
 
 1. La V210 : ==un aspirateur sur quatre roues==.
-2. La Tata Aria : ==pas chère, mais pas belle non plus==.
+2. La Tata Aria : pas chère, mais ==pas belle non plus==.
 3. Le cabriolet Aurus : ==plus large que haut==.
 
 Vivement l’année prochaine !
@@ -2007,9 +2007,9 @@ I can’t wait for next year!
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous « Avenir Jeunesse ». Comme tous les ans, ==son objectif a été de favoriser la rencontre entre les entreprises qui recrutent et les élèves.==
+La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous « Avenir Jeunesse ». Comme tous les ans, ==son objectif a été de favoriser la rencontre entre les entreprises qui recrutent et les élèves==.
 
-==Ces derniers ont pu se renseigner sur les différents secteurs d’activité et déposer leur candidature pour les postes qui les intéressent.== Des ateliers conseil étaient animés par des professionnels.
+Ces derniers ont pu se renseigner sur les différents secteurs d’activité et ==déposer leur candidature pour les postes qui les intéressent==. Des ateliers conseil étaient animés par des professionnels.
 
 **Question 12.** Quel était le but de l’événement « Avenir Jeunesse » ?
 
@@ -2148,9 +2148,9 @@ Thank you for your understanding.
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-L’école Jean Monnet organise sa « Journée portes ouvertes » samedi prochain, de 9 h 00 à 16 h 00. ==Tous les parents d’élèves sont invités.==
+L’école Jean Monnet organise sa « Journée portes ouvertes » samedi prochain, de 9 h 00 à 16 h 00. Tous les parents d’élèves sont invités.
 
-==Ce sera l’occasion de rencontrer les professeurs et l’équipe administrative qui se tient prête à répondre à vos questions.==
+==Ce sera l’occasion de rencontrer les professeurs et l’équipe administrative qui se tient prête à répondre à vos questions==.
 
 La direction de l’école J. Monnet
 
@@ -2224,7 +2224,7 @@ Message :
 
 Salut Louise !
 
-==J’ai bien reçu ton mot, pas de problème.== ==On pourra vérifier ensemble le dossier de M. Lambera avant ton rendez-vous avec le directeur.== On en reparlera à midi à la cantine.
+J’ai bien reçu ton mot, ==pas de problème==. ==On pourra vérifier ensemble le dossier de M. Lambera== avant ton rendez-vous avec le directeur. On en reparlera à midi à la cantine.
 
 Cordialement,
 
@@ -2365,9 +2365,9 @@ Send us your article on the following subjects: neighborhood life, sport, cookin
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==L’association des Bretons vous offre une « Soirée musicale irlandaise »==, vendredi 10 novembre à 20 h 30.
+L’association des Bretons ==vous offre une « Soirée musicale irlandaise »==, vendredi 10 novembre à 20 h 30.
 
-==À la fin du spectacle, une vente de boissons sera organisée== et vous pourrez goûter des spécialités d’Irlande.
+À la fin du spectacle, une vente de boissons sera organisée et vous pourrez goûter des spécialités d’Irlande.
 
 **Question 7.** Qu’est-ce que propose cette association ?
 
@@ -2431,7 +2431,7 @@ At the end of the show, drinks will be on sale and you’ll be able to sample Ir
 <summary>Document et question</summary>
 
 Salut Samira,
-==La fête du cinéma commence samedi prochain==, ça t’intéresse ? Viens chez moi après le travail vendredi, ==on choisira ce qu’on ira voir samedi ou dimanche==. Réponds-moi vite !
+==La fête du cinéma== commence samedi prochain, ça t’intéresse ? Viens chez moi après le travail vendredi, ==on choisira ce qu’on ira voir== samedi ou dimanche. Réponds-moi vite !
 Lali
 
 **Question 6.** Que veut faire Lali ?
@@ -2494,7 +2494,7 @@ Lali
 
 Salut Paul,
 
-==Je t’écris du Canada.== J’ai rencontré ==un étudiant mexicain==. ==Je suis contente de parler ma langue avec lui, car l’Espagne me manque beaucoup !== En juin, ==nous suivons ensemble une formation en Italie==. Je t’appelle bientôt.
+Je t’écris du Canada. J’ai rencontré un étudiant mexicain. ==Je suis contente de parler ma langue avec lui, car l’Espagne me manque beaucoup== ! En juin, nous suivons ensemble une formation en Italie. Je t’appelle bientôt.
 
 Bisous,
 
@@ -2640,9 +2640,9 @@ Patrice
 
 Chers élèves,
 
-Attention ! ==À partir de la semaine prochaine==, ==les cours d’anglais du mardi et du jeudi avec M. Rutherford ne commenceront plus à 10 h 30, mais à 12 h 30==.
+Attention ! À partir de la semaine prochaine, ==les cours d’anglais du mardi et du jeudi avec M. Rutherford ne commenceront plus à 10 h 30, mais à 12 h 30==.
 
-M. Rutherford vous attendra dans ==la même salle==.
+M. Rutherford vous attendra dans la même salle.
 
 **Question 3.** Qu’est-ce qui est annoncé ?
 
@@ -2708,7 +2708,7 @@ Mr Rutherford will be waiting for you in the same room.
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Vous êtes étudiant, ==vous cherchez un logement==, et vous aimez aider les autres ?
+Vous êtes étudiant, vous cherchez un logement, et vous aimez aider les autres ?
 
 ==Pourquoi ne pas vivre chez une personne âgée pendant vos études== ?
 
@@ -2780,9 +2780,9 @@ Salut Justine,
 
 Est-ce que tu es libre samedi ?
 
-==J’organise une soirée pour mes 25 ans.==
+==J’organise une soirée pour mes 25 ans==.
 
-Ce sera ==chez moi à partir de 20 h==. Il y aura de la musique et on pourra danser !
+Ce sera chez moi à partir de 20 h. Il y aura de la musique et on pourra danser !
 
 Bastien
 

@@ -66,7 +66,7 @@ For Q31 and Q38, imagine a free exhibition of ancient graffiti. Whose work goes 
 
 Depuis l’adolescence, je fréquente assidûment les dictionnaires.
 
-Chaque fois que je bute sur un mot, que je suis dans le flou culturel, ==ils m’apportent la réponse et ouvrent de nouveaux horizons à ma curiosité en me renvoyant souvent à d’autres ouvrages==. J’en possède une centaine et chacun est une bibliothèque à lui seul. Tous sont autant de béquilles de ma culture. Par exemple, quand vous cherchez le mot juste, rien de tel qu’un dictionnaire des synonymes ! On ouvre un dictionnaire pour se renseigner sur une question précise comme on lirait la notice d’un produit pharmaceutique destiné à soigner ceci ou cela. C’est le self-service de la pensée !
+Chaque fois que je bute sur un mot, que je suis dans le flou culturel, ils m’apportent la réponse et ==ouvrent de nouveaux horizons à ma curiosité en me renvoyant souvent à d’autres ouvrages==. J’en possède une centaine et chacun est une bibliothèque à lui seul. Tous sont autant de béquilles de ma culture. Par exemple, quand vous cherchez le mot juste, rien de tel qu’un dictionnaire des synonymes ! On ouvre un dictionnaire pour se renseigner sur une question précise comme on lirait la notice d’un produit pharmaceutique destiné à soigner ceci ou cela. C’est le self-service de la pensée !
 Jean-Claude Siméon, éditeur
 
 **Question 39.** Pourquoi Jean-Claude Siméon aime-t-il les dictionnaires ?
@@ -438,7 +438,7 @@ André, a regular reader
 
 Quel visage Paris pourrait-il prendre en 2100 ? C’est ce que le collectif d’architectes « Et alors » a imaginé au travers de vingt cartes postales géantes, exposées à Paris. Ce qui donne un résultat surprenant, parfois utopique, parfois réaliste.
 
-Ainsi ==l’idée d’une centrale hydrothermique pour chauffer et refroidir tout un quartier, projet de la Compagnie Parisienne du Chauffage Urbain==. Des potagers « partagés » au pied des immeubles en plein centre-ville, cela ressemble plus à un clin d’œil malicieux… Le vélo a également la part belle : les architectes imaginent des voies rapides sur les toits de Paris, au milieu de toitures végétalisées et de jardins.
+Ainsi ==l’idée d’une centrale hydrothermique pour chauffer et refroidir tout un quartier==, projet de la Compagnie Parisienne du Chauffage Urbain. Des potagers « partagés » au pied des immeubles en plein centre-ville, cela ressemble plus à un clin d’œil malicieux… Le vélo a également la part belle : les architectes imaginent des voies rapides sur les toits de Paris, au milieu de toitures végétalisées et de jardins.
 
 **Question 34.** Quel projet est présenté comme réalisable ?
 
@@ -505,7 +505,7 @@ Take the idea of a hydrothermal plant to heat and cool an entire neighbourhood, 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Des taxes « vertes » ou taxes carbone sont envisagées ==pour faire face aux financements nécessaires d’énergies non polluantes==. Les mécanismes prévus dans le protocole de Kyoto concernent notamment un crédit carbone qui représente un volume d’émission de gaz à effet de serre (GES) évité et des permis d’émission négociables. ==Le crédit carbone est doté d’une valeur marchande et s’échange entre pays industrialisés==. ==Un pays n’arrivant pas à atteindre son objectif de réduction des GES pourrait acheter des crédits carbone à un autre qui aurait dépassé son objectif==. Ce système a été parfois qualifié de « ==permis à polluer== », car ==un pays riche pourrait « acheter » le droit de polluer à un autre ayant réellement réduit ses émissions==.
+Des taxes « vertes » ou taxes carbone sont envisagées pour faire face aux financements nécessaires d’énergies non polluantes. Les mécanismes prévus dans le protocole de Kyoto concernent notamment un crédit carbone qui représente un volume d’émission de gaz à effet de serre (GES) évité et des permis d’émission négociables. Le crédit carbone est doté d’une valeur marchande et s’échange entre pays industrialisés. ==Un pays n’arrivant pas à atteindre son objectif de réduction des GES pourrait acheter des crédits carbone== à un autre qui aurait dépassé son objectif. Ce système a été parfois qualifié de « permis à polluer », car ==un pays riche pourrait « acheter » le droit de polluer== à un autre ayant réellement réduit ses émissions.
 
 **Question 33.** Quel est le paradoxe de la taxe carbone ?
 
@@ -570,7 +570,7 @@ Des taxes « vertes » ou taxes carbone sont envisagées ==pour faire face aux f
 
 Depuis un an, l’association du Théâtre de la Poudrerie, située à Sevran, à quelques kilomètres de Paris, organise des représentations gratuites à domicile d’une pièce inédite. Pour cela, l’association a convié une auteure professionnelle à venir en résidence pour l’écrire. Elle a recueilli le témoignage d’une trentaine d’habitantes sur le thème du pouvoir féminin, puis écrit son texte à partir de cette matière première.
 
-==L’enjeu pour cette association est que les spectateurs s’approprient la pièce== : ==quand il y a un phénomène d’identification, la parole se libère lors de la rencontre qui suit la représentation==. Ce phénomène est amplifié par ==ce cadre intimiste qui favorise le rapprochement des spectateurs et des comédiens==.
+L’enjeu pour cette association est que les spectateurs s’approprient la pièce : ==quand il y a un phénomène d’identification, la parole se libère lors de la rencontre qui suit la représentation==. Ce phénomène est amplifié par ==ce cadre intimiste qui favorise le rapprochement des spectateurs et des comédiens==.
 
 **Question 32.** Quel objectif poursuit cette association avec ce projet ?
 
@@ -635,7 +635,7 @@ The association’s aim is for audience members to make the play their own: when
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Il ne viendrait à personne l’idée d’entrer dans un cinéma ou un théâtre sans payer sa place, ni à ces industries de ne pas rémunérer leurs auteurs==.
+Il ne viendrait à personne l’idée d’entrer dans un cinéma ou un théâtre sans payer sa place, ni à ces industries de ne pas rémunérer leurs auteurs.
 
 De nombreux festivals ou lieux dédiés à la photographie se targuent pourtant de la gratuité de leurs expositions. D’autant plus que, ==dans la majorité des cas, il est admis qu’aucun budget ni aucun droit d’auteur ne soient prévus pour le photographe==.
 
@@ -712,7 +712,7 @@ Les recherches actuelles sur la motivation indiquent que la confiance en ses cap
 
 Tout comme on peut se sentir très à l’aise avec des instruments de musique, mais maladroit sur un terrain de basket, on peut se sentir très compétent en français, mais peu brillant en mathématiques.
 
-Les recherches ont montré que ==les élèves confiants en leurs capacités dans une matière choisissent de préférence des activités présentant pour eux un défi et leur donnant l’occasion de développer leurs habiletés==. Inversement, ils ont tendance à se désintéresser des activités dans lesquelles ils se sentent peu efficaces.
+Les recherches ont montré que ==les élèves confiants en leurs capacités dans une matière choisissent de préférence des activités présentant pour eux un défi== et leur donnant l’occasion de développer leurs habiletés. Inversement, ils ont tendance à se désintéresser des activités dans lesquelles ils se sentent peu efficaces.
 
 **Question 30.** Comment réagissent les élèves qui sont confiants dans certaines disciplines ?
 
@@ -863,7 +863,7 @@ The Recruitment Department
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’inverse de George Balanchine, maître du ballet russe qui gagna New York pour réviser ses classiques, William Forsythe quitta les États-Unis pour jouer les électrons libres de la scène chorégraphique européenne. ==À la tête du Ballet de Francfort, William Forsythe s’attache depuis quinze ans à décomposer le ballet, ses codes et ses rites==. Son écriture flirte avec le virtuel — le chorégraphe n’hésitant pas à utiliser des logiciels pour composer ses pièces de danse — autant qu’avec le théâtre, dont les textes répondant aux préoccupations des interprètes. Il nous revient avec un travail visionnaire autour du corps en mouvement. Réinventant les pointes ou déconstruisant la ligne du buste. Il n’est jamais vraiment là où on l’attend. ==Paris, qui le suit depuis une décennie lui passe beaucoup de choses, sauf une : son absence==. Le voici donc sur la scène.
+L’inverse de George Balanchine, maître du ballet russe qui gagna New York pour réviser ses classiques, William Forsythe quitta les États-Unis pour jouer les électrons libres de la scène chorégraphique européenne. ==À la tête du Ballet de Francfort==, William Forsythe s’attache ==depuis quinze ans== à décomposer le ballet, ses codes et ses rites. Son écriture flirte avec le virtuel — le chorégraphe n’hésitant pas à utiliser des logiciels pour composer ses pièces de danse — autant qu’avec le théâtre, dont les textes répondant aux préoccupations des interprètes. Il nous revient avec un travail visionnaire autour du corps en mouvement. Réinventant les pointes ou déconstruisant la ligne du buste. Il n’est jamais vraiment là où on l’attend. ==Paris, qui le suit depuis une décennie lui passe beaucoup de choses, sauf une : son absence==. Le voici donc sur la scène.
 
 **Question 28.** Ses œuvres sont représentées…
 
@@ -996,14 +996,14 @@ Teachers also see digital textbooks as a way to capture pupils’ attention and 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Journée « Portes Ouvertes » à Polytech’Tours==
+Journée « Portes Ouvertes » à Polytech’Tours
 
 Venez rencontrer les étudiants, enseignants et associations de Polytech’Tours.
 
 Le samedi 12 février, de 9 h à 16 h, sans interruption.
 
 → Espaces d’information présents sur les trois sites de l’école.
-→ ==Présentation des études et des métiers d’ingénieur par les responsables des spécialités== sur chaque site.
+→ ==Présentation des études et des métiers d’ingénieur== par les responsables des spécialités sur chaque site.
 → Visites guidées des salles de travaux pratiques, des centres de documentation, des laboratoires de recherche et de langues.
 → Démonstration des projets réalisés dans nos cursus.
 → Présentation des associations étudiantes.
@@ -1079,7 +1079,7 @@ Saturday, February 12, from 9 a.m. to 4 p.m., with no break.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Le sport est avant tout un loisir et doit le rester==. Pour chacun, quelle que soit sa pratique, ==pour que celle-ci reste toujours agréable, une règle de base : se préparer==. Avant tout, assurez-vous que vous êtes apte à faire du sport. Les interdictions sont essentiellement liées à l’âge ou à des pathologies préexistantes. L’entraînement doit être régulier. ==Il faut progresser lentement dans la durée et dans l’intensité==. ==C’est la meilleure garantie pour ne pas souffrir en faisant du sport, à condition aussi de savoir s’échauffer avant chaque séance==. Il va sans dire que ==le matériel doit être bien adapté à votre taille et à votre niveau sportif==.
+Le sport est avant tout un loisir et doit le rester. Pour chacun, quelle que soit sa pratique, ==pour que celle-ci reste toujours agréable, une règle de base : se préparer==. Avant tout, assurez-vous que vous êtes apte à faire du sport. Les interdictions sont essentiellement liées à l’âge ou à des pathologies préexistantes. L’entraînement doit être régulier. ==Il faut progresser lentement dans la durée et dans l’intensité==. ==C’est la meilleure garantie pour ne pas souffrir en faisant du sport, à condition aussi de savoir s’échauffer avant chaque séance==. Il va sans dire que le matériel doit être bien adapté à votre taille et à votre niveau sportif.
 
 **Question 25.** Quel titre convient le mieux à cet article ?
 
@@ -1222,7 +1222,7 @@ This former surgeon gave up the bloody feast of the operating theatre for the jo
 
 Madame,
 
-Je vous remercie pour les fiches de lecture que vous m’avez envoyées pour enrichir ma thèse. À première vue, elles viennent à point appuyer le concept de ma troisième partie. Cependant, ==des événements d’ordre privé ayant perturbé mon emploi du temps, je ne serai pas en mesure d’achever mes lectures avant notre prochain rendez-vous==. ==Dans ces conditions, je pense qu’il est préférable de le reporter==. Je vous demande de bien vouloir m’excuser pour ce contretemps. J’espère reprendre contact avec vous très prochainement pour enfin pouvoir échanger avec vous mes impressions sur ces lectures.
+Je vous remercie pour les fiches de lecture que vous m’avez envoyées ==pour enrichir ma thèse==. À première vue, elles viennent à point appuyer le concept de ma troisième partie. Cependant, des événements d’ordre privé ayant perturbé mon emploi du temps, ==je ne serai pas en mesure d’achever mes lectures avant notre prochain rendez-vous==. Dans ces conditions, je pense qu’il est préférable de le reporter. Je vous demande de bien vouloir m’excuser pour ce contretemps. J’espère reprendre contact avec vous très prochainement pour enfin pouvoir échanger avec vous mes impressions sur ces lectures.
 
 Cordialement,
 Géraldine Dupont
@@ -1295,9 +1295,9 @@ Géraldine Dupont
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Dans un monde rationnel, ==l’innovation technologique devrait découler d’un besoin et y apporter une solution==.
+Dans un monde rationnel, l’innovation technologique devrait découler d’un besoin et y apporter une solution.
 
-==Depuis quelques décennies, nous observons l’inverse==, aussi bien dans le monde professionnel que dans celui de la vie privée. Nous nous voyons proposer un nouveau type de produit à la technologie révolutionnaire, nous lui trouvons avec jubilation une place dans notre vie, puis ==nous en devenons souvent prisonniers==. De cette manière, ce que nous appelons le progrès devient incontrôlable et nous en devenons les suiveurs inconscients. Mon propos n’est certainement pas de condamner ni le progrès ni la consommation, mais de faire ==un plaidoyer pour que nous en soyons les maîtres et non les esclaves==.
+Depuis quelques décennies, nous observons l’inverse, aussi bien dans le monde professionnel que dans celui de la vie privée. Nous nous voyons proposer un nouveau type de produit à la technologie révolutionnaire, nous lui trouvons avec jubilation une place dans notre vie, puis ==nous en devenons souvent prisonniers==. De cette manière, ce que nous appelons ==le progrès devient incontrôlable et nous en devenons les suiveurs inconscients==. Mon propos n’est certainement pas de condamner ni le progrès ni la consommation, mais de faire ==un plaidoyer pour que nous en soyons les maîtres et non les esclaves==.
 
 **Question 22.** Quelle est l’idée de ce texte ?
 
@@ -1500,9 +1500,9 @@ To tackle climate change effectively, it is essential to find technological solu
 
 LA NÉO-RURALITÉ EST DEVENUE UN PHÉNOMÈNE DE SOCIÉTÉ.
 
-Cette dénomination date des années 70 : c’est « ==le retour à la terre== ».
+Cette dénomination date des années 70 : c’est « le retour à la terre ».
 
-Alors que la désertification des campagnes se poursuit, un mouvement de population inverse s’opère. Il concerne des personnes jeunes, sans enfant, portant les valeurs contestataires de mai 68. Issues de toutes les classes sociales, ==elles ne recherchent pas spécialement le confort==. ==Elles veulent avant tout vivre une expérience==, ce qui les différencie de la population locale et ne facilite pas leur intégration.
+Alors que la désertification des campagnes se poursuit, un mouvement de population inverse s’opère. Il concerne des personnes jeunes, sans enfant, portant les valeurs contestataires de mai 68. Issues de toutes les classes sociales, elles ne recherchent pas spécialement le confort. ==Elles veulent avant tout vivre une expérience==, ce qui les différencie de la population locale et ne facilite pas leur intégration.
 
 **Question 19.** Que veulent les néo-ruraux ?
 
@@ -1570,7 +1570,7 @@ As the countryside continues to empty out, some people are moving in the opposit
 Parents mode d’emploi
 Série télévisée – Du lundi au vendredi à 20 h 40
 
-==Nous découvrons le quotidien de Gaby et Isa==, les personnages principaux, quadragénaires d’aujourd’hui, ==qui cherchent un mode d’emploi pour être de bons parents== ! Ils essayent de contrôler la situation et seraient même prêts à nous donner des conseils, ==mais comme tous les parents, ils font de grosses erreurs… ce qui nous amuse et nous fait rire==, pour notre plus grand plaisir !
+Nous découvrons le quotidien de Gaby et Isa, les personnages principaux, quadragénaires d’aujourd’hui, ==qui cherchent un mode d’emploi pour être de bons parents== ! Ils essayent de contrôler la situation et seraient même prêts à nous donner des conseils, ==mais comme tous les parents, ils font de grosses erreurs… ce qui nous amuse et nous fait rire==, pour notre plus grand plaisir !
 
 **Question 18.** Quel est l’objectif de cette série télévisée ?
 
@@ -1843,7 +1843,7 @@ Labayle and Chandon
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Location temporaire. ==Chambre individuelle de 20 m²== dans un appartement de 65 m² proche de Paris. Meublé tout confort (lave-linge, lave-vaisselle, écran plat/DVD).
+Location temporaire. ==Chambre individuelle de 20 m² dans un appartement== de 65 m² proche de Paris. Meublé tout confort (lave-linge, lave-vaisselle, écran plat/DVD).
 
 ==Colocation pour l’été du 1er juillet au 31 août seulement==. Quartier calme et transports à proximité (métro, bus, RER). 550 € toutes charges comprises (eau, électricité, chauffage, Internet).
 
@@ -1995,9 +1995,9 @@ PX Customer Service
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les petits Allemands ont de la chance. Depuis quelques années, leurs établissements, de la maternelle au lycée, ont de nouvelles chaises aux formes arrondies et colorées. ==Ces chaises, pensées pour les besoins des écoliers, répondent à une nouvelle philosophie de l’enseignement==.
+Les petits Allemands ont de la chance. Depuis quelques années, leurs établissements, de la maternelle au lycée, ont de nouvelles chaises aux formes arrondies et colorées. Ces chaises, pensées pour les besoins des écoliers, ==répondent à une nouvelle philosophie de l’enseignement==.
 
-==Avant, il fallait rester immobile et écouter==. ==Aujourd’hui les psychologues pensent qu’il faut laisser les écoliers bouger, en particulier les très jeunes enfants, car le mouvement aide à la concentration==. Il renforce également la construction musculaire.
+==Avant, il fallait rester immobile et écouter==. ==Aujourd’hui les psychologues pensent qu’il faut laisser les écoliers bouger==, en particulier les très jeunes enfants, car ==le mouvement aide à la concentration==. Il renforce également la construction musculaire.
 
 **Question 12.** Pourquoi a-t-on remplacé le mobilier dans les écoles allemandes ?
 
@@ -2065,7 +2065,7 @@ Children used to have to sit still and listen. Today psychologists think pupils,
 
 Nous sommes tous, peu ou prou, sujets au trac. C’est une réaction à la fois physique et mentale, une paralysie qui nous saisit sans nous prévenir. Le trac n’est autre que le résultat de notre désir de bien faire, ==mais il est possible de le surmonter==.
 
-==Inutile d’absorber des substances plus ou moins efficaces==. ==Il suffit de bien respirer, de visualiser la scène idéale et de se reposer avant l’épreuve==.
+Inutile d’absorber des substances plus ou moins efficaces. ==Il suffit de bien respirer, de visualiser la scène idéale et de se reposer avant l’épreuve==.
 
 **Question 11.** Selon cet article, est-il possible de lutter contre le trac ?
 
@@ -2275,7 +2275,7 @@ The Personnel Office
 
 Vous voulez rire ?
 
-Découvrez ==Mimiquette et Théophilou==, des personnages de bande dessinée que tous les petits adorent ==parce qu’ils sont gais==, ==aiment inventer des jeux== et mettent souvent leurs parents en colère : comme tous les enfants !
+Découvrez Mimiquette et Théophilou, des personnages de bande dessinée que tous les petits adorent ==parce qu’ils sont gais==, aiment inventer des jeux et mettent souvent leurs parents en colère : comme tous les enfants !
 
 **Question 8.** Comment sont les personnages Mimiquette et Théophilou ?
 
@@ -2340,7 +2340,7 @@ Meet Mimiquette and Théophilou, two comic-strip characters young children love 
 
 À l’attention des élèves de 5e B
 
-==Le cours de mathématiques aura exceptionnellement lieu à 15 heures ce jour, dans la salle habituelle==.
+==Le cours de mathématiques aura exceptionnellement lieu à 15 heures ce jour==, dans la salle habituelle.
 
 Merci de votre compréhension.
 
@@ -2416,7 +2416,7 @@ Mr Valmont
 <summary>Document et question</summary>
 
 Salut Samira.
-==La fête du cinéma commence samedi prochain==, ça t’intéresse ? Viens chez moi après le travail vendredi, ==on choisira ce qu’on ira voir samedi ou dimanche==. Réponds-moi vite !
+==La fête du cinéma== commence samedi prochain, ça t’intéresse ? Viens chez moi après le travail vendredi, ==on choisira ce qu’on ira voir== samedi ou dimanche. Réponds-moi vite !
 Lali
 
 **Question 6.** Que veut faire Lali ?

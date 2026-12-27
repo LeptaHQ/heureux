@@ -64,11 +64,11 @@ Try Q25 and Q27 with two columns: “What we know” and “What we’re trying 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Aujourd’hui, ==de nombreux enfants cumulent les activités en dehors des cours==. Selon une étude, l’origine de cette tendance serait liée aux mutations sociales contemporaines.
+Aujourd’hui, de nombreux enfants cumulent les activités en dehors des cours. Selon une étude, l’origine de cette tendance serait liée aux mutations sociales contemporaines.
 
 Ainsi, recourir à de telles activités serait un moyen pour les parents de pallier l’absence des mères — de plus en plus souvent actives — et de développer les compétences des enfants pour les armer face à la compétitivité du marché du travail.
 
-Cependant, coûteuses en temps et en énergie, ==ces activités empiètent sur le quotidien de la maison et épuisent les enfants.== ==Elles n’en apparaissent pas moins aux parents comme des marqueurs de leur bonne parentalité.== Un phénomène qui s’entretient par l’expansion constante de l’offre ainsi que par la surenchère qui s’instaure entre les foyers.
+Cependant, coûteuses en temps et en énergie, ces activités empiètent sur le quotidien de la maison et ==épuisent les enfants==. ==Elles n’en apparaissent pas moins aux parents comme des marqueurs de leur bonne parentalité==. Un phénomène qui s’entretient par l’expansion constante de l’offre ainsi que par la surenchère qui s’instaure entre les foyers.
 
 **Question 39.** Que veulent faire les parents ?
 
@@ -138,11 +138,11 @@ Yet these activities take up time and energy, eat into everyday family life and 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Faire cohabiter vie citadine haletante et déconnexion en pleine nature sur le même emploi du temps : voilà ce que propose la micro-aventure. Popularisé par l’aventurier britannique Alastair Humphreys, ce terme caractérise ==une aventure courte et accessible==, pour « les gens qui ont des vies normales ».
+Faire cohabiter vie citadine haletante et déconnexion en pleine nature sur le même emploi du temps : voilà ce que propose la micro-aventure. Popularisé par l’aventurier britannique Alastair Humphreys, ce terme caractérise une aventure courte et accessible, pour « les gens qui ont des vies normales ».
 
 Le concept est simple : plutôt que de tirer un trait sur sa soif de voyage, ==il est envisageable d’en réduire l’échelle pour bousculer son quotidien==.
 
-==Ouvrir la porte et partir à l’aventure, passer une nuit ou deux dehors, suffirait même si on habite en ville.== ==Pour ceux qui persistent à croire que la véritable aventure se trouve à l’autre bout du monde, ce concept représente une douce piqûre de rappel==.
+==Ouvrir la porte et partir à l’aventure, passer une nuit ou deux dehors, suffirait même si on habite en ville.== Pour ceux qui persistent à croire que la véritable aventure se trouve à l’autre bout du monde, ce concept représente une douce piqûre de rappel.
 
 **Question 38.** Que démontre Alastair Humphreys avec le concept de micro-aventure ?
 
@@ -211,11 +211,11 @@ Simply opening the door, setting off on an adventure and spending a night or two
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La bataille de Bouvines, remportée le 27 juillet 1214 par le roi de France Philippe Auguste sur un empereur allemand, est l’un des actes fondateurs de la dynastie capétienne et l’un des épisodes les plus célèbres du « roman national » français.
+La bataille de Bouvines, remportée le 27 juillet 1214 par le roi de France Philippe Auguste sur un empereur allemand, est l’un des actes fondateurs de la dynastie capétienne et l’un des épisodes les plus célèbres du ==« roman national » français==.
 
-Du XIIIe siècle à nos jours, elle a été à l’origine ==de multiples légendes que le spécialiste du monde médiéval, Dominique Barthélemy, confronte à la réalité des faits==.
+Du XIIIe siècle à nos jours, elle a été à l’origine de multiples légendes que le spécialiste du monde médiéval, Dominique Barthélemy, confronte à la réalité des faits.
 
-À l’issue d’une enquête approfondie, il décrit ==un affrontement plus modeste et moins épique que celui construit et enrichi au gré des nécessités politiques==. Ainsi, ==il nous invite à poursuivre la réflexion sur l’idée que les Français se font d’eux-mêmes==.
+À l’issue d’une enquête approfondie, il décrit ==un affrontement plus modeste et moins épique== que celui ==construit et enrichi au gré des nécessités politiques==. Ainsi, il nous invite à poursuivre la réflexion sur ==l’idée que les Français se font d’eux-mêmes==.
 
 **Question 37.** Selon l’article, que fait Dominique Barthélemy ?
 
@@ -283,7 +283,7 @@ After a thorough investigation, he describes a smaller and less heroic clash tha
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==On connaît Cézanne surtout pour ses paysages==, mais le Musée d’Orsay montre, pour la première fois, ==une partie méconnue de l’œuvre== de l’artiste. On y croisera ainsi ==le visage de son épouse, seul motif autant étudié par le peintre que la montagne Sainte-Victoire==.
+On connaît Cézanne surtout pour ses paysages, mais le Musée d’Orsay montre, pour la première fois, une partie méconnue de l’œuvre de l’artiste. On y croisera ainsi ==le visage de son épouse==, seul motif autant étudié par le peintre que la montagne Sainte-Victoire.
 
 Au fil des versions, Hortense Fiquet devient l’objet d’une recherche plastique, de mise en scène et de ==géométrisation des formes==. Mais ==Cézanne peut aussi avoir le pinceau cruel==. Dès ses débuts, ==les figures de son père et de sa mère sont tourmentées==. ==Lui-même se représente à 27 ans, patibulaire, et le regard injecté de sang==.
 
@@ -359,9 +359,9 @@ Towards the end of his life, Cézanne chooses unnamed people from the countrysid
 
 Je suis persuadée que tous les enfants possèdent en eux la volonté de mettre en route leur imaginaire qui les pousse naturellement vers la littérature. Mais si elle n’est pas stimulée, cette force peut s’éteindre.
 
-==C’est la mission de l’école que de sensibiliser les élèves aux grands textes classiques.== Malheureusement, elle y a renoncé. Trop souvent, ==les enseignants ont tendance à penser qu’ils sont réservés à l’élite==.
+==C’est la mission de l’école que de sensibiliser les élèves aux grands textes classiques==. Malheureusement, elle y a renoncé. Trop souvent, ==les enseignants ont tendance à penser qu’ils sont réservés à l’élite==.
 
-==Alors qu’au contraire, l’école devrait donner un accès à la haute culture aux élèves qui arrivent avec un bagage moins fourni que les autres.==
+Alors qu’au contraire, ==l’école devrait donner un accès à la haute culture== aux élèves qui arrivent avec un bagage moins fourni que les autres.
 
 **Question 35.** Selon l’auteur de ce texte, quelle ambition devraient avoir les enseignants ?
 
@@ -433,7 +433,7 @@ On the contrary, schools should open up the world of high culture to pupils who 
 
 Un nouveau mot se banalise sur les campus américains : « microagression ». Qualifiant les blessures subtiles qui affectent les individus exposés à une forme de dévalorisation par le langage, il alimente le débat sur ==la liberté d’expression==.
 
-Forgé dans les années 1970, le terme a été développé à partir de 2007 par Derald Wing Sue qui le définit ainsi : ==des insultes ou attitudes intentionnelles ou non qui communiquent des messages hostiles ou méprisants envers des personnes sur la seule base de leur appartenance à un groupe marginalisé==.
+Forgé dans les années 1970, le terme a été développé à partir de 2007 par Derald Wing Sue qui le définit ainsi : des insultes ou attitudes intentionnelles ou non qui communiquent des messages hostiles ou méprisants envers des personnes sur la seule base de leur appartenance à un groupe marginalisé.
 
 ==Des universités ont mis en place des mécanismes de prévention et de dénonciation== de ces microagressions, ==mais certains redoutent que l’excès de précaution ne vienne tuer le débat d’idées==.
 
@@ -506,7 +506,7 @@ Some universities have set up ways to prevent and report these microaggressions,
 
 En France, entre 200 000 et 500 000 cas de troubles psychiques sont liés au monde du travail. L’apparition de nouvelles méthodes de travail, plus intenses et contraignantes, serait à l’origine de l’augmentation des cas de syndrome d’épuisement professionnel : c’est le mal du siècle et pourtant, ==il n’est pas encore reconnu==.
 
-Les salariés, prisonniers de l’idéologie ambiante, ==s’imaginent trop souvent, quand ils craquent, qu’un collègue plus solide qu’eux aurait été capable de résister.== ==Mais cela s’avère faux la plupart du temps.==
+Les salariés, prisonniers de l’idéologie ambiante, s’imaginent trop souvent, quand ils craquent, qu’un collègue plus solide qu’eux aurait été capable de résister. Mais cela s’avère faux la plupart du temps.
 
 ==Une reconnaissance de la maladie obligerait les entreprises à réfléchir à leur fonctionnement et représenterait une réelle mesure d’utilité publique.==
 
@@ -583,7 +583,7 @@ Adapted from capital.fr.
 
 Au début de l’adolescence, vers 11-12 ans, les enfants aspirent à l’autonomie. C’est à cette période que les écrans jouent un rôle important au niveau de leur intégration sociale mais aussi que les risques d’excès se profilent.
 
-« ==Les parents doivent abandonner leur position de prescription et passer à une position d’accompagnement.== » ==Le docteur Huerre leur recommande donc d’explorer avec leur enfant les jeux qui l’intéressent et la manière qu’il a de circuler sur la toile, afin de faciliter les échanges.==
+« ==Les parents doivent abandonner leur position de prescription et passer à une position d’accompagnement==. » Le docteur Huerre leur recommande donc d’==explorer avec leur enfant les jeux qui l’intéressent et la manière qu’il a de circuler sur la toile==, afin de faciliter les échanges.
 
 « Au lieu d’avoir peur des jeux vidéo, ==demandez-lui de vous les montrer et n’hésitez pas à jouer avec lui==. Certains procurent un réel plaisir visuel et esthétique », conseille-t-il.
 
@@ -654,7 +654,7 @@ At the start of adolescence, around the age of 11 or 12, children long for indep
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Il ne viendrait à personne l’idée d’entrer dans un cinéma ou un théâtre sans payer sa place, ==ni à ces industries de ne pas rémunérer leurs auteurs==.
+Il ne viendrait à personne l’idée d’entrer dans un cinéma ou un théâtre sans payer sa place, ni à ces industries de ne pas rémunérer leurs auteurs.
 
 De nombreux festivals ou lieux dédiés à la photographie se targuent pourtant de la gratuité de leurs expositions. D’autant plus que, ==dans la majorité des cas, il est admis qu’aucun budget ni aucun droit d’auteur ne soient prévus pour le photographe==.
 
@@ -731,7 +731,7 @@ Les recherches actuelles sur la motivation indiquent que la confiance en ses cap
 
 Tout comme on peut se sentir très à l’aise avec des instruments de musique, mais maladroit sur un terrain de basket, on peut se sentir très compétent en français, mais peu brillant en mathématiques.
 
-Les recherches ont montré que ==les élèves confiants en leurs capacités dans une matière choisissent de préférence des activités présentant pour eux un défi et leur donnant l’occasion de développer leurs habiletés.== ==Inversement, ils ont tendance à se désintéresser des activités dans lesquelles ils se sentent peu efficaces.==
+Les recherches ont montré que ==les élèves confiants en leurs capacités dans une matière choisissent de préférence des activités présentant pour eux un défi== et leur donnant l’occasion de développer leurs habiletés. Inversement, ils ont tendance à se désintéresser des activités dans lesquelles ils se sentent peu efficaces.
 
 **Question 30.** Comment réagissent les élèves qui sont à l’aise dans certaines disciplines ?
 
@@ -806,7 +806,7 @@ Sa philosophie : une personne handicapée n’est pas forcément une personne en
 
 C’est pourquoi ==cette association souhaite modifier la vision commune du handicap et encourager les entreprises à s’engager dans cette voie==.
 
-C’est ==dans ce but qu’elle œuvre pour l’ouverture la plus large possible des dispositifs de formation professionnelle aux handicapés==. ==Pour qu’enfin, on regarde le savoir-faire et l’expérience avant le handicap.==
+C’est dans ce but qu’elle œuvre pour l’ouverture la plus large possible des dispositifs de formation professionnelle aux handicapés. ==Pour qu’enfin, on regarde le savoir-faire et l’expérience avant le handicap.==
 
 **Question 29.** Quelle est la mission de l’association Savoir-faire et Expérience ?
 
@@ -879,7 +879,7 @@ To that end, it works to give people with disabilities the widest possible acces
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Avez-vous déjà observé des familles en train de remplir des sachets de bonbons sur un stand de confiserie ? Un chercheur américain a montré qu’==elles en achètent plus quand les bonbons sont de couleurs différentes==.
+Avez-vous déjà observé des familles en train de remplir des sachets de bonbons sur un stand de confiserie ? Un chercheur américain a montré qu’elles en achètent plus quand les bonbons sont de couleurs différentes.
 
 De nombreuses observations similaires prouvent que ==les entreprises agroalimentaires connaissent nos comportements et la manière dont nous prenons certaines de nos décisions==. Par exemple, ==elles exploitent notre préférence innée pour le sucre==, à tous les âges. ==Elles savent que l’éducation nutritionnelle des enfants et des jeunes est défaillante dans certaines familles et en profitent.==
 
@@ -948,11 +948,11 @@ Many similar observations show that food companies know how we behave and how we
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Pourrait-on nourrir les 9 milliards d’humains que comptera la Terre en 2050 uniquement par l’agriculture biologique ? ==Oui, répondent certains chercheurs.==
+Pourrait-on nourrir les 9 milliards d’humains que comptera la Terre en 2050 uniquement par l’agriculture biologique ? Oui, répondent certains chercheurs.
 
-Mais selon eux, la tâche sera difficile, car pour se défaire des pesticides, des engrais de synthèse et des OGM, ==il faudrait absolument diminuer la consommation de viande et le gaspillage alimentaire==. ==Et même à ces conditions, il resterait encore des obstacles au « tout bio ».==
+Mais selon eux, la tâche sera difficile, car pour se défaire des pesticides, des engrais de synthèse et des OGM, il faudrait absolument diminuer la consommation de viande et le gaspillage alimentaire. Et ==même à ces conditions, il resterait encore des obstacles au « tout bio »==.
 
-Alors, agriculture biologique ou conventionnelle ? ==Les incertitudes scientifiques demeurent quant à leurs réels impacts sur les rendements et les prédictions sur ce sujet sont encore floues.==
+Alors, ==agriculture biologique ou conventionnelle== ? ==Les incertitudes scientifiques demeurent quant à leurs réels impacts sur les rendements== et ==les prédictions sur ce sujet sont encore floues==.
 
 **Question 27.** Sur quoi insiste l’auteur de ce texte ?
 
@@ -1095,9 +1095,9 @@ According to some teachers, maths seems far too technical and disconnected from 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-SEIS sera le premier sismomètre déployé sur un autre sol que celui de la Terre. Sur Mars, ==cet instrument français va ausculter les séismes qui secouent la planète rouge== et ==récolter des données qui permettront de déterminer si le noyau de la planète est liquide ou solide==.
+SEIS sera le premier sismomètre déployé sur un autre sol que celui de la Terre. Sur Mars, cet instrument français va ausculter les séismes qui secouent la planète rouge et ==récolter des données qui permettront de déterminer si le noyau de la planète est liquide ou solide==.
 
-Mars a le même âge que la planète Terre, mais il y a 3 ou 4 milliards d’années, toute vie y a cessé et elle est devenue une planète morte. Si nous savons déjà de quoi sont constituées son atmosphère et sa surface, ==nous ignorons encore ce qui s’est produit à ce moment-là et ce qu’elle recèle dans son sous-sol==.
+Mars a le même âge que la planète Terre, mais il y a 3 ou 4 milliards d’années, toute vie y a cessé et elle est devenue une planète morte. Si nous savons déjà de quoi sont constituées son atmosphère et sa surface, ==nous ignorons encore== ce qui s’est produit à ce moment-là et ==ce qu’elle recèle dans son sous-sol==.
 
 **Question 25.** Pourquoi SEIS a-t-il été envoyé sur Mars ?
 
@@ -1166,7 +1166,7 @@ Mars is the same age as Earth, but three or four billion years ago all life ther
 
 On réserve trop facilement le covoiturage aux étudiants sans un sou. Les clichés sont tenaces. Pourtant, le temps de la petite annonce papier accrochée près de la machine à café est bel et bien terminé, les nouveaux moyens de communication ont changé les choses.
 
-==L’organisation d’un trajet entre plusieurs personnes qui se rendent dans la même direction est devenue si simple et si efficace avec les sites spécialisés== ==que le covoiturage est en train d’élargir son public== et de gagner son statut de mode de transport à part entière.
+L’organisation d’un trajet entre plusieurs personnes qui se rendent dans la même direction est devenue ==si simple et si efficace avec les sites spécialisés que le covoiturage est en train d’élargir son public== et de gagner son statut de mode de transport à part entière.
 
 **Question 24.** Quel développement connaît le covoiturage ?
 
@@ -1232,7 +1232,7 @@ Specialized websites have made it so easy and efficient for people heading in th
 
 ==Vancouver s’affirme depuis plusieurs années comme un lieu de croisement inédit des humanismes== et ==dispose de nombreuses connexions internationales, entre Shanghai et Tokyo, la Californie et l’Europe==.
 
-Le colloque « L’avenir du contemporain » fait partie d’une série d’initiatives conduites par le consulat général de France à Vancouver pour ==renforcer les relations entre la France et l’Ouest canadien dans le domaine des arts==.
+Le colloque « L’avenir du contemporain » fait partie d’une série d’initiatives conduites par le consulat général de France à Vancouver pour renforcer les relations entre la France et l’Ouest canadien dans le domaine des arts.
 
 Il s’intéressera notamment aux nouveaux rôles des musées face aux contraintes et aux chances offertes, d’une part, par la mondialisation et, d’autre part, par ==la circulation intensifiée des artistes et des œuvres==.
 
@@ -1302,7 +1302,7 @@ It will focus particularly on the new roles of museums as they face the challeng
 
 Le tourisme en France a longtemps été perçu comme un filon, mais il pourrait à l’avenir se transformer en calamité : celle du « surtourisme ». ==Ce phénomène résulte d’une mauvaise gestion de foules sans cesse plus nombreuses== qui pourraient bientôt toucher la France, où ==nombre de sites mythiques sont inadaptés à une affluence en forte croissance==, le Louvre et la tour Eiffel, à Paris, en tête.
 
-« L’objectif de 100 millions de touristes par an pourrait bien être atteint, précise un directeur d’agence organisant des séjours en France. ==Mais, en l’absence de tout aménagement et alors que 20 % du pays accueillent 80 % des touristes, cela pourrait devenir un danger.== »
+« L’objectif de 100 millions de touristes par an pourrait bien être atteint, précise un directeur d’agence organisant des séjours en France. Mais, ==en l’absence de tout aménagement== et alors que 20 % du pays accueillent 80 % des touristes, ==cela pourrait devenir un danger==. »
 
 **Question 22.** Qu’apprend-on au sujet du « surtourisme » ?
 
@@ -1369,9 +1369,9 @@ Tourism in France was long seen as a gold mine, but in future it could turn into
 
 Ralentissement du traitement de l’information, ==baisse de l’attention et de notre mémorisation à court terme==…
 
-Avec l’âge, le vieillissement du cerveau semble inévitable. ==Pourtant, notre santé cognitive dépend aussi de notre mode de vie.==
+Avec l’âge, le vieillissement du cerveau semble inévitable. Pourtant, ==notre santé cognitive dépend aussi de notre mode de vie==.
 
-Il est ainsi primordial, après la soixantaine, de ==conserver une vie active==, physiquement par une pratique sportive régulière et aussi intellectuellement ==en sollicitant nos fonctions mentales par un apprentissage permanent==. Pour cela, il est essentiel de garder une vie sociale riche d’interactions avec les autres et également de cultiver des activités, associatives ou sportives, par exemple.
+Il est ainsi primordial, après la soixantaine, de conserver une vie active, physiquement par une pratique sportive régulière et aussi intellectuellement ==en sollicitant nos fonctions mentales par un apprentissage permanent==. Pour cela, il est essentiel de garder une vie sociale riche d’interactions avec les autres et également de cultiver des activités, associatives ou sportives, par exemple.
 
 **Question 21.** Quel est l’objectif des conseils donnés dans cet article ?
 
@@ -1443,7 +1443,7 @@ La Ligue de Football Professionnel vient d’annoncer que l’assistance vidéo 
 
 Pour lui, « ==on oublie l’essence même du football, qui est la joie, la folie.== ==On ne va même plus profiter des buts== ».
 
-Généralement, ==un arrêt de jeu ne doit pas dépasser 30 secondes, or « actuellement on est souvent à 50 secondes== parce que le système n’est pas encore tout à fait performant ».
+Généralement, un arrêt de jeu ne doit pas dépasser 30 secondes, or « actuellement on est souvent à 50 secondes parce que le système n’est pas encore tout à fait performant ».
 
 D’après capital.fr
 
@@ -1517,7 +1517,7 @@ Adapted from capital.fr
 
 La télévision, les jeux vidéo, les ordinateurs ont envahi les foyers. Alors, certains parents craignent le risque d’addiction pour leurs enfants. Quel est le quota d’heures quotidiennes devant les écrans à ne pas dépasser ?
 
-Pour les psychologues, le critère à prendre en compte est celui de l’exclusivité. ==Si les jeux vidéo et internet sont l’unique source de relation et de distraction pour un adolescent, alors il faut s’inquiéter et agir.==
+Pour les psychologues, le critère à prendre en compte est celui de l’exclusivité. Si les jeux vidéo et internet sont l’unique source de relation et de distraction pour un adolescent, alors il faut s’inquiéter et agir.
 
 Réguler la consommation d’images, ==c’est le travail des parents qui doivent faire des écrans des objets d’échange familial et non un refuge individuel==.
 
@@ -1656,9 +1656,9 @@ Special promotion: three months of free insurance if you sign up before Septembe
 
 Mal de tête, de ventre ou de dos, allergies… Combien de fois ces petits désagréments du quotidien vous ont-ils conduit à consulter votre médecin ?
 
-Un neurochirurgien parisien a imaginé ==une application capable de fournir un prédiagnostic et de conseiller la personne sur la marche à suivre== à partir d’une série de questions.
+Un neurochirurgien parisien a imaginé une application capable de fournir un prédiagnostic et de ==conseiller la personne sur la marche à suivre== à partir d’une série de questions.
 
-« Bien sûr, ==il ne s’agit pas de remplacer les médecins généralistes ou les spécialistes==, rassure le créateur. L’idée est simplement de ==faire un tri entre les petits maux du quotidien, qui peuvent être traités par les gens eux-mêmes, et les maladies plus graves qui nécessitent une visite médicale==. »
+« Bien sûr, il ne s’agit pas de remplacer les médecins généralistes ou les spécialistes, rassure le créateur. L’idée est simplement de faire un tri entre ==les petits maux du quotidien, qui peuvent être traités par les gens eux-mêmes==, et les maladies plus graves qui nécessitent une visite médicale. »
 
 D’après Sciences Humaines.
 
@@ -1800,9 +1800,9 @@ Léa.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Delphine Peras a enquêté sur les clubs de lecture pour notre magazine. ==Elle a eu des difficultés à les trouver, car il s’agit souvent de groupes privés.== ==Il fallait faire une liste des clubs durables, car beaucoup suivent la mode et ont une durée de vie très courte.==
+Delphine Peras a enquêté sur les clubs de lecture pour notre magazine. Elle a eu des difficultés à les trouver, car il s’agit souvent de groupes privés. ==Il fallait faire une liste des clubs durables, car beaucoup suivent la mode et ont une durée de vie très courte.==
 
-==Ce n’est pas le cas de Voix au chapitre qui existe depuis 1986 !== Les rencontres fonctionnent suivant une formule simple : autour d’un café, chaque participant donne son avis sur un livre puis tous en discutent.
+Ce n’est pas le cas de Voix au chapitre qui existe depuis 1986 ! Les rencontres fonctionnent suivant une formule simple : autour d’un café, chaque participant donne son avis sur un livre puis tous en discutent.
 
 **Question 15.** Quelle difficulté Delphine Peras a-t-elle rencontrée lors de son enquête ?
 
@@ -1867,7 +1867,7 @@ That’s not the case with Voix au chapitre, which has been around since 1986! T
 
 Le Festival Sourd Métrage est accessible à tous : traduction en langue des signes et films sous-titrés.
 
-==Ce festival de courts métrages présente des réalisateurs sourds.== Tous les regards sont permis : fictions, documentaires, films d’animation… ==Tous les publics sont accueillis.==
+==Ce festival de courts métrages présente des réalisateurs sourds.== Tous les regards sont permis : fictions, documentaires, films d’animation… Tous les publics sont accueillis.
 
 Pendant trois jours, un espace « rencontre » est créé entre des écoles européennes accueillant de jeunes sourds, entre un public sourd et non-sourd ainsi qu’entre ==le regard du jeune sourd derrière la caméra== et des professionnels de l’image.
 
@@ -1934,7 +1934,7 @@ For three days the festival provides a meeting place for European schools servin
 <details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-Bonjour, j’ai commandé une robe (réf. 35100) sur votre site « mamode.com » il y a deux mois. Je devais la recevoir le 5 octobre. Or nous sommes le 5 novembre et, malgré mes nombreuses réclamations, ==je ne l’ai toujours pas reçue==. ==Je vous demande de me rembourser le plus rapidement possible.== Un geste commercial sous la forme d’un cadeau serait bienvenu. Merci.
+Bonjour, j’ai commandé une robe (réf. 35100) sur votre site « mamode.com » il y a deux mois. Je devais la recevoir le 5 octobre. Or nous sommes le 5 novembre et, malgré mes nombreuses réclamations, je ne l’ai toujours pas reçue. ==Je vous demande de me rembourser== le plus rapidement possible. Un geste commercial sous la forme d’un cadeau serait bienvenu. Merci.
 
 **Question 13.** Que veut la cliente ?
 
@@ -2056,7 +2056,7 @@ Switching from one language to another gives us a mental workout. It also puts o
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Ne jetez plus vos bouteilles en plastique à la poubelle, donnez-les à votre ville== et ==elle va en faire des bicyclettes== !
+==Ne jetez plus vos bouteilles en plastique à la poubelle, donnez-les à votre ville== et elle va en faire des bicyclettes !
 
 Avec dix millions de bouteilles, on peut faire 1 bicyclette !
 
@@ -2130,7 +2130,7 @@ Rendez-vous à Londres !
 
 Consultez notre site www.airfrance.fr
 
-(==Offre valable pour un départ aéroport Charles de Gaulle==)
+(Offre valable pour un départ aéroport Charles de Gaulle)
 
 **Question 10.** Que propose cette publicité ?
 
@@ -2201,7 +2201,7 @@ De : jean.Roussel@epicesexotiques.com
 
 À : georges.Rouault@epicesexotiques.com
 
-Georges, ==je reste à Montélimar une semaine de plus parce que les ventes sur les marchés sont très bonnes.== Est-ce que ==tu peux rencontrer les gens des magasins Biotopia à ma place== ? ==Appelle-moi si tu as besoin==.
+Georges, ==je reste à Montélimar une semaine de plus parce que les ventes sur les marchés sont très bonnes.== Est-ce que tu peux rencontrer les gens des magasins Biotopia à ma place ? Appelle-moi si tu as besoin.
 
 Jean
 
@@ -2271,7 +2271,7 @@ Jean
 <details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-Je ne connaissais pas www.lamode.com, mais ==sur un forum, j’ai lu des avis positifs==. Alors, ==je suis allée sur le site et j’ai trouvé une jolie robe== pas chère du tout. ==Je l’ai commandée et je la portais 5 jours après.== Je suis ravie !
+Je ne connaissais pas www.lamode.com, mais ==sur un forum, j’ai lu des avis positifs==. Alors, ==je suis allée sur le site et j’ai trouvé une jolie robe== pas chère du tout. ==Je l’ai commandée== et je la portais 5 jours après. Je suis ravie !
 
 **Question 8.** Qu’explique cette personne ?
 
@@ -2330,13 +2330,13 @@ I hadn’t heard of www.lamode.com, but I read positive reviews on a forum. So I
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==JE N’AI PLUS DE VOITURE… J’AI CITIZ.==
+JE N’AI PLUS DE VOITURE… J’AI CITIZ.
 
 ==Des voitures en libre-service 24 h/24, pour 1 heure, 1 jour ou plus.==
 
 Un service accessible à partir de 18 ans. Essence et assurance comprises, sans abonnement.
 
-==Permis B obligatoire==.
+Permis B obligatoire.
 
 **Question 7.** Que propose Citiz ?
 
@@ -2406,9 +2406,9 @@ A category B driving licence is required.
 
 Salut Éric !
 
-==J’ai fini les cours== et je suis maintenant à Montpellier. ==Je suis serveuse dans un restaurant depuis une semaine.== C’est fatigant, mais j’apprends beaucoup !
+J’ai fini les cours et je suis maintenant à Montpellier. ==Je suis serveuse dans un restaurant depuis une semaine.== C’est fatigant, mais j’apprends beaucoup !
 
-==Je serai à Paris à la fin des vacances d’été== pour te voir avec les copains.
+Je serai à Paris à la fin des vacances d’été pour te voir avec les copains.
 
 Camille.
 
@@ -2479,7 +2479,7 @@ Camille.
 
 Salon gastronomique le 17 mars.
 
-==Venez à la rencontre des agriculteurs, producteurs et chefs de votre région !==
+Venez à la rencontre des ==agriculteurs, producteurs et chefs de votre région== !
 
 Vous pourrez discuter avec eux et ==goûter leurs délicieux produits : pommes, fromages, beurre, miel==, etc. !
 
@@ -2620,9 +2620,9 @@ Vincent Jade called at noon. Call him back today. He’s leaving for India at 8 
 
 Chers élèves,
 
-Attention ! ==À partir de la semaine prochaine==, ==les cours d’anglais du mardi et du jeudi avec M. Rutherford ne commenceront plus à 10 h 30, mais à 12 h 30==.
+Attention ! À partir de la semaine prochaine, ==les cours d’anglais du mardi et du jeudi avec M. Rutherford ne commenceront plus à 10 h 30, mais à 12 h 30==.
 
-M. Rutherford vous attendra dans ==la même salle==.
+M. Rutherford vous attendra dans la même salle.
 
 **Question 3.** Qu’est-ce qui est annoncé ?
 
@@ -2765,7 +2765,7 @@ Clémence.
 
 Salut Justine,
 
-Est-ce que tu es libre samedi ? ==J’organise une soirée pour mes 25 ans.== Ce sera ==chez moi à partir de 20 h==. Il y aura de la musique et on pourra danser !
+Est-ce que tu es libre samedi ? ==J’organise une soirée pour mes 25 ans.== Ce sera chez moi à partir de 20 h. Il y aura de la musique et on pourra danser !
 
 Bastien
 

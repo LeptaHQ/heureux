@@ -62,7 +62,7 @@ In Q27, mark where the reviewer’s first impression gives way to a warmer one. 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les technologies de l’information et de la communication (TIC) ont révolutionné presque tous les aspects de la vie privée et professionnelle. Si les élèves ne sont pas capables de naviguer dans un environnement numérique complexe, ils ne pourront pas participer pleinement à la vie économique, sociale et culturelle du monde qui les entoure. Les systèmes d’éducation doivent ==fournir aux professionnels de l’éducation des environnements d’apprentissage==. Ceux-ci permettront de ==développer les pédagogies du XXIe siècle== et de doter les élèves des compétences dont ils auront besoin pour réussir dans le monde de demain. ==La technologie est le seul moyen d’élargir au maximum l’accès à la connaissance== ; ==elle peut être utilisée au service des nouvelles pédagogies en plaçant les apprenants au cœur d’un apprentissage actif==.
+Les technologies de l’information et de la communication (TIC) ont révolutionné presque tous les aspects de la vie privée et professionnelle. Si les élèves ne sont pas capables de naviguer dans un environnement numérique complexe, ils ne pourront pas participer pleinement à la vie économique, sociale et culturelle du monde qui les entoure. Les systèmes d’éducation doivent fournir aux professionnels de l’éducation des environnements d’apprentissage. Ceux-ci permettront de développer les pédagogies du XXIe siècle et de doter les élèves des compétences dont ils auront besoin pour réussir dans le monde de demain. ==La technologie est le seul moyen d’élargir au maximum l’accès à la connaissance== ; elle peut être utilisée au service des nouvelles pédagogies en plaçant les apprenants au cœur d’un apprentissage actif.
 
 **Question 39.** Selon l'auteur, quel est l'intérêt pour le professeur d'utiliser les TIC ?
 
@@ -123,7 +123,7 @@ Information and communication technologies (ICT) have transformed almost every a
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Qu’est-ce que ==la « banquise »== ? Un amas de glace flottante, un peu comme un glaçon géant. D’ailleurs, ==ce mot nous fait spontanément penser à un banc de glace==. On parle bien de banquette, alors pourquoi pas de banquise ? Hélas, ==l’origine du mot est tout autre==. En fait, on devrait plutôt dire « panquise », puisque ==le mot provient d’une vieille langue scandinave, le norrois==, dans laquelle ==un « pakkis » est un bloc de glace==. Le début du mot appartiendrait à la famille de « paquet » et le « -Is » final signifie « glace » dans de nombreuses langues du Nord. Alors bien sûr, c’est ==la proximité du mot français « banc » qui a prêté à confusion==.
+Qu’est-ce que la « banquise » ? Un amas de glace flottante, un peu comme un glaçon géant. D’ailleurs, ==ce mot nous fait spontanément penser à un banc de glace==. On parle bien de banquette, alors pourquoi pas de banquise ? Hélas, ==l’origine du mot est tout autre==. En fait, on devrait plutôt dire « panquise », puisque ==le mot provient d’une vieille langue scandinave, le norrois==, dans laquelle un « pakkis » est un bloc de glace. Le début du mot appartiendrait à la famille de « paquet » et le « -Is » final signifie « glace » dans de nombreuses langues du Nord. Alors bien sûr, c’est ==la proximité du mot français « banc » qui a prêté à confusion==.
 
 **Question 38.** Qu'apprend-on dans cet article ?
 
@@ -183,7 +183,7 @@ What is “banquise” (pack ice)? A mass of floating ice, rather like a giant i
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Dans leur nouvelle collection, les éditions Nil invitent des auteurs à se livrer à un exercice épistolaire intime ==en écrivant une lettre pour dire l’indicible==. Le modèle est celui que Kafka rédigea à l’intention de son père et qu’il préféra ranger dans un tiroir tant l’accusation portée était peu amène. Avec L’Autre fille, ==missive adressée à sa sœur aînée, morte avant sa naissance==, Annie Ernaux inaugure brillamment le concept, fidèle à son écriture tranchante et analytique. Rejetant le terme d’autofiction, l’écrivaine se dit fascinée par la réalité, partant ==à la recherche d’une vérité sur une mort que ses parents lui ont toujours cachée==. En demandant à des auteurs de ==se libérer d’un vieux tourment==, la collection souhaite réhabiliter un genre littéraire oublié.
+Dans leur nouvelle collection, les éditions Nil invitent des auteurs à se livrer à un exercice épistolaire intime en écrivant une lettre pour dire l’indicible. Le modèle est celui que Kafka rédigea à l’intention de son père et qu’il préféra ranger dans un tiroir tant l’accusation portée était peu amène. Avec L’Autre fille, missive adressée à sa sœur aînée, morte avant sa naissance, Annie Ernaux inaugure brillamment le concept, fidèle à son écriture tranchante et analytique. Rejetant le terme d’autofiction, l’écrivaine se dit fascinée par la réalité, partant ==à la recherche d’une vérité sur une mort que ses parents lui ont toujours cachée==. En demandant à des auteurs de ==se libérer d’un vieux tourment==, la collection souhaite réhabiliter un genre littéraire oublié.
 
 **Question 37.** À quel résultat la participation à cette collection conduit-elle Annie Ernaux ?
 
@@ -304,7 +304,7 @@ School Stories — Bernard Martin. For a long time, the author of this book asto
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Il faut se rendre à l’évidence : ==le « jour » n’est plus l’unité de temps d’un journal==. ==Un quotidien papier ne peut pas rivaliser avec la vitesse== à laquelle les sites web, les blogs, les réseaux sociaux, les journaux en ligne, les radios et télés, les « news » des grands serveurs diffusent les nouvelles du jour. Aussi, ==au moment où il est en kiosques==, se condamne-t-il à apparaître comme ==« le journal de la veille »== – ==perdant progressivement ses lecteurs== qui, bombardés de scoops tous azimuts, sont ==déçus de n’y trouver que ce qu’ils savent déjà==.
+Il faut se rendre à l’évidence : le « jour » n’est plus l’unité de temps d’un journal. ==Un quotidien papier ne peut pas rivaliser avec la vitesse== à laquelle les sites web, les blogs, les réseaux sociaux, les journaux en ligne, les radios et télés, les « news » des grands serveurs diffusent les nouvelles du jour. Aussi, ==au moment où il est en kiosques==, se condamne-t-il à apparaître comme ==« le journal de la veille »== – perdant progressivement ses lecteurs qui, bombardés de scoops tous azimuts, sont ==déçus de n’y trouver que ce qu’ils savent déjà==.
 
 **Question 35.** Quelle est la position de l'auteur de l'article ?
 
@@ -365,7 +365,7 @@ We have to face facts: a “day” is no longer the unit of time for a daily new
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La démocratie semble, dans son principe, une façon séduisante d’organiser le pouvoir dans une société. Le peuple se gouverne lui-même ou par ses représentants et chacun, étant à la fois gouverné et gouvernant, apprend à tenir compte de l’intérêt général aussi bien que de ses intérêts individuels. Un tel apprentissage n’a pas été facile : il a fallu ==beaucoup d’approximations et d’échecs avant de parvenir aux démocraties actuelles==. Face aux difficultés, ces constructions complexes et fragiles se sont montrées incroyablement résilientes, peut-être parce que leur légitimité s’enracine au plus profond des « passions du cœur de l’homme ». « ==Structurellement inachevée== », la démocratie surprend par sa capacité à se transformer tout en restant fidèle à son ambition première. En dépit des critiques et des attaques, elle a su ==évoluer au gré des siècles== et affronte ==aujourd’hui de nouveaux défis==. Polymorphe, elle diffère également selon les pays, ==chaque expérience nationale ou régionale étant le fruit d’une histoire== qui dépend avant tout des peuples qui l’écrivent.
+La démocratie semble, dans son principe, une façon séduisante d’organiser le pouvoir dans une société. Le peuple se gouverne lui-même ou par ses représentants et chacun, étant à la fois gouverné et gouvernant, apprend à tenir compte de l’intérêt général aussi bien que de ses intérêts individuels. Un tel apprentissage n’a pas été facile : ==il a fallu beaucoup d’approximations et d’échecs avant de parvenir aux démocraties actuelles==. Face aux difficultés, ces constructions complexes et fragiles se sont montrées incroyablement résilientes, peut-être parce que leur légitimité s’enracine au plus profond des « passions du cœur de l’homme ». « Structurellement inachevée », la démocratie surprend par sa capacité à se transformer tout en restant fidèle à son ambition première. En dépit des critiques et des attaques, ==elle a su évoluer au gré des siècles== et affronte aujourd’hui de nouveaux défis. Polymorphe, elle diffère également selon les pays, chaque expérience nationale ou régionale étant le fruit d’une histoire qui dépend avant tout des peuples qui l’écrivent.
 
 **Question 34.** Quelle est l’idée principale de cet article sur la démocratie ?
 
@@ -426,7 +426,7 @@ In principle, democracy seems an attractive way to organize power in society. Pe
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La Commission européenne s’était penchée sur la demande d’adhésion à l’Union de l’Islande moins de deux semaines après la requête, preuve que le pays possédait des atouts indéniables. Jusqu’alors, ==l’Islande avait été peu disposée à entrer dans l’Union==. ==Toutefois, suite à l’effondrement de ses principaux établissements financiers et à la chute du cours de la couronne==, la monnaie islandaise, ==le pays avait vu dans cette adhésion et dans l’adoption de l’euro un moyen de stabiliser son économie==. Pour le président de l’Union, cette volonté d’intégrer l’espace européen renforçait la crédibilité du projet communautaire de l’ancien continent. L’Islande avait fini par retirer sa demande suite à un changement de gouvernement et pour éviter des sujets épineux comme les quotas de pêche.
+La Commission européenne s’était penchée sur la demande d’adhésion à l’Union de l’Islande moins de deux semaines après la requête, preuve que le pays possédait des atouts indéniables. Jusqu’alors, l’Islande avait été peu disposée à entrer dans l’Union. ==Toutefois, suite à l’effondrement de ses principaux établissements financiers et à la chute du cours de la couronne==, la monnaie islandaise, ==le pays avait vu dans cette adhésion et dans l’adoption de l’euro un moyen de stabiliser son économie==. Pour le président de l’Union, cette volonté d’intégrer l’espace européen renforçait la crédibilité du projet communautaire de l’ancien continent. L’Islande avait fini par retirer sa demande suite à un changement de gouvernement et pour éviter des sujets épineux comme les quotas de pêche.
 
 **Question 33.** Selon cet article, pourquoi l’Islande a-t-elle souhaité entrer dans l’Union Européenne ?
 
@@ -487,7 +487,7 @@ The European Commission had considered Iceland’s application to join the Union
 <details lang="fr" markdown="1" data-layout="book">
 <summary>Document et question</summary>
 
-==Les séances de matinée, au cinéma, me comblaient==. Elles me donnaient le courage d’affronter la curiosité des uns et des autres. Elles ne m’éloignaient pas longtemps de mes enfants. Je m’asseyais à ma place, avec de moins en moins de gêne, au fil des mois. ==Le cinéma, quel dérivatif puissant à l’angoisse== ! Films intellectuels, à thèse, films sentimentaux, films policiers, films drôles, films à suspense furent mes compagnons. Je puisais en eux des leçons de grandeur, de courage et de persévérance. Ils approfondissaient et élargissaient ma vision du monde, grâce à leur apport culturel. ==J’oubliais mes tourments en partageant ceux d’autrui==. Le cinéma, distraction peu onéreuse, peut donc procurer une joie saine. — Mariama Bâ, Une si longue lettre
+Les séances de matinée, au cinéma, me comblaient. Elles me donnaient le courage d’affronter la curiosité des uns et des autres. Elles ne m’éloignaient pas longtemps de mes enfants. Je m’asseyais à ma place, avec de moins en moins de gêne, au fil des mois. ==Le cinéma, quel dérivatif puissant à l’angoisse== ! Films intellectuels, à thèse, films sentimentaux, films policiers, films drôles, films à suspense furent mes compagnons. Je puisais en eux des leçons de grandeur, de courage et de persévérance. Ils approfondissaient et élargissaient ma vision du monde, grâce à leur apport culturel. ==J’oubliais mes tourments en partageant ceux d’autrui==. Le cinéma, distraction peu onéreuse, peut donc procurer une joie saine. — Mariama Bâ, Une si longue lettre
 
 **Question 32.** Que ressent cette personne quand elle va au cinéma ?
 
@@ -551,7 +551,7 @@ I loved cinema matinees. They gave me the courage to face other people’s curio
 De : pascale@radioair.fr
 Objet : Remerciements
 Chers tous,
-Amis, techniciens, auditeurs, animateurs, président de notre radio, vous qui avez toujours été là pour ==Des Airs==, je voulais vous dire un très grand merci ! Je le répéterai ==le 1er juillet pour la dernière fois sur les ondes à l’occasion de la 200e== : notre radio a été pour moi un merveilleux espace de liberté ! Laissez-moi remercier encore notre président qui continue à la faire vivre.
+Amis, techniciens, auditeurs, animateurs, président de notre radio, vous qui avez toujours été là pour ==Des Airs==, je voulais vous dire un très grand merci ! Je le répéterai le 1er juillet pour la dernière fois ==sur les ondes à l’occasion de la 200e== : notre radio a été pour moi un merveilleux espace de liberté ! Laissez-moi remercier encore notre président qui continue à la faire vivre.
 Quel bonheur de ==vous avoir eus tous autour de moi samedi== !
 Merci encore,
 Pascale.
@@ -620,7 +620,7 @@ Pascale.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-On s’est habitué depuis belle lurette à ne plus rencontrer de poinçonneurs dans le métro ni de pompistes dans les stations-service. Mais la liste des professions en voie de disparition ne cesse de s’allonger. Caissières dans les supermarchés, guichetiers dans les banques, hôtesses dans les cinémas... ==Tous remplacés par des machines ? Pas si simple==. Comme l’analyse Thibaut Carpentier, directeur du cabinet de conseil Obstand, ==la tentation industrielle de réduire les frais de personnel est grande== ==mais cette logique se heurte à celle des consommateurs qui ont du mal à se passer d’une présence humaine==. D’ailleurs, toutes les entreprises concernées l’ont bien compris : ==pas de suppression de postes mais des redéploiements== avec élargissement des compétences.
+On s’est habitué depuis belle lurette à ne plus rencontrer de poinçonneurs dans le métro ni de pompistes dans les stations-service. Mais la liste des professions en voie de disparition ne cesse de s’allonger. Caissières dans les supermarchés, guichetiers dans les banques, hôtesses dans les cinémas... Tous remplacés par des machines ? Pas si simple. Comme l’analyse Thibaut Carpentier, directeur du cabinet de conseil Obstand, la tentation industrielle de réduire les frais de personnel est grande ==mais cette logique se heurte à celle des consommateurs qui ont du mal à se passer d’une présence humaine==. D’ailleurs, toutes les entreprises concernées l’ont bien compris : pas de suppression de postes mais des redéploiements avec élargissement des compétences.
 
 **Question 30.** Quel obstacle rencontre l'automatisation des services ?
 
@@ -682,7 +682,7 @@ We got used long ago to no longer encountering ticket punchers on the metro or a
 <summary>Document et question</summary>
 
 Chère Madame,
-Je vous remercie de votre commande mais ==votre règlement ne couvre pas totalement le montant de votre achat==. Plutôt que de vous faire supporter des frais supplémentaires, je vous expédie votre colis dès aujourd’hui et ==je vous demande de me faire parvenir un chèque de 20 euros, à réception==.
+Je vous remercie de votre commande mais ==votre règlement ne couvre pas totalement le montant de votre achat==. Plutôt que de vous faire supporter des frais supplémentaires, je vous expédie votre colis dès aujourd’hui et ==je vous demande de me faire parvenir un chèque de 20 euros==, à réception.
 Bien sincèrement.
 
 **Question 29.** Quel est l'objet de cette lettre ?
@@ -745,7 +745,7 @@ Yours sincerely.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Depuis des siècles, les gestes sont les mêmes. La précision obligatoire. Et le temps nécessaire. Pourtant, avant les défilés des collections automne-hiver, la fièvre règne dans les ganteries de Saint-Junien, principale ville gantière de France. Industrie saisonnière, pour que les gants soient livrés en automne, ==les cadences maximales de fabrication se situent avant, entre le printemps et l’été==. Avec un handicap majeur : ==l’impossibilité d’embaucher en renfort des artisans gantiers supplémentaires==, pour la simple raison qu’==il n’en existe pas==. ==L’apprentissage de ces métiers s’effectue forcément en interne== puisque ==la dernière école de ganterie a mis la clé sous la porte==.
+Depuis des siècles, les gestes sont les mêmes. La précision obligatoire. Et le temps nécessaire. Pourtant, avant les défilés des collections automne-hiver, la fièvre règne dans les ganteries de Saint-Junien, principale ville gantière de France. Industrie saisonnière, pour que les gants soient livrés en automne, les cadences maximales de fabrication se situent avant, entre le printemps et l’été. Avec un handicap majeur : ==l’impossibilité d’embaucher en renfort des artisans gantiers supplémentaires==, pour la simple raison qu’==il n’en existe pas==. ==L’apprentissage de ces métiers s’effectue forcément en interne== puisque ==la dernière école de ganterie a mis la clé sous la porte==.
 
 **Question 28.** Quel est le principal problème que rencontre l'industrie du gant ?
 
@@ -805,7 +805,7 @@ For centuries the movements have been the same. Precision is mandatory. And time
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==D’abord surpris par la naïveté du film==, puis ==sceptique face aux clichés habituels et gentillets de ce genre de longs métrages potaches==, ==on se laisse progressivement porter par la réalisation décalée du cinéaste== et par l’interprétation savoureuse de la distribution. S’il manque parfois de rythme et s’il a un peu vieilli, ce film n’en demeure pas moins réussi dans sa capacité à savoir capter l’esprit bohème et bon enfant des échanges Erasmus ! Après, ça n’est bien sûr pas le chef-d’œuvre de l’année, mais il est tellement rare aujourd’hui de voir un film français proposer quelque chose d’assez original et drôle sans se départir d’une certaine simplicité et d’une réelle justesse, qu’on ne peut que saluer le travail du réalisateur et de sa sympathique équipe.
+D’abord surpris par la naïveté du film, puis ==sceptique face aux clichés habituels et gentillets de ce genre de longs métrages potaches==, on se laisse progressivement porter par la réalisation décalée du cinéaste et par l’interprétation savoureuse de la distribution. S’il manque parfois de rythme et s’il a un peu vieilli, ce film n’en demeure pas moins réussi dans sa capacité à savoir capter l’esprit bohème et bon enfant des échanges Erasmus ! Après, ça n’est bien sûr pas le chef-d’œuvre de l’année, mais il est tellement rare aujourd’hui de voir un film français proposer quelque chose d’assez original et drôle sans se départir d’une certaine simplicité et d’une réelle justesse, qu’on ne peut que saluer le travail du réalisateur et de sa sympathique équipe.
 
 **Question 27.** Quelle critique négative ce spectateur fait-il sur ce film ?
 
@@ -866,7 +866,7 @@ At first surprised by the film’s naïveté, then sceptical about the usual rat
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Dans l’ensemble des espaces verts de la ville de Toulouse, ==les pelouses tondues régulièrement laissent place à 150 hectares de prairies urbaines, plus sauvages==. « En coupant l’herbe, on stoppe le cycle des végétaux. Or si on ne la coupe qu’une fois par an, c’est bon pour l’écosystème et ça permet l’intégration de nouvelles espèces », explique la conseillère municipale en charge des espaces verts. Seul inconvénient, ==le résultat est nettement moins esthétique==. « ==Au début, c’était mal compris car les gens pensaient que c’était sale==, reconnaît l’élue. ==Mais aujourd’hui, on voit des petites fleurs réapparaître et je ne reçois plus de courriers== ».
+Dans l’ensemble des espaces verts de la ville de Toulouse, ==les pelouses tondues régulièrement laissent place à 150 hectares de prairies urbaines, plus sauvages==. « En coupant l’herbe, on stoppe le cycle des végétaux. Or si on ne la coupe qu’une fois par an, c’est bon pour l’écosystème et ça permet l’intégration de nouvelles espèces », explique la conseillère municipale en charge des espaces verts. Seul inconvénient, ==le résultat est nettement moins esthétique==. « ==Au début, c’était mal compris car les gens pensaient que c’était sale==, reconnaît l’élue. Mais aujourd’hui, on voit des petites fleurs réapparaître et je ne reçois plus de courriers ».
 
 **Question 26.** Pourquoi les gens écrivaient-ils à la conseillère municipale à propos des espaces verts ?
 
@@ -927,7 +927,7 @@ Across Toulouse’s green spaces, regularly mown lawns are giving way to 150 hec
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Sandrine Mercier et Michel Fonovich ont le voyage dans la peau. Les deux journalistes ont longtemps exploré le monde avant d’écrire un livre ensemble. Ils sont partis vivre ailleurs est constitué ==des histoires d’une trentaine d’expatriés et d’autant de destins et de trajectoires==. Les auteurs sont allés chercher ==des personnages tous très différents== mais toujours touchants et sincères en racontant leurs parcours lointains – ==l’appel du large, les premiers pas, les déceptions, le rapport à la France, la découverte des autres==... C’est certainement ce qui unit tous ces Français du bout du monde, par-delà leurs différences et leurs expériences : une ouverture d’esprit, une volonté de partager et, au final, une richesse et une joie de vivre communicative.
+Sandrine Mercier et Michel Fonovich ont le voyage dans la peau. Les deux journalistes ont longtemps exploré le monde avant d’écrire un livre ensemble. Ils sont partis vivre ailleurs est constitué ==des histoires d’une trentaine d’expatriés et d’autant de destins et de trajectoires==. Les auteurs sont allés chercher ==des personnages tous très différents== mais toujours touchants et sincères en racontant leurs parcours lointains – l’appel du large, les premiers pas, les déceptions, le rapport à la France, la découverte des autres... C’est certainement ce qui unit tous ces Français du bout du monde, par-delà leurs différences et leurs expériences : une ouverture d’esprit, une volonté de partager et, au final, une richesse et une joie de vivre communicative.
 
 **Question 25.** D'après l'auteur de cet article, quelle est la particularité de cet ouvrage ?
 
@@ -1049,7 +1049,7 @@ In its ongoing fight against illiteracy, the Au Cœur des Mots association is tr
 <summary>Document et question</summary>
 
 La crèche Tanger a rouvert ses portes
-Après un an de travaux, la crèche municipale Tanger accueille à nouveau depuis mai dernier des enfants de 3 mois à 3 ans. ==Elle a été complètement réaménagée et ses capacités d’accueil ont été augmentées==. ==Elle reçoit à présent 52 enfants==. Un passage permet aux « grands » d’accéder directement au jardin dont le revêtement au sol a été changé. Les enfants ont à leur disposition un nouveau toboggan et un double banc en forme de crocodile.
+Après un an de travaux, la crèche municipale Tanger accueille à nouveau depuis mai dernier des enfants de 3 mois à 3 ans. Elle a été complètement réaménagée et ==ses capacités d’accueil ont été augmentées==. ==Elle reçoit à présent 52 enfants==. Un passage permet aux « grands » d’accéder directement au jardin dont le revêtement au sol a été changé. Les enfants ont à leur disposition un nouveau toboggan et un double banc en forme de crocodile.
 
 **Question 23.** Pourquoi la crèche était-elle en travaux ?
 
@@ -1111,7 +1111,7 @@ After a year of renovations, the municipal Tanger nursery has once again been we
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La voie est libre pour la maire de Paris, mais pas sans embûches. Décidée à déployer 700 km de nouvelles pistes cyclables à Paris d’ici 2020, elle n’entend pas laisser le préfet de police lui mettre des bâtons dans les roues. Or, ==le préfet tire la sonnette d’alarme==, car ==le projet municipal met en péril la capacité d’intervention de ses services en cas de crise majeure== dans certains secteurs de la capitale. Sans nier l’intérêt certain d’une piste cyclable, il estime que ==restreindre la circulation automobile à une seule file au lieu de deux== dans certaines rues ==aboutira à des phénomènes de congestion inquiétants en cas d’urgence==.
+La voie est libre pour la maire de Paris, mais pas sans embûches. Décidée à déployer 700 km de nouvelles pistes cyclables à Paris d’ici 2020, elle n’entend pas laisser le préfet de police lui mettre des bâtons dans les roues. Or, le préfet tire la sonnette d’alarme, car ==le projet municipal met en péril la capacité d’intervention de ses services en cas de crise majeure== dans certains secteurs de la capitale. Sans nier l’intérêt certain d’une piste cyclable, il estime que ==restreindre la circulation automobile à une seule file au lieu de deux== dans certaines rues ==aboutira à des phénomènes de congestion inquiétants en cas d’urgence==.
 
 **Question 22.** Que reproche le préfet de police au projet de la maire de Paris ?
 
@@ -1172,7 +1172,7 @@ The way is clear for the mayor of Paris, but not without obstacles. Determined t
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Rendez-vous majeur de la scène numérique française, ==Les Rencontres de la Pyramide== vous présentent une création révolutionnaire ! Cette année, ==vous êtes invités à vivre une expérience unique== en extérieur et en intérieur : ==exposition dans notre salle== métamorphosée pour l’occasion, ==lancement d’un jeu multimédia grandeur nature dans la ville==, ==spectacle de cirque 3D, rencontres avec les artistes, ateliers innovants==...
+Rendez-vous majeur de la scène numérique française, ==Les Rencontres de la Pyramide== vous présentent une création révolutionnaire ! Cette année, vous êtes invités à vivre une expérience unique en extérieur et en intérieur : ==exposition dans notre salle== métamorphosée pour l’occasion, lancement d’un jeu multimédia grandeur nature dans la ville, ==spectacle de cirque 3D, rencontres avec les artistes, ateliers innovants==...
 
 **Question 21.** Qu'annonce cette publicité ?
 
@@ -1302,7 +1302,7 @@ De : Camping « Les Barques »
 À : Madame Baril
 Objet : Réservation
 Madame,
-==Suite à votre demande==, nous vous informons que nous avons ==un emplacement disponible== pour la semaine du 10 au 17 août.
+Suite à votre demande, nous vous informons que nous avons un emplacement disponible pour la semaine du 10 au 17 août.
 ==Merci de confirmer rapidement votre venue==.
 Je vous rappelle que ==les réservations se font uniquement par Internet==.
 Cordialement,
@@ -1374,7 +1374,7 @@ The management of Les Barques campsite
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Infirmières, boulangers, chauffeurs de taxi : traditionnellement. Ce sont des métiers de la nuit. Aujourd’hui, compétitivité oblige, d’autres travailleurs se joignent à eux : des hommes d’affaires connectés avec l’Asie à 2 heures du matin, des caissières dans des commerces ouverts après 20 h, des ouvriers dans l’industrie. Or, ==le travail de nuit a un prix==. ==Bien que mieux rétribué en argent et/ou jours de congés, il a des effets souvent dramatiques== : ==Temps Présent a suivi quatre salariés de la nuit dont la fatigue accumulée perturbe la santé, l’humeur et la vie privée==. — D’après www.tsr.ch
+Infirmières, boulangers, chauffeurs de taxi : traditionnellement. Ce sont des métiers de la nuit. Aujourd’hui, compétitivité oblige, d’autres travailleurs se joignent à eux : des hommes d’affaires connectés avec l’Asie à 2 heures du matin, des caissières dans des commerces ouverts après 20 h, des ouvriers dans l’industrie. Or, le travail de nuit a un prix. Bien que mieux rétribué en argent et/ou jours de congés, il a des effets souvent dramatiques : Temps Présent a suivi ==quatre salariés de la nuit dont la fatigue accumulée perturbe la santé, l’humeur== et la vie privée. — D’après www.tsr.ch
 
 **Question 18.** Quel aspect du travail de nuit le document va-t-il présenter ?
 
@@ -1435,7 +1435,7 @@ Nurses, bakers, taxi drivers: traditionally, these are night jobs. Today, as com
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Les soldes démarrent ce mercredi== à Paris et dans la moitié des départements, ==une date précoce qui exaspère les commerçants==, ==obligés de solder les vêtements à peine mis en vente==. Malgré cette polémique, les commerçants acceptent le jeu car ils comptent sur les soldes qui représentent 10% des ventes textiles de l’année.
+Les soldes démarrent ce mercredi à Paris et dans la moitié des départements, ==une date précoce qui exaspère les commerçants==, ==obligés de solder les vêtements à peine mis en vente==. Malgré cette polémique, les commerçants acceptent le jeu car ils comptent sur les soldes qui représentent 10% des ventes textiles de l’année.
 
 **Question 17.** Cette année, les commerçants sont mécontents car les soldes...
 
@@ -1495,7 +1495,7 @@ The sales start this Wednesday in Paris and half of France’s departments, an e
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Il y a beaucoup d’avantages, démontrés par les faits, à choisir la Suisse pour y effectuer ses études ou une partie de celles-ci. ==La qualité de vie, celle des formations dispensées même si elles sont souvent chères==, la situation géographique et l’ouverture internationale du pays... Du côté des défauts, mentionnons le fait que toutes les filières et formations ne sont pas représentées, ce qui est le cas dans la plupart des petits pays.
+Il y a beaucoup d’avantages, démontrés par les faits, à choisir la Suisse pour y effectuer ses études ou une partie de celles-ci. ==La qualité== de vie, ==celle des formations dispensées== même si elles sont souvent chères, la situation géographique et l’ouverture internationale du pays... Du côté des défauts, mentionnons le fait que toutes les filières et formations ne sont pas représentées, ce qui est le cas dans la plupart des petits pays.
 
 **Question 16.** Quel avantage présente l'enseignement supérieur dans ce pays (Suisse) ?
 
@@ -1556,7 +1556,7 @@ There are many proven advantages to choosing Switzerland for all or part of one�
 <summary>Document et question</summary>
 
 Madame,
-Je suis étudiant en français langue étrangère. Je suis passionné par la lecture et les arts. ==J’aimerais faire un stage dans votre maison d’édition afin de mieux connaître ce domaine professionnel==. J’ai déjà plusieurs expériences comme libraire dans mon pays d’origine, la Norvège. Je suis responsable, dynamique et motivé.
+Je suis étudiant en français langue étrangère. Je suis passionné par la lecture et les arts. ==J’aimerais faire un stage dans votre maison d’édition== afin de mieux connaître ce domaine professionnel. J’ai déjà plusieurs expériences comme libraire dans mon pays d’origine, la Norvège. Je suis responsable, dynamique et motivé.
 Dans l’attente d’une réponse de votre part, veuillez accepter, Madame, l’expression de mes sincères salutations.
 Jörg Hans.
 
@@ -1621,7 +1621,7 @@ Jörg Hans.
 <summary>Document et question</summary>
 
 Bonjour Nathalie,
-J’ai bien reçu votre message téléphonique. Je pense arriver en avance ==mardi prochain et pouvoir passer dans votre bureau avant 10 heures==, ==si cela vous convient==, pour parler du projet de mission de David. ==Sinon, je serai également présente dans vos locaux mercredi==. ==Il est absolument nécessaire que nous nous rencontrions avant la fin de la semaine prochaine== car je dois récupérer les copies des évaluations du stage qui a eu lieu le mois dernier.
+J’ai bien reçu votre message téléphonique. Je pense arriver en avance ==mardi prochain et pouvoir passer dans votre bureau avant 10 heures==, ==si cela vous convient==, pour parler du projet de mission de David. ==Sinon, je serai également présente dans vos locaux mercredi==. Il est absolument nécessaire que nous nous rencontrions avant la fin de la semaine prochaine car je dois récupérer les copies des évaluations du stage qui a eu lieu le mois dernier.
 Cordialement,
 Hélène.
 
@@ -1685,7 +1685,7 @@ Hélène.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Je ne suis pas journaliste, mais ==quand on aime quelque chose, on veut le faire découvrir aux autres==. ==Mon émission consacrée au jazz et au blues== existe depuis sept ans ! C’est avant tout une façon d’amener les gens sur son terrain, sur les choses qu’on aime et de ==leur faire comprendre pourquoi on les aime==, ==leur donner envie d’en savoir plus==. Et voilà, ==j’ai trouvé la radio comme vecteur== et j’aime ça, mais je ne suis qu’un simple musicien-animateur.
+Je ne suis pas journaliste, mais ==quand on aime quelque chose, on veut le faire découvrir aux autres==. Mon émission consacrée au jazz et au blues existe depuis sept ans ! C’est avant tout une façon d’amener les gens sur son terrain, sur les choses qu’on aime et de ==leur faire comprendre pourquoi on les aime==, ==leur donner envie d’en savoir plus==. Et voilà, ==j’ai trouvé la radio comme vecteur== et j’aime ça, mais je ne suis qu’un simple musicien-animateur.
 
 **Question 13.** Pour quelle raison cet homme fait-il de la radio ?
 
@@ -1878,7 +1878,7 @@ The principal
 À : slira@perso.fr
 Objet : Formation à l’informatique
 Mademoiselle Brun,
-==Nous avons bien enregistré votre dossier en ligne==. Pour votre participation à notre prochain stage de formation, ==nous vous attendons donc le 12 octobre== à 9 heures. Nous vous rappelons que ==la présentation de vos diplômes est obligatoire==.
+Nous avons bien enregistré votre dossier en ligne. Pour votre participation à notre prochain stage de formation, nous vous attendons donc le 12 octobre à 9 heures. Nous vous rappelons que ==la présentation de vos diplômes est obligatoire==.
 Cordialement,
 Muriel Simonet
 
@@ -1946,7 +1946,7 @@ Muriel Simonet
 <summary>Document et question</summary>
 
 Bonjour Ahmed,
-Ce message pour te rappeler la réunion de lundi. ==Nous commanderons des paniers repas pour le midi== car la séance peut durer longtemps : les dossiers à traiter sont nombreux. ==Peux-tu en informer les personnes des services concernés== ?
+Ce message pour te rappeler la réunion de lundi. Nous commanderons des paniers repas pour le midi car la séance peut durer longtemps : les dossiers à traiter sont nombreux. ==Peux-tu en informer les personnes des services concernés== ?
 Merci d’avance. À lundi,
 Pierre
 
@@ -2012,7 +2012,7 @@ Pierre
 <summary>Document et question</summary>
 
 ==GRAND JEU JARDIMARCHÉ==
-Vous pensez avoir ==le plus beau jardin== ? ==Envoyez une photo== à grandjeu@jardimarche.com. ==Trois gagnants recevront un chèque de 500 euros== valable dans tous nos magasins.
+Vous pensez avoir le plus beau jardin ? ==Envoyez une photo== à grandjeu@jardimarche.com. ==Trois gagnants== recevront un chèque de 500 euros valable dans tous nos magasins.
 
 **Question 8.** Que propose Jardimarché ?
 
@@ -2138,7 +2138,7 @@ Solange Lafert (Customer Relations).
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le centre de Branféré a ouvert ses portes au printemps dernier dans un parc de Bretagne. ==Des classes du primaire y sont invitées==. ==Les élèves y apprennent, pendant quelques jours, à connaître et respecter la nature==.
+Le centre de Branféré a ouvert ses portes au printemps dernier dans un parc de Bretagne. Des classes du primaire y sont invitées. ==Les élèves y apprennent, pendant quelques jours, à connaître et respecter la nature==.
 
 **Question 6.** Qu'apprend-on sur le centre de Branféré ?
 
@@ -2198,7 +2198,7 @@ The Branféré centre opened last spring in a park in Brittany. Primary-school c
 <summary>Document et question</summary>
 
 ==À bord du Tip Top, le plus grand bateau du bassin d’Arcachon==, laissez-vous guider pour ==2h30 de promenade au gré des vents et des courants marins==.
-==Départ de la jetée Thiers== tous les jours en juillet et août, ==en fonction des horaires de la marée==.
+Départ de la jetée Thiers tous les jours en juillet et août, en fonction des horaires de la marée.
 Renseignez-vous la veille.
 Prix : 25 € par personne, 28 passagers maximum par croisière
 
@@ -2264,7 +2264,7 @@ Price: €25 per person, maximum 28 passengers per cruise.
 <summary>Document et question</summary>
 
 Vous souhaitez améliorer votre niveau en langue étrangère ?
-Le Conseil de l’Europe ==offre à ses salariés des formations dans les langues des pays de l’Union européenne==. ==Inscrivez-vous dès maintenant pour les cours d’italien et d’allemand==.
+Le Conseil de l’Europe ==offre à ses salariés des formations== dans les langues des pays de l’Union européenne. Inscrivez-vous dès maintenant pour ==les cours d’italien et d’allemand==.
 
 **Question 4.** Qu'est-ce que le Conseil de l'Europe propose à ses employés ?
 
@@ -2386,7 +2386,7 @@ Claude, your teacher, welcomes you to a comfortable apartment in Montmartre. On 
 <summary>Document et question</summary>
 
 Marie,
-==Appelez l’agence de voyage== et ==prenez une place pour le directeur sur le vol Paris-Marseille de demain==, SVP.
+Appelez l’agence de voyage et ==prenez une place pour le directeur sur le vol Paris-Marseille de demain==, SVP.
 Le n° de l’agence : 01 22 35 53 46
 Merci.
 A. Delmont
@@ -2452,7 +2452,7 @@ A. Delmont
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==500 euros/mois== : ==location deux pièces==, ==cuisine==, vue sur mer.
+500 euros/mois : ==location deux pièces==, ==cuisine==, vue sur mer.
 
 **Question 1.** Que présente cette annonce ?
 

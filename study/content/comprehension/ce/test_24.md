@@ -135,9 +135,9 @@ In short, thanks to that smartphone, you can constantly watch the fruits of othe
 
 Inexorablement, la cravate perd de sa superbe. Un abandon progressif constaté par Serge Carreira, maître de conférences à Sciences Po Paris et spécialiste du luxe et de la mode : on l’impose de moins en moins de manière systématique à tout le monde au sein d’une entreprise.
 
-Toutefois, il existe des secteurs qui résistent à la tendance. ==Dans le monde de la finance, dans la haute administration, la cravate reste quelque chose de statutaire==, estime Serge Carreira. ==C’est un symbole d’autorité et de respect vis-à-vis de ses interlocuteurs, de ses clients==…
+Toutefois, il existe des secteurs qui résistent à la tendance. Dans le monde de la finance, dans la haute administration, la cravate reste quelque chose de statutaire, estime Serge Carreira. C’est un symbole d’autorité et de ==respect vis-à-vis de ses interlocuteurs, de ses clients==…
 
-Un formalisme qui n’est pas toujours très bien compris par les principaux intéressés : Josselin travaille pour une banque d’entreprise, ==il n’est pas en contact avec les clients et pourtant il doit se plier à la règle==.
+Un formalisme qui n’est pas toujours très bien compris par les principaux intéressés : Josselin travaille pour une banque d’entreprise, il n’est pas en contact avec les clients et pourtant il doit se plier à la règle.
 
 **Question 38.** Pourquoi certains continuent-ils à porter la cravate au travail ?
 
@@ -202,9 +202,9 @@ The people most directly affected don’t always understand this formality: Joss
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le Monde de l’éducation a atteint son ambition : devenir la référence nationale en matière d’enseignement. Un succès confirmé par une récente enquête qui nous crédite d’==un taux de satisfaction exceptionnellement élevé==.
+Le Monde de l’éducation a atteint son ambition : devenir la référence nationale en matière d’enseignement. Un succès confirmé par une récente enquête qui nous crédite d’un taux de satisfaction exceptionnellement élevé.
 
-==Mais nos abonnés sont souvent des établissements scolaires==… où Le Monde de l’éducation est ==le magazine français le plus « photocopillé » : environ 40 000 exemplaires vendus pour plus d’un million cent mille lecteurs== ! ==Un écart ventes-lectorat devenu insupportable==.
+Mais nos abonnés sont souvent des établissements scolaires… où Le Monde de l’éducation est ==le magazine français le plus « photocopillé » : environ 40 000 exemplaires vendus pour plus d’un million cent mille lecteurs== ! ==Un écart ventes-lectorat devenu insupportable==.
 
 Depuis 1974, Le Monde de l’éducation a accompli de nombreuses transformations. Après trente-quatre ans au service de l’éducation, votre magazine va vivre sa mue la plus importante. De mensuel payant vendu en kiosques ou par abonnement, il va devenir un supplément gratuit proposé avec le quotidien Le Monde.
 
@@ -275,7 +275,7 @@ Le Monde de l’éducation has undergone many changes since 1974. After thirty-f
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==On connaît Cézanne surtout pour ses paysages==, mais le Musée d’Orsay montre, pour la première fois, ==une partie méconnue de l’œuvre== de l’artiste. On y croisera ainsi ==le visage de son épouse, seul motif autant étudié par le peintre que la montagne Sainte-Victoire==.
+On connaît Cézanne surtout pour ses paysages, mais le Musée d’Orsay montre, pour la première fois, une partie méconnue de l’œuvre de l’artiste. On y croisera ainsi ==le visage de son épouse==, seul motif autant étudié par le peintre que la montagne Sainte-Victoire.
 
 Au fil des versions, Hortense Fiquet devient l’objet d’une recherche plastique, de mise en scène et de ==géométrisation des formes==. Mais ==Cézanne peut aussi avoir le pinceau cruel==. Dès ses débuts, ==les figures de son père et de sa mère sont tourmentées==. ==Lui-même se représente à 27 ans, patibulaire, et le regard injecté de sang==.
 
@@ -349,7 +349,7 @@ Towards the end of his life, Cézanne chooses unnamed people from the countrysid
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’homme est de noir vêtu. Son crâne, nu, joue avec la lumière. Tout est dit, tout est là, dans ce jeu d’ombre et de clarté qui fait d’==un bâtisseur un poète==. ==Jean Nouvel façonne le mystère pour insuffler du vivant aux édifices au cœur de pierre et bâtit sans dénaturer.==
+L’homme est de noir vêtu. Son crâne, nu, joue avec la lumière. Tout est dit, tout est là, dans ce jeu d’ombre et de clarté qui fait d’un bâtisseur un poète. Jean Nouvel façonne le mystère pour insuffler du vivant aux édifices au cœur de pierre et ==bâtit sans dénaturer.==
 
 Cet architecte éclairé n’érige rien, il convie cette émotion, suscite une apparition. Pour sa dernière création, l’œil découvre une ville-musée aux formes douces, un dôme qui semble né des mains d’une dentellière. ==Le dôme repose sur quatre piliers pour gagner en légèreté et s’allier au paysage, trait d’union avec les nuages.==
 
@@ -418,9 +418,9 @@ This enlightened architect puts up no mere structures. He invites us to feel tha
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Sur la côte de la Tanzanie, la petite bourgade de Pangani s’organise autour de ==son fleuve éponyme dont l’eau est de plus en plus viciée==, même s’il participe à lui donner des allures d’éden. ==Le fleuve a pourtant été, depuis des décennies, la principale raison de vivre dans la région==, ==fournissant eau fraîche et travail aux pêcheurs==.
+Sur la côte de la Tanzanie, la petite bourgade de Pangani s’organise autour de ==son fleuve éponyme dont l’eau est de plus en plus viciée==, même s’il participe à lui donner des allures d’éden. Le fleuve a pourtant été, depuis des décennies, la principale raison de vivre dans la région, ==fournissant eau fraîche et travail aux pêcheurs==.
 
-Dans son reportage, ==Federico Romano dévoile son ambivalence==. Alors que Pangani est paradisiaque, calme et bordée de palmiers, il y a comme un ennemi invisible : ==les gens y boivent tous l’eau du fleuve, parce qu’ils n’ont tout simplement pas d’autre solution, alors que celle-ci n’a plus rien à voir avec de l’eau douce==.
+Dans son reportage, Federico Romano dévoile son ambivalence. Alors que Pangani est paradisiaque, calme et bordée de palmiers, il y a comme un ennemi invisible : ==les gens y boivent tous l’eau du fleuve, parce qu’ils n’ont tout simplement pas d’autre solution==, alors que celle-ci n’a plus rien à voir avec de l’eau douce.
 
 **Question 34.** Qu’apprend-on sur le fleuve Pangani à la lecture de cet article ?
 
@@ -619,7 +619,7 @@ She also argued that children’s literature isn’t “a lesser form of culture
 
 Ma chère Amélie,
 
-Merci pour la lettre. Je suis contente que ==tu te plaises dans la nouvelle résidence==. Il faut dire que le soleil et la proximité de la mer rendent la vie plus agréable. ==Ta proposition me fait plaisir et je pense pouvoir te rejoindre bientôt.== ==Cela ne me gêne pas que les travaux ne soient pas terminés dans la maison== et ==je me réjouis de pouvoir profiter de la plage et de ton jardin==.
+Merci pour la lettre. Je suis contente que tu te plaises dans la nouvelle résidence. Il faut dire que le soleil et la proximité de la mer rendent la vie plus agréable. Ta proposition me fait plaisir et je pense pouvoir te rejoindre bientôt. Cela ne me gêne pas que ==les travaux ne soient pas terminés dans la maison== et je me réjouis de pouvoir profiter de la plage et de ton jardin.
 
 Encore mille mercis.
 Florence
@@ -689,7 +689,7 @@ Florence
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Paul Bocuse n’était pas le plus créatif ni le meilleur technicien== de cette génération de chefs d’exception qui a vu éclore des cuisiniers de renommée internationale. ==Mais il avait une vision, du culot et un véritable talent de meneur.==
+Paul Bocuse n’était pas le plus créatif ni le meilleur technicien de cette génération de chefs d’exception qui a vu éclore des cuisiniers de renommée internationale. Mais ==il avait une vision, du culot et un véritable talent de meneur.==
 
 Histoire de donner une stature plus imposante aux cuisiniers, il a lancé la mode de la fameuse veste blanche « grand chef », avec le nom brodé sur la poitrine et le port de la toque démesurée qui évoque la coiffe des pharaons.
 
@@ -766,7 +766,7 @@ Plus de 40 % des espèces d’insectes sont en déclin et un tiers sont menacés
 
 Leur disparition « aura des conséquences catastrophiques à la fois pour les écosystèmes de la planète et pour la survie de l’humanité ».
 
-« ==Si les modes de production alimentaire ne changent pas, les insectes dans leur ensemble s’engageront sur la voie de l’extinction dans quelques décennies== », écrivent les chercheurs.
+« ==Si les modes de production alimentaire ne changent pas, les insectes dans leur ensemble s’engageront sur la voie de l’extinction== dans quelques décennies », écrivent les chercheurs.
 D’après lemonde.fr
 
 **Question 29.** D’après l’article, qu’est-ce qui est à l’origine de la disparition des insectes ?
@@ -833,7 +833,7 @@ Their disappearance “will have catastrophic consequences both for the planet�
 
 L’huile de palme est l’huile la plus produite au monde. Un tiers de nos produits de consommation courante en contient. Or, on lui reproche beaucoup de choses. Elle serait responsable du cholestérol.
 
-Autre problème, environnemental cette fois : ==la culture du palmier à huile étant très rentable, les surfaces de plantation ne cessent d’augmenter==, souvent en lieu et place des forêts. ==Il existe pourtant d’autres huiles qui peuvent la remplacer, mais c’est une solution plus onéreuse pour les industriels du secteur agro-alimentaire.==
+Autre problème, environnemental cette fois : ==la culture du palmier à huile étant très rentable, les surfaces de plantation ne cessent d’augmenter==, souvent en lieu et place des forêts. Il existe pourtant d’autres huiles qui peuvent la remplacer, mais c’est une solution plus onéreuse pour les industriels du secteur agro-alimentaire.
 
 **Question 28.** Pourquoi l’huile de palme est-elle produite massivement ?
 
@@ -901,7 +901,7 @@ Renaissance : un mot porteur de sens à de nombreux égards
 
 Historiquement, elle symbolise le passage vers une ère nouvelle, créatrice, effervescente. Un retour aux sources et des artistes humanistes nourris par l’idée de temps nouveaux faits d’espoir et de confiance en l’homme. Ces multiples lectures ont été ==source d’inspiration pour la nouvelle collection==. C’est aussi l’énergie nouvelle, un regain de vitalité.
 
-==Avec une ligne plus urbaine, hommes et femmes trouveront dans des coupes près du corps aux couleurs toniques des tenues à leurs mesures pour affronter l’hiver== avec sourire et imagination.
+Avec une ligne plus urbaine, ==hommes et femmes trouveront dans des coupes près du corps aux couleurs toniques des tenues à leurs mesures== pour affronter l’hiver avec sourire et imagination.
 
 **Question 27.** D’où est tiré ce texte ?
 
@@ -1103,11 +1103,11 @@ SEND US YOUR MESSAGES AND WE’LL PUBLISH THEM.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Fixer des limites strictes à la pêche, c’est l’action que va mener l’Australie afin de protéger la vie aquatique.==
+==Fixer des limites strictes à la pêche, c’est l’action que va mener l’Australie== afin de protéger la vie aquatique.
 
 « Il est temps que la planète franchisse une nouvelle étape dans la protection des océans », a déclaré le ministre australien de l’Environnement.
 
-==La création d’un réseau de parcs naturels aura un impact sur le secteur de la pêche commerciale qui recevra 79,2 millions d’euros en contrepartie.==
+==La création d’un réseau de parcs naturels== aura un impact sur le secteur de la pêche commerciale qui recevra 79,2 millions d’euros en contrepartie.
 
 La fondation australienne pour la protection de l’environnement a qualifié cette annonce d’« historique », mais elle a souligné que plusieurs zones restaient menacées par l’exploitation humaine des ressources naturelles.
 
@@ -1180,9 +1180,9 @@ The Australian environmental protection foundation called the announcement “hi
 
 Éducation numérique
 
-Il n’y a presque plus aujourd’hui de manuel scolaire qui paraisse sans avoir une double traduction, numérique et en ligne. C’est devenu le standard de la production au terme d’une mutation très rapide. Mais cependant, ==nous restons en proximité forte avec le manuel classique==.
+Il n’y a presque plus aujourd’hui de manuel scolaire qui paraisse sans avoir une double traduction, numérique et en ligne. C’est devenu le standard de la production au terme d’une mutation très rapide. Mais cependant, nous restons en proximité forte avec le manuel classique.
 
-==De nouvelles applications qui seraient déconnectées du livre papier ne nous paraissent pas encore à ce stade conformes à notre mission, ni répondre aux attentes de la majorité des enseignants.== En outre, ==cela ne correspond pas à l’équipement de la très grande majorité des établissements==. Autrement dit, ==les conditions d’un changement d’ensemble ne sont pas réunies==.
+De nouvelles applications qui seraient déconnectées du livre papier ==ne nous paraissent pas encore à ce stade conformes à notre mission, ni répondre aux attentes de la majorité des enseignants==. En outre, ==cela ne correspond pas à l’équipement de la très grande majorité des établissements==. Autrement dit, ==les conditions d’un changement d’ensemble ne sont pas réunies==.
 
 M. Hure, éditeur de manuels scolaires
 
@@ -1253,7 +1253,7 @@ M. Hure, school textbook publisher
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Pendant un an==, la journaliste allemande Greta Taubert a décidé de quitter la société de consommation ==sans quitter son appartement berlinois==. Pendant cette expérience, ==elle a bu, mangé, s’est habillée sans payer== : elle a échangé jupes et pantalons avec ses voisines, planté des légumes dans un jardin collectif. Pour ses vacances, elle est allée chez des amis en faisant de l’auto-stop.
+==Pendant un an==, la journaliste allemande Greta Taubert a décidé de quitter la société de consommation sans quitter son appartement berlinois. Pendant cette expérience, ==elle a bu, mangé, s’est habillée sans payer== : elle a échangé jupes et pantalons avec ses voisines, planté des légumes dans un jardin collectif. Pour ses vacances, elle est allée chez des amis en faisant de l’auto-stop.
 
 « ==Aujourd’hui, je suis contente de ne plus vivre aussi radicalement, c’était difficile==, mais je cherche à intégrer dans mon quotidien ce que j’ai appris », explique-t-elle.
 
@@ -1323,9 +1323,9 @@ Paris, le 13 mars
 
 Madame, Monsieur,
 
-Ce courrier fait suite à mon achat d’un téléphone le 5 mars dernier. Après réflexion, ==je souhaiterais le rendre, car j’ai finalement décidé d’acheter un appareil avec messagerie intégrée==.
+Ce courrier fait suite à mon achat d’un téléphone le 5 mars dernier. Après réflexion, ==je souhaiterais le rendre==, car j’ai finalement décidé d’acheter un appareil avec messagerie intégrée.
 
-==Ainsi, je vous prie de bien vouloir me restituer la somme de 80 euros, correspondant à la somme versée le 5 mars par chèque.==
+Ainsi, ==je vous prie de bien vouloir me restituer la somme de 80 euros, correspondant à la somme versée== le 5 mars par chèque.
 
 Dans l’attente de votre réponse, je vous transmets, Madame, Monsieur, mes meilleures salutations.
 
@@ -1404,7 +1404,7 @@ André Cellier
 
 À l’ère des réseaux sociaux, ==il n’y a pas une table où les convives ne dégainent leur smartphone pour « poster » immédiatement leur assiette==. ==Peu importe qu’elle refroidisse, que ce soit bon ou pas.== Sur la toile, la cuisine est devenue l’univers le plus plébiscité avec le voyage.
 
-Et même si la vue des mets est un avant-goût du plaisir, réduire la cuisine à une galerie de natures mortes, aussi belles soient-elles, n’est pas sans interroger. « Pour moi, ==la bonne cuisine, c’est quand on soulève le couvercle, que ça fume, que ça sent bon et qu’on peut se resservir== », disait le grand cuisinier Paul Bocuse. ==Pour les réseaux sociaux, c’est un plat qui en met plein la vue et qu’on vous sert sur écran plat.==
+Et même si la vue des mets est un avant-goût du plaisir, réduire la cuisine à une galerie de natures mortes, aussi belles soient-elles, n’est pas sans interroger. « Pour moi, la bonne cuisine, c’est quand on soulève le couvercle, que ça fume, que ça sent bon et qu’on peut se resservir », disait le grand cuisinier Paul Bocuse. ==Pour les réseaux sociaux, c’est un plat qui en met plein la vue et qu’on vous sert sur écran plat.==
 D’après lefigaro.fr
 
 **Question 20.** Qu’apprend-on dans cet article ?
@@ -1471,7 +1471,7 @@ And even if the sight of food gives us a foretaste of the pleasure to come, redu
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Des études de marché récentes montrent que les frites signent leur grand retour. Leur cote de popularité ne se dément pas, mais ==elles doivent être préparées dans les règles de l’art== : ==pour des frites dorées, moelleuses dedans, croquantes dehors, il faut les cuire puis les frire en deux temps==.
+Des études de marché récentes montrent que les frites signent leur grand retour. Leur cote de popularité ne se dément pas, mais elles doivent être préparées dans les règles de l’art : ==pour des frites dorées, moelleuses dedans, croquantes dehors, il faut les cuire puis les frire en deux temps==.
 
 Si la Belgique et la France s’en disputent la paternité, on n’en a toujours pas trouvé l’origine. Avec le bond spectaculaire du burger dont elles sont l’accompagnement idéal, les frites sont fortement consommées au restaurant.
 
@@ -1536,7 +1536,7 @@ Although Belgium and France both claim to have invented them, their origins have
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La question de ==l’orientation== est fondamentale et se pose inévitablement ==au moment de commencer des études universitaires==. Comment faire le bon choix ? Sur quelles bases ? ==Quel parcours sera le mieux adapté à la personnalité scolaire et psychologique ? Aux capacités de l’étudiant== ?
+La question de l’orientation est fondamentale et se pose inévitablement au moment de commencer des études universitaires. Comment faire le bon choix ? Sur quelles bases ? ==Quel parcours sera le mieux adapté== à la personnalité scolaire et psychologique ? Aux capacités de l’étudiant ?
 
 Un livre, édité par le magazine L’Étudiant, ==propose une démarche progressive qui aide à définir un projet en fonction des goûts et d’un objectif professionnel==.
 
@@ -1605,7 +1605,7 @@ A book published by the magazine L’Étudiant offers a step-by-step approach to
 
 Dans les quartiers populaires de Kinshasa, ==il crée des tableaux en relief à partir des déchets trouvés dans la ville==.
 
-Certains le prennent pour un fou, d’autres pour un génie. Yeux perçants, mains agiles, jambes déformées par la polio, ==Emmanuel Botalatala est appelé le « ministre des poubelles »==. Ce poste n’est pas officiel, ==c’est son nom d’artiste==.
+Certains le prennent pour un fou, d’autres pour un génie. Yeux perçants, mains agiles, jambes déformées par la polio, Emmanuel Botalatala est appelé le « ministre des poubelles ». Ce poste n’est pas officiel, c’est son nom d’artiste.
 
 Le documentaire qui lui est consacré présente le rôle qu’un artiste et sa vision peuvent jouer dans une capitale en pleine mutation.
 
@@ -1674,9 +1674,9 @@ The documentary about him shows the role an artist and his vision can play in a 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Inauguré en décembre 2012 dans le nord de la France, le musée du Louvre-Lens célèbre ses 5 ans avec une programmation spéciale. L’ambition initiale était d’==attirer un public différent de celui du célèbre musée du Louvre à Paris==.
+Inauguré en décembre 2012 dans le nord de la France, le musée du Louvre-Lens célèbre ses 5 ans avec une programmation spéciale. L’ambition initiale était d’==attirer un public différent== de celui du célèbre musée du Louvre à Paris.
 
-==L’objectif est atteint : 65 % des visiteurs sont originaires de la région du Nord==, 18 % sont ouvriers ou employés et ==plus de la moitié d’entre eux déclarent aller rarement au musée==. À l’occasion de cet anniversaire, ==une quarantaine de nouveaux chefs-d’œuvre du Louvre-Paris y seront exposés==.
+==L’objectif est atteint : 65 % des visiteurs sont originaires de la région du Nord==, 18 % sont ouvriers ou employés et plus de la moitié d’entre eux déclarent aller rarement au musée. À l’occasion de cet anniversaire, une quarantaine de nouveaux chefs-d’œuvre du Louvre-Paris y seront exposés.
 
 **Question 16.** Qu’apprend-on sur le Louvre-Lens ?
 
@@ -1741,9 +1741,9 @@ It has achieved its goal: 65% of visitors come from the surrounding region in no
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Lundi prochain, en France, ==les librairies organisent une soirée du livre de jeunesse==.
+Lundi prochain, en France, les librairies organisent une soirée du livre de jeunesse.
 
-Au programme, des activités pour enfants et ==des dégustations de desserts==. On pourra aussi ==voir sur grand écran les princes et princesses du cinéma==.
+Au programme, des activités pour enfants et ==des dégustations de desserts==. On pourra aussi voir sur grand écran les princes et princesses du cinéma.
 
 **Question 15.** Que pourra-t-on faire aux soirées du livre de jeunesse ?
 
@@ -1806,11 +1806,11 @@ The programme includes activities for children and dessert tastings. Visitors wi
 <details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-Pierre, ==je suis sorti pour une urgence==. ==Tu peux m’attendre au café au coin de la rue==, c’est le plus sympa du quartier. ==Je serai de retour à la maison vers 19 h. Désolé.==
+Pierre, je suis sorti pour une urgence. ==Tu peux m’attendre== au café au coin de la rue, c’est le plus sympa du quartier. ==Je serai de retour à la maison vers 19 h==. Désolé.
 
 Dominique
 
-PS : ==Mon téléphone est cassé== !
+PS : Mon téléphone est cassé !
 
 **Question 14.** Qu’est-ce que Dominique explique à Pierre ?
 
@@ -1877,7 +1877,7 @@ P.S. My phone is broken!
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Clément et Pierre vont participer au tour automobile 4L Trophy au Maroc. ==Ils vont apporter 40 kg de matériel et 10 kg de nourriture à une école.==
+Clément et Pierre vont participer au tour automobile 4L Trophy au Maroc. Ils vont apporter 40 kg de matériel et 10 kg de nourriture à une école.
 
 ==Les deux amis recherchent des solutions pour payer leur voyage.== Vous voulez les aider ?
 c&p@4Ltrophy.fr
@@ -1945,7 +1945,7 @@ c&p@4Ltrophy.fr
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==La librairie des Orgues, à Paris, a récolté 9 000 euros de ses clients afin de financer son déménagement.== ==Un résultat inespéré qui a permis à la librairie de s’agrandir.==
+La librairie des Orgues, à Paris, a récolté 9 000 euros de ses clients ==afin de financer son déménagement.== Un résultat inespéré qui ==a permis à la librairie de s’agrandir.==
 
 Lors de l’inauguration, la librairie a offert un verre à ses généreux donateurs. En fonction du montant de leur participation, ils ont reçu un livre de leur choix ou ont obtenu le statut de client d’or, signifié par une plaque à leur nom sur le mobilier de la librairie.
 
@@ -2014,12 +2014,12 @@ At the opening, the bookshop treated its generous donors to a drink. Depending o
 
 Bienvenue à l’hôtel du Parc
 
-==Notre boutique== vous attend :
+Notre boutique vous attend :
 – ==Bagages==
 – Parfums
 – Bijoux
 – Produits de la région.
-– ==Journaux et magazines==.
+– Journaux et magazines.
 
 **Question 11.** Qu’est-ce qu’on peut acheter dans cette boutique ?
 
@@ -2088,7 +2088,7 @@ Come and visit our shop for:
 
 Vous mangez italien, dansez le flamenco ou apprenez le suédois ?
 
-==Partagez vos prises de vue (portraits, paysages, etc.) qui montrent que l’Europe fait partie de votre vie.== ==Participez au concours « Europe en images ».==
+==Partagez vos prises de vue (portraits, paysages, etc.)== qui montrent que l’Europe fait partie de votre vie. Participez au concours « Europe en images ».
 
 À GAGNER : un séjour à Bruxelles ou un atelier cuisine.
 
@@ -2156,9 +2156,9 @@ Prizes: a stay in Brussels or a cooking workshop.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==La France est le pays d’Europe où il y a le plus d’animaux par habitant.==
+==La France est le pays d’Europe où il y a le plus d’animaux par habitant==.
 
-Chien, chat, poisson, cheval ou même serpent, ==les Français adorent s’occuper d’eux, les nourrir, les sortir et vivre à leurs côtés==.
+Chien, chat, poisson, cheval ou même serpent, les Français adorent s’occuper d’eux, les nourrir, les sortir et vivre à leurs côtés.
 
 **Question 9.** Qu’apprend-on sur les Français et les animaux ?
 
@@ -2287,7 +2287,7 @@ Lesconseilsdeclemence-lyon.fr
 
 ÉCOLE FERRANDI
 
-==Les parents peuvent venir chercher leurs enfants après les cours du matin et du soir== ==sauf si les enfants mangent à l’école ou s’ils font des activités après la classe==.
+==Les parents peuvent venir chercher leurs enfants après les cours du matin et du soir== sauf si les enfants mangent à l’école ou s’ils font des activités après la classe.
 
 ==Tous les enfants doivent avoir quitté l’école à 18 h==.
 
@@ -2361,7 +2361,7 @@ Principal
 
 Le restaurant « L’Esquinade » a réussi son pari : introduire l’atmosphère espagnole dans ses plats.
 
-Si vous voulez ==goûter à l’Espagne contemporaine pour votre pause déjeuner==, cet endroit est pour vous ! ==Tapas, cœurs de canard, jambon serrano et foie gras s’y rencontrent== dans une ambiance chaleureuse, nous faisant voyager ==entre le sud-ouest de la France et l’Espagne==.
+Si vous voulez ==goûter à l’Espagne contemporaine== pour votre pause déjeuner, cet endroit est pour vous ! ==Tapas, cœurs de canard, jambon serrano et foie gras s’y rencontrent== dans une ambiance chaleureuse, nous faisant voyager ==entre le sud-ouest de la France et l’Espagne==.
 
 **Question 6.** Que propose ce restaurant ?
 
@@ -2424,9 +2424,9 @@ If you fancy a taste of modern Spain on your lunch break, this is the place for 
 <details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-==Examen de biologie==
+Examen de biologie
 
-==Juin== ==à 15 h 30== ==en salle 454==.
+==Juin== à 15 h 30 en salle 454.
 
 **Question 5.** Quelle information manque au sujet de cet examen ?
 
@@ -2490,9 +2490,9 @@ June, at 3:30 p.m. in room 454.
 
 Camille,
 
-==Je ne peux pas te retrouver au concert ce soir==, désolé. Mes enfants sont malades et ==je dois rester avec eux==.
+Je ne peux pas te retrouver au concert ce soir, désolé. Mes enfants sont malades et je dois rester avec eux.
 
-==Viens déjeuner à la maison dimanche.== Je pars bientôt en voyage. ==J’aimerais te voir avant mon départ.==
+==Viens déjeuner à la maison dimanche.== Je pars bientôt en voyage. J’aimerais te voir avant mon départ.
 
 Bises,
 Driss
@@ -2632,8 +2632,8 @@ Pierre
 <details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-==Apprenez une langue étrangère sans aller en classe== !
-L’école Lingua Mobile vous offre plusieurs solutions modernes : ==vous pouvez suivre vos cours par internet, depuis chez vous ou de votre bureau==.
+Apprenez une langue étrangère ==sans aller en classe== !
+L’école Lingua Mobile vous offre plusieurs solutions modernes : vous pouvez ==suivre vos cours par internet==, ==depuis chez vous ou de votre bureau==.
 
 **Question 2.** Quelle est la spécialité de Lingua Mobile ?
 
@@ -2693,7 +2693,7 @@ Learn a foreign language without going to class! Lingua Mobile offers several mo
 
 ATTENTION
 
-==Traversée du parc interdite aux voitures, aux vélomoteurs et aux bicyclettes.==
+Traversée du parc ==interdite aux voitures, aux vélomoteurs et aux bicyclettes==.
 
 **Question 1.** Comment peut-on se promener dans ce parc ?
 

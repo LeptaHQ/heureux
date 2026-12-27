@@ -68,7 +68,7 @@ Les jeux vidéo sont souvent la hantise des parents craignant qu’ils éloignen
 
 Le choix des jeux vidéo est une idée intéressante, parce qu’==elle inscrit l’école dans l’univers de jeunes== qui ont souvent l’impression que cette dernière se situe sur une planète à laquelle ils n’ont pas accès.
 
-Pour autant, en matière de décrochage scolaire, il n’y a pas de gadget miracle : ==un outil n’est efficace que s’il s’inscrit dans le cadre d’une prise en charge des causes profondes du décrochage de chaque élève==.
+Pour autant, en matière de décrochage scolaire, il n’y a pas de gadget miracle : un outil n’est efficace que s’il s’inscrit dans le cadre d’une prise en charge des causes profondes du décrochage de chaque élève.
 
 **Question 39.** Qu’exprime l’auteur de cet article à propos des jeux vidéo à l’école ?
 
@@ -138,11 +138,11 @@ Even so, when it comes to dropping out of school, there’s no magic gadget. A t
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Ça pourrait être une tragédie, avec les meilleurs ingrédients du genre : rencontres hasardeuses ==de personnages abîmés par un lourd passé==, malheurs successifs et révélations inattendues…
+Ça pourrait être une tragédie, avec les meilleurs ingrédients du genre : rencontres hasardeuses de personnages abîmés par un lourd passé, malheurs successifs et révélations inattendues…
 
 Sauf qu’entre le jeune pompier Roméo et l’infirmière Juliette victime de la cruauté de son compagnon, le chemin tracé par Agnès Ledig dans son roman Pars avec lui est plein de pudeur, riche de personnages ordinaires, mais surprenants, vrais, mais imprévisibles, dans une France provinciale qu’on décrit trop peu.
 
-Il y a chez eux ==une envie de dire, d’avouer ce qui fut trop longtemps caché==. ==Ainsi l’histoire se fait-elle peu à peu libération et rédemption==. Avec un art direct et familier de conteuse, ==l’auteure offre à ses personnages un espoir, un bonheur encore possible==.
+==Il y a chez eux une envie de dire, d’avouer ce qui fut trop longtemps caché==. ==Ainsi l’histoire se fait-elle peu à peu libération et rédemption==. Avec un art direct et familier de conteuse, l’auteure offre à ses personnages un espoir, un bonheur encore possible.
 
 **Question 38.** D’après la critique, quel est l’atout principal du roman d’Agnès Ledig ?
 
@@ -292,7 +292,7 @@ Côté (BD)
 
 Adaptée d’un polar de Pierre Siniac, la bande dessinée « Le secret de l’étrangleur » de Jacques Tardi est un succès : sa version en feuilleton, cet été, sous la forme de cinq journaux, tirés à 50 000 exemplaires chacun, avait intrigué les premiers lecteurs, âgés de 15 à 35 ans.
 
-L’album, déjà vendu à 130 000 exemplaires, est remarquable par son originalité. En effet, ==il faut découper les dernières pages du livre pour en connaître la fin== sachant que ==plusieurs dénouements sont…==
+L’album, déjà vendu à 130 000 exemplaires, est remarquable par son originalité. En effet, il faut découper les dernières pages du livre pour en connaître la fin sachant que ==plusieurs dénouements== sont…
 
 **Question 36.** Quelle est la particularité de cette œuvre ?
 
@@ -364,9 +364,9 @@ The collected volume, which has already sold 130,000 copies, stands out for its 
 
 Je suis persuadée que tous les enfants possèdent en eux la volonté de mettre en route leur imaginaire qui les pousse naturellement vers la littérature. Mais si elle n’est pas stimulée, cette force peut s’éteindre.
 
-==C’est la mission de l’école que de sensibiliser les élèves aux grands textes classiques==. Malheureusement, elle y a renoncé. ==Trop souvent, les enseignants ont tendance à penser qu’ils sont réservés à l’élite==.
+==C’est la mission de l’école que de sensibiliser les élèves aux grands textes classiques==. Malheureusement, elle y a renoncé. Trop souvent, ==les enseignants ont tendance à penser qu’ils sont réservés à l’élite==.
 
-==Alors qu’au contraire, l’école devrait donner un accès à la haute culture aux élèves qui arrivent avec un bagage moins fourni que les autres==.
+Alors qu’au contraire, ==l’école devrait donner un accès à la haute culture== aux élèves qui arrivent avec un bagage moins fourni que les autres.
 
 **Question 35.** Selon l’auteur de ce texte, quelle ambition devraient avoir les enseignants ?
 
@@ -438,7 +438,7 @@ On the contrary, schools should give pupils who start out with less cultural bac
 
 De plus en plus de scientifiques s’intéressent au fonctionnement du cerveau des tout-petits. En effet, comprendre le développement normal du cerveau permettra d’aider les bébés touchés par des troubles. Au-delà, ==l’ambition est de découvrir les racines de l’intelligence humaine== : pourquoi l’homme, à la différence des autres espèces animales, peut parler, compter et même envoyer des fusées dans l’espace.
 
-Pendant longtemps, ==ces capacités uniques ont été attribuées à la taille de notre encéphale==. ==Une idée finalement battue en brèche== : ==le cerveau du bébé est bien moins gros que le nôtre ou que celui de nombreux animaux==. ==Et pourtant, les tout-petits apprennent beaucoup de choses, bien plus vite et bien plus facilement que n’importe quel animal ou même que les adultes==.
+Pendant longtemps, ==ces capacités uniques ont été attribuées à la taille de notre encéphale==. ==Une idée finalement battue en brèche== : le cerveau du bébé est bien moins gros que le nôtre ou que celui de nombreux animaux. Et pourtant, les tout-petits apprennent beaucoup de choses, bien plus vite et bien plus facilement que n’importe quel animal ou même que les adultes.
 
 **Question 34.** Qu’apprend-on sur le cerveau humain ?
 
@@ -508,7 +508,7 @@ For a long time, these unique abilities were attributed to the size of our brain
 
 L’apprentissage en Europe
 
-==À l’heure actuelle, l’utilisation des nouvelles technologies de l’information et de la communication (TIC) dans les salles de classe est rare==. ==Les établissements travaillent encore selon un modèle ancien de l’éducation==.
+À l’heure actuelle, l’utilisation des nouvelles technologies de l’information et de la communication (TIC) dans les salles de classe est rare. ==Les établissements travaillent encore selon un modèle ancien de l’éducation==.
 
 Cela signifie que les établissements n’ont pas pu se détacher d’une structure trop rigide : ils fondent leurs ressources d’enseignement sur des manuels, ont peu recours aux connaissances mises à leur portée grâce à la mondialisation et travaillent au sein d’espaces d’apprentissage très spécifiques.
 
@@ -665,7 +665,7 @@ His aim will be to develop his skills by gaining a wide range of experience so h
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Les organisateurs du festival Rock Werchter envisagent de le déplacer dans la région de Limbourg==. Cette perspective inquiète le maire de la ville de Rotselaar, où le festival se tient depuis 1975.
+Les organisateurs du festival Rock Werchter envisagent de le déplacer dans la région de Limbourg. Cette perspective inquiète le maire de la ville de Rotselaar, où le festival se tient depuis 1975.
 
 « La question d’un déménagement pèse sur la plaine du festival, comme un nuage sombre, a affirmé le maire. Toutes les personnes impliquées dans le festival s’interrogent sur leur avenir. ==C’est très ennuyeux pour les professionnels du spectacle de la région qui s’investissent depuis des années et qui risquent d’être renvoyés==. J’espère que la clarté sera faite rapidement.
 
@@ -743,7 +743,7 @@ Depuis plus de deux siècles, les violons fabriqués par le célèbre artisan An
 
 Des spécialistes ont voulu le vérifier par une petite expérience : ils ont demandé à des participants de fermer les yeux et d’écouter des musiciens jouer sur des violons ; ==trois étaient modernes et trois avaient été fabriqués par Stradivari==.
 
-==Que les participants aient ou non une expérience dans le domaine musical, tous ont préféré la sonorité des premiers==.
+Que les participants aient ou non une expérience dans le domaine musical, ==tous ont préféré la sonorité des premiers==.
 
 **Question 30.** À quelle conclusion aboutit cette expérience ?
 
@@ -894,7 +894,7 @@ Les conséquences de l’analphabétisme sont profondes, au point qu’elles peu
 
 À l’échelle de la société, ==dénier le droit à l’éducation c’est hypothéquer le progrès démocratique et social== – et par conséquent, la paix et la sécurité internationales.
 
-En empêchant les enfants de se développer pleinement, ==l’analphabétisme sème d’embûches leur chemin vers l’âge adulte et rend encore plus difficile leur compréhension du monde dans sa diversité aussi bien que des valeurs de paix et d’égalité entre les personnes==. L’analphabétisme prive également l’individu d’autres joies, comme celles de la culture et de l’art en général.
+En empêchant les enfants de se développer pleinement, ==l’analphabétisme== sème d’embûches leur chemin vers l’âge adulte et ==rend encore plus difficile leur compréhension du monde dans sa diversité aussi bien que des valeurs de paix et d’égalité entre les personnes==. L’analphabétisme prive également l’individu d’autres joies, comme celles de la culture et de l’art en général.
 
 **Question 28.** Selon ce texte, que favorise le respect du droit à l’éducation ?
 
@@ -965,11 +965,11 @@ By preventing children from developing fully, illiteracy puts obstacles in their
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Selon plusieurs scientifiques, ==les nouvelles solutions « écologiques », comme la voiture électrique, tendent en fait à accroître l’activité économique et ne pourront pas préserver notre modèle de développement==.
+Selon plusieurs scientifiques, les nouvelles solutions « écologiques », comme la voiture électrique, ==tendent en fait à accroître l’activité économique et ne pourront pas préserver notre modèle de développement==.
 
-Au-delà du double écueil de la fabrication des voitures électriques qui est énergivore et génère beaucoup de déchets, le problème des technologies dites « vertes » est principalement dû à ==l’effet rebond, c’est-à-dire l’augmentation de l’activité globale qu’entraîne toute découverte ou amélioration technologique==.
+Au-delà du double écueil de la fabrication des voitures électriques qui est énergivore et génère beaucoup de déchets, ==le problème des technologies dites « vertes » est principalement dû à l’effet rebond==, c’est-à-dire ==l’augmentation de l’activité globale qu’entraîne toute découverte ou amélioration technologique==.
 
-Ainsi, ==une véritable approche écologique devrait obligatoirement comporter une part de sobriété==, grâce à laquelle le progrès technique servirait une réduction de la consommation.
+Ainsi, une véritable approche écologique devrait obligatoirement comporter une part de sobriété, grâce à laquelle le progrès technique servirait une réduction de la consommation.
 
 **Question 27.** Que pense l’auteur des nouvelles solutions écologiques ?
 
@@ -1046,7 +1046,7 @@ FILM DOCUMENTAIRE
 
 Mères, filles, grand-mères, une poignée de femmes berbères travaillent dur aux tâches domestiques comme à la fabrication de tapis traditionnels. Dans une économie autarcique, ==elles restent sans autonomie financière, ni reconnaissance de leur talent==. ==Elles veulent farouchement s’arracher à leur condition== et offrir études et avenir à leurs enfants.
 
-D’Essaouira sur la côte atlantique, leur parviennent les nouvelles ==de femmes, semblables à elles, qui ont créé des coopératives de production d’huile d’Argan et changé leurs vies==. Taaborth et Erkia partent en exploratrices et éblouies, rapportent à leurs sœurs les images de ce premier voyage hors de leurs montagnes et un espoir.
+D’Essaouira sur la côte atlantique, leur parviennent les nouvelles de femmes, semblables à elles, qui ont créé des coopératives de production d’huile d’Argan et changé leurs vies. Taaborth et Erkia partent en exploratrices et éblouies, rapportent à leurs sœurs les images de ce premier voyage hors de leurs montagnes et un espoir.
 
 **Question 26.** De quoi traite le documentaire sur les femmes berbères ?
 
@@ -1119,15 +1119,15 @@ From Essaouira on the Atlantic coast, news reaches them of women like themselves
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==LES HYPERMARCHÉS ONT 50 ANS==
+LES HYPERMARCHÉS ONT 50 ANS
 
 Souvenir d’un internaute.
 
 L’ébahissement, tout d’abord en découvrant ==ces magasins géants==, ensuite la sensation d’être sans points de repère, la tendance à acheter à tort et à travers. Et l’euphorie, en analysant à la maison le résultat des emplettes, convaincu d’avoir gagné le gros lot, avant de regarder la facture…
 
-==Le lendemain, on fait ses emplettes chez les commerçants habituels==, où, bien sûr, on est accueilli avec des « Bonjour, M. X. comment va le fiston ? », ou « Dites donc, une superbe bavette, ça vous tente ? ».
+Le lendemain, ==on fait ses emplettes chez les commerçants habituels==, où, bien sûr, on est accueilli avec des « Bonjour, M. X. comment va le fiston ? », ou « Dites donc, une superbe bavette, ça vous tente ? ».
 
-==Aujourd’hui, ni bonjour, ni merci==, on vous passe devant à la caisse, on achète des produits sans savoir ce qu’ils contiennent… Et quand on ressort dans la rue, on remarque : « T’as vu, ==le boucher a fermé==. »
+Aujourd’hui, ni bonjour, ni merci, on vous passe devant à la caisse, on achète des produits sans savoir ce qu’ils contiennent… Et quand on ressort dans la rue, on remarque : « T’as vu, ==le boucher a fermé==. »
 
 **Question 25.** Quel est le constat de l’auteur ?
 
@@ -1279,7 +1279,7 @@ Changer de métier : évitez les aléas !
 
 Changer de métier ne doit pas être une décision prise à la légère. Il est important de prendre le temps de déterminer avec précision les raisons qui vous poussent à vouloir faire ce choix. Il est essentiel de bien s’orienter pour la recherche d’un nouveau travail, surtout si vous êtes dans le flou par rapport à vos envies.
 
-==Faire le point sur vos compétences vous permettra de déterminer vers quels secteurs vous pouvez vous diriger==. ==Avoir conscience de vos compétences sera également un plus au moment de vous vendre à un employeur potentiel==.
+==Faire le point sur vos compétences vous permettra de déterminer vers quels secteurs vous pouvez vous diriger==. Avoir conscience de vos compétences sera également un plus au moment de vous vendre à un employeur potentiel.
 
 **Question 23.** Que conseille cet article à ceux qui désirent changer de métier ?
 
@@ -1413,7 +1413,7 @@ But more and more parents want their teenager to stay at home. A smartphone lets
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les bons vieux bancs verts sur les trottoirs parisiens ont de la concurrence. ==Depuis le mois de décembre, sur certains boulevards, un nouveau mobilier urbain a fait son apparition==, avec 12 modèles de banquettes, chaises et tabourets. ==Pour la première fois, la Ville de Paris recueille l’avis des usagers et des riverains==.
+Les bons vieux bancs verts sur les trottoirs parisiens ont de la concurrence. Depuis le mois de décembre, sur certains boulevards, un nouveau mobilier urbain a fait son apparition, avec 12 modèles de banquettes, chaises et tabourets. ==Pour la première fois, la Ville de Paris recueille l’avis des usagers et des riverains==.
 
 Le traditionnel banc en fonte et bois a-t-il encore de l’avenir au milieu de ce mobilier futuriste ?
 
@@ -1480,11 +1480,11 @@ Does the traditional cast-iron and wooden bench still have a future among all th
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Dora Bruder, publié en 1997, est considéré comme l’un des meilleurs romans de Patrick Modiano. L’écrivain aime fouiller l’histoire de la capitale et fréquente de nombreuses bibliothèques. Un jour, ==il tombe sur une annonce parue le 31 décembre 1941 dans Paris-soir== :
+==Dora Bruder==, publié en 1997, est considéré comme l’un des meilleurs romans de Patrick Modiano. L’écrivain aime fouiller l’histoire de la capitale et fréquente de nombreuses bibliothèques. Un jour, ==il tombe sur une annonce== parue le 31 décembre 1941 dans Paris-soir :
 
-« ==On recherche une jeune fille, Dora Bruder==, 15 ans – 1 m 55, visage ovale, yeux gris marron, manteau sport gris. Adresser toute indication à M. et Mme Bruder, 41, boulevard Ornano, Paris. »
+« ==On recherche une jeune fille==, ==Dora Bruder==, 15 ans – 1 m 55, visage ovale, yeux gris marron, manteau sport gris. Adresser toute indication à M. et Mme Bruder, 41, boulevard Ornano, Paris. »
 
-==Modiano va alors s’attacher à lever le mystère de cette disparition en entraînant le lecteur dans les rues du 18e arrondissement==.
+==Modiano va alors s’attacher à lever le mystère de cette disparition== en entraînant le lecteur dans les rues du 18e arrondissement.
 
 **Question 20.** Que fait le journaliste dans cet extrait ?
 
@@ -1819,7 +1819,7 @@ The City of Paris is launching a worldwide competition for innovative urban desi
 
 Amélie,
 
-==Pour le concert ce soir==, on se retrouve à 19 h 30 devant le bar rue Daunou. Il y a un grand restaurant à côté, tout près du théâtre de l’Odéon. ==Le concert commence à 20 h 30==.
+==Pour le concert ce soir==, on se retrouve à 19 h 30 devant le bar rue Daunou. Il y a un grand restaurant à côté, tout près du théâtre de l’Odéon. Le concert commence à 20 h 30.
 
 Sarah
 
@@ -1958,7 +1958,7 @@ Labayle and Chandon
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Selon les résultats d’un sondage, 7 Français sur 10 déclarent acheter régulièrement des produits bio. Avec, par ordre de préférence, les fruits et légumes, le lait et les produits laitiers, les œufs, l’épicerie puis la viande. ==Pour les deux tiers des personnes interrogées, la santé est l’argument prioritaire, devant les considérations écologiques==.
+Selon les résultats d’un sondage, 7 Français sur 10 déclarent acheter régulièrement des produits bio. Avec, par ordre de préférence, les fruits et légumes, le lait et les produits laitiers, les œufs, l’épicerie puis la viande. ==Pour les deux tiers des personnes interrogées, la santé est l’argument prioritaire==, devant les considérations écologiques.
 
 Ce bond de la vente des produits bio doit beaucoup à l’intérêt des grandes surfaces pour ce marché qui rapporte, mais aussi au développement des enseignes spécialisées.
 
@@ -2106,7 +2106,7 @@ The news spread among customers by word of mouth, text message and Facebook. Dur
 
 ==Merci de nous faire une liste : crayons, stylos, gommes, etc.==
 
-Attention ! ==La commande d’encre et de papier d’imprimante est terminée==.
+Attention ! La commande d’encre et de papier d’imprimante est terminée.
 
 **Question 11.** Que doivent faire les employés du service ?
 
@@ -2175,7 +2175,7 @@ Please note! The order for printer ink and paper is closed.
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Vous avez entre 16 et 25 ans et ==vous souhaitez travailler rapidement== ?
+Vous avez entre 16 et 25 ans et vous souhaitez travailler rapidement ?
 
 ==Venez rencontrer des chefs d’entreprise et connaitre les formations existantes== au Salon de l’entreprise, du 3 au 9 avril prochain.
 
@@ -2244,7 +2244,7 @@ Come and meet business owners and find out what training is available at the Bus
 
 Vous pensez avoir le plus beau jardin ? ==Envoyez une photo== à grandjeu@jardimarche.com.
 
-==Trois gagnants recevront un chèque de 500 euros valable dans tous nos magasins==.
+==Trois gagnants== recevront un chèque de 500 euros valable dans tous nos magasins.
 
 **Question 9.** Que propose Jardimarché ?
 
@@ -2384,7 +2384,7 @@ ARRIVAL EXPECTED AROUND NOON OUTSIDE THE MAISON DES ENTREPRISES, BOULEVARD DES P
 
 Vous voulez rire ?
 
-Découvrez ==Mimiquette et Théophilou==, des personnages de bande dessinée que tous les petits adorent ==parce qu’ils sont gais==, ==aiment inventer des jeux== et mettent souvent leurs parents en colère : comme tous les enfants !
+Découvrez Mimiquette et Théophilou, des personnages de bande dessinée que tous les petits adorent ==parce qu’ils sont gais==, aiment inventer des jeux et mettent souvent leurs parents en colère : comme tous les enfants !
 
 **Question 7.** Comment sont les personnages de Mimiquette et Théophilou ?
 
@@ -2447,9 +2447,9 @@ Meet Mimiquette and Théophilou, two comic-strip characters young children love 
 <details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-==Chers parents==,
+Chers parents,
 
-Les élèves de l’école du Centre sont heureux de ==vous inviter à voir la pièce== « Vive les vacances » ==qu’ils ont écrite et qu’ils joueront pour vous== le vendredi 9 mars à 19 heures.
+Les élèves de l’école du Centre sont heureux de ==vous inviter à voir la pièce== « Vive les vacances » qu’ils ont écrite et ==qu’ils joueront pour vous== le vendredi 9 mars à 19 heures.
 
 **Question 6.** Qu’est-ce qu’on propose aux parents ?
 
@@ -2511,7 +2511,7 @@ The pupils of the École du Centre are delighted to invite you to see the play �
 <summary>Document et question</summary>
 
 Salut Samira.
-==La fête du cinéma commence samedi prochain==, ça t’intéresse ? Viens chez moi après le travail vendredi, ==on choisira ce qu’on ira voir samedi ou dimanche==. Réponds-moi vite !
+==La fête du cinéma== commence samedi prochain, ça t’intéresse ? Viens chez moi après le travail vendredi, ==on choisira ce qu’on ira voir== samedi ou dimanche. Réponds-moi vite !
 Lali
 
 **Question 5.** Que veut faire Lali ?
@@ -2633,7 +2633,7 @@ French-Swiss actress Pascale Rocard is heading to Paris to shoot a film. A succe
 
 Vous souhaitez améliorer votre niveau en langue étrangère ?
 
-Le Conseil de l’Europe ==offre à ses salariés des formations dans les langues des pays de l’Union européenne==. ==Inscrivez-vous dès maintenant pour les cours d’italien et d’allemand==.
+Le Conseil de l’Europe ==offre à ses salariés des formations== dans les langues des pays de l’Union européenne. Inscrivez-vous dès maintenant pour ==les cours d’italien et d’allemand==.
 
 **Question 3.** Qu’est-ce que le Conseil de l’Europe propose à ses employés ?
 

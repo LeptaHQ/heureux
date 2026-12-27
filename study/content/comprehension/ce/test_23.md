@@ -66,7 +66,7 @@ Imagine a child saying “Six is double five” in Q38 and a spectator saying �
 
 C’est un fait : le football en France ne fait pas déplacer grand monde. Certains s’en étonnent ; or c’est l’inverse qui devrait étonner. Au fond, quel intérêt y est-il à aller au stade ? Pour de véritables supporters, c’est le désir de manifester son amour à une équipe soutenue, de se fondre dans une masse plus ou moins chaleureuse et grégaire. Mais pour les autres ?
 
-En fait, d’un point de vue strictement footballistique, on ne voit pas. Les tribunes font ressentir le drôle de paradoxe de se trouver ==très près de l’événement==, plus près qu’on ne l’a jamais été au point d’entendre les joueurs s’exclamer contre une décision arbitrale, ==tout en se sentant complètement à l’écart de l’action, orphelin des plans serrés et des ralentis étoffés de commentaires parfois éclaircissants==.
+En fait, d’un point de vue strictement footballistique, on ne voit pas. Les tribunes font ressentir le drôle de paradoxe de se trouver très près de l’événement, plus près qu’on ne l’a jamais été au point d’entendre les joueurs s’exclamer contre une décision arbitrale, tout en ==se sentant complètement à l’écart de l’action, orphelin des plans serrés et des ralentis étoffés de commentaires parfois éclaircissants==.
 
 **Question 39.** Selon cet article, qu’est-ce qui explique la baisse de fréquentation des stades ?
 
@@ -137,11 +137,11 @@ Stella Baruk est une fée des chiffres
 
 Une magicienne aux pouvoirs d’autant plus étonnants qu’ils donnent vie à la matière la plus redoutée – ou la plus détestée – par beaucoup d’entre nous : les mathématiques. Haut fait de cette enseignante : l’invention d’une méthode simple qui donne aux enfants le goût de cette discipline réputée austère et leur permet de réussir.
 
-Principe de base : si les maths, comme tout savoir, font appel à une langue spécifique, ==il faut aider les enfants qui n’entendent pas ce que dit le prof ou entendent autre chose – sans comprendre souvent l’énoncé du problème – à entrer dans le sens de cette langue, en multipliant les ponts avec le langage ordinaire==.
+Principe de base : si ==les maths, comme tout savoir, font appel à une langue spécifique==, ==il faut aider les enfants== qui n’entendent pas ce que dit le prof ou entendent autre chose – sans comprendre souvent l’énoncé du problème – ==à entrer dans le sens de cette langue, en multipliant les ponts avec le langage ordinaire==.
 
-Comme tout scientifique, c’est sur le terrain que lui vient une révélation. « J’avais préparé un cours que je pensais très bien. À la fin, un élève m’a fait cette remarque qui m’a sidérée : “==6 est le double de 5 parce que le 6, tu comprends, il double le 5. Il lui passe juste devant==.” Comment avait-il pu entendre cela ? »
+Comme tout scientifique, c’est sur le terrain que lui vient une révélation. « J’avais préparé un cours que je pensais très bien. À la fin, un élève m’a fait cette remarque qui m’a sidérée : “6 est le double de 5 parce que le 6, tu comprends, il double le 5. Il lui passe juste devant.” Comment avait-il pu entendre cela ? »
 
-De cet incident naît une démarche patiente, exigeante et iconoclaste. Stella Baruk cerne l’inefficacité de nos méthodes et construit la sienne, fondée sur les mots, la langue, le sens, une vraie compréhension des opérations et des nombres, car ==les mathématiques sont un langage spécifique==. ==C’est l’incapacité à le comprendre qui fonde les raisons plausibles et logiques des erreurs des élèves==.
+De cet incident naît une démarche patiente, exigeante et iconoclaste. Stella Baruk cerne l’inefficacité de nos méthodes et construit la sienne, fondée sur les mots, la langue, le sens, une vraie compréhension des opérations et des nombres, car les mathématiques sont un langage spécifique. C’est l’incapacité à le comprendre qui fonde les raisons plausibles et logiques des erreurs des élèves.
 
 **Question 38.** Quelle est la solution à l’échec en mathématiques selon Stella Baruk ?
 
@@ -213,9 +213,9 @@ That incident gave rise to a patient, demanding approach that challenges convent
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Dans le Val-d’Oise, une grande entreprise immobilière envisage de bâtir un complexe commercial sur des terres agricoles parmi les plus fertiles de la région parisienne. Ce serait ainsi ==80 hectares de champs qui disparaîtraient sous le béton== pour laisser place à un grand temple de la consommation : locaux destinés à la culture (salle de spectacle, etc.), aux loisirs (manèges, etc.) et aux magasins en tout genre.
+Dans le Val-d’Oise, une grande entreprise immobilière envisage de bâtir un complexe commercial sur des terres agricoles parmi les plus fertiles de la région parisienne. Ce serait ainsi 80 hectares de champs qui disparaîtraient sous le béton pour laisser place à un grand temple de la consommation : locaux destinés à la culture (salle de spectacle, etc.), aux loisirs (manèges, etc.) et aux magasins en tout genre.
 
-==L’ouvrage pharaonique ne devra son succès qu’à son gigantisme== : les promoteurs expliquent en effet qu’ils pensent attirer les clients du fait que ==ce centre commercial sera encore plus grand que ses cousins==… ==Ce n’est pas avec ce genre de raisonnement que le rythme d’artificialisation des terres va baisser, ni que la France diminuera ses émissions de CO2==.
+==L’ouvrage pharaonique ne devra son succès qu’à son gigantisme== : les promoteurs expliquent en effet qu’ils pensent attirer les clients du fait que ==ce centre commercial sera encore plus grand que ses cousins==… ==Ce n’est pas avec ce genre de raisonnement que le rythme d’artificialisation des terres va baisser==, ni que la France diminuera ses émissions de CO2.
 
 **Question 37.** Que déplore l’auteur ?
 
@@ -347,7 +347,7 @@ For a long time, the author of this book astonished his family: he could not lea
 
 Sexistes, les jeux vidéo ? Peut-être que oui, peut-être que non. En tout cas, à parcourir les allées de la Paris Games Week, l’œil avisé aura lui-même ==bien du mal à trouver un personnage principal féminin de jeu vidéo==.
 
-==Il y a bien la célébrissime Lara Croft du jeu vidéo Tomb Raider==, aux attributs particulièrement imposants, conçus presque sur mesure pour plaire à un certain nombre de joueurs masculins. ==Pour le reste, circulez, il n’y a – presque – rien d’autre à voir==, si l’on balaie d’un coup de manette de jeu, au mieux, les princesses à sauver, au pire les call-girls de mafioso.
+Il y a bien la célébrissime Lara Croft du jeu vidéo Tomb Raider, aux attributs particulièrement imposants, conçus presque sur mesure pour plaire à un certain nombre de joueurs masculins. Pour le reste, circulez, ==il n’y a – presque – rien d’autre à voir==, si l’on balaie d’un coup de manette de jeu, au mieux, les princesses à sauver, au pire les call-girls de mafioso.
 
 Pourtant, l’industrie du jeu vidéo a pris conscience ces dernières années du potentiel du marché des joueuses.
 
@@ -485,7 +485,7 @@ The government might appeal to people’s sense of civic responsibility and ask 
 
 Plutôt que de multiplier les tests et les mises en situation, certaines entreprises choisissent de déléguer la responsabilité du recrutement… à leurs salariés !
 
-« Personnellement, je suis très favorable à la cooptation, affirme ce responsable. ==Si vous avez un bon élément dans votre équipe, vous avez une excellente chance qu’il vous amène un autre bon élément, ça permet de limiter les risques==. »
+« Personnellement, je suis très favorable à la cooptation, affirme ce responsable. Si vous avez un bon élément dans votre équipe, vous avez une excellente chance qu’il vous amène un autre bon élément, ==ça permet de limiter les risques==. »
 
 Signe des temps, la « cooptation » est aujourd’hui acceptée et revendiquée par tous. Dans certaines entreprises, elle est même encouragée par une prime : 4 000 euros sont versés à tout employé ayant recommandé un candidat recruté à son tour.
 
@@ -552,11 +552,11 @@ A sign of the times, referrals are now accepted and openly championed by everyon
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Après avoir été fermée au public pendant douze ans, ==la grotte préhistorique d’Altamira, située en Espagne, doit rouvrir ses portes mais de manière expérimentale==.
+Après avoir été fermée au public pendant douze ans, ==la grotte préhistorique d’Altamira==, située en Espagne, ==doit rouvrir ses portes mais de manière expérimentale==.
 
-Il s’agit d’==une expérience réservée à un groupe de cinq personnes tirées au hasard parmi les visiteurs du musée du site==, qui vont pouvoir contempler les peintures rupestres originales.
+Il s’agit d’une expérience ==réservée à un groupe de cinq personnes tirées au hasard== parmi les visiteurs du musée du site, qui vont pouvoir contempler les peintures rupestres originales.
 
-Cette expérience se déroulera ==une fois par semaine pendant huit mois== afin de permettre à une équipe de scientifiques d’==évaluer l’impact des visites sur l’ensemble du site et de donner son avis sur une réouverture complète==.
+Cette expérience se déroulera ==une fois par semaine== pendant huit mois afin de permettre à une équipe de scientifiques d’==évaluer l’impact des visites sur l’ensemble du site== et de donner son avis sur une réouverture complète.
 
 **Question 32.** Qu’évoque-t-on dans cet article ?
 
@@ -627,7 +627,7 @@ Le jeunisme n’est certes pas un concept nouveau.
 
 Il y a toujours eu des adultes pour croire qu’ils pouvaient jouer en douce dans la cour des « jeunes ». On s’en moquait alors et ils ne trompaient personne, à commencer par eux-mêmes. La nouvelle donne est différente : les intéressés ne cherchent même pas à « faire jeune ». Ils le sont. Sans effort apparent ni ridicule particulier.
 
-==Finies, les demandes humbles et ringardes aux enfants d’Internet, pour se faire expliquer telle ou telle subtilité du web==. Tout va bien, merci, ==les ex-vieux ont appris à se servir de leurs joujoux technos, tous seuls comme des grands== ! Ils se tiennent d’ailleurs parfois aussi mal que des ados, envoyant des SMS à table ou bondissant à la moindre sonnerie.
+Finies, les demandes humbles et ringardes aux enfants d’Internet, pour se faire expliquer telle ou telle subtilité du web. Tout va bien, merci, ==les ex-vieux ont appris à se servir de leurs joujoux technos, tous seuls comme des grands== ! Ils se tiennent d’ailleurs parfois aussi mal que des ados, envoyant des SMS à table ou bondissant à la moindre sonnerie.
 
 **Question 31.** Dans quel sens évoluent les adultes d’après le texte ?
 
@@ -699,7 +699,7 @@ Les recherches actuelles sur la motivation indiquent que la confiance en ses cap
 
 Tout comme on peut se sentir très à l’aise avec des instruments de musique, mais maladroit sur un terrain de basket, on peut se sentir très compétent en français, mais peu brillant en mathématiques.
 
-Les recherches ont montré que ==les élèves confiants en leurs capacités dans une matière choisissent de préférence des activités présentant pour eux un défi et leur donnant l’occasion de développer leurs habiletés==. ==Inversement, ils ont tendance à se désintéresser des activités dans lesquelles ils se sentent peu efficaces==.
+Les recherches ont montré que ==les élèves confiants en leurs capacités dans une matière choisissent de préférence des activités présentant pour eux un défi== et leur donnant l’occasion de développer leurs habiletés. Inversement, ils ont tendance à se désintéresser des activités dans lesquelles ils se sentent peu efficaces.
 
 **Question 30.** Comment réagissent les élèves qui sont à l’aise dans certaines disciplines ?
 
@@ -841,7 +841,7 @@ DRAGONS CHINOIS À PARIS
 
 C’est avec enthousiasme que le départ ==des festivités pour célébrer le Nouvel An chinois== a été donné hier à 14 h 30 ==sur la place de l’Hôtel de Ville== devant une foule joyeuse, éclairée par de petites lumières rouges. ==Les dragons et les tigres ont commencé leurs danses rythmées par les tambours==.
 
-Si vous avez manqué ==ce défilé coloré==, vous pourrez toujours vous rattraper aujourd’hui, car il y en a un autre de prévu à 11 h 30 au métro Belleville.
+Si vous avez manqué ce défilé coloré, vous pourrez toujours vous rattraper aujourd’hui, car il y en a un autre de prévu à 11 h 30 au métro Belleville.
 
 **Question 28.** Qu’a-t-on pu voir place de l’Hôtel de Ville ?
 
@@ -909,7 +909,7 @@ If you missed this colourful parade, you can still make up for it today: another
 
 Une étude récente révèle que la concentration de déchets plastiques flottant à la surface du Pacifique nord a été multipliée par cent en quarante ans.
 
-Ce constat, émis par les pêcheurs en haute mer, est alarmant, car cette pollution a des conséquences écologiques. ==La gigantesque plaque de déchets flottant sur l’océan Pacifique, épaisse par endroits de plusieurs dizaines de mètres, constitue un milieu favorable à la reproduction d’une espèce d’araignée d’eau==. Cet insecte est en train de se multiplier dans le Pacifique nord.
+Ce constat, émis par les pêcheurs en haute mer, est alarmant, car cette pollution a des conséquences écologiques. La gigantesque plaque de déchets flottant sur l’océan Pacifique, épaisse par endroits de plusieurs dizaines de mètres, constitue un milieu favorable à la reproduction d’une espèce d’araignée d’eau. Cet insecte est en train de se multiplier dans le Pacifique nord.
 
 ==Si la densité des plastiques continue à augmenter, certaines espèces pourraient continuer à se multiplier, risquant de déséquilibrer l’écosystème du Pacifique==.
 
@@ -978,11 +978,11 @@ If the concentration of plastic keeps rising, certain species could continue to 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les bénéfices du bio pour la santé et pour l’environnement sont aujourd’hui prouvés. Mais ==pour ses détracteurs, ce type de production ne serait pas viable==, faute de rendements suffisants pour subvenir aux besoins d’une planète à la démographie galopante.
+Les bénéfices du bio pour la santé et pour l’environnement sont aujourd’hui prouvés. Mais pour ses détracteurs, ce type de production ne serait pas viable, faute de rendements suffisants pour subvenir aux besoins d’une planète à la démographie galopante.
 
-==Une idée répandue que réfutent des chercheurs européens== qui affirment qu’==il est possible de nourrir plus de 9 milliards d’êtres humains en 2050 avec 100 % d’agriculture biologique==, ==à deux conditions : réduire le gaspillage alimentaire et limiter la consommation de produits d’origine animale==.
+Une idée répandue que réfutent des chercheurs européens qui affirment qu’==il est possible de nourrir plus de 9 milliards d’êtres humains en 2050 avec 100 % d’agriculture biologique==, à deux conditions : réduire le gaspillage alimentaire et limiter la consommation de produits d’origine animale.
 
-Un défi de taille, alors que ==le bio ne représente que 1 % de la surface agricole utile dans le monde==.
+==Un défi de taille, alors que le bio ne représente que 1 % de la surface agricole utile dans le monde==.
 
 **Question 26.** De quel défi est-il question ?
 
@@ -1052,11 +1052,11 @@ That’s a huge challenge, given that organic farming accounts for just 1% of th
 
 Futur manager, soyez gentil !
 
-Depuis les scandales des traders, les grandes écoles ont été mises au banc des accusés : ==ce qu’elles transmettaient se limitait à du savoir technique==, directement exploitable par les entreprises. Myopie sociale et absence d’esprit critique menaçaient les futurs managers du monde économique.
+Depuis les scandales des traders, les grandes écoles ont été mises au banc des accusés : ce qu’elles transmettaient se limitait à du savoir technique, directement exploitable par les entreprises. Myopie sociale et absence d’esprit critique menaçaient les futurs managers du monde économique.
 
 ==L’éthique est maintenant à la mode dans toutes les grandes écoles de management==. ==Il n’y est question que de « social business » ou de « développement durable »==.
 
-À côté des activités associatives traditionnelles, ==les actions humanitaires ont fleuri et de plus en plus d’étudiants s’y investissent chaque année==. Désormais, un étudiant doit avoir fait du soutien scolaire en banlieue ou monté du microcrédit en Afrique.
+À côté des activités associatives traditionnelles, les actions humanitaires ont fleuri et de plus en plus d’étudiants s’y investissent chaque année. Désormais, un étudiant doit avoir fait du soutien scolaire en banlieue ou monté du microcrédit en Afrique.
 
 **Question 25.** D’après ce texte, quelle est la nouvelle orientation des grandes écoles ?
 
@@ -1129,7 +1129,7 @@ Localiser un boucher, trouver un hôtel, calculer son itinéraire, observer sa m
 
 Plus de 13 millions de Français consultent régulièrement des sites de localisation sur Internet. Sans oublier le succès phénoménal des photos-satellite mises en ligne.
 
-==Ces services gratuits pour les internautes cachent un véritable business==. ==De grandes sociétés rémunèrent les sites de localisation pour être bien placées sur les cartes==. C’est d’autant plus efficace que ==les utilisateurs ne perçoivent pas immédiatement ces liens sponsorisés comme une publicité, mais comme un service==.
+Ces services gratuits pour les internautes cachent un véritable business. ==De grandes sociétés rémunèrent les sites de localisation pour être bien placées sur les cartes==. C’est d’autant plus efficace que ==les utilisateurs ne perçoivent pas immédiatement ces liens sponsorisés comme une publicité==, mais comme un service.
 
 **Question 24.** Qu’apprend-on sur les services de localisation sur internet ?
 
@@ -1202,9 +1202,9 @@ Selon le maire, la propreté est un enjeu majeur de la vie quotidienne :
 
 « Depuis plusieurs mois, de gros efforts ont été entrepris, car nous avons davantage de moyens humains et techniques que par le passé.
 
-Néanmoins, ==il y a toujours trop de salissures en tous genres==. Le civisme n’est pas toujours au rendez-vous.
+Néanmoins, il y a toujours trop de salissures en tous genres. Le civisme n’est pas toujours au rendez-vous.
 
-==En dehors de la capacité à nettoyer, il est fondamental de dissuader les gens de salir==. Pendant quatre jours, ==nous serons sur le terrain pour aller à la rencontre des riverains pour les sensibiliser aux enjeux de la propreté==. »
+En dehors de la capacité à nettoyer, ==il est fondamental de dissuader les gens de salir==. Pendant quatre jours, ==nous serons sur le terrain pour aller à la rencontre des riverains pour les sensibiliser aux enjeux de la propreté==. »
 
 **Question 23.** Le maire de Paris a décidé…
 
@@ -1277,9 +1277,9 @@ As well as being able to clean up, we need to discourage people from making a me
 
 Monsieur Lereux,
 
-J’ai l’honneur de vous informer que ==votre nom a été sélectionné== pour « Magasins en fête » !
+J’ai l’honneur de vous informer que votre nom a été sélectionné pour « Magasins en fête » !
 
-Dès à présent, rendez-vous dans votre magasin, ==un bulletin de participation vous sera remis en caisse à partir de 25 euros d’achat== !
+Dès à présent, rendez-vous dans votre magasin, un bulletin de participation vous sera remis en caisse à partir de 25 euros d’achat !
 
 ==C’est la dernière étape==, alors n’attendez plus, ==venez remplir ce bulletin et gagnez un voyage de rêve==, ou bien l’un de nos nombreux autres cadeaux !
 
@@ -1354,7 +1354,7 @@ Le jour viendra où un fonds de pension ou un groupe alimentaire mondial investi
 
 Bien sûr, on ne peut qu’avoir de la nostalgie pour les temps héroïques où une bande de copains inventait les codes de la nouvelle cuisine.
 
-Aujourd’hui, ==n’importe quel jeune cuisinier est prêt à payer très cher pour le privilège d’un stage de six mois chez un « grand chef »==. ==Il rentabilisera vite cet investissement en s’autoproclamant « élève de… », car les marques de grands chefs ne cessent de prendre de la valeur==.
+Aujourd’hui, n’importe quel jeune cuisinier est prêt à payer très cher pour le privilège d’un stage de six mois chez un « grand chef ». ==Il rentabilisera vite cet investissement en s’autoproclamant « élève de… », car les marques de grands chefs ne cessent de prendre de la valeur==.
 
 **Question 21.** Qu’apprend-on sur les grands chefs cuisiniers ?
 
@@ -1420,11 +1420,11 @@ Today any young cook is willing to pay a great deal for the privilege of a six-m
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Notre conception du temps associe ==le passé à l’arrière et le futur à l’avant==.
+Notre conception du temps associe le passé à l’arrière et le futur à l’avant.
 
 Cependant, ==dans la langue aymara, le passé est devant (car connu) et le futur est derrière (car inconnu)==.
 
-==Une inversion totale== de notre vision du temps !
+==Une inversion totale de notre vision du temps== !
 
 **Question 20.** De quelle particularité de la langue aymara est-il question dans ce texte ?
 
@@ -1495,7 +1495,7 @@ A complete reversal of the way we see time!
 
 Cependant, ==la production locale est insuffisante==, et la France importe 32 % des produits labellisés.
 
-==Le gouvernement a fixé des objectifs pour doubler les surfaces agricoles bio d’ici la fin du quinquennat==.
+==Le gouvernement a fixé des objectifs pour doubler les surfaces agricoles bio== d’ici la fin du quinquennat.
 
 **Question 19.** Quel est l’objectif des mesures gouvernementales en matière d’agriculture biologique ?
 
@@ -1568,7 +1568,7 @@ Il a modernisé la draisienne, un vélo sans pédale, initialement conçu pour l
 
 Pourquoi ?
 ==Il avait des difficultés à se déplacer==.
-==Le fauteuil roulant ne lui convenait pas==.
+Le fauteuil roulant ne lui convenait pas.
 ==La draisienne réduit l’effort et supporte son poids==.
 
 **Question 18.** Dans quel but Jacques Blosseville a-t-il modifié la draisienne ?
@@ -1642,7 +1642,7 @@ Association « Un pour un »
 
 « Un pour un » est une association de Brest qui propose du ==soutien scolaire individualisé==.
 
-==Un adulte aide bénévolement un élève en difficulté==, à raison d’une séance par semaine.
+Un adulte aide bénévolement un élève en difficulté, à raison d’une séance par semaine.
 
 Le dispositif est ouvert à tous les élèves des établissements de la ville.
 
@@ -1806,9 +1806,9 @@ Delphine Peras a enquêté sur les clubs de lecture pour notre magazine.
 
 Elle a eu du mal à les trouver, car ils sont souvent privés.
 
-==De plus, beaucoup de clubs suivent la mode et disparaissent rapidement==.
+De plus, ==beaucoup de clubs suivent la mode et disparaissent rapidement==.
 
-==Un des rares clubs durables est « Voix au chapitre », actif depuis 1986==.
+Un des rares clubs durables est « Voix au chapitre », actif depuis 1986.
 
 **Question 15.** Quelle difficulté Delphine Peras a-t-elle rencontrée pour son enquête ?
 
@@ -1875,8 +1875,8 @@ One of the few long-lasting clubs is “Voix au chapitre”, which has been acti
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Vous avez besoin d’aller à l’aéroport de Marseille== ?
-==Le parking coûte trop cher== ?
+Vous avez besoin d’==aller à l’aéroport de Marseille== ?
+Le parking coûte trop cher ?
 
 ==Avec notre société, payez uniquement le nombre de kilomètres nécessaires==.
 
@@ -1946,11 +1946,11 @@ Call us any day, 24 hours a day.
 <details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-==HÔTEL – MINUTE==
+HÔTEL – MINUTE
 
-==Incroyable mais vrai, il a fallu cinq jours et seize heures pour construire cet hôtel de 16 étages et 50 mètres de haut==.
+Incroyable mais vrai, ==il a fallu cinq jours et seize heures pour construire cet hôtel== de 16 étages et 50 mètres de haut.
 
-Le « Art Hôtel » a été ==assemblé à partir de pièces métalliques détachées, fabriquées en usine==.
+Le « Art Hôtel » a été assemblé à partir de pièces métalliques détachées, fabriquées en usine.
 
 D’après l’architecte, le bâtiment est conçu pour résister aux tremblements de terre et respecter l’environnement (consommation d’énergie réduite, peu de bruit).
 
@@ -2094,7 +2094,7 @@ What shocks people most is the €21 million price tag. A private group provided
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Vous voulez ==faire connaître votre entreprise== ?
+Vous voulez faire connaître votre entreprise ?
 
 ==Nous vous proposons de très bons prix pour mettre une annonce sur notre site internet==.
 
@@ -2164,9 +2164,9 @@ Send us your text and we’ll get in touch to tell you about our rates.
 
 Journée portes ouvertes de l’école Jean Monnet
 
-L’école Jean Monnet organise sa « Journée portes ouvertes » samedi prochain, de 9 h 00 à 16 h 00. ==Tous les parents d’élèves sont invités==.
+L’école Jean Monnet organise sa « Journée portes ouvertes » samedi prochain, de 9 h 00 à 16 h 00. Tous les parents d’élèves sont invités.
 
-Ce sera l’occasion de ==rencontrer les professeurs et l’équipe administrative, qui se tient prête à répondre aux questions==.
+Ce sera l’occasion de ==rencontrer les professeurs== et l’équipe administrative, qui se tient prête à ==répondre aux questions==.
 
 **Question 10.** Que pourront faire les parents pendant cette journée ?
 
@@ -2233,7 +2233,7 @@ You’ll have a chance to meet the teachers and the administrative team, who wil
 
 Vous mangez italien, dansez le flamenco ou apprenez le suédois ?
 
-==Partagez vos prises de vue (portraits, paysages, etc.) qui montrent que l’Europe fait partie de votre vie==. Participez au concours « Europe en images ».
+==Partagez vos prises de vue (portraits, paysages, etc.)== qui montrent que l’Europe fait partie de votre vie. Participez au concours « Europe en images ».
 
 À GAGNER :
 Un séjour à Bruxelles
@@ -2307,9 +2307,9 @@ A cooking workshop
 
 Bonjour.
 
-Est-ce que vous pouvez dire à vos enfants qu’il est interdit de ==jouer avec l’ascenseur== ?
+Est-ce que vous pouvez dire à vos enfants qu’il est interdit de jouer avec l’ascenseur ?
 
-==Il est souvent en panne, car ils s’amusent avec les boutons==.
+Il est souvent en panne, car ils s’amusent avec les boutons.
 
 ==Je suis obligé de monter et descendre les 5 étages à pied==.
 
@@ -2465,7 +2465,7 @@ Expected arrival: around noon outside the Maison des Entreprises on Boulevard de
 
 Le Forum de Paris s’adresse aux jeunes de moins de trente ans, avec ou sans diplôme.
 
-==Des milliers d’offres sont disponibles dans près de 300 métiers==.
+Des milliers d’offres sont disponibles dans près de 300 métiers.
 
 Chaque année, ==un grand nombre de jeunes signent un contrat de travail lors du salon==.
 
@@ -2534,7 +2534,7 @@ Every year, many young people sign an employment contract at the fair.
 
 Prière de ne pas toucher à la photocopieuse.
 
-Le réparateur arrive demain à la première heure. ==En attendant==, ==donnez vos documents à ma secrétaire qui les photocopie au bureau de la comptable==.
+Le réparateur arrive demain à la première heure. ==En attendant, donnez vos documents à ma secrétaire qui les photocopie== au bureau de la comptable.
 
 Merci,
 Le directeur.

@@ -66,7 +66,7 @@ In Q29, close your eyes with the listeners. Which instruments would you expect t
 
 Les entreprises dans les secteurs scientifiques, techniques et numériques ont un besoin crucial de se développer et d’embaucher, et redoublent notamment d’attention envers les femmes.
 
-Problème : ==les femmes, qui furent les premières à programmer, se détournent désormais de ces métiers==.
+Problème : ==les femmes, qui furent les premières à programmer==, se détournent désormais de ces métiers.
 
 Non seulement le nombre de filles s’engageant dans des études scientifiques décroît fortement, mais en plus la grogne s’accroît chez leurs collègues masculins, affolés par le discours sur la parité et la concurrence potentielle.
 
@@ -286,7 +286,7 @@ The project’s promoter believes that more than 600,000 households might be int
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==On connaît Cézanne surtout pour ses paysages==, mais le Musée d’Orsay montre, pour la première fois, ==une partie méconnue de l’œuvre== de l’artiste. On y croisera ainsi ==le visage de son épouse, seul motif autant étudié par le peintre que la montagne Sainte-Victoire==. Au fil des versions, Hortense Fiquet devient l’objet d’une recherche plastique, de mise en scène et de ==géométrisation des formes==.
+On connaît Cézanne surtout pour ses paysages, mais le Musée d’Orsay montre, pour la première fois, une partie méconnue de l’œuvre de l’artiste. On y croisera ainsi ==le visage de son épouse==, seul motif autant étudié par le peintre que la montagne Sainte-Victoire. Au fil des versions, Hortense Fiquet devient l’objet d’une recherche plastique, de mise en scène et de ==géométrisation des formes==.
 
 Mais ==Cézanne peut aussi avoir le pinceau cruel==. Dès ses débuts, ==les figures de son père et de sa mère sont tourmentées==. ==Lui-même se représente à 27 ans, patibulaire, et le regard injecté de sang==.
 
@@ -363,7 +363,7 @@ Towards the end of his life, Cézanne chooses unnamed people from the countrysid
 
 Si on n’est pas sensible à la terre, aux végétaux, on devient un technicien de l’écologie, on emploie un langage neutre et rassurant, fait d’« environnement » et de « développement durable ».
 
-Mais il faut pouvoir parler de la beauté spécifique de la nature qui nous enchante, qui nous fait vibrer. ==Nous avons besoin de nous nourrir de sa splendeur, de son mystère, et pas seulement de ses aspects matériels, pratiques, biologiques==.
+Mais il faut pouvoir parler de la beauté spécifique de la nature qui nous enchante, qui nous fait vibrer. Nous avons besoin de nous nourrir de sa splendeur, de son mystère, et ==pas seulement de ses aspects matériels, pratiques, biologiques==.
 
 **Question 35.** Selon l’intervenant, qu’est-ce qui caractérise le discours écologique actuel ?
 
@@ -656,7 +656,7 @@ His aim will be to develop his skills by gaining a wide range of experience so h
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Ah ! Le bel été ! Par trente-cinq degrés à l’ombre, les enfants réclament le goûter après la baignade et, coup de chance, le vendeur de beignets se profile à l’horizon. Résultat : ==visite aux urgences, car les beignets à la crème avaient passé la journée au soleil==. Des histoires comme celle-là circulent dans toutes les associations de consommateurs.
+Ah ! Le bel été ! Par trente-cinq degrés à l’ombre, les enfants réclament le goûter après la baignade et, coup de chance, le vendeur de beignets se profile à l’horizon. Résultat : visite aux urgences, car les beignets à la crème avaient passé la journée au soleil. Des histoires comme celle-là circulent dans toutes les associations de consommateurs.
 
 La direction générale de la répression des fraudes dresse tout de même un bilan encourageant. Peu d’endroits publics échappent aux vérifications et les escroqueries ont diminué. ==Mais tout de même, en matière d’hygiène, le bon sens du consommateur doit prévaloir et lui permettre de prévenir tout incident==.
 
@@ -725,9 +725,9 @@ Still, the national fraud control agency reports encouraging results. Few public
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Trouver un logement dans une ville étudiante est un parcours du combattant pour un grand nombre d’inscrits dans l’enseignement supérieur. La barrière est parfois infranchissable. ==Non seulement les loyers sont élevés==, ==mais la sélection des candidats par les propriétaires est très dure, souvent basée sur le niveau de revenus des garants==.
+Trouver un logement dans une ville étudiante est un parcours du combattant pour un grand nombre d’inscrits dans l’enseignement supérieur. La barrière est parfois infranchissable. Non seulement les loyers sont élevés, mais ==la sélection des candidats par les propriétaires est très dure, souvent basée sur le niveau de revenus des garants==.
 
-==Pour lever ce frein==, la caution locative étudiante (CLE) vient d’être généralisée à l’ensemble du territoire national après avoir été expérimentée dans quatre régions pendant un an. Avec ce dispositif, ==c’est l’État qui se porte garant du versement des loyers des étudiants en cas de non-paiement==.
+Pour lever ce frein, la caution locative étudiante (CLE) vient d’être généralisée à l’ensemble du territoire national après avoir été expérimentée dans quatre régions pendant un an. Avec ce dispositif, c’est l’État qui se porte garant du versement des loyers des étudiants en cas de non-paiement.
 
 **Question 30.** Quel est le principal obstacle à l’accès au logement des étudiants selon cet article ?
 
@@ -797,7 +797,7 @@ Depuis plus de deux siècles, les violons fabriqués par le célèbre artisan An
 
 Des spécialistes ont voulu le vérifier par une petite expérience. Ils ont demandé à des participants de fermer les yeux et d’écouter des musiciens jouer sur des violons : ==trois étaient modernes et trois avaient été fabriqués par Stradivari==.
 
-==Que les participants aient ou non une expérience dans le domaine musical, tous ont préféré la sonorité des premiers==.
+Que les participants aient ou non une expérience dans le domaine musical, ==tous ont préféré la sonorité des premiers==.
 
 D’après rtbf.be
 
@@ -869,9 +869,9 @@ Adapted from rtbf.be.
 
 Les publicités vantant les vertus supposées des produits alimentaires sur la santé seront soumises à des règles strictes. Les allégations liées à la santé se multiplient et sont de nature à tromper le public, car des aliments sont présentés comme des antidotes.
 
-Ainsi, ==une marque de yaourts suggère les effets antibactériens de son produit en montrant un enfant qui remet à la bouche son gâteau tombé dans le sable==.
+Ainsi, ==une marque de yaourts suggère les effets antibactériens de son produit== en montrant un enfant qui remet à la bouche son gâteau tombé dans le sable.
 
-==Ce spot a été interdit d’antenne==. ==Il serait criminel de laisser croire que l’aliment immunise l’enfant== alors qu’il vient d’un endroit qui pullule de bactéries.
+Ce spot a été interdit d’antenne. ==Il serait criminel de laisser croire que l’aliment immunise l’enfant== alors qu’il vient d’un endroit qui pullule de bactéries.
 
 **Question 28.** Pourquoi une publicité pour le yaourt a-t-elle été interdite ?
 
@@ -1085,7 +1085,7 @@ Localiser un boucher, trouver un hôtel, calculer son itinéraire, observer sa m
 
 Plus de 13 millions de Français consultent régulièrement des sites de localisation sur internet. Sans oublier le succès phénoménal des photos-satellite mises en ligne.
 
-==Ces services gratuits pour les internautes cachent un véritable business==. ==De grandes sociétés rémunèrent les sites de localisation pour être bien placées sur les cartes==. C’est d’autant plus efficace que ==les utilisateurs ne perçoivent pas immédiatement ces liens sponsorisés comme une publicité, mais comme un service==.
+Ces services gratuits pour les internautes cachent un véritable business. ==De grandes sociétés rémunèrent les sites de localisation pour être bien placées sur les cartes==. C’est d’autant plus efficace que ==les utilisateurs ne perçoivent pas immédiatement ces liens sponsorisés comme une publicité==, mais comme un service.
 
 **Question 25.** Qu’apprend-on sur les services de localisation sur Internet ?
 
@@ -1231,7 +1231,7 @@ ERASMUS
 
 ==Le programme d’échange d’étudiants entre les universités européennes a du plomb dans l’aile==. Au point qu’en France ==près de quatre mille bourses n’ont pas trouvé preneur==. Ce phénomène n’est pas spécifique à la France puisqu’==une baisse de dix pour cent aurait été enregistrée dans une dizaine de pays==.
 
-Toutes les études traduisent une absence de désir de mobilité chez les jeunes. Parmi les explications avancées, le coût mais surtout ==une préférence marquée pour les stages en entreprise==. Voilà le grand concurrent d’Erasmus depuis quelques années : l’attention portée à l’insertion professionnelle.
+Toutes les études traduisent une absence de désir de mobilité chez les jeunes. Parmi les explications avancées, le coût mais surtout une préférence marquée pour les stages en entreprise. Voilà le grand concurrent d’Erasmus depuis quelques années : l’attention portée à l’insertion professionnelle.
 
 **Question 23.** Qu’explique le texte au sujet du programme Erasmus ?
 
@@ -1298,9 +1298,9 @@ All the studies suggest that young people have little desire to go abroad. Possi
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-On dit souvent que, pour avoir un bon moral et résister au stress, il faut une bonne condition physique. C’est encore plus vrai en période d’examen où il faut s’astreindre à quelques règles d’hygiène simples pour une bonne concentration. ==Le cerveau a besoin plus que jamais d’aliments et de nutriments variés== pour être le plus efficace.
+On dit souvent que, pour avoir un bon moral et résister au stress, il faut une bonne condition physique. C’est encore plus vrai en période d’examen où il faut s’astreindre à quelques règles d’hygiène simples pour une bonne concentration. Le cerveau a besoin plus que jamais d’aliments et de nutriments variés pour être le plus efficace.
 
-Personnellement, ==j’ai arrêté les sandwiches et le café==, et ==privilégié les œufs (vitamine B9), les céréales (vitamine B1), les viandes riches en fer. L’iode avec les poissons et les légumes verts==.
+Personnellement, j’ai arrêté les sandwiches et le café, et ==privilégié les œufs (vitamine B9), les céréales (vitamine B1), les viandes riches en fer. L’iode avec les poissons et les légumes verts==.
 
 **Question 22.** Quelle conduite alimentaire a tenu cette étudiante pendant ses examens ?
 
@@ -1367,7 +1367,7 @@ Tony Schlink, l’homme qui aime la laine !
 
 L’histoire ne saura sans doute jamais si ce généticien, enfant, a été traumatisé par le port de ==vêtements trop petits, tristement rétrécis après un lavage==.
 
-Devenu depuis chercheur, ==il vient d’identifier un gène du mouton responsable de la modification des fibres de laine==. C’est une caractéristique qui peut être modifiée en sélectionnant les animaux lors de la reproduction, permettant ainsi aux éleveurs d’identifier, puis de sélectionner ==les moutons qui produisent naturellement une laine enfin susceptible de supporter le lavage en machine==.
+Devenu depuis chercheur, ==il vient d’identifier un gène du mouton responsable de la modification des fibres de laine==. C’est une caractéristique qui peut être modifiée en sélectionnant les animaux lors de la reproduction, permettant ainsi aux éleveurs d’identifier, puis de sélectionner les moutons qui produisent naturellement une laine enfin susceptible de supporter le lavage en machine.
 
 **Question 21.** Après quelle découverte le chercheur Schlink est-il devenu célèbre ?
 
@@ -1435,7 +1435,7 @@ Now a researcher, he has just identified a gene in sheep that causes wool fibres
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Laissez la voiture au garage== !
+Laissez la voiture au garage !
 
 Que vous soyez un abonné ou non au transport public, un particulier, une entreprise, un cycliste régulier ou occasionnel…, ==la municipalité met à votre disposition tous les moyens de profiter de la ville à vélo==.
 
@@ -1511,7 +1511,7 @@ Ask at the information desk to find out which option suits you.
 
 Plus de peur que de mal pour ce petit garçon, près de Lorient, qui, dimanche soir, mangeait une part de fromage.
 
-« Papa, le fromage, il est dur !!! » Dimanche, ==Youenn, 4 ans, mange une portion individuelle de fromage== dans la maison familiale. Ses parents, occupés dans la pièce d’à côté, l’entendent tousser. « Comme s’il voulait vomir », raconte Yann, son père. ==En fait, l’enfant est en train de recracher… un bout de plastique qui aurait pu l’étouffer==.
+« Papa, le fromage, il est dur !!! » Dimanche, ==Youenn, 4 ans, mange une portion individuelle de fromage== dans la maison familiale. Ses parents, occupés dans la pièce d’à côté, l’entendent tousser. « Comme s’il voulait vomir », raconte Yann, son père. En fait, ==l’enfant est en train de recracher… un bout de plastique== qui aurait pu l’étouffer.
 
 **Question 19.** Qu’est-il arrivé à Youenn ?
 
@@ -1721,7 +1721,7 @@ Human Resources Department
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Pendant tout l’été, ==votre supermarché organise un concours gratuit pour gagner des milliers d’articles== : livres, places de spectacles pour enfants, dîners au restaurant, entrées pour activités en plein air.
+Pendant tout l’été, votre supermarché organise ==un concours gratuit pour gagner des milliers d’articles== : livres, places de spectacles pour enfants, dîners au restaurant, entrées pour activités en plein air.
 
 ==Complétez votre bulletin et envoyez-le== à : special.ete@monsupermarche.com
 
@@ -1788,7 +1788,7 @@ Complete your entry form and send it to: special.ete@monsupermarche.com
 
 Amélie,
 
-==Pour le concert ce soir==, on se retrouve à 19 h 30 devant le bar rue Daunou. Il y a un grand restaurant à côté, tout près du théâtre de l’Odéon. ==Le concert commence à 20 h 30==.
+==Pour le concert ce soir==, on se retrouve à 19 h 30 devant le bar rue Daunou. Il y a un grand restaurant à côté, tout près du théâtre de l’Odéon. Le concert commence à 20 h 30.
 
 Sarah
 
@@ -1857,7 +1857,7 @@ Sarah
 
 Monsieur Lejeune,
 
-==Je n’ai pas pu dormir de la nuit à cause de la fête que vous avez organisée dans votre appartement==.
+==Je n’ai pas pu dormir de la nuit à cause de la fête== que vous avez organisée dans votre appartement.
 
 Pour le confort de tous, ==je vous demande d’être plus discret à partir d’une certaine heure==.
 
@@ -1991,7 +1991,7 @@ Several types of swimming lessons are offered at the city’s pools for children
 
 La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous « Avenir jeunesse ». Comme tous les ans, ==son objectif a été de favoriser la rencontre entre les entreprises qui recrutent et les élèves==.
 
-==Ces derniers ont pu se renseigner sur les différents secteurs d’activité et déposer leur candidature pour les postes qui les intéressent==. Des ateliers conseil étaient animés par des professionnels.
+Ces derniers ont pu se renseigner sur les différents secteurs d’activité et ==déposer leur candidature pour les postes qui les intéressent==. Des ateliers conseil étaient animés par des professionnels.
 
 **Question 12.** Quel était le but de l’événement « Avenir jeunesse » ?
 
@@ -2057,7 +2057,7 @@ The students were able to learn about different industries and apply for positio
 
 Cher Jacques,
 
-Ce petit mot pour vous dire que ==Natacha et moi-même allons être dans la région de Toulouse au mois de juillet==. ==Nous voudrions vous rendre visite à cette occasion==. ==Merci de nous dire si cela est possible==.
+Ce petit mot pour vous dire que ==Natacha et moi-même allons être dans la région de Toulouse au mois de juillet==. ==Nous voudrions vous rendre visite à cette occasion==. Merci de nous dire si cela est possible.
 
 Très sincèrement,
 Ahmed
@@ -2127,7 +2127,7 @@ Ahmed
 
 Madame, Monsieur,
 
-En raison de ==travaux rue Paul Vaillant==, ==l’accès à la piscine municipale se fera côté boulevard Camélines==, du 15 au 25 mars inclus. Veuillez nous excuser pour la gêne occasionnée.
+En raison de travaux rue Paul Vaillant, ==l’accès à la piscine municipale se fera côté boulevard Camélines==, du 15 au 25 mars inclus. Veuillez nous excuser pour la gêne occasionnée.
 
 Le service municipal.
 
@@ -2263,8 +2263,8 @@ http://www.lacuisinedejeanemile.fr
 <details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-==Chers professeurs==,
-==Chers étudiants==,
+Chers professeurs,
+Chers étudiants,
 
 ==Venez rencontrer les nouveaux étudiants de la semaine== ! Ce mardi, de 8 h 30 à 10 h 30. Rendez-vous salle « Les Mimosas ».
 
@@ -2335,9 +2335,9 @@ ABC Language School.
 <details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-==Chers parents==,
+Chers parents,
 
-Les élèves de l’école du Centre sont heureux de ==vous inviter à voir la pièce== « Vive les vacances » ==qu’ils ont écrite et qu’ils joueront pour vous== le vendredi 9 mars à 19 heures.
+Les élèves de l’école du Centre sont heureux de ==vous inviter à voir la pièce== « Vive les vacances » qu’ils ont écrite et ==qu’ils joueront pour vous== le vendredi 9 mars à 19 heures.
 
 **Question 7.** Qu’est-ce qu’on propose aux parents ?
 
@@ -2465,7 +2465,7 @@ STUDENT RATE
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Une société de production ==RECHERCHE==, pour ==faire de la FIGURATION== dans un film sur le thème parent/enfants, ==de jeunes mères confrontées à l’éducation de leurs enfants==.
+Une société de production ==RECHERCHE==, pour faire de la FIGURATION dans un film sur le thème parent/enfants, ==de jeunes mères== confrontées à l’éducation de leurs enfants.
 
 **Question 5.** Que recherche la société de production ?
 
@@ -2585,7 +2585,7 @@ French-Swiss actress Pascale Rocard is heading to Paris to shoot a film. A succe
 
 Vous souhaitez améliorer votre niveau en langue étrangère ?
 
-Le Conseil de l’Europe ==offre à ses salariés des formations dans les langues des pays de l’Union européenne==. ==Inscrivez-vous dès maintenant pour les cours d’italien et d’allemand==.
+Le Conseil de l’Europe ==offre à ses salariés des formations== dans les langues des pays de l’Union européenne. Inscrivez-vous dès maintenant pour ==les cours d’italien et d’allemand==.
 
 **Question 3.** Qu’est-ce que le Conseil de l’Europe offre à ses employés ?
 
@@ -2739,7 +2739,7 @@ Starter + dish of the day + dessert
 
 Bonjour Anna.
 
-==Est-ce que vous pouvez vous occuper de Jérôme après l’école vendredi== ? Pour le repas, j’ai fait les courses et un gâteau. ==Il doit se coucher avant 21 h.== ==Je rentrerai vers 23 h.== Merci beaucoup !
+==Est-ce que vous pouvez vous occuper de Jérôme après l’école vendredi== ? Pour le repas, j’ai fait les courses et un gâteau. Il doit se coucher avant 21 h. Je rentrerai vers 23 h. Merci beaucoup !
 
 **Question 1.** Que demande Agnès à Anna ?
 

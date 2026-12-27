@@ -64,7 +64,7 @@ Finally, try Q30 and Q39 together. What made journalists want to write about a c
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Treize jeunes cinéastes==, achevant leur formation dans les plus prestigieuses écoles d’animation, ont planché sur ==quelques vers de Paul Éluard==, livrant ==leur vision originale de son univers poétique==.
+Treize jeunes cinéastes, achevant leur formation dans les plus prestigieuses écoles d’animation, ont planché sur ==quelques vers de Paul Éluard==, livrant leur vision originale de son univers poétique.
 
 S’inscrivant dans la suite des programmes de courts-métrages dédiés à Prévert et Apollinaire, ==ce nouveau florilège de la série « En sortant de l’école » met en lumière l’œuvre== d’un « apparenté surréaliste » au seul – et incontournable – poème « Liberté »… Sa délicatesse, en amour comme en fantaisie, s’avère un combustible merveilleux pour de jeunes cinéastes.
 
@@ -133,7 +133,7 @@ Following programmes of short films devoted to Prévert and Apollinaire, this ne
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le stress, la fatigue, les troubles du sommeil : voilà ce qui menace notre organisme à la suite d’==une exposition excessive à une lumière artificielle==. ==Au contraire, la lumière naturelle influence notre comportement et régit nos processus physiologiques==, notre efficacité au quotidien, nos humeurs, jouant donc un rôle fondamental sur notre métabolisme.
+Le stress, la fatigue, les troubles du sommeil : voilà ce qui menace notre organisme à la suite d’une exposition excessive à une lumière artificielle. Au contraire, la lumière naturelle influence notre comportement et régit nos processus physiologiques, notre efficacité au quotidien, nos humeurs, jouant donc un rôle fondamental sur notre métabolisme.
 
 Ainsi, par une diminution des effets de fatigue, de stress et par un accroissement de la concentration, nous sommes alors plus réceptifs et attentifs aux différents stimuli que notre organisme pourra plus facilement assimiler.
 
@@ -210,9 +210,9 @@ At work, a suitable office layout, preferably one that makes the most of natural
 
 L’avenir est dans la formation de la jeunesse, dans l’innovation, dans la recherche. Pour prendre pleinement ses responsabilités, l’université de Nantes propose un nouveau modèle universitaire en France, décloisonné, qui rassemble les acteurs de l’enseignement supérieur et de la recherche (grandes écoles, organismes de recherche, centre hospitalier universitaire…).
 
-Ce nouveau modèle remet au centre des préoccupations la question de ==l’accès à un enseignement supérieur qualitatif pour le plus grand nombre==. Il a l’ambition de ==créer les conditions de réussite et d’épanouissement pour tous ses étudiants== et de permettre des innovations majeures.
+Ce nouveau modèle remet au centre des préoccupations la question de ==l’accès à un enseignement supérieur qualitatif pour le plus grand nombre==. Il a l’ambition de créer les conditions de réussite et d’épanouissement pour tous ses étudiants et de permettre des innovations majeures.
 
-Au travers de ce projet de nouvelle université, le président et son équipe défendent une vision innovante et proposent un nouveau modèle qui conjugue ==exigence et main tendue==, excellence et lien social.
+Au travers de ce projet de nouvelle université, le président et son équipe défendent une vision innovante et proposent un nouveau modèle qui conjugue exigence et main tendue, excellence et lien social.
 
 **Question 37.** Quel est l’objectif de cette université ?
 
@@ -350,7 +350,7 @@ Que pensent les Français de la mobilité territoriale ?
 
 Si la mobilité n’est ni bonne, ni mauvaise en soi, elle peut être perçue de manière radicalement différente en fonction des circonstances dans lesquelles elle se réalise et ==surtout du fait d’être choisie ou non==.
 
-Des mobilités personnelles, professionnelles et spatiales, ==voulues et recherchées, peuvent être un facteur d’épanouissement individuel et professionnel pour certains groupes favorisés==, ==alors qu’elles peuvent être un facteur de précarité pour les groupes défavorisés==, ==notamment si elles sont subies==.
+Des mobilités personnelles, professionnelles et spatiales, ==voulues et recherchées, peuvent être un facteur d’épanouissement individuel et professionnel pour certains groupes favorisés==, alors qu’elles peuvent être un facteur de précarité pour les groupes défavorisés, notamment si elles sont subies.
 
 **Question 35.** Quand une mobilité territoriale est-elle bien vécue ?
 
@@ -421,7 +421,7 @@ Une exposition de l’Institut d’Art Contemporain de Villeurbanne est consacr�
 
 ==Le parcours se veut éloigné de tout didactisme, laissant assez d’espace au spectateur pour construire son propre récit== autour d’une mer connue pour être le berceau fertile des civilisations.
 
-Dans un jeu de matières, de couleurs et d’objets, tous tangibles, Durham et Telisa tentent de décrypter une certaine pensée historique et mythologique, notamment ==en déjouant les codes classiques utilisés dans les musées==.
+Dans un jeu de matières, de couleurs et d’objets, tous tangibles, Durham et Telisa tentent de décrypter une certaine pensée historique et mythologique, notamment en déjouant les codes classiques utilisés dans les musées.
 
 **Question 34.** Qu’est-ce qui fait la singularité de cette exposition ?
 
@@ -489,7 +489,7 @@ Playing with materials, colours and objects, all tangible, Durham and Telisa try
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les néo-nomades ont souvent moins de 30 ans et vivent dans leur camion ou d’anciens cars scolaires transformés en caravane ou camping-car. ==Ces nouveaux voyageurs intermittents vont d’un lieu à l’autre, au gré des impératifs de leur travail, souvent saisonnier== et forment une population hétérogène.
+Les néo-nomades ont souvent moins de 30 ans et vivent dans leur camion ou d’anciens cars scolaires transformés en caravane ou camping-car. Ces nouveaux voyageurs intermittents vont d’un lieu à l’autre, ==au gré des impératifs de leur travail, souvent saisonnier== et forment une population hétérogène.
 
 ==Ils résolvent la difficulté d’accéder à un logement lorsque l’on n’a pas de travail permanent== en se posant en marge de notre paysage contemporain : aux abords des routes secondaires, dans la périphérie des villes, le long des rails, sur des friches ou des terrains privés. Les néo-nomades forment de fait une entité structurée au cœur de notre société individualiste.
 
@@ -628,7 +628,7 @@ The teacher’s role then is to explain that there are several versions of the s
 
 Deux petites saisons et puis s’en vont. Sur les plates-formes de streaming par abonnement, les séries ont beau être reines, elles n’en sont pas moins soumises à rude concurrence. Et ==leur durée de vie peut se révéler bien plus courte que sur les chaînes traditionnelles==.
 
-Cette stratégie ne doit rien au hasard. ==Dans leur objectif de conquête de nouveaux abonnés, les plates-formes accordent en effet plus de vertus à la nouveauté qu’à la longévité.== ==Quitte à décevoir certains fans== qui payent un service de streaming spécialisé dont le baromètre de satisfaction devrait en théorie [être] plus important que celui de l’audimat.
+Cette stratégie ne doit rien au hasard. Dans leur objectif de conquête de nouveaux abonnés, ==les plates-formes accordent en effet plus de vertus à la nouveauté qu’à la longévité.== Quitte à décevoir certains fans qui payent un service de streaming spécialisé dont le baromètre de satisfaction devrait en théorie [être] plus important que celui de l’audimat.
 
 **Question 31.** D’après l’article, que privilégient les plates-formes de streaming ?
 
@@ -692,7 +692,7 @@ This strategy is no accident. In their drive to win new subscribers, platforms s
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Paul Bocuse ==n’était pas le plus créatif, ni le meilleur technicien== de cette génération de chefs d’exception qui a vu éclore des cuisiniers de renommée internationale. ==Mais il avait une vision, du culot et un véritable talent de meneur.==
+Paul Bocuse n’était pas le plus créatif, ni le meilleur technicien de cette génération de chefs d’exception qui a vu éclore des cuisiniers de renommée internationale. Mais ==il avait une vision, du culot et un véritable talent de meneur.==
 
 Histoire de donner une stature plus imposante aux cuisiniers, il a lancé la mode de la fameuse veste blanche « grand chef », avec le nom brodé sur la poitrine et le port de la toque démesurée qui évoque la coiffe des pharaons.
 
@@ -834,7 +834,7 @@ Food was nothing but shapes and colours: red, white, green, orange. Their eyes h
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La sonorité naturelle qui berce l’océan depuis des millions d’années a presque disparu, éclipsée par ==les bruits artificiels générés depuis la 1re guerre industrielle==. ==Le bioacousticien Michel André alerte sur cette nuisance invisible qui menace la vie marine : la cacophonie engendrée par les activités humaines.==
+La sonorité naturelle qui berce l’océan depuis des millions d’années a presque disparu, éclipsée par les bruits artificiels générés depuis la 1re guerre industrielle. Le bioacousticien Michel André alerte sur ==cette nuisance invisible qui menace la vie marine : la cacophonie engendrée par les activités humaines.==
 
 À la différence de la lumière qui ne pénètre qu’à quelques mètres sous l’eau et n’est d’aucune utilité pour transmettre des informations sur de longues distances, le son, lui, se propage à des centaines de kilomètres.
 
@@ -907,7 +907,7 @@ Fortunately, the writer says, noise has no further effect once it is switched of
 
 DIRECTION L’ITALIE POUR DÉCOUVRIR LA BRIGADE DES FROMAGES
 
-==Un département entier de policiers situé à Rome traque les imitations alimentaires et notamment celles du plus célèbre des fromages italiens, le parmesan.== Ils ont, en effet, fort à faire avec des meules de parmesan AOP (==appellation d’origine protégée==) qui peuvent valoir plusieurs milliers d’euros.
+Un département entier de policiers situé à Rome ==traque les imitations alimentaires et notamment celles du plus célèbre des fromages italiens, le parmesan.== Ils ont, en effet, fort à faire avec des meules de parmesan AOP (appellation d’origine protégée) qui peuvent valoir plusieurs milliers d’euros.
 
 Le parmesan représente 900 ans de tradition concentrés entre les mains de 350 fabricants dans le nord de la péninsule, un savoir fièrement défendu par cette brigade.
 D’après Asso-France.net.
@@ -980,9 +980,9 @@ Adapted from what appears to be Asso-France.net [credit indistinct].
 
 Futur manager, soyez gentil !
 
-Depuis les scandales des traders, les grandes écoles ont été mises au banc des accusés : ==ce qu’elles transmettaient se limitait à du savoir technique==, directement exploitable par les entreprises. Myopie sociale et absence d’esprit critique menaçaient les futurs managers du monde économique.
+Depuis les scandales des traders, les grandes écoles ont été mises au banc des accusés : ce qu’elles transmettaient se limitait à du savoir technique, directement exploitable par les entreprises. Myopie sociale et absence d’esprit critique menaçaient les futurs managers du monde économique.
 
-==L’éthique est maintenant à la mode dans toutes les grandes écoles de management.== ==Il n’y est question que de « social business » ou de « développement durable ».== À côté des activités associatives traditionnelles, ==les actions humanitaires ont fleuri et de plus en plus d’étudiants s’y investissent chaque année==. Désormais, un étudiant doit avoir fait du soutien scolaire en banlieue ou monté du microcrédit en Afrique.
+==L’éthique est maintenant à la mode dans toutes les grandes écoles de management==. ==Il n’y est question que de « social business » ou de « développement durable »==. À côté des activités associatives traditionnelles, les actions humanitaires ont fleuri et de plus en plus d’étudiants s’y investissent chaque année. Désormais, un étudiant doit avoir fait du soutien scolaire en banlieue ou monté du microcrédit en Afrique.
 
 **Question 26.** D’après ce texte, quelle est la nouvelle orientation des grandes écoles ?
 
@@ -1059,7 +1059,7 @@ Avenue d’Italie
 
 Paris, le 26 janvier
 
-==Je vous écris pour vous faire part des nuisances sonores provoquées par les locataires du 7e étage.== Ils écoutent de la musique jusque tard dans la nuit à un volume qui ne me permet pas de dormir dans de bonnes conditions. ==Je leur ai demandé plusieurs fois de baisser le son et de faire attention à l’heure, mais ils ne m’ont pas écouté.==
+==Je vous écris pour vous faire part des nuisances sonores provoquées par les locataires du 7e étage.== Ils écoutent de la musique jusque tard dans la nuit à un volume qui ne me permet pas de dormir dans de bonnes conditions. Je leur ai demandé plusieurs fois de baisser le son et de faire attention à l’heure, mais ils ne m’ont pas écouté.
 
 ==Je vous demande de bien vouloir agir afin qu’ils changent de comportement au plus vite.==
 
@@ -1278,7 +1278,7 @@ These new camping enthusiasts, who are often better off, are turning to furnishe
 
 Outre-Manche, une jeune députée a attiré l’attention des médias et photographes en proposant ==un décret qui imposerait la mention « retouchée numériquement » sur toutes les photos corrigées==. Le parti libéral démocratique a d’ailleurs approuvé cette proposition.
 
-« ==Je ne veux pas interdire aux publicitaires de recourir à des mannequins plus beaux que la femme de tous les jours==, ==mais il y a une différence entre choisir la beauté et retoucher cette beauté pour atteindre des proportions impossibles== en ce qui concerne, par exemple, la taille des jambes », s’insurge la députée.
+« Je ne veux pas interdire aux publicitaires de recourir à des mannequins plus beaux que la femme de tous les jours, mais il y a une différence entre choisir la beauté et retoucher cette beauté pour atteindre des proportions impossibles en ce qui concerne, par exemple, la taille des jambes », s’insurge la députée.
 
 **Question 22.** Que propose cette députée à propos des publicités mettant en scène des femmes ?
 
@@ -1473,7 +1473,7 @@ We follow the everyday lives of Gaby and Isa, the two main characters, a modern 
 
 Il y a quelque chose de rare dans « Normandie nue » : ==ce film est résolument léger, tout en ayant du fond==.
 
-À travers ==une histoire qui sert de fil conducteur cocasse et insolite== — celle d’un artiste américain qui veut photographier des paysans dévêtus —, ==« Normandie nue » aborde la crise des éleveurs avec beaucoup d’humanité==, notamment grâce au maire du village qui voit dans la venue du photographe ==l’occasion de faire valoir sa cause aux yeux de la planète==.
+À travers ==une histoire qui sert de fil conducteur cocasse et insolite== — celle d’un artiste américain qui veut photographier des paysans dévêtus —, « Normandie nue » ==aborde la crise des éleveurs avec beaucoup d’humanité==, notamment grâce au maire du village qui voit dans la venue du photographe l’occasion de faire valoir sa cause aux yeux de la planète.
 
 Parfois un peu maladroite, cette comédie […] et les bobos parisiens en mal de verdure.
 
@@ -1825,7 +1825,7 @@ Les transports du Nord
 
 Madame,
 
-Nous vous informons que ==vous pouvez consulter, sur notre site internet, votre facture de téléphone du mois de juin.== ==Son montant est de 25 dollars.== Nous vous remercions de votre confiance.
+Nous vous informons que ==vous pouvez consulter, sur notre site internet, votre facture de téléphone du mois de juin.== Son montant est de 25 dollars. Nous vous remercions de votre confiance.
 
 Le responsable commercial de Télécom bleu.
 
@@ -1892,7 +1892,7 @@ The Sales Manager, Télécom bleu
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Nous vivons dans une grande maison== à 15 minutes du centre de Marseille. ==Nos enfants ont quitté la maison et nous souhaitons louer une chambre à un(e) étudiant(e)== pour 150 dollars par mois. Si vous êtes intéressé(e), écrivez-nous à « alouer@maintnet.com ».
+==Nous vivons dans une grande maison== à 15 minutes du centre de Marseille. Nos enfants ont quitté la maison et ==nous souhaitons louer une chambre à un(e) étudiant(e)== pour 150 dollars par mois. Si vous êtes intéressé(e), écrivez-nous à « alouer@maintnet.com ».
 
 **Question 13.** Qu’est-ce qui est proposé dans cette annonce ?
 
@@ -1952,9 +1952,9 @@ We live in a large house 15 minutes from central Marseille. Our children have mo
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous « Avenir jeunesse ». Comme tous les ans, ==son objectif a été de favoriser la rencontre entre les entreprises qui recrutent et les élèves.==
+La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous « Avenir jeunesse ». Comme tous les ans, ==son objectif a été de favoriser la rencontre entre les entreprises qui recrutent et les élèves==.
 
-==Ces derniers ont pu se renseigner sur les différents secteurs d’activité et déposer leur candidature pour les postes qui les intéressent.== Des ateliers conseil étaient animés par des professionnels.
+Ces derniers ont pu se renseigner sur les différents secteurs d’activité et ==déposer leur candidature pour les postes qui les intéressent==. Des ateliers conseil étaient animés par des professionnels.
 
 **Question 12.** Quel était le but de l’évènement « Avenir jeunesse » ?
 
@@ -2088,9 +2088,9 @@ Anne
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Que puis-je dire de ce documentaire, moi qui pleure depuis tant d’années sur ==le manque de saveur de ce que je mange== ? Je me rappelle ==du bon goût des pêches et des abricots== !
+Que puis-je dire de ce documentaire, moi qui pleure depuis tant d’années sur ==le manque de saveur de ce que je mange== ? Je me rappelle du bon goût des pêches et des abricots !
 
-Je comprends mieux ==la majorité des agriculteurs : ils ne mangeraient pas ce qu’ils vendent==, c’est fou ! J’ai apprécié d’avoir le point de vue des différentes personnes concernées : agriculteurs, consommateurs, enseignants, cuisiniers.
+Je comprends mieux la majorité des agriculteurs : ==ils ne mangeraient pas ce qu’ils vendent==, c’est fou ! J’ai apprécié d’avoir le point de vue des différentes personnes concernées : agriculteurs, consommateurs, enseignants, cuisiniers.
 
 **Question 10.** Quel est le thème du documentaire ?
 
@@ -2155,9 +2155,9 @@ I understand most farmers better now. They wouldn’t eat what they sell. It’s
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==La France est le pays d’Europe où il y a le plus d’animaux par habitant.==
+==La France est le pays d’Europe où il y a le plus d’animaux par habitant==.
 
-Chien, chat, poisson, cheval ou même serpent, ==les Français adorent s’occuper d’eux, les nourrir, les sortir et vivre à leurs côtés==.
+Chien, chat, poisson, cheval ou même serpent, les Français adorent s’occuper d’eux, les nourrir, les sortir et vivre à leurs côtés.
 
 **Question 9.** Qu’apprend-on sur les Français et les animaux ?
 
@@ -2223,7 +2223,7 @@ Monsieur Giannorsi,
 
 Nous vous informons que ==votre commande est arrivée à La Poste==.
 
-Vous pouvez ==venir la retirer du lundi au vendredi, de 8 h à 18 h==. ==N’oubliez pas de prendre votre pièce d’identité.==
+Vous pouvez ==venir la retirer== du lundi au vendredi, de 8 h à 18 h. N’oubliez pas de prendre votre pièce d’identité.
 
 Nous vous remercions pour votre commande chez Culture et Compagnie !
 
@@ -2486,7 +2486,7 @@ Ariance.
 
 Bonjour Jean-Eudes,
 
-C’est mon anniversaire samedi et j’ai encore beaucoup de choses à faire. ==Tu pourrais m’aider s’il te plaît ?== ==Il faut décorer la salle du restaurant et je sais que tu as toujours de bonnes idées !== En plus, c’est à cinq minutes de ton appartement.
+C’est mon anniversaire samedi et j’ai encore beaucoup de choses à faire. ==Tu pourrais m’aider s’il te plaît ?== ==Il faut décorer la salle du restaurant== et je sais que tu as toujours de bonnes idées ! En plus, c’est à cinq minutes de ton appartement.
 
 Merci d’avance.
 Emma
@@ -2558,7 +2558,7 @@ Emma
 
 Vie pratique
 
-==Consommez cinq fruits et légumes par jour==, limitez la quantité de viande rouge, de beurre, de sucre et de sel et ==buvez au moins huit verres d’eau par jour== ! ==Vous ferez le plein d’énergie !==
+==Consommez cinq fruits et légumes par jour, limitez la quantité de viande rouge, de beurre, de sucre et de sel et buvez au moins huit verres d’eau par jour== ! ==Vous ferez le plein d’énergie== !
 
 **Question 3.** Que permet le conseil de « Vie pratique » ?
 
@@ -2690,7 +2690,7 @@ The Rhinoceros
 <summary>Document et question</summary>
 
 ==Perdu==
-==Chat gris avec un collier jaune==
+==Chat gris== avec un collier jaune
 ==Appelez Stéphanie==.
 06 42 45 24 11
 06 35 13 43 11

@@ -66,7 +66,7 @@ In Q28 and Q30, pause at *mais*. In one article, what hasn’t changed as much a
 
 L’histoire des sociétés humaines tourne autour de la recherche d’un monde plus juste. Les idéologies religieuses et politiques ont toujours visé une certaine forme de justice et d’égalité. Les êtres humains ont besoin de donner un sens à leur existence, notamment sociale : ils se soucient forcément de la vie des autres et veulent trouver une raison d’être à l’état de la société.
 
-==Aucune élite ne peut se contenter de posséder davantage d’argent ou de pouvoir que les autres de façon explicitement arbitraire==. ==De ce fait, l’organisation sociale est expliquée et justifiée par un discours sophistiqué==. ==Ce discours doit être un minimum plausible et repose souvent sur un mélange de sincérité et d’hypocrisie==.
+==Aucune élite ne peut se contenter de posséder davantage d’argent ou de pouvoir que les autres de façon explicitement arbitraire==. De ce fait, l’organisation sociale est expliquée et ==justifiée par un discours sophistiqué==. Ce discours doit être ==un minimum plausible== et repose souvent sur ==un mélange de sincérité et d’hypocrisie==.
 
 **Question 39.** Qu’explique l’auteur sur les inégalités sociales ?
 
@@ -132,7 +132,7 @@ No elite can be content simply to have more money or power than others on openly
 
 La révolution numérique aura, selon le philosophe Michel Serres, des effets au moins aussi considérables qu’en leur temps l’invention de l’écriture, puis celle de l’imprimerie. Les notions de temps et d’espace en sont transformées et les façons d’accéder à la connaissance profondément modifiées.
 
-À cet égard, chaque grande rupture dans l’histoire de l’humanité conduit à ==priver l’homme de facultés== (« ==il perd== »), mais chaque révolution ==lui en apporte de nouvelles== (« ==il gagne== »). Pour chaque ==perte d’une part de mémoire et de capacité de traitement de l’information== liée à la diffusion des technologies numériques, ==l’homme gagne une possibilité nouvelle de mise en relation== (==entre les individus et entre les savoirs==) ainsi qu’==une faculté décuplée d’invention et de création==.
+À cet égard, chaque grande rupture dans l’histoire de l’humanité conduit à ==priver l’homme de facultés== (« ==il perd== »), mais chaque révolution ==lui en apporte de nouvelles== (« ==il gagne== »). Pour chaque ==perte d’une part de mémoire et de capacité de traitement de l’information== liée à la diffusion des technologies numériques, ==l’homme gagne une possibilité nouvelle de mise en relation== (entre les individus et entre les savoirs) ainsi qu’==une faculté décuplée d’invention et de création==.
 
 **Question 38.** Sur quoi Michel Serres attire-t-il l’attention ?
 
@@ -198,7 +198,7 @@ In this respect, every major break with the past in human history takes some abi
 
 L’avenir est dans la formation de la jeunesse, dans l’innovation, dans la recherche. Pour prendre pleinement ses responsabilités, l’université de Nantes propose un nouveau modèle universitaire en France, décloisonné, qui rassemble les acteurs de l’enseignement supérieur et de la recherche (grandes écoles, organismes de recherche, centre hospitalier universitaire…).
 
-==Ce nouveau modèle remet au centre des préoccupations la question de l’accès à un enseignement supérieur qualitatif pour le plus grand nombre==. Il a l’ambition de créer les conditions de réussite et d’épanouissement ==pour tous ses étudiants== et de permettre des innovations majeures.
+Ce nouveau modèle remet au centre des préoccupations la question de ==l’accès à un enseignement supérieur qualitatif pour le plus grand nombre==. Il a l’ambition de créer les conditions de réussite et d’épanouissement pour tous ses étudiants et de permettre des innovations majeures.
 
 Au travers de ce projet de nouvelle université, le président et son équipe défendent une vision innovante et proposent un nouveau modèle qui conjugue exigence et main tendue, excellence et lien social.
 
@@ -410,7 +410,7 @@ Who’s really consuming more?
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Je ne connais pas son prénom, mais il y a, ==dans les Alpes==, une personne à la verve savoureuse. Elle émaille ==la visite des gravures rupestres==, dont les plus anciennes datent du Néolithique, de remises en perspective sur les prémices préhistoriques du capitalisme et de la domination masculine. Elle chantera peut-être, à condition que vous ne l’applaudissiez pas, pour vous permettre de ressentir ==l’acoustique d’un cirque rocheux==. Elle vous proposera aussi de vous allonger et de fermer les yeux pour percevoir les vibrations du sol, riche en uranium. Bref, ==elle guidera les êtres minuscules que vous êtes à travers les plis grandioses de l’écorce terrestre==.
+Je ne connais pas son prénom, mais il y a, ==dans les Alpes==, une personne à la verve savoureuse. Elle émaille la visite des gravures rupestres, dont les plus anciennes datent du Néolithique, de remises en perspective sur les prémices préhistoriques du capitalisme et de la domination masculine. Elle chantera peut-être, à condition que vous ne l’applaudissiez pas, pour vous permettre de ressentir ==l’acoustique d’un cirque rocheux==. Elle vous proposera aussi de vous allonger et de fermer les yeux pour percevoir les vibrations du sol, riche en uranium. Bref, ==elle guidera les êtres minuscules que vous êtes à travers les plis grandioses de l’écorce terrestre==.
 
 **Question 34.** Où exerce la personne décrite ?
 
@@ -474,7 +474,7 @@ I don’t know her first name, but there’s someone in the Alps with a wonderfu
 
 « Le programme de mobilité Erasmus n’est plus réservé aux étudiants », explique Sophie Roque, enseignante. Peu répandu, le programme Erasmus+ pour les enseignants bénéficie depuis quelques années d’un grand appel d’air. La demande progresse, et l’offre de mobilité aussi. Le système éducatif finlandais et les formations en anglais attirent beaucoup.
 
-==Si le programme Erasmus+ pour les enseignants semble très apprécié de ceux qui y participent, il souffre néanmoins d’un vrai déficit de notoriété==. ==On le découvre souvent par hasard ou à la faveur d’une rencontre==. Franck Le Cars, délégué académique, confirme que le bouche-à-oreille entre enseignants est le meilleur moyen de développer le dispositif. Il souligne également que ces mobilités à l’étranger restent complexes à mettre en œuvre, car très chronophages.
+Si ==le programme Erasmus+ pour les enseignants== semble très apprécié de ceux qui y participent, ==il souffre néanmoins d’un vrai déficit de notoriété==. ==On le découvre souvent par hasard ou à la faveur d’une rencontre==. Franck Le Cars, délégué académique, confirme que le bouche-à-oreille entre enseignants est le meilleur moyen de développer le dispositif. Il souligne également que ces mobilités à l’étranger restent complexes à mettre en œuvre, car très chronophages.
 
 **Question 33.** Qu’apprend-on sur le programme Erasmus+ ?
 
@@ -599,9 +599,9 @@ Once again this year, culture lovers hardly know where to turn or what to spend 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Deux petites saisons et puis s’en vont. Sur les plates-formes de streaming vidéo par abonnement, les séries ont beau être reines, elles n’en sont pas moins soumises à rude concurrence. Et leur durée de vie peut se révéler bien plus courte que sur les chaînes traditionnelles.
+Deux petites saisons et puis s’en vont. Sur les plates-formes de streaming vidéo par abonnement, les séries ont beau être reines, elles n’en sont pas moins soumises à rude concurrence. Et ==leur durée de vie peut se révéler bien plus courte que sur les chaînes traditionnelles==.
 
-Cette stratégie ne doit rien au hasard. ==Dans leur objectif de conquête de nouveaux abonnés, les plates-formes accordent en effet plus de vertus à la nouveauté qu’à la longévité==. ==Quitte à décevoir certains fans== qui payent un service de streaming spécialisé dont le baromètre de satisfaction devrait en théorie être plus important que celui de l’audimat.
+Cette stratégie ne doit rien au hasard. ==Dans leur objectif de conquête de nouveaux abonnés, les plates-formes accordent en effet plus de vertus à la nouveauté qu’à la longévité==. Quitte à décevoir certains fans qui payent un service de streaming spécialisé dont le baromètre de satisfaction devrait en théorie être plus important que celui de l’audimat.
 
 **Question 31.** D’après l’article, que privilégient les plates-formes de streaming ?
 
@@ -798,7 +798,7 @@ It reports that in France the number of incidents linked to these implants may h
 
 Minoritaires au sein des filières scientifiques universitaires et dans les écoles d’ingénieurs, les filles sont de plus en plus nombreuses à suivre des études de médecine. Elles représentent désormais près de 70 % des inscrits en première année. Attirance pour le secteur sanitaire et social, plus grande motivation et maturité sont des raisons invoquées pour expliquer cette forte féminisation de la profession.
 
-==Mais l’origine de l’élève en médecine a peu changé== : ==40 % de ces étudiants ont des parents-cadres supérieurs ou exerçant une profession libérale – contre 30 % à l’université==. ==Des chiffres stables qui en font une des formations les plus clivées socialement==, derrière les classes préparatoires aux grandes écoles.
+Mais l’origine de l’élève en médecine a peu changé : ==40 % de ces étudiants ont des parents-cadres supérieurs ou exerçant une profession libérale – contre 30 % à l’université==. ==Des chiffres stables qui en font une des formations les plus clivées socialement==, derrière les classes préparatoires aux grandes écoles.
 
 **Question 28.** Que constate le journaliste à propos des études de médecine ?
 
@@ -930,9 +930,9 @@ Stamps bearing the message “Return your unused medicines to your pharmacy” w
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Selon plusieurs scientifiques, ==les nouvelles solutions « écologiques », comme la voiture électrique, tendent en fait à accroître l’activité économique et ne pourront pas préserver notre modèle de développement==. Au-delà du double écueil de la fabrication des voitures électriques qui est énergivore et génère beaucoup de déchets, le problème des technologies dites « vertes » est principalement dû à ==l’effet rebond, c’est-à-dire l’augmentation de l’activité globale qu’entraîne toute découverte ou amélioration technologique==.
+Selon plusieurs scientifiques, les nouvelles solutions « écologiques », comme la voiture électrique, ==tendent en fait à accroître l’activité économique et ne pourront pas préserver notre modèle de développement==. Au-delà du double écueil de la fabrication des voitures électriques qui est énergivore et génère beaucoup de déchets, ==le problème des technologies dites « vertes » est principalement dû à l’effet rebond==, c’est-à-dire ==l’augmentation de l’activité globale qu’entraîne toute découverte ou amélioration technologique==.
 
-Ainsi, ==une véritable approche écologique devrait obligatoirement comporter une part de sobriété==, grâce à laquelle le progrès technique servirait une réduction de la consommation.
+Ainsi, une véritable approche écologique devrait obligatoirement comporter une part de sobriété, grâce à laquelle le progrès technique servirait une réduction de la consommation.
 
 **Question 26.** Que pense l’auteur des nouvelles solutions écologiques ?
 
@@ -996,7 +996,7 @@ A genuinely ecological approach would therefore have to include some restraint, 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Comment ==recruter la bonne personne==, baby-sitter ou collaborateur ? Si le bouche-à-oreille ou les tests constituent des méthodes largement répandues, difficile pour autant d’être sûr à 100 % que la personne choisie soit vraiment la bonne. C’est pourquoi, pour une somme modique, une entreprise californienne, ==Predictim, promet une analyse complète de la personnalité des candidats via les réseaux sociaux== : ==grâce à un algorithme, toutes leurs publications sont étudiées en seulement quelques secondes==.
+Comment recruter la bonne personne, baby-sitter ou collaborateur ? Si le bouche-à-oreille ou les tests constituent des méthodes largement répandues, difficile pour autant d’être sûr à 100 % que la personne choisie soit vraiment la bonne. C’est pourquoi, pour une somme modique, une entreprise californienne, ==Predictim, promet une analyse complète de la personnalité des candidats via les réseaux sociaux== : ==grâce à un algorithme, toutes leurs publications sont étudiées en seulement quelques secondes==.
 
 Cependant, l’usage de l’intelligence artificielle pour la sélection de candidats a rapidement montré ses limites. L’entreprise Amazon, par exemple, a dû renoncer à son logiciel de recrutement, car celui-ci avait tendance à privilégier les hommes.
 
@@ -1064,7 +1064,7 @@ However, the use of artificial intelligence to select candidates soon showed its
 
 Les arts premiers au musée !
 
-Si cette reconnaissance sonne comme ==un cri de victoire==, c’est qu’il marque l’issue d’==un combat idéaliste qui n’a fait d’autres victimes que l’arrogance et les préjugés==. Le signal en fut donné par Guillaume Apollinaire en 1909 : « ==le Louvre devrait recueillir certains chefs-d’œuvre exotiques== dont l’aspect n’est pas moins émouvant que celui des beaux spécimens de la statuaire occidentale ».
+Si cette reconnaissance sonne comme ==un cri de victoire==, c’est qu’il marque l’issue d’==un combat idéaliste qui n’a fait d’autres victimes que l’arrogance et les préjugés==. Le signal en fut donné par ==Guillaume Apollinaire en 1909== : « ==le Louvre devrait recueillir certains chefs-d’œuvre exotiques== dont l’aspect n’est pas moins émouvant que celui des beaux spécimens de la statuaire occidentale ».
 
 Près d’un siècle plus tard, ==le vœu du poète est enfin comblé== : plus d’une centaine de sculptures primitives d’Afrique, d’Asie, d’Océanie et des Amériques, jusqu’alors confinées dans des réserves ethnographiques, prennent place dans le temple de l’Art, jusqu’alors réservé à l’Europe et à ses sources.
 
@@ -1132,7 +1132,7 @@ Nearly a century later, the poet’s wish has finally been fulfilled. More than 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : coiffés d’un casque spécial, ==les participants doivent se remémorer une histoire personnelle durant trente à soixante secondes==. Des données ressortent alors sous forme d’algorithmes et sont analysées par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur. Ainsi, des peintures virtuelles sont créées à partir des émotions de chacun. Et comme chaque histoire est unique, chaque œuvre l’est aussi !
+En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : coiffés d’un casque spécial, ==les participants doivent se remémorer une histoire personnelle== durant trente à soixante secondes. Des données ressortent alors sous forme d’algorithmes et sont analysées par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur. Ainsi, des peintures virtuelles sont créées à partir des émotions de chacun. Et comme chaque histoire est unique, chaque œuvre l’est aussi !
 
 **Question 23.** Quel est le rôle des participants à cette expérience ?
 
@@ -1193,9 +1193,9 @@ In Belgium, a creative technology studio invites the public to try a new kind of
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-On dit souvent que, pour avoir un bon moral et résister au stress, il faut une bonne condition physique. C’est encore plus vrai en période d’examen où il faut s’astreindre à quelques règles d’hygiène simples pour une bonne concentration. ==Le cerveau a besoin plus que jamais d’aliments et de nutriments variés== pour être le plus efficace.
+On dit souvent que, pour avoir un bon moral et résister au stress, il faut une bonne condition physique. C’est encore plus vrai en période d’examen où il faut s’astreindre à quelques règles d’hygiène simples pour une bonne concentration. Le cerveau a besoin plus que jamais d’aliments et de nutriments variés pour être le plus efficace.
 
-Personnellement, ==j’ai arrêté les sandwiches et le café==, et ==privilégié les œufs (vitamine B9), les céréales (vitamine B1), les viandes riches en fer. L’iode avec les poissons et les légumes verts==.
+Personnellement, j’ai arrêté les sandwiches et le café, et ==privilégié les œufs (vitamine B9), les céréales (vitamine B1), les viandes riches en fer. L’iode avec les poissons et les légumes verts==.
 
 **Question 22.** Quelle conduite alimentaire a tenu cette étudiante pendant ses examens ?
 
@@ -1325,7 +1325,7 @@ Corinne Touzet knows what she’s talking about: every year she clocks up 25,000
 
 Plus de peur que de mal pour ce petit garçon, près de Lorient, qui, dimanche soir, mangeait une part de fromage.
 
-« Papa, le fromage, il est dur !!! » Dimanche, ==Youenn, 4 ans, mange une portion individuelle de fromage== dans la maison familiale. Ses parents, occupés dans la pièce d’à côté, l’entendent tousser. « Comme s’il voulait vomir », raconte Yann, son père. ==En fait, l’enfant est en train de recracher… un bout de plastique qui aurait pu l’étouffer==.
+« Papa, le fromage, il est dur !!! » Dimanche, ==Youenn, 4 ans, mange une portion individuelle de fromage== dans la maison familiale. Ses parents, occupés dans la pièce d’à côté, l’entendent tousser. « Comme s’il voulait vomir », raconte Yann, son père. En fait, ==l’enfant est en train de recracher… un bout de plastique== qui aurait pu l’étouffer.
 
 **Question 20.** Qu’est-il arrivé à Youenn ?
 
@@ -1448,7 +1448,7 @@ The exhibition of César’s sculptures ended yesterday. For the first time, vis
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Sur la bouteille de sa boisson de jus de fruits bio, un fabricant utilise une belle image d’ananas et de noix de coco==. À lire de plus près, vous apprendrez que « des oranges gorgées de soleil et des bananes » viennent s’associer à l’ananas et à la noix de coco. Une jolie manière d’expliquer qu’==ananas et noix de coco ne représentent que 30 % des fruits de la boisson== avec d’autres jus plus communs (et moins coûteux).
+Sur la bouteille de sa boisson de jus de fruits bio, ==un fabricant utilise une belle image d’ananas et de noix de coco==. À lire de plus près, vous apprendrez que « des oranges gorgées de soleil et des bananes » viennent s’associer à l’ananas et à la noix de coco. Une jolie manière d’expliquer qu’==ananas et noix de coco ne représentent que 30 % des fruits de la boisson== avec d’autres jus plus communs (et moins coûteux).
 
 **Question 18.** Que dénonce cet article ?
 
@@ -1512,8 +1512,8 @@ A manufacturer puts an attractive picture of pineapple and coconut on the bottle
 DU 4 AU 26 JUIN
 ==venez visiter==
 ==LE SALON DE L’AGRICULTURE== À STRASBOURG
-• ==Ateliers pour les adultes, balades avec des animaux pour les enfants==.
-• ==Stands de nourriture et boissons== sur place.
+• Ateliers pour les adultes, balades avec des animaux pour les enfants.
+• Stands de nourriture et boissons sur place.
 • Tarif spécial pour les groupes et enfants de moins de 12 ans.
 
 Informations sur salon-agriculture-strasbourg.fr
@@ -1583,9 +1583,9 @@ Information at salon-agriculture-strasbourg.fr
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-« L’art et ses modes de production contribuent à sensibiliser les gens au développement durable », commente ==Élise Morin, créatrice de l’œuvre Waste Landscape composé de vieux CD==.
+« L’art et ses modes de production contribuent à sensibiliser les gens au développement durable », commente Élise Morin, créatrice de ==l’œuvre Waste Landscape composé de vieux CD==.
 
-« Le recyclage, ça ne se passe pas que dans la poubelle », intervient le photographe Joachim Romain, dont le travail est centré sur les affiches promotionnelles. « ==Les déchets sont partout==, on ne peut pas y échapper, on est envahi. ==Alors, pourquoi ne pas m’en servir pour aller plus loin ?== Pour montrer aux gens qu’à un moment, ces questions sur l’environnement vont arriver chez eux ».
+« Le recyclage, ça ne se passe pas que dans la poubelle », intervient le photographe Joachim Romain, dont le travail est centré sur les affiches promotionnelles. « ==Les déchets sont partout==, on ne peut pas y échapper, on est envahi. Alors, ==pourquoi ne pas m’en servir pour aller plus loin== ? Pour montrer aux gens qu’à un moment, ces questions sur l’environnement vont arriver chez eux ».
 
 **Question 16.** Que proposent ces artistes ?
 
@@ -1841,7 +1841,7 @@ We live in a large house 15 minutes from central Marseille. Our children have mo
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Vous travaillez à la mairie de Rouen, vous êtes musicien et vous jouez d’un instrument depuis plusieurs années== ? ==Rejoignez l’orchestre des agents de la ville de Rouen== !
+Vous travaillez à la mairie de Rouen, vous êtes musicien et vous jouez d’un instrument depuis plusieurs années ? ==Rejoignez l’orchestre des agents de la ville de Rouen== !
 
 Les répétitions reprennent en septembre (à la fin des congés d’été) et ont lieu les jeudis entre 12 h et 13 h 30 au conservatoire de la ville.
 
@@ -1908,7 +1908,7 @@ Rehearsals resume in September, at the end of the summer holidays, and take plac
 
 Cher Jacques,
 
-Ce petit mot pour vous dire que ==Natacha et moi-même allons être dans la région de Toulouse au mois de juillet==. ==Nous voudrions vous rendre visite à cette occasion==. ==Merci de nous dire si cela est possible==.
+Ce petit mot pour vous dire que ==Natacha et moi-même allons être dans la région de Toulouse au mois de juillet==. ==Nous voudrions vous rendre visite à cette occasion==. Merci de nous dire si cela est possible.
 
 Très sincèrement,
 Ahmed
@@ -1978,7 +1978,7 @@ Ahmed
 
 Madame, Monsieur,
 
-En raison de ==travaux rue Paul Vaillant==, ==l’accès à la piscine municipale se fera côté boulevard Camélines==, du 15 au 25 mars inclus. Veuillez nous excuser pour la gêne occasionnée.
+En raison de travaux rue Paul Vaillant, ==l’accès à la piscine municipale se fera côté boulevard Camélines==, du 15 au 25 mars inclus. Veuillez nous excuser pour la gêne occasionnée.
 
 Le service municipal.
 
@@ -2114,8 +2114,8 @@ http://www.lacuisinedejeanemile.fr
 <details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-==Chers professeurs==,
-==Chers étudiants==,
+Chers professeurs,
+Chers étudiants,
 
 ==Venez rencontrer les nouveaux étudiants de la semaine== ! Ce mardi, de 8 h 30 à 10 h 30. Rendez-vous salle « Les Mimosas ».
 
@@ -2186,9 +2186,9 @@ ABC Language School.
 <details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-==Chers parents==,
+Chers parents,
 
-Les élèves de l’école du Centre sont heureux de ==vous inviter à voir la pièce== « Vive les vacances » ==qu’ils ont écrite et qu’ils joueront pour vous== le vendredi 9 mars à 19 heures.
+Les élèves de l’école du Centre sont heureux de ==vous inviter à voir la pièce== « Vive les vacances » qu’ils ont écrite et ==qu’ils joueront pour vous== le vendredi 9 mars à 19 heures.
 
 **Question 7.** Qu’est-ce qu’on propose aux parents ?
 
@@ -2316,7 +2316,7 @@ STUDENT RATE
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Une société de production ==RECHERCHE==, pour ==faire de la FIGURATION== dans un film sur le thème parent/enfants, ==de jeunes mères confrontées à l’éducation de leurs enfants==.
+Une société de production ==RECHERCHE==, pour faire de la FIGURATION dans un film sur le thème parent/enfants, ==de jeunes mères== confrontées à l’éducation de leurs enfants.
 
 **Question 5.** Que recherche la société de production ?
 
@@ -2436,7 +2436,7 @@ French-Swiss actress Pascale Rocard is heading to Paris to shoot a film. A succe
 
 Vous souhaitez améliorer votre niveau en langue étrangère ?
 
-Le Conseil de l’Europe ==offre à ses salariés des formations dans les langues des pays de l’Union européenne==. ==Inscrivez-vous dès maintenant pour les cours d’italien et d’allemand==.
+Le Conseil de l’Europe ==offre à ses salariés des formations== dans les langues des pays de l’Union européenne. Inscrivez-vous dès maintenant pour ==les cours d’italien et d’allemand==.
 
 **Question 3.** Qu’est-ce que le Conseil de l’Europe propose à ses employés ?
 
@@ -2590,7 +2590,7 @@ Starter + dish of the day + dessert
 
 Bonjour Anna.
 
-==Est-ce que vous pouvez vous occuper de Jérôme après l’école vendredi== ? Pour le repas, j’ai fait les courses et un gâteau. ==Il doit se coucher avant 21 h.== ==Je rentrerai vers 23 h.== Merci beaucoup !
+==Est-ce que vous pouvez vous occuper de Jérôme après l’école vendredi== ? Pour le repas, j’ai fait les courses et un gâteau. Il doit se coucher avant 21 h. Je rentrerai vers 23 h. Merci beaucoup !
 
 **Question 1.** Que demande Agnès à Anna ?
 

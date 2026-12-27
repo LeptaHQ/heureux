@@ -62,7 +62,7 @@ Try replacing the maps in Q31 with words. In Q39, do the same with the author’
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-J’ai la naïveté de penser qu’un peu d’imagination n’est pas totalement absurde lorsqu’on écrit des romans. Or, à mon sens, ==l’imagination est le fruit de deux choses fondamentales== : l’ennui, à qui on donne trop souvent un mauvais rôle, et l’observation, qui n’est pas seulement un terme médical. Il s’avère que ==le téléphone intelligent, ce charmant objet, si nécessaire, si vital, fait peu à peu disparaître ces deux activités== de fainéants du cerveau humain que sont ==l’ennui et l’observation==. Pourquoi s’ennuyer quand on peut regarder des vidéos de chaton ou des notifications Facebook ==de la plus haute importance== dans une salle d’attente ? En somme, grâce à ce téléphone intelligent, vous pouvez regarder ==en permanence== le résultat de l’imagination brillante des autres (==au détriment de la vôtre==).
+J’ai la naïveté de penser qu’un peu d’imagination n’est pas totalement absurde lorsqu’on écrit des romans. Or, à mon sens, ==l’imagination est le fruit de deux choses fondamentales== : l’ennui, à qui on donne trop souvent un mauvais rôle, et l’observation, qui n’est pas seulement un terme médical. Il s’avère que le téléphone intelligent, ce charmant objet, si nécessaire, si vital, ==fait peu à peu disparaître ces deux activités== de fainéants du cerveau humain que sont ==l’ennui et l’observation==. Pourquoi s’ennuyer quand on peut regarder des vidéos de chaton ou des notifications Facebook de la plus haute importance dans une salle d’attente ? En somme, grâce à ce téléphone intelligent, vous pouvez regarder ==en permanence le résultat de l’imagination brillante des autres== (==au détriment de la vôtre==).
 
 **Question 39.** Quelle est l'attitude de l'auteur vis-à-vis du téléphone intelligent ?
 
@@ -123,7 +123,7 @@ I may be naïve, but I think a little imagination is not entirely absurd when wr
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les sons [v] et [f] produits avec la lèvre inférieure qui va vers les dents supérieures ==seraient apparus suite à l’invention de l’agriculture au néolithique==. Une étude récente semble confirmer la théorie élaborée il y a 50 ans par le linguiste Charles Hockett selon laquelle ==les pratiques agricoles et l’alimentation influencent la manière dont on produit les sons==. Cette étude fait débat dans la communauté scientifique. En effet, en linguistique, ==on a coutume d’expliquer les évolutions langagières par des changements culturels et non biologiques==. En outre, cette recherche ==contredit l’hypothèse bien ancrée== selon laquelle ==la diversité phonétique du langage humain existe depuis l’apparition de notre espèce==.
+Les sons [v] et [f] produits avec la lèvre inférieure qui va vers les dents supérieures seraient apparus suite à l’invention de l’agriculture au néolithique. Une étude récente semble confirmer la théorie élaborée il y a 50 ans par le linguiste Charles Hockett selon laquelle ==les pratiques agricoles et l’alimentation influencent la manière dont on produit les sons==. Cette étude fait débat dans la communauté scientifique. En effet, en linguistique, ==on a coutume d’expliquer les évolutions langagières par des changements culturels et non biologiques==. En outre, ==cette recherche contredit l’hypothèse bien ancrée selon laquelle la diversité phonétique du langage humain existe depuis l’apparition de notre espèce==.
 D’après franceculture.fr
 
 **Question 38.** Pourquoi cette étude est-elle critiquée ?
@@ -247,7 +247,7 @@ Bioethics is the subject of a controversy between two schools of thought. The fi
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les champs de mise en œuvre des robots sont légion : production, services, gestion des données, vie urbaine, sécurité, loisirs, domotique... Leur arrivée donne lieu à des transformations inédites et à des problématiques nouvelles, souvent mythifiées. Un univers professionnel où tout serait régi par des robots ? Voilà qui est encore loin de la réalité. ==Si l’automatisation a fait disparaître des emplois, elle en a aussi créé d’autres==. ==Surtout, elle a bouleversé le fonctionnement de l’entreprise==, ==faisant peser une forte pression sur les salariés==, ==tenus de maintenir la continuité de la production dans des processus toujours plus complexes==.
+Les champs de mise en œuvre des robots sont légion : production, services, gestion des données, vie urbaine, sécurité, loisirs, domotique... Leur arrivée donne lieu à des transformations inédites et à des problématiques nouvelles, souvent mythifiées. Un univers professionnel où tout serait régi par des robots ? Voilà qui est encore loin de la réalité. Si l’automatisation a fait disparaître des emplois, elle en a aussi créé d’autres. ==Surtout, elle a bouleversé le fonctionnement de l’entreprise==, faisant peser une forte pression sur ==les salariés, tenus de maintenir la continuité de la production dans des processus toujours plus complexes==.
 
 **Question 36.** Quelle est la conséquence de la robotisation ?
 
@@ -308,7 +308,7 @@ Robots are being used in many areas: production, services, data management, urba
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’ambition de cet auteur : ==changer l’art d’écrire==, rien de moins. Mais cela est dit sans emphase, d’un ton dubitatif, fataliste presque : « Changer l’art d’écrire, chaque écrivain le fait à sa façon. Je voudrais le faire ==de façon absolue, radicale==, ==en abolissant totalement les histoires, l’intrigue==, ==bien qu’il y ait toujours, en fait, des sortes de micro-narrations dans mes livres==. J’ai l’idée qu’il est encore trop tôt pour savoir ce que j’ai apporté ou pas. Cela dit, lorsque vous écrivez, vous êtes tellement occupé à essayer de résoudre les problèmes techniques qui se posent à chaque instant que vous n’avez pas le temps d’avoir beaucoup d’idées générales. »
+L’ambition de cet auteur : changer l’art d’écrire, rien de moins. Mais cela est dit sans emphase, d’un ton dubitatif, fataliste presque : « Changer l’art d’écrire, chaque écrivain le fait à sa façon. Je voudrais le faire ==de façon absolue, radicale==, ==en abolissant totalement les histoires, l’intrigue==, bien qu’il y ait toujours, en fait, des sortes de micro-narrations dans mes livres. J’ai l’idée qu’il est encore trop tôt pour savoir ce que j’ai apporté ou pas. Cela dit, lorsque vous écrivez, vous êtes tellement occupé à essayer de résoudre les problèmes techniques qui se posent à chaque instant que vous n’avez pas le temps d’avoir beaucoup d’idées générales. »
 
 **Question 35.** De quelle manière cet auteur veut-il réaliser son ambition ?
 
@@ -369,7 +369,7 @@ This author’s ambition is nothing less than to change the art of writing. But 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Très controversée, ==la semaine de quatre jours à l’école est dénoncée== dans un rapport parlementaire. Les députés proposent de revenir à la semaine de quatre journées et demie et de réduire la période des vacances estivales. La mission parlementaire livre des conclusions sévères à l’encontre du rythme scolaire actuel, qui serait ==« aberrant » et « délirant » pour les écoliers==. Selon un député, on peut dire, a posteriori, que c’est une erreur, « ==on a privilégié le rythme des parents et des enseignants au détriment de celui des enfants== », dit-il. En France, la scolarisation annuelle est de 144 jours, contre une moyenne de 180 pour les pays développés. « Il faut lisser le temps scolaire », estime une experte.
+Très controversée, la semaine de quatre jours à l’école est dénoncée dans un rapport parlementaire. Les députés proposent de revenir à la semaine de quatre journées et demie et de réduire la période des vacances estivales. La mission parlementaire livre des conclusions sévères à l’encontre du rythme scolaire actuel, qui serait « aberrant » et « délirant » pour les écoliers. Selon un député, on peut dire, a posteriori, que c’est une erreur, « ==on a privilégié le rythme des parents et des enseignants au détriment de celui des enfants== », dit-il. En France, la scolarisation annuelle est de 144 jours, contre une moyenne de 180 pour les pays développés. « Il faut lisser le temps scolaire », estime une experte.
 
 **Question 34.** Que reprochent les députés à la semaine de quatre jours ?
 
@@ -492,7 +492,7 @@ It is a remarkable phenomenon called crown shyness: the foliage of certain trees
 <summary>Document et question</summary>
 
 Théâtre
-Joël Pommerat nous offre un très court spectacle dont à la fois la pureté formelle et le sens nous ont conquis. Le matériau en est constitué par une série de rencontres, auxquelles lui-même et son équipe assistèrent, entre des travailleurs sociaux et des femmes d’origine simple, vivant en cité, et en proie à des problèmes familiaux. De ces confidences relatives aux tensions qu’elles connaissent dans leurs rapports, soit avec leurs parents, soit avec leurs enfants, Pommerat a tiré une suite de brèves séquences qui composent ==une tragédie intense de la souffrance familiale==, et particulièrement de la souffrance de la femme. ==Son regard sur la détresse humaine est d’une bienveillance et d’une tendresse infinies==. ==Il ne nous livre aucun message moral et à peine un message social== ; il ==fait simplement appel à notre sensibilité==.
+Joël Pommerat nous offre un très court spectacle dont à la fois la pureté formelle et le sens nous ont conquis. Le matériau en est constitué par une série de rencontres, auxquelles lui-même et son équipe assistèrent, entre des travailleurs sociaux et des femmes d’origine simple, vivant en cité, et en proie à des problèmes familiaux. De ces confidences relatives aux tensions qu’elles connaissent dans leurs rapports, soit avec leurs parents, soit avec leurs enfants, Pommerat a tiré une suite de brèves séquences qui composent une tragédie intense de la souffrance familiale, et particulièrement de la souffrance de la femme. Son regard sur la détresse humaine est d’une bienveillance et d’une tendresse infinies. Il ne nous livre aucun message moral et à peine un message social ; ==il fait simplement appel à notre sensibilité==.
 
 **Question 32.** Dans quel objectif Joël Pommerat a-t-il créé son spectacle ?
 
@@ -554,7 +554,7 @@ Joël Pommerat presents a very short play whose formal purity and meaning both c
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le philosophe Glenn Albrecht a deux passions : observer les oiseaux et ==inventer des mots==. Son goût de la langue lui vient de sa mère, « femme au foyer, qui adorait les mots croisés et le Scrabble ». Mais si l’homme, 67 ans ce mois-ci, se régale à ==créer des néologismes==, il y voit aussi une stratégie politique. « Ce que nous faisons subir à la Terre est sans précédent dans l’histoire de l’humanité. Cela crée en nous ==des émotions pour lesquelles nous n’avons pas encore de mots==. Or, ==si nous voulons agir, il faut pouvoir les décrire précisément== », affirme-t-il. Une assertion que ne démentira pas le philosophe français Baptiste Morizot, pour qui « les néologismes sont des cartes pour explorer autrement le monde qui vient ».
+Le philosophe Glenn Albrecht a deux passions : observer les oiseaux et ==inventer des mots==. Son goût de la langue lui vient de sa mère, « femme au foyer, qui adorait les mots croisés et le Scrabble ». Mais si l’homme, 67 ans ce mois-ci, se régale à ==créer des néologismes==, il y voit aussi une stratégie politique. « Ce que nous faisons subir à la Terre est sans précédent dans l’histoire de l’humanité. Cela crée en nous ==des émotions pour lesquelles nous n’avons pas encore de mots==. Or, si nous voulons agir, il faut pouvoir les décrire précisément », affirme-t-il. Une assertion que ne démentira pas le philosophe français Baptiste Morizot, pour qui « les néologismes sont des cartes pour explorer autrement le monde qui vient ».
 
 **Question 31.** À quoi s'attache Glenn Albrecht ?
 
@@ -740,7 +740,7 @@ Yet these two strands cannot be separated. Every transmission of knowledge also 
 <summary>Document et question</summary>
 
 ==Soyez vous-mêmes, ou sinon, devenez-le== ! La rentrée de septembre voit s’afficher dans les couloirs du métro parisien et les vitrines des libraires les couvertures de livres de ==développement personnel== et autres ==introductions à la méditation==, destinés à faire passer la pilule du retour au bureau des corps vacanciers.
-Le nouveau film de Cédric Klapisch participe à sa manière à ==cette vague de bien-être== sur fond de grisaille. Vous y verrez défiler votre vie monotone, heureusement suspendue à la promesse d’un grand bonheur croisé in extremis. La référence principale du film reste la psychanalyse. La sérénité est au bout du chemin, avec son secret : ==apprendre à s’aimer== pour aimer quelqu’un d’autre.
+Le nouveau film de Cédric Klapisch participe à sa manière à cette vague de bien-être sur fond de grisaille. Vous y verrez défiler votre vie monotone, heureusement suspendue à la promesse d’un grand bonheur croisé in extremis. La référence principale du film reste la psychanalyse. La sérénité est au bout du chemin, avec son secret : ==apprendre à s’aimer== pour aimer quelqu’un d’autre.
 
 **Question 28.** Quelle tendance est dans l'air du temps ?
 
@@ -803,7 +803,7 @@ Cédric Klapisch’s new film contributes in its own way to this wave of well-be
 <summary>Document et question</summary>
 
 On assiste aujourd’hui à la naissance d’==une véritable géopolitique du sport==, caractérisée par trois éléments :
-- ==l’intégration du sport et des rencontres sportives internationales dans les réalités et les dynamiques internationales== ;
+- l’intégration du sport et des rencontres sportives internationales dans les réalités et les dynamiques internationales ;
 - la place de plus en plus importante ==des instances internationales du sport et des athlètes dans les questions diplomatiques== bi ou multilatérales ;
 - la multiplication d’==acteurs internationaux non-sportifs, qui s’emparent du sport comme moyen d’action== et l’utilisent comme ==un élément moteur de politique étrangère==.
 
@@ -869,7 +869,7 @@ We are witnessing the emergence of a genuine geopolitics of sport, characterized
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Depuis quelque temps, le culte du « bien vieillir » s’ajoute à celui de l’idéal esthétique et du jeunisme. En France, des chercheurs en sciences humaines se demandent s’il ne s’apparente pas à une idéologie tyrannique qui culpabilise de nombreuses personnes âgées, comme l’expliquent le sociologue Michel Billé et le philosophe Didier Martz : « ==L’injonction est discrète et pénètre progressivement nos mentalités==, ==s’insinue dans notre quotidien== : ==chez le docteur et dans notre assiette==, dans nos vêtements et dans le rapport que nous avons avec notre corps, ==dans les multiples publications sur la vieillesse et dans les médias==. »
+Depuis quelque temps, le culte du « bien vieillir » s’ajoute à celui de l’idéal esthétique et du jeunisme. En France, des chercheurs en sciences humaines se demandent s’il ne s’apparente pas à une idéologie tyrannique qui culpabilise de nombreuses personnes âgées, comme l’expliquent le sociologue Michel Billé et le philosophe Didier Martz : « ==L’injonction est discrète et pénètre progressivement nos mentalités==, ==s’insinue dans notre quotidien== : chez le docteur et dans notre assiette, dans nos vêtements et dans le rapport que nous avons avec notre corps, dans les multiples publications sur la vieillesse et dans les médias. »
 D’après lepoint.fr
 
 **Question 26.** Qu'apprend-on sur le culte du « bien vieillir » ?
@@ -995,7 +995,7 @@ In France, the state decided to introduce a simple label, the Nutri-Score, which
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le PDG de la société SEB a avoué « ne plus espérer avoir une croissance importante » sur les marchés occidentaux, arrivés à saturation. Lui, qui a toujours défendu la valeur ajoutée et le savoir-faire des usines tricolores, ==n’a pas pu faire face à l’arrivée des pays émergents dans le petit électroménager== : ==80 % des grille-pains vendus en France coûtent désormais moins de 30 €==. Résultat, ==les ventes de l’inventeur de la cocotte-minute ont reculé de 5,6 % en France et de 2,6 % dans les autres pays de l’Union européenne==.
+Le PDG de la société SEB a avoué « ne plus espérer avoir une croissance importante » sur les marchés occidentaux, arrivés à saturation. Lui, qui a toujours défendu la valeur ajoutée et le savoir-faire des usines tricolores, ==n’a pas pu faire face à l’arrivée des pays émergents dans le petit électroménager== : 80 % des grille-pains vendus en France coûtent désormais moins de 30 €. Résultat, les ventes de l’inventeur de la cocotte-minute ont reculé de 5,6 % en France et de 2,6 % dans les autres pays de l’Union européenne.
 
 **Question 24.** Que regrette le PDG de la société SEB ?
 
@@ -1056,7 +1056,7 @@ The CEO of SEB admitted that he no longer expected significant growth in Western
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Faire des horaires à rallonge, venir travailler même malade... Depuis quelques années, ==le présentéisme — une présence excessive au travail== — s’étend dans les entreprises. En cause : une idée typiquement française selon laquelle la valeur de son travail dépend du nombre d’heures qu’on y passe.
+Faire des horaires à rallonge, venir travailler même malade... Depuis quelques années, le présentéisme — une présence excessive au travail — s’étend dans les entreprises. En cause : une idée typiquement française selon laquelle la valeur de son travail dépend du nombre d’heures qu’on y passe.
 Favorisé par la crainte de perdre son emploi, le présentéisme est un phénomène difficile à repérer, mais qui représente un vrai danger pour les salariés et les entreprises. Contrairement à ce que l’on croit souvent, ==un salarié trop présent risque d’être moins efficace==, car ==il s’épuisera avec des horaires trop importants, perdra sa concentration et sera démotivé==.
 
 **Question 23.** Qu'apprend-on sur le présentéisme ?
@@ -1119,7 +1119,7 @@ Fueled by fear of losing one’s job, presenteeism is difficult to detect, but p
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Outre-Manche, une jeune députée a attiré l’attention des médias et des photographes en proposant un décret qui ==imposerait la mention « retouchée numériquement » sur toutes les photos corrigées==. Le parti libéral démocratique a d’ailleurs approuvé cette proposition. « ==Je ne veux pas interdire aux publicitaires de recourir à des mannequins plus beaux que la femme de tous les jours==, ==mais il y a une différence entre choisir la beauté et retoucher cette beauté pour atteindre des proportions impossibles== en ce qui concerne, par exemple, la taille des jambes », s’insurge la députée.
+Outre-Manche, une jeune députée a attiré l’attention des médias et des photographes en proposant un décret qui ==imposerait la mention « retouchée numériquement » sur toutes les photos corrigées==. Le parti libéral démocratique a d’ailleurs approuvé cette proposition. « Je ne veux pas interdire aux publicitaires de recourir à des mannequins plus beaux que la femme de tous les jours, mais il y a une différence entre choisir la beauté et retoucher cette beauté pour atteindre des proportions impossibles en ce qui concerne, par exemple, la taille des jambes », s’insurge la députée.
 
 **Question 22.** Que propose cette députée à propos des publicités ?
 
@@ -1306,9 +1306,9 @@ Perhaps more than ever, many high-school students, university students and young
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Dora Bruder, publié en 1997==, est considéré comme l’un des meilleurs romans de Patrick Modiano. L’écrivain aime fouiller l’histoire de la capitale et fréquente de nombreuses bibliothèques. Un jour, ==il tombe sur une annonce parue le 31 décembre 1941 dans Paris-soir== :
+==Dora Bruder==, publié en 1997, est considéré comme l’un des meilleurs romans de Patrick Modiano. L’écrivain aime fouiller l’histoire de la capitale et fréquente de nombreuses bibliothèques. Un jour, ==il tombe sur une annonce== parue le 31 décembre 1941 dans Paris-soir :
 
-« ==On recherche une jeune fille==, ==Dora Bruder, 15 ans==, 1m55, visage ovale, yeux gris marron, manteau sport gris. Adresser toute indication à M. et Mme Bruder, 41, boulevard Ornano, Paris. »
+« ==On recherche une jeune fille==, ==Dora Bruder==, 15 ans, 1m55, visage ovale, yeux gris marron, manteau sport gris. Adresser toute indication à M. et Mme Bruder, 41, boulevard Ornano, Paris. »
 
 ==Modiano va alors s’attacher à lever le mystère de cette disparition== en entraînant le lecteur dans les rues du 18e arrondissement.
 
@@ -1509,7 +1509,7 @@ Registration on the site www.festivalbd@paris.com.
 
 Au collège il est possible d’utiliser les appareils numériques que possèdent les élèves et les enseignants. Un professeur explique qu’il lui arrive d’==utiliser son portable en classe lorsque les élèves lui posent des questions auxquelles il n’a pas la réponse==.
 
-Souvent, il s’en sert aussi pour ==lancer une réflexion pendant un cours==. Il demande aux élèves de ==chercher par eux-mêmes une information sur Internet== afin qu’ils puissent se rendre compte de tout le savoir auquel ils ont accès. Ils peuvent ainsi réaliser qu’==un portable ne sert pas seulement à regarder des vidéos ou à envoyer des messages== aux copains.
+Souvent, il s’en sert aussi pour ==lancer une réflexion pendant un cours==. Il demande aux élèves de ==chercher par eux-mêmes une information sur Internet== afin qu’ils puissent se rendre compte de tout le savoir auquel ils ont accès. Ils peuvent ainsi réaliser qu’un portable ne sert pas seulement à regarder des vidéos ou à envoyer des messages aux copains.
 
 **Question 16.** Quelle est l'opinion de cet enseignant sur le portable en classe ?
 
@@ -1573,7 +1573,7 @@ He also often uses it to start a discussion during a lesson. He asks students to
 
 Vous pensez qu’il est un peu fou de partir en bateau avec des enfants? Clément, Marine et leurs deux filles de six et deux ans devraient vous inspirer. Tous les quatre ou à plusieurs familles, ils maintiennent le rythme d’une croisière par an.
 
-« Des vacances où ==on déconnecte à l’instant même où on pose le pied sur le pont== », dit Clément. « Une vie ==en contact permanent avec la nature, l’océan, les côtes sauvages, les dauphins== ...» rajoute Marine.
+« Des vacances où ==on déconnecte à l’instant même où on pose le pied sur le pont== », dit Clément. « ==Une vie en contact permanent avec la nature, l’océan, les côtes sauvages, les dauphins== ...» rajoute Marine.
 
 **Question 15.** Selon Marine et Clément, que permettent des vacances en bateau ?
 
@@ -1635,7 +1635,7 @@ Do you think it is a little crazy to go sailing with children? Clément, Marine,
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Adoptées séparément à la naissance, ==des jumelles indonésiennes se sont retrouvées 29 ans plus tard en Suède==. ==Elles habitaient à 40 km l’une de l’autre== mais ne le savaient pas. Leurs parents adoptifs avaient été informés de leur lien de parenté mais avaient arrêté leurs recherches. C’est un message posté sur Facebook par l’une des jumelles qui a permis leur rencontre. Elles sont l’une et l’autre enseignantes !
+Adoptées séparément à la naissance, des jumelles indonésiennes ==se sont retrouvées 29 ans plus tard en Suède==. ==Elles habitaient à 40 km l’une de l’autre== mais ne le savaient pas. Leurs parents adoptifs avaient été informés de leur lien de parenté mais avaient arrêté leurs recherches. C’est un message posté sur Facebook par l’une des jumelles qui a permis leur rencontre. Elles sont l’une et l’autre enseignantes !
 
 **Question 14.** Qu'est-ce que ces jumelles ont en commun ?
 
@@ -1695,7 +1695,7 @@ Adopted separately at birth, Indonesian twin sisters found each other 29 years l
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Selon une étude, les salariés passent chaque jour en moyenne une heure et demie à surfer au bureau et y consacrent ==un peu plus d’une demi-heure à un usage professionnel, contre 53 minutes à des fins personnelles==. ==L’étude chiffre cette « chute de productivité » à 12,4%==.
+Selon une étude, les salariés passent chaque jour en moyenne une heure et demie à surfer au bureau et y consacrent un peu plus d’une demi-heure à un usage professionnel, contre 53 minutes à des fins personnelles. ==L’étude chiffre cette « chute de productivité » à 12,4%==.
 
 Concrètement, ==l’utilisation personnelle d’Internet au travail coûterait 26 jours par an à l’entreprise, soit près d’un mois de travail== !
 
@@ -1763,7 +1763,7 @@ Comparing the categories of most-visited sites between 2010 and 2011, we see tha
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Du 30 décembre au 15 janvier, dans les magasins Jouons à tous les âges, les produits des rayons vélos et jeux vidéo sont à -50%. ==Pour chaque achat, 2 euros seront donnés à Apprendre mieux à l’école==, ==une association qui s’occupe d’enfants de 6 à 15 ans==.
+Du 30 décembre au 15 janvier, dans les magasins Jouons à tous les âges, les produits des rayons vélos et jeux vidéo sont à -50%. ==Pour chaque achat, 2 euros seront donnés à Apprendre mieux à l’école==, ==une association== qui s’occupe d’enfants de 6 à 15 ans.
 
 **Question 12.** Qu'est-ce que cette publicité annonce ?
 
@@ -1823,7 +1823,7 @@ From December 30 to January 15, products in the bicycle and video-game sections 
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Au mois de mai, les élèves des classes de première du lycée Louise Michel ==partent une semaine en Angleterre==. ==Pour payer une partie de leur voyage==, ==ils organisent samedi prochain un concours gastronomique== dans le gymnase. Venez voter pour le meilleur plat ! ==Entrée : 5 euros par personne==.
+Au mois de mai, les élèves des classes de première du lycée Louise Michel partent une semaine en Angleterre. ==Pour payer une partie de leur voyage==, ils organisent samedi prochain un concours gastronomique dans le gymnase. Venez voter pour le meilleur plat ! ==Entrée : 5 euros par personne==.
 
 **Question 11.** Qu'est-ce que les élèves de première veulent faire ?
 
@@ -1883,7 +1883,7 @@ In May, the students in the première classes at Lycée Louise Michel are going 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Quand vous cuisinez, ==prévoyez de grandes quantités== et préparez ainsi ==plusieurs repas en une fois==, ==c’est plus économique==. Pour ne pas manger le même plat deux fois de suite, ==congelez-en une partie pour un autre jour==.
+Quand vous cuisinez, ==prévoyez de grandes quantités et préparez ainsi plusieurs repas en une fois, c’est plus économique==. Pour ne pas manger le même plat deux fois de suite, congelez-en une partie pour un autre jour.
 
 **Question 10.** Qu'est-ce que cet article explique ?
 
@@ -1943,7 +1943,7 @@ When you cook, plan to make large quantities so you can prepare several meals at
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Le soin d’origine naturelle== « Nuit sommeil » est étudié pour ==les peaux fragiles==. ==Il corrige les signes de fatigue et réveille votre visage==. ==Votre peau est parfaite==, même en plein hiver.
+==Le soin== d’origine naturelle « Nuit sommeil » est étudié pour ==les peaux fragiles==. ==Il corrige les signes de fatigue et réveille votre visage==. Votre peau est parfaite, même en plein hiver.
 
 **Question 9.** Qu'est-ce que « Nuit Sommeil » ?
 
@@ -2003,7 +2003,7 @@ The natural skincare product “Nuit sommeil” is designed for delicate skin. I
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Vous avez envie d’une expérience de vacances différente ? ==Vous ne voulez pas dépenser d’argent== ? C’est facile : ==partez vivre chez une autre famille pour un week-end ou un été==. ==L’autre famille habitera chez vous== ! Pour plus d’informations, rendez-vous sur www.faitescommechezvous.fr.
+Vous avez envie d’une expérience de vacances différente ? Vous ne voulez pas dépenser d’argent ? C’est facile : ==partez vivre chez une autre famille pour un week-end ou un été==. ==L’autre famille habitera chez vous== ! Pour plus d’informations, rendez-vous sur www.faitescommechezvous.fr.
 
 **Question 8.** Qu'est-ce que ce site propose ?
 
@@ -2065,7 +2065,7 @@ Would you like a different kind of holiday experience? Don’t want to spend mon
 
 Bonjour,
 
-==Votre colis vous attend dans votre magasin pendant sept jours==. ==Allez à l’accueil où vous présenterez ce courriel==. Si vous n’avez pas le temps de passer, vous pouvez demander un envoi à domicile sur www.envoyez-moi.com.
+==Votre colis vous attend dans votre magasin== pendant sept jours. Allez à l’accueil où vous présenterez ce courriel. Si vous n’avez pas le temps de passer, vous pouvez demander un envoi à domicile sur www.envoyez-moi.com.
 
 Merci pour votre confiance.
 
@@ -2136,7 +2136,7 @@ De cannelle@lilo.com
 
 Salut Elke,
 
-C’est bientôt la fête de nos 20 ans de mariage ! ==Beaucoup d’invités viendront avec leurs enfants==. ==Comme tu adores les petits, pourrais-tu t’occuper d’eux en journée== ? ==Quand ils seront couchés==, nous pourrons danser tous ensemble ! Merci, bisous.
+C’est bientôt la fête de nos 20 ans de mariage ! Beaucoup d’invités viendront avec ==leurs enfants==. Comme tu adores ==les petits==, ==pourrais-tu t’occuper d’eux en journée== ? Quand ils seront couchés, nous pourrons danser tous ensemble ! Merci, bisous.
 
 Cannelle
 
@@ -2207,7 +2207,7 @@ Cannelle
 
 Vous êtes passionné de photographie et vous voulez partager vos créations ?
 
-==Inscrivez-vous au Prix du « Petit Reporter »== : ==envoyez une photo sur le thème de l’amitié== au club « Images » !
+==Inscrivez-vous au Prix du « Petit Reporter »== : envoyez une photo sur le thème de l’amitié au club « Images » !
 
 ==Un appareil photo à gagner== ! Inscriptions : www.clubImages.fr/Prix_PetitReporter
 
@@ -2351,7 +2351,7 @@ We hope to see lots of you there!
 
 Pascal,
 
-==nous sommes en réunion== sur ==la publicité du jus de fruit== Koj. C’est en ==salle 20==.
+==nous sommes en réunion sur la publicité du jus de fruit== Koj. C’est en salle 20.
 
 Jean
 
@@ -2481,9 +2481,9 @@ I’m hungry. Shall I buy a pizza, or will you make something?
 
 Bonjour madame Medina,
 
-Sauf erreur, ==nous n’avons pas reçu le certificat médical et la photocopie de votre carte d’identité== pour compléter votre dossier d’inscription au club de judo.
+Sauf erreur, nous n’avons pas reçu ==le certificat médical et la photocopie de votre carte d’identité== pour compléter votre dossier d’inscription au club de judo.
 
-==Merci de nous les envoyer rapidement, par courrier ou par mail==.
+==Merci de nous les envoyer rapidement==, par courrier ou par mail.
 
 La secrétaire
 

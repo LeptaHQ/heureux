@@ -204,9 +204,9 @@ Adapted from rue89.com
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La bataille de Bouvines, remportée le 27 juillet 1214 par le roi de France Philippe Auguste sur un empereur allemand, est l’un des actes fondateurs de la dynastie capétienne et l’un des épisodes les plus célèbres du « roman national » français. Du XIIIe siècle à nos jours, elle a été à l’origine ==de multiples légendes que le spécialiste du monde médiéval, Dominique Barthélemy, confronte à la réalité des faits==.
+La bataille de Bouvines, remportée le 27 juillet 1214 par le roi de France Philippe Auguste sur un empereur allemand, est l’un des actes fondateurs de la dynastie capétienne et l’un des épisodes les plus célèbres du ==« roman national » français==. Du XIIIe siècle à nos jours, elle a été à l’origine de multiples légendes que le spécialiste du monde médiéval, Dominique Barthélemy, confronte à la réalité des faits.
 
-À l’issue d’une enquête approfondie, il décrit ==un affrontement plus modeste et moins épique que celui construit et enrichi au gré des nécessités politiques==. Ainsi, ==il nous invite à poursuivre la réflexion sur l’idée que les Français se font d’eux-mêmes==.
+À l’issue d’une enquête approfondie, il décrit ==un affrontement plus modeste et moins épique== que celui ==construit et enrichi au gré des nécessités politiques==. Ainsi, il nous invite à poursuivre la réflexion sur ==l’idée que les Français se font d’eux-mêmes==.
 
 **Question 37.** Selon l’article, que fait Dominique Barthélemy ?
 
@@ -271,7 +271,7 @@ After an in-depth investigation, he describes a smaller, less heroic encounter t
 
 Il est rare que les journalistes de notre mensuel ou moi-même rentrions de reportage en renonçant à rédiger un article. La plupart du temps, les découvertes que nous faisons sont comme de grands bols d’air : ==elles annihilent tout défaitisme, font disparaître la fatalité ambiante et ouvrent de nouveaux horizons==.
 
-Nous rencontrons ==des hommes et des femmes qui nous expliquent leurs envies, leurs rêves, leur utopie, et comment ils s’y prennent pour, à leur échelle, faire évoluer le monde==. C’est simple, c’est lent, c’est « proprement humain ». Il est tellement jouissif de pouvoir se dire que nous allons pouvoir partager tous ces « petits riens » avec nos abonnés !
+Nous rencontrons des hommes et des femmes qui nous expliquent ==leurs envies, leurs rêves, leur utopie==, et comment ils s’y prennent pour, à leur échelle, ==faire évoluer le monde==. C’est simple, c’est lent, c’est « proprement humain ». Il est tellement jouissif de pouvoir se dire que ==nous allons pouvoir partager tous ces « petits riens » avec nos abonnés== !
 
 **Question 36.** Quel est le parti pris de ces journalistes ?
 
@@ -335,9 +335,9 @@ We meet men and women who tell us about their hopes, their dreams, their vision 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-« ==Un produit qui ne s’userait pas serait une tragédie pour les affaires== », lisait-on dans une ancienne revue américaine. Des années plus tard, le concept d’obsolescence programmée n’a pas pris une ride ! ==Il s’agit pour les fabricants de réduire volontairement la durée de vie ou d’emploi d’un produit afin d’en augmenter le taux de remplacement==. Ici se cache le cœur de la course à la consommation.
+« ==Un produit qui ne s’userait pas serait une tragédie pour les affaires== », lisait-on dans une ancienne revue américaine. Des années plus tard, le concept d’obsolescence programmée n’a pas pris une ride ! ==Il s’agit pour les fabricants de réduire volontairement la durée de vie ou d’emploi d’un produit== afin d’en augmenter le taux de remplacement. Ici se cache le cœur de la course à la consommation.
 
-Le bilan écologique est également sans appel : ==les matières que contiennent nos appareils finissent en grande partie en déchets incinérés ou enfouis==. L’exemple du téléphone portable en dit long : dans un rapport, une sénatrice souligne que « ==la conception des téléphones est délibérément défavorable au réemploi et au recyclage== ».
+Le bilan écologique est également sans appel : les matières que contiennent nos appareils finissent en grande partie en déchets incinérés ou enfouis. L’exemple du téléphone portable en dit long : dans un rapport, une sénatrice souligne que « la conception des téléphones est délibérément défavorable au réemploi et au recyclage ».
 
 **Question 35.** Que constate ce journaliste à propos des produits proposés par les fabricants ?
 
@@ -401,11 +401,11 @@ The environmental verdict is equally clear: much of the material in our devices 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Monsieur et Madame Martin n’ont pas un emploi du temps également captivant. ==Quand Monsieur se rend au travail, Madame manie l’aspirateur.== Quand il est au bureau, elle achète des surgelés au supermarché. ==Quand il se cale devant la télé, l’épouse modèle se colle aux fourneaux.==
+Monsieur et Madame Martin n’ont pas un emploi du temps également captivant. ==Quand Monsieur se rend au travail, Madame manie l’aspirateur==. Quand il est au bureau, elle achète des surgelés au supermarché. ==Quand il se cale devant la télé, l’épouse modèle se colle aux fourneaux==.
 
 Une illustration exhumée d’un manuel des années 1950 ? Non, les images d’un exercice pour une classe de CP afin de « comprendre la simultanéité » en étudiant les moments de la « journée d’une famille ».
 
-Quand Virginie Sassoon est tombée sur ==ce document ultra-stéréotypé== dans le classeur de sa fille, cette maman est tombée des nues. « ==Cette fiche dévoile une forme de violence symbolique qui persiste dans notre société== et qui relève, selon moi, de la responsabilité collective. »
+Quand Virginie Sassoon est tombée sur ==ce document ultra-stéréotypé== dans le classeur de sa fille, cette maman est tombée des nues. « Cette fiche dévoile une forme de violence symbolique qui persiste dans notre société et qui relève, selon moi, de la responsabilité collective. »
 
 **Question 34.** Pourquoi Virginie Sassoon est-elle choquée par l’exercice proposé dans le manuel ?
 
@@ -471,9 +471,9 @@ When Virginie Sassoon came across this painfully stereotyped document in her dau
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La Chine est championne du monde des transactions par mobile. Désormais, les Chinois privilégient le paiement par mobile pour la moindre course, « même pour acheter une bouteille d’eau minérale » comme l’explique une kiosquière à Pékin. ==Le paiement mobile s’est invité partout dans l’économie, même dans les coutumes les plus ancrées.== Aux anniversaires ou lors des festivités du nouvel an, ==on s’envoie des enveloppes rouges dématérialisées, traditionnellement remplies de pièces ou billets de banque.==
+La Chine est championne du monde des transactions par mobile. Désormais, les Chinois privilégient le paiement par mobile pour la moindre course, « même pour acheter une bouteille d’eau minérale » comme l’explique une kiosquière à Pékin. ==Le paiement mobile s’est invité partout dans l’économie, même dans les coutumes les plus ancrées==. Aux anniversaires ou lors des festivités du nouvel an, ==on s’envoie des enveloppes rouges dématérialisées, traditionnellement remplies de pièces ou billets de banque==.
 
-==Mais l’utilisation du liquide perdure, notamment par les plus âgés==, ce qui alimente le débat sur les laissés-pour-compte des avancées technologiques. Au parc Zhongshan, l’entrée de 3 yuans se fait uniquement en espèces. Une bonne nouvelle pour les nombreuses personnes âgées qui fréquentent le jardin.
+Mais l’utilisation du liquide perdure, notamment par les plus âgés, ce qui alimente le débat sur les laissés-pour-compte des avancées technologiques. Au parc Zhongshan, l’entrée de 3 yuans se fait uniquement en espèces. Une bonne nouvelle pour les nombreuses personnes âgées qui fréquentent le jardin.
 
 **Question 33.** Qu’apprend-on sur les nouveaux moyens de paiement en Chine ?
 
@@ -537,7 +537,7 @@ But cash is still used, especially by older people, fuelling debate about those 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les néo-nomades ont souvent moins de 30 ans et vivent dans leur camion ou d’anciens cars scolaires transformés en caravane ou camping-car. ==Ces nouveaux voyageurs intermittents vont d’un lieu à l’autre, au gré des impératifs de leur travail, souvent saisonnier== et forment une population hétérogène.
+Les néo-nomades ont souvent moins de 30 ans et vivent dans leur camion ou d’anciens cars scolaires transformés en caravane ou camping-car. Ces nouveaux voyageurs intermittents vont d’un lieu à l’autre, ==au gré des impératifs de leur travail, souvent saisonnier== et forment une population hétérogène.
 
 ==Ils résolvent la difficulté d’accéder à un logement lorsque l’on n’a pas de travail permanent== en se posant en marge de notre paysage contemporain : aux abords des routes secondaires, dans la périphérie des villes, le long des rails, sur des friches ou des terrains privés. Les néo-nomades forment de fait une entité structurée au cœur de notre société individualiste.
 
@@ -605,7 +605,7 @@ They deal with the difficulty of finding housing without a permanent job by sett
 
 Deux petites saisons et puis s’en vont. Sur les plates-formes de streaming vidéo par abonnement, les séries ont beau être reines, elles n’en sont pas moins soumises à rude concurrence. Et ==leur durée de vie peut se révéler bien plus courte que sur les chaînes traditionnelles==.
 
-Cette stratégie ne doit rien au hasard. ==Dans leur objectif de conquête de nouveaux abonnés, les plates-formes accordent en effet plus de vertus à la nouveauté qu’à la longévité.== ==Quitte à décevoir certains fans== qui payent un service de streaming spécialisé dont le baromètre de satisfaction devrait en théorie être plus important que celui de l’audimat.
+Cette stratégie ne doit rien au hasard. ==Dans leur objectif de conquête de nouveaux abonnés, les plates-formes accordent en effet plus de vertus à la nouveauté qu’à la longévité==. Quitte à décevoir certains fans qui payent un service de streaming spécialisé dont le baromètre de satisfaction devrait en théorie être plus important que celui de l’audimat.
 
 D’après lemonde.fr
 
@@ -672,9 +672,9 @@ Adapted from lemonde.fr
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Deux mondes s’affrontent : ceux de l’ancienne agriculture et de la nouvelle. Le productivisme soutenu par la chimie a fait progresser comme jamais les rendements agricoles, nourri la planète et abaissé le prix des denrées. ==Mais il a fait son temps.== Les tenants du passé, dont on peut comprendre les motivations, tant les agriculteurs travaillent sous la pression éreintante de la compétitivité, soutiennent qu’il n’existe pas d’autre solution.
+Deux mondes s’affrontent : ceux de l’ancienne agriculture et de la nouvelle. Le productivisme soutenu par la chimie a fait progresser comme jamais les rendements agricoles, nourri la planète et abaissé le prix des denrées. Mais il a fait son temps. Les tenants du passé, dont on peut comprendre les motivations, tant les agriculteurs travaillent sous la pression éreintante de la compétitivité, soutiennent qu’il n’existe pas d’autre solution.
 
-==Notre enquête montre le contraire== : ==l’alliance de la technologie et de l’écologie pour remplacer des substances nocives par une panoplie de techniques inédites offre une alternative originale, crédible et soutenable== à la dispersion incontrôlée de composants chimiques nuisibles à tous. C’est la voie de la sagesse autant que de la modernité.
+Notre enquête montre le contraire : ==l’alliance de la technologie et de l’écologie pour remplacer des substances nocives par une panoplie de techniques inédites== offre ==une alternative originale, crédible et soutenable== à la dispersion incontrôlée de composants chimiques nuisibles à tous. C’est la voie de la sagesse autant que de la modernité.
 
 D’après Libération.fr
 
@@ -810,7 +810,7 @@ Manufacturers know this and are trying to outdo one another with sales pitches o
 
 Supprimer les concours des grandes écoles ? Changera nos élites ? Le débat a ouvert grand la porte aux envies de bousculer la formation de la jeunesse.
 
-Pendant longtemps, ==on a cru que les concours étaient d’indépassables garants de l’idéal républicain d’égalité==. On a mis beaucoup de temps à se rendre compte qu’==ils pouvaient entretenir la reproduction des élites ou écarter insidieusement une partie des jeunes, en fonction de leur origine sociale, voire ethnique==.
+Pendant longtemps, on a cru que les concours étaient d’indépassables garants de l’idéal républicain d’égalité. On a mis beaucoup de temps à se rendre compte qu’==ils pouvaient entretenir la reproduction des élites ou écarter insidieusement une partie des jeunes, en fonction de leur origine sociale, voire ethnique==.
 
 De ce constat certains déduisent qu’il faut introduire des discriminations positives au sein des concours existants. Mais il existe une alternative pour répondre rapidement à cette nécessité de démocratisation : reconnaître d’autres compétences dans les processus de sélection comme l’esprit d’entraide, de solidarité et de coopération.
 
@@ -878,7 +878,7 @@ Some conclude that affirmative action should be introduced into existing exams. 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Prenant acte des bilans économiques moroses qui se succèdent, et plus particulièrement d’==un résultat catastrophique pour le chiffre d’affaires des libraires l’an dernier== - au point que l’on a même entendu un éditeur suggérer de mettre fin à cette authentique institution qu’est la rentrée littéraire en France… -, l’édition a décidé, ==cette année==, d’opter pour la sobriété : ==524 nouveaux romans paraîtront entre la mi-août et octobre== parmi lesquels 336 romans français et 188 romans traduits.
+Prenant acte des bilans économiques moroses qui se succèdent, et plus particulièrement d’un résultat catastrophique pour le chiffre d’affaires des libraires l’an dernier - au point que l’on a même entendu un éditeur suggérer de mettre fin à cette authentique institution qu’est la rentrée littéraire en France… -, l’édition a décidé, cette année, d’opter pour la sobriété : ==524 nouveaux romans paraîtront== entre la mi-août et octobre parmi lesquels 336 romans français et 188 romans traduits.
 
 On est certes encore loin de la diète, et même de la simple frugalité, mais il s’agit tout de même de ==la rentrée française la plus modeste en nombre de titres depuis vingt ans==.
 
@@ -1079,7 +1079,7 @@ SEND US YOUR MESSAGES AND WE’LL PUBLISH THEM.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Lors de l’inscription à la faculté de médecine de Boston, les professeurs privilégient les candidats… ayant déjà connu des échecs. [Ils] considèrent en effet que ==ces erreurs d’orientation permettent de grandir plus vite, de se rapprocher plus rapidement de sa vocation - bref, de mieux se connaître.==
+Lors de l’inscription à la faculté de médecine de Boston, les professeurs privilégient les candidats… ayant déjà connu des échecs. [Ils] considèrent en effet que ces erreurs d’orientation permettent de grandir plus vite, de se rapprocher plus rapidement de sa vocation - bref, de mieux se connaître.
 
 Plus simplement, ils réduisent aussi le risque de recruter des élèves qui vont se rendre compte au bout de quelques mois qu’ils ne veulent plus devenir médecins : ==ils ont déjà changé de voie une fois, il est moins probable qu’ils en changent une seconde fois==.
 
@@ -1144,9 +1144,9 @@ More simply, the professors also reduce the risk of admitting students who will 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Clémence et son mari ont commencé par monter une société de design industriel pour donner un nouvel aspect à des objets du quotidien. Mais, peu à peu, les industriels se sont désintéressés du design et, en hommes d’affaires, se sont ==davantage préoccupés de la rentabilité que de l’inventivité==.
+Clémence et son mari ont commencé par monter une société de design industriel pour donner un nouvel aspect à des objets du quotidien. Mais, peu à peu, les industriels se sont désintéressés du design et, en hommes d’affaires, se sont davantage préoccupés de la rentabilité que de l’inventivité.
 
-Le couple s’est alors lancé dans une nouvelle aventure ==en fondant une galerie, une sorte de laboratoire d’expérimentation où ils ont donné carte blanche à des designers libres d’exprimer leurs élans artistiques==. Aujourd’hui, leur galerie compte 12 salariés et affiche ==un chiffre d’affaires en progression==.
+Le couple s’est alors lancé dans une nouvelle aventure ==en fondant une galerie, une sorte de laboratoire d’expérimentation où ils ont donné carte blanche à des designers libres d’exprimer leurs élans artistiques==. Aujourd’hui, leur galerie compte 12 salariés et affiche un chiffre d’affaires en progression.
 
 D’après Madame Figaro
 
@@ -1214,7 +1214,7 @@ Adapted from Madame Figaro
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : coiffés d’un casque spécial, ==les participants doivent se remémorer une histoire personnelle durant trente à soixante secondes==. Des données ressortent alors sous forme d’algorithmes et sont analysées par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur. Ainsi, des peintures virtuelles sont créées à partir des émotions de chacun. Et comme chaque histoire est unique, chaque œuvre l’est aussi !
+En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : coiffés d’un casque spécial, ==les participants doivent se remémorer une histoire personnelle== durant trente à soixante secondes. Des données ressortent alors sous forme d’algorithmes et sont analysées par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur. Ainsi, des peintures virtuelles sont créées à partir des émotions de chacun. Et comme chaque histoire est unique, chaque œuvre l’est aussi !
 
 **Question 22.** Quel est le rôle des participants à cette expérience ?
 
@@ -1343,9 +1343,9 @@ It’s a trend that’s swept through Lyon in recent months. Vegetarians and eve
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-À l’ère des réseaux sociaux, il n’y a pas une table où ==les convives ne dégainent leur smartphone pour « poster » immédiatement leur assiette==. ==Peu importe qu’elle refroidisse, que ce soit bon ou pas.== Sur la toile, la cuisine est devenue l’univers le plus plébiscité avec le voyage.
+À l’ère des réseaux sociaux, ==il n’y a pas une table où les convives ne dégainent leur smartphone pour « poster » immédiatement leur assiette==. ==Peu importe qu’elle refroidisse, que ce soit bon ou pas==. Sur la toile, la cuisine est devenue l’univers le plus plébiscité avec le voyage.
 
-Et même si la vue des mets est un avant-goût du plaisir, réduire la cuisine à une galerie de natures mortes, aussi belles soient-elles, n’est pas sans interroger. « Pour moi, ==la bonne cuisine, c’est quand on soulève le couvercle, que ça fume, que ça sent bon et qu’on peut se resservir== », disait le grand cuisinier Paul Bocuse. ==Pour les réseaux sociaux, c’est un plat qui en met plein la vue et qu’on vous sert sur écran plat==.
+Et même si la vue des mets est un avant-goût du plaisir, réduire la cuisine à une galerie de natures mortes, aussi belles soient-elles, n’est pas sans interroger. « Pour moi, la bonne cuisine, c’est quand on soulève le couvercle, que ça fume, que ça sent bon et qu’on peut se resservir », disait le grand cuisinier Paul Bocuse. ==Pour les réseaux sociaux, c’est un plat qui en met plein la vue et qu’on vous sert sur écran plat==.
 
 **Question 20.** Qu’apprend-on dans cet article ?
 
@@ -1410,9 +1410,9 @@ And even if the sight of food gives us a foretaste of the pleasure to come, redu
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Depuis 1997, des passionnés construisent un château fort en utilisant exclusivement les techniques du Moyen Âge. Devenu célèbre, le chantier de Guédelon accueille 300 000 visiteurs annuels. Qui sont les bâtisseurs de ce monument sorti du passé ? ==Hajera Mohammad, qui les a rencontrés pour France Inter, interroge ces artisans.==
+Depuis 1997, des passionnés construisent un château fort en utilisant exclusivement les techniques du Moyen Âge. Devenu célèbre, le chantier de Guédelon accueille 300 000 visiteurs annuels. Qui sont les bâtisseurs de ce monument sorti du passé ? Hajera Mohammad, qui les a rencontrés pour France Inter, interroge ces artisans.
 
-==Dans son reportage, la star n’est pas le château mais ceux qui le construisent et qui racontent leur envie d’exercer un métier manuel.== Beaucoup de bénévoles parisiens se joignent pour quelques jours à cette entreprise où tout prend plus de temps que dans la vie moderne.
+Dans son reportage, ==la star n’est pas le château mais ceux qui le construisent== et qui racontent leur envie d’exercer un métier manuel. Beaucoup de bénévoles parisiens se joignent pour quelques jours à cette entreprise où tout prend plus de temps que dans la vie moderne.
 
 **Question 19.** Sur quel aspect du chantier de Guédelon Hajera Mohammad a-t-elle mis l’accent ?
 
@@ -1479,9 +1479,9 @@ PÉDAGOGIE
 
 Twitter dès l’école primaire, pour donner le goût d’écrire, de lire et de l’orthographe. Un instituteur raconte :
 
-« J’utilise Twitter dans ma classe depuis un an. Les productions d’élèves sont de plus en plus intéressantes. ==Grâce à Twitter, je peux approfondir les notions de façon concrète.==
+« J’utilise Twitter dans ma classe depuis un an. Les productions d’élèves sont de plus en plus intéressantes. ==Grâce à Twitter, je peux approfondir les notions de façon concrète==.
 
-==Les activités scolaires paraissent artificielles, hors contexte voire dénuées de sens.== Pourquoi essayer de maîtriser l’écriture ? ==Les enfants n’y songent même pas car leurs travaux sont cantonnés à des cahiers==, eux-mêmes enfermés dans des casiers ou des cartables. ==Ils n’ont pas l’occasion de partager leurs productions, de les confronter, d’argumenter leurs choix.== »
+==Les activités scolaires paraissent artificielles, hors contexte voire dénuées de sens==. Pourquoi essayer de maîtriser l’écriture ? Les enfants n’y songent même pas car leurs travaux sont cantonnés à des cahiers, eux-mêmes enfermés dans des casiers ou des cartables. ==Ils n’ont pas l’occasion de partager leurs productions, de les confronter, d’argumenter leurs choix==. »
 
 **Question 18.** D’après cet article, qu’apporte l’utilisation de Twitter aux élèves ?
 
@@ -1551,7 +1551,7 @@ School activities seem artificial, out of context and even meaningless. Why try 
 
 Chère Lucie,
 
-Je t’écris ==de chez ma tante où je passe quelques jours==. ==Elle est britannique mais vit à Toulon== depuis dix ans. Comme ça, je peux ==parler anglais avec elle==. Tout va bien. Je fais des balades au soleil. À bientôt.
+Je t’écris ==de chez ma tante où je passe quelques jours==. Elle est britannique mais vit à Toulon depuis dix ans. Comme ça, je peux parler anglais avec elle. Tout va bien. Je fais des balades au soleil. À bientôt.
 
 Hélène
 
@@ -1619,7 +1619,7 @@ Hélène
 
 « L’art et ses modes de production contribuent à sensibiliser les gens au développement durable », commente Elise Morin, ==créatrice de l’œuvre Waste Landscape composé de vieux CD==.
 
-« ==Le recyclage ça ne se passe pas que dans la poubelle== », intervient le photographe Joachim Romain, dont le travail est centré sur les affiches promotionnelles. « ==Les déchets sont partout==, on ne peut pas y échapper, on est envahi. ==Alors pourquoi ne pas m’en servir pour aller plus loin ?== Pour montrer aux gens qu’à un moment, ces questions sur l’environnement vont arriver chez eux ».
+« Le recyclage ça ne se passe pas que dans la poubelle », intervient le photographe Joachim Romain, dont le travail est centré sur les affiches promotionnelles. « ==Les déchets sont partout==, on ne peut pas y échapper, on est envahi. ==Alors pourquoi ne pas m’en servir pour aller plus loin== ? Pour montrer aux gens qu’à un moment, ces questions sur l’environnement vont arriver chez eux ».
 
 **Question 16.** Que proposent ces artistes ?
 
@@ -1819,7 +1819,7 @@ Adapted from Télérama.
 
 Vous faites partie des heureux élus qui ont réussi à ==obtenir une entrevue avec un employeur==.
 
-Vous avez les diplômes et l’expérience, et il est temps à présent de vous mettre en valeur, de prouver que vous êtes le bon candidat ! En effet, ce n’est pas tout qu’on ait ==retenu votre curriculum vitae== (CV). ==Avant de vous y rendre, il est nécessaire de bien réfléchir à ce que vous allez dire pour ne pas être surpris, le moment venu.== ==Vous devez avoir pensé à l’avance à toutes les questions qu’on pourra vous poser sur vous et sur votre parcours.==
+Vous avez les diplômes et l’expérience, et il est temps à présent de vous mettre en valeur, de prouver que vous êtes le bon candidat ! En effet, ce n’est pas tout qu’on ait retenu votre curriculum vitae (CV). ==Avant de vous y rendre, il est nécessaire de bien réfléchir à ce que vous allez dire== pour ne pas être surpris, le moment venu. ==Vous devez avoir pensé à l’avance à toutes les questions qu’on pourra vous poser== sur vous et sur votre parcours.
 
 **Question 13.** Quel conseil donne ce texte ?
 
@@ -1956,7 +1956,7 @@ Starting August 10, more than 1,000 SPECIAL OFFERS and discounts of UP TO 50% on
 <details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-==NE JETEZ PLUS VOS BOUTEILLES EN PLASTIQUE À LA POUBELLE, DONNEZ-LES À VOTRE VILLE== ET ==ELLE VA EN FAIRE DES BICYCLETTES== !
+==NE JETEZ PLUS VOS BOUTEILLES EN PLASTIQUE À LA POUBELLE, DONNEZ-LES À VOTRE VILLE== ET ELLE VA EN FAIRE DES BICYCLETTES !
 
 AVEC DIX MILLIONS DE BOUTEILLES, ON PEUT FAIRE 1 BICYCLETTE !
 
@@ -2025,7 +2025,7 @@ FIND OUT MORE ON YOUR TOWN HALL’S WEBSITE!
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-La commune de Saint-Brieuc participe au concours Europan sur le thème « De la gare à la mer ». ==De jeunes architectes ont imaginé la ville de demain, avec de nouveaux espaces publics, un meilleur partage de l’espace entre piétons, vélos et véhicules.== Les gagnants présenteront leur projet aux habitants qui choisiront le plus intéressant.
+La commune de Saint-Brieuc participe au concours Europan sur le thème « De la gare à la mer ». De jeunes architectes ==ont imaginé la ville de demain, avec de nouveaux espaces publics, un meilleur partage de l’espace entre piétons, vélos et véhicules==. Les gagnants présenteront leur projet aux habitants qui choisiront le plus intéressant.
 
 **Question 10.** Quel est le but du concours Europan ?
 
@@ -2091,7 +2091,7 @@ Monsieur Giannorsi,
 
 Nous vous informons que ==votre commande est arrivée à La Poste==.
 
-Vous pouvez ==venir la retirer du lundi au vendredi, de 8h à 18h==. ==N’oubliez pas de prendre votre pièce d’identité.==
+Vous pouvez ==venir la retirer== du lundi au vendredi, de 8h à 18h. N’oubliez pas de prendre votre pièce d’identité.
 
 Nous vous remercions pour votre commande chez Culture et Compagnie !
 
@@ -2162,7 +2162,7 @@ Thank you for ordering from Culture et Compagnie!
 
 Salut Lucie,
 
-==Je t’écris de l’île d’Yeu où je passe une semaine formidable== : ==plage, mer, soleil et surtout beaucoup de calme et de repos==. J’espère que tu vas bien, à bientôt.
+==Je t’écris de l’île d’Yeu où je passe une semaine formidable== : plage, mer, soleil et surtout beaucoup de calme et de repos. J’espère que tu vas bien, à bientôt.
 
 Je t’embrasse,
 
@@ -2235,7 +2235,7 @@ Agathe.
 
 Bonjour,
 
-==Votre colis vous attend dans votre magasin pendant sept jours==. Allez à l’accueil où vous présenterez ce courriel. Si vous n’avez pas le temps de passer, vous pouvez demander un envoi à domicile sur www.envoyez-moi.com
+==Votre colis vous attend dans votre magasin== pendant sept jours. Allez à l’accueil où vous présenterez ce courriel. Si vous n’avez pas le temps de passer, vous pouvez demander un envoi à domicile sur www.envoyez-moi.com
 
 Merci pour votre confiance.
 
@@ -2309,7 +2309,7 @@ De : cannelle@lilo.com
 
 Salut Elke,
 
-C’est bientôt la fête de nos 20 ans de mariage ! ==Beaucoup d’invités viendront avec leurs enfants==. ==Comme tu adores les petits, pourrais-tu t’occuper d’eux en journée== ? ==Quand ils seront couchés==, nous pourrons danser tous ensemble !
+C’est bientôt la fête de nos 20 ans de mariage ! Beaucoup d’invités viendront avec ==leurs enfants==. Comme tu adores ==les petits==, ==pourrais-tu t’occuper d’eux en journée== ? Quand ils seront couchés, nous pourrons danser tous ensemble !
 
 Merci, bisous.
 
@@ -2384,7 +2384,7 @@ Cannelle
 <details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-==Je t’écris du Canada.== J’ai rencontré ==un étudiant mexicain==. ==Je suis contente de parler ma langue avec lui, car l’Espagne me manque beaucoup !== En juin, ==nous suivons ensemble une formation en Italie==. Je t’appelle bientôt.
+Je t’écris du Canada. J’ai rencontré un étudiant mexicain. ==Je suis contente de parler ma langue avec lui, car l’Espagne me manque beaucoup== ! En juin, nous suivons ensemble une formation en Italie. Je t’appelle bientôt.
 
 Bises,
 
@@ -2453,7 +2453,7 @@ Elsa
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-L’Association « Bon appétit ! » vous propose de mieux manger. ==Elle vient chez vous avec des bons petits plats tous les jours de la semaine.== ==Tous nos menus sont préparés avec des légumes de saison !== Choisissez votre menu sur notre site : www.bonappetit.fr !
+L’Association « Bon appétit ! » vous propose de mieux manger. ==Elle vient chez vous avec des bons petits plats tous les jours de la semaine==. Tous nos menus sont préparés avec des légumes de saison ! Choisissez votre menu sur notre site : www.bonappetit.fr !
 
 **Question 4.** Qu’est-ce que cette association propose ?
 
@@ -2578,7 +2578,7 @@ In Chamonix, a ten-minute walk from the ski slopes, a spacious three-room apartm
 
 Chers parents,
 
-Les inscriptions à l’école et au centre de loisirs pour la rentrée prochaine sont ouvertes. ==Remplissez le dossier sur le site de la ville== www.ville-de-vernon.fr ==ou retirez-le à la mairie et renvoyez-le avec toutes les informations avant le 17 mars==.
+Les inscriptions à l’école et au centre de loisirs pour la rentrée prochaine sont ouvertes. ==Remplissez le dossier== sur le site de la ville www.ville-de-vernon.fr ou retirez-le à la mairie et ==renvoyez-le avec toutes les informations== avant le 17 mars.
 
 **Question 2.** Qu’est-ce que les parents doivent faire ?
 

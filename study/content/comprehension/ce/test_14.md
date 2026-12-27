@@ -66,7 +66,7 @@ Read Q30 and Q35 as two parts of the same story. Why is it so hard to turn off a
 
 La révolution numérique aura, selon le philosophe Michel Serres, des effets au moins aussi considérables qu’en leur temps l’invention de l’écriture, puis celle de l’imprimerie. Les notions de temps et d’espace en sont transformées et les façons d’accéder à la connaissance profondément modifiées.
 
-À cet égard, chaque grande rupture dans l’histoire de l’humanité conduit à ==priver l’homme de facultés== (« ==il perd== »), mais chaque révolution ==lui en apporte de nouvelles== (« ==il gagne== »). Pour chaque ==perte d’une part de mémoire et de capacité de traitement de l’information== liée à la diffusion des technologies numériques, ==l’homme gagne une possibilité nouvelle de mise en relation== (==entre les individus et entre les savoirs==) ainsi qu’==une faculté décuplée d’invention et de création==.
+À cet égard, chaque grande rupture dans l’histoire de l’humanité conduit à ==priver l’homme de facultés== (« ==il perd== »), mais chaque révolution ==lui en apporte de nouvelles== (« ==il gagne== »). Pour chaque ==perte d’une part de mémoire et de capacité de traitement de l’information== liée à la diffusion des technologies numériques, ==l’homme gagne une possibilité nouvelle de mise en relation== (entre les individus et entre les savoirs) ainsi qu’==une faculté décuplée d’invention et de création==.
 
 **Question 39.** Sur quoi Michel Serres attire-t-il l’attention ?
 
@@ -134,11 +134,11 @@ In this respect, every major break with the past in human history deprives us of
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Ça pourrait être une tragédie, avec les meilleurs ingrédients du genre : rencontres hasardeuses ==de personnages abîmés par un lourd passé==, malheurs successifs et révélations inattendues…
+Ça pourrait être une tragédie, avec les meilleurs ingrédients du genre : rencontres hasardeuses de personnages abîmés par un lourd passé, malheurs successifs et révélations inattendues…
 
 Sauf qu’entre le jeune pompier Roméo et l’infirmière Juliette victime de la cruauté de son compagnon, le chemin tracé par Agnès Ledig dans son roman Pars avec lui est plein de pudeur, riche de personnages ordinaires, mais surprenants, vrais, mais imprévisibles, dans une France provinciale qu’on décrit trop peu.
 
-Il y a chez eux ==une envie de dire, d’avouer ce qui fut trop longtemps caché==. ==Ainsi l’histoire se fait-elle peu à peu libération et rédemption==. Avec un art direct et familier de conteuse, ==l’auteure offre à ses personnages un espoir, un bonheur encore possible==.
+==Il y a chez eux une envie de dire, d’avouer ce qui fut trop longtemps caché==. ==Ainsi l’histoire se fait-elle peu à peu libération et rédemption==. Avec un art direct et familier de conteuse, l’auteure offre à ses personnages un espoir, un bonheur encore possible.
 
 **Question 38.** D’après la critique, quel est l’atout principal du roman d’Agnès Ledig ?
 
@@ -209,7 +209,7 @@ They long to speak out, to admit what’s been hidden for too long. Little by li
 
 Défenseur et détracteur de l’écriture inclusive, qui consiste à féminiser les mots en plaçant entre des points la terminaison du féminin, s’écharpent sur cet épineux sujet.
 
-==Pour Éliane Viennot, il est important de défendre l’écriture inclusive qui, en remaniant l’orthographe, vise à combattre les stéréotypes sexistes==. ==Selon elle, la langue structure notre représentation du monde==. ==Apprendre aux plus jeunes que le masculin l’emporte sur le féminin ne peut guère contribuer à forger des consciences égalitaristes==. Elle rappelle de surcroît que la langue française a longtemps été plus égalitaire qu’elle ne l’est aujourd’hui : il y a eu une masculinisation délibérée du langage à partir du XVIIe siècle. Ceux qui se piquaient alors de définir le bon usage en ont profité pour renforcer l’ordre masculin.
+Pour Éliane Viennot, il est important de défendre l’écriture inclusive qui, en remaniant l’orthographe, ==vise à combattre les stéréotypes sexistes==. ==Selon elle, la langue structure notre représentation du monde==. ==Apprendre aux plus jeunes que le masculin l’emporte sur le féminin ne peut guère contribuer à forger des consciences égalitaristes==. Elle rappelle de surcroît que la langue française a longtemps été plus égalitaire qu’elle ne l’est aujourd’hui : il y a eu une masculinisation délibérée du langage à partir du XVIIe siècle. Ceux qui se piquaient alors de définir le bon usage en ont profité pour renforcer l’ordre masculin.
 
 **Question 37.** Que pense Éliane Viennot de l’écriture inclusive ?
 
@@ -280,7 +280,7 @@ Supporters and opponents of inclusive writing, which involves making words femin
 
 Il est rare que les journalistes de notre mensuel ou moi-même rentrions de reportage en renonçant à rédiger un article. La plupart du temps, les découvertes que nous faisons sont comme de grands bols d’air : ==elles annihilent tout défaitisme, font disparaître la fatalité ambiante et ouvrent de nouveaux horizons==.
 
-Nous rencontrons des hommes et des femmes qui nous expliquent leurs envies, leurs rêves, leur utopie, et ==comment ils s’y prennent pour, à leur échelle, faire évoluer le monde==. C’est simple, c’est lent, c’est « proprement humain ». Il est tellement jouissif de pouvoir se dire que ==nous allons pouvoir partager tous ces « petits riens » avec nos abonnés== !
+Nous rencontrons des hommes et des femmes qui nous expliquent ==leurs envies, leurs rêves, leur utopie==, et comment ils s’y prennent pour, à leur échelle, ==faire évoluer le monde==. C’est simple, c’est lent, c’est « proprement humain ». Il est tellement jouissif de pouvoir se dire que ==nous allons pouvoir partager tous ces « petits riens » avec nos abonnés== !
 
 **Question 36.** Quel est le parti pris de ces journalistes ?
 
@@ -420,7 +420,7 @@ So by the time it reaches the newsstands, it’s doomed to look like “yesterda
 
 De plus en plus de scientifiques s’intéressent au fonctionnement du cerveau des tout-petits. En effet, comprendre le développement normal du cerveau permettra d’aider les bébés touchés par des troubles. Au-delà, ==l’ambition est de découvrir les racines de l’intelligence humaine== : pourquoi l’homme, à la différence des autres espèces animales, peut parler, compter et même envoyer des fusées dans l’espace.
 
-Pendant longtemps, ==ces capacités uniques ont été attribuées à la taille de notre encéphale==. ==Une idée finalement battue en brèche== : ==le cerveau du bébé est bien moins gros que le nôtre ou que celui de nombreux animaux==. ==Et pourtant, les tout-petits apprennent beaucoup de choses, bien plus vite et bien plus facilement que n’importe quel animal ou même que les adultes==.
+Pendant longtemps, ==ces capacités uniques ont été attribuées à la taille de notre encéphale==. ==Une idée finalement battue en brèche== : le cerveau du bébé est bien moins gros que le nôtre ou que celui de nombreux animaux. Et pourtant, les tout-petits apprennent beaucoup de choses, bien plus vite et bien plus facilement que n’importe quel animal ou même que les adultes.
 
 **Question 34.** Qu’apprend-on sur le cerveau humain ?
 
@@ -490,7 +490,7 @@ For a long time, these unique abilities were attributed to the size of our brain
 
 Le désintérêt pour la lecture chez un grand nombre d’enfants peut être expliqué par plusieurs facteurs. Tout d’abord, beaucoup d’enfants abandonnent la lecture lorsqu’ils réalisent que d’autres élèves sont plus avancés qu’eux. De plus, ==lorsqu’on demande à l’enfant non seulement de lire, mais aussi de comprendre, il peut perdre son intérêt==. ==En général, l’absence de compréhension est associée à un manque de plaisir==.
 
-Selon certains psychologues, ==les enfants ont du mal à comprendre parce qu’ils ont des lacunes en culture générale==. Cependant, ==la culture générale s’acquiert justement en lisant==. Cela crée un cercle vicieux difficile à briser.
+Selon certains psychologues, ==les enfants ont du mal à comprendre== parce qu’ils ont des lacunes en culture générale. Cependant, la culture générale s’acquiert justement en lisant. Cela crée un cercle vicieux difficile à briser.
 
 Pour sortir de ce cercle vicieux, les psychologues recommandent de mettre à la disposition des enfants des livres adaptés à leur niveau de compréhension et à leurs centres d’intérêt. De plus, il est important de proposer des méthodes d’enseignement de la lecture qui encouragent l’interaction entre les élèves et qui renforcent la confiance en soi. Enfin, il est important que les parents et les enseignants encouragent la lecture chez les enfants en leur offrant des livres adaptés à leur âge et à leur niveau de compréhension.
 
@@ -783,9 +783,9 @@ On top of that comes a feeling of insecurity. At moments like these, live covera
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Vincent Van Gogh (1853-1890), un fou génial et sans le sou, s’est coupé l’oreille ; il n’a pas été reconnu de son vivant. Voilà à peu près l’image qu’on se fait du célèbre peintre néerlandais, du moins à en croire les livres, les films et les anecdotes dont il est le héros. ==Un mythe difficile à effacer s’est construit autour du peintre à partir d’une histoire romancée==.
+Vincent Van Gogh (1853-1890), un fou génial et sans le sou, s’est coupé l’oreille ; il n’a pas été reconnu de son vivant. Voilà à peu près l’image qu’on se fait du célèbre peintre néerlandais, du moins à en croire les livres, les films et les anecdotes dont il est le héros. Un mythe difficile à effacer s’est construit autour du peintre à partir d’une histoire romancée.
 
-==Or une étude approfondie de l’ensemble de la correspondance de Vincent Van Gogh – échangée essentiellement avec son frère Théo, mais aussi avec Gauguin – donne une impression beaucoup plus nuancée==. Van Gogh n’était pas si pauvre, il n’était pas si fou et ==il a bénéficié d’une certaine notoriété de son vivant, même si ce n’était pas auprès du grand public==. Forte personnalité, dans ses lettres il savait raconter merveilleusement et de façon captivante ce qui l’occupait et pourquoi il peignait un sujet de telle ou telle manière.
+==Or une étude approfondie de l’ensemble de la correspondance de Vincent Van Gogh – échangée essentiellement avec son frère Théo, mais aussi avec Gauguin – donne une impression beaucoup plus nuancée==. Van Gogh n’était pas si pauvre, il n’était pas si fou et il a bénéficié d’une certaine notoriété de son vivant, même si ce n’était pas auprès du grand public. Forte personnalité, dans ses lettres il savait raconter merveilleusement et de façon captivante ce qui l’occupait et pourquoi il peignait un sujet de telle ou telle manière.
 
 **Question 29.** Qu’explique ce texte sur Vincent Van Gogh ?
 
@@ -925,7 +925,7 @@ As a journalist, she had investigated the lives of senior executives, usually po
 
 En écrivant à la main, chacun trouve sa manière de tracer son rythme et choisit son moment et ses mots. Le monde de la communication par textos, lui, est celui d’une communication homogène.
 
-==Avec la numérisation des échanges, on ne connaît plus l’attente d’une lettre ou d’une carte postale==. Rendez-vous avec un ami : ==un SMS pour prévenir qu’on arrive dans cinq minutes, un autre dès qu’on est arrivé, un autre si on est en retard==. ==Bienvenue dans un monde sans attente, où tous les vides doivent être comblés==.
+==Avec la numérisation des échanges, on ne connaît plus l’attente== d’une lettre ou d’une carte postale. Rendez-vous avec un ami : un SMS pour prévenir qu’on arrive dans cinq minutes, un autre dès qu’on est arrivé, un autre si on est en retard. ==Bienvenue dans un monde sans attente==, où tous les vides doivent être comblés.
 
 **Question 27.** Qu’apprend-on sur la communication numérique ?
 
@@ -995,7 +995,7 @@ Now that we communicate digitally, we no longer know what it’s like to wait fo
 
 La rétrospective Mali Twist montre comment, par sa diversité et son éclat, l’œuvre de Malick Sidibé s’inscrit dans le champ contemporain de la photographie. Tour à tour reporter et portraitiste, Malick Sidibé a construit, depuis l’ouverture de son studio à Bamako en 1962, un ensemble photographique en noir et blanc exceptionnel.
 
-Mali Twist révèle ==son regard attentif et son talent pour mettre en lumière le meilleur de chacun, sa singularité==. Malick Sidibé a fait de la photographie un art de l’échange. ==S’il a eu pour règle d’or d’embellir ses modèles==, il témoigne aussi de la joie de vivre de la jeunesse bamakoise, peu après l’indépendance du Mali.
+Mali Twist révèle son regard attentif et son talent pour ==mettre en lumière le meilleur de chacun, sa singularité==. Malick Sidibé a fait de la photographie un art de l’échange. S’il a eu ==pour règle d’or d’embellir ses modèles==, il témoigne aussi de la joie de vivre de la jeunesse bamakoise, peu après l’indépendance du Mali.
 
 Entre visages anonymes et corps en mouvement, poseurs élégants et flâneurs, Mali Twist offre plus de 250 photographies.
 
@@ -1067,7 +1067,7 @@ From anonymous faces and bodies in motion to elegantly posed figures and people 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Comment ==recruter la bonne personne==, baby-sitter ou collaborateur ? Si le bouche-à-oreille ou les tests constituent des méthodes largement répandues, difficile pour autant d’être sûr à 100 % que la personne choisie soit vraiment la bonne. C’est pourquoi, pour une somme modique, une entreprise californienne, ==Predictim, promet une analyse complète de la personnalité des candidats via les réseaux sociaux== : ==grâce à un algorithme, toutes leurs publications sont étudiées en seulement quelques secondes==.
+Comment recruter la bonne personne, baby-sitter ou collaborateur ? Si le bouche-à-oreille ou les tests constituent des méthodes largement répandues, difficile pour autant d’être sûr à 100 % que la personne choisie soit vraiment la bonne. C’est pourquoi, pour une somme modique, une entreprise californienne, ==Predictim, promet une analyse complète de la personnalité des candidats via les réseaux sociaux== : ==grâce à un algorithme, toutes leurs publications sont étudiées en seulement quelques secondes==.
 
 Cependant, l’usage de l’intelligence artificielle pour la sélection de candidats a rapidement montré ses limites. L’entreprise Amazon, par exemple, a dû renoncer à son logiciel de recrutement, car celui-ci avait tendance à privilégier les hommes.
 
@@ -1212,7 +1212,7 @@ The Australian environmental protection foundation called the announcement “hi
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Hier soir, lors du dernier concert du festival de jazz organisé par la ville de Nancy, une chanteuse lorraine, Mell, a ==enthousiasmé le public== lors de la première partie. À tel point que le groupe prévu ensuite a dû décaler son horaire. En effet, lorsque la chanteuse a quitté la scène, la salle, noire de monde, ==s’est mise à hurler afin de l’empêcher de partir==.
+Hier soir, lors du dernier concert du festival de jazz organisé par la ville de Nancy, une chanteuse lorraine, ==Mell, a enthousiasmé le public== lors de la première partie. À tel point que le groupe prévu ensuite a dû décaler son horaire. En effet, lorsque la chanteuse a quitté la scène, ==la salle, noire de monde, s’est mise à hurler afin de l’empêcher de partir==.
 
 **Question 23.** Comment le public a-t-il réagi lors du concert de Mell ?
 
@@ -1271,7 +1271,7 @@ Last night, at the final concert of the jazz festival organized by the city of N
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : coiffés d’un casque spécial, ==les participants doivent se remémorer une histoire personnelle durant trente à soixante secondes==.
+En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : coiffés d’un casque spécial, ==les participants doivent se remémorer une histoire personnelle== durant trente à soixante secondes.
 
 Des données ressortent alors sous forme d’algorithmes et sont analysées par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur.
 
@@ -1530,7 +1530,7 @@ The exhibition of César’s sculptures ended yesterday. For the first time, vis
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Lors des premiers pas de l’art urbain (connu aussi sous le nom de street art), il y a plus de cinquante ans, personne ne portait vraiment intérêt à cette expression artistique éphémère. ==Les tags étaient destinés à disparaître, mais avec le temps, cela a changé== : ==désormais on va jusqu’à découper les murs pour les vendre aux enchères et en garder une trace==, car la conservation des œuvres d’art urbain dans l’espace public pose de sérieux défis.
+Lors des premiers pas de l’art urbain (connu aussi sous le nom de street art), il y a plus de cinquante ans, personne ne portait vraiment intérêt à cette expression artistique éphémère. Les tags étaient destinés à disparaître, mais avec le temps, cela a changé : ==désormais on va jusqu’à découper les murs pour les vendre aux enchères et en garder une trace==, car la conservation des œuvres d’art urbain dans l’espace public pose de sérieux défis.
 
 ==Il faut les protéger des agressions du temps, de la température, des dégradations humaines==. On peut mettre une protection en plexiglas, mais un jour le mur finira aussi peut-être par tomber.
 
@@ -1599,7 +1599,7 @@ The works need protection from the ravages of time, temperature and damage cause
 
 Dans les quartiers populaires de Kinshasa, ==il crée des tableaux en relief à partir des déchets trouvés dans la ville==.
 
-Certains le prennent pour un fou, d’autres pour un génie. Yeux perçants, mains agiles, jambes déformées par la polio, ==Emmanuel Botalatala est appelé le « ministre des poubelles »==. Ce poste n’est pas officiel, ==c’est son nom d’artiste==.
+Certains le prennent pour un fou, d’autres pour un génie. Yeux perçants, mains agiles, jambes déformées par la polio, Emmanuel Botalatala est appelé le « ministre des poubelles ». Ce poste n’est pas officiel, c’est son nom d’artiste.
 
 Le documentaire qui lui est consacré présente le rôle qu’un artiste et sa vision peuvent jouer dans une capitale en pleine mutation.
 
@@ -1670,7 +1670,7 @@ The documentary about him shows the role an artist and his vision can play in a 
 
 Cher client,
 
-Votre achat en ligne est validé. ==Vous pourrez aller dans un bureau de poste chercher votre commande dans deux à trois jours==. N’oubliez pas votre carte d’identité et votre reçu.
+Votre achat en ligne est validé. ==Vous pourrez aller dans un bureau de poste chercher votre commande== dans deux à trois jours. N’oubliez pas votre carte d’identité et votre reçu.
 
 Merci d’avoir choisi notre site.
 Le service client.
@@ -1743,7 +1743,7 @@ Customer service
 
 Une page se tourne ou plutôt ne se tournera plus pour les députés. ==Des tablettes numériques remplacent désormais les épaisses liasses de papier==.
 
-Depuis leur arrivée en juin, ==beaucoup de nouveaux députés se sont émus de la quantité de papier utilisée pendant l’examen des textes, avec des amendements systématiquement imprimés==. Avec environ 52000 paquets utilisés chaque année, l’Assemblée est gourmande en feuilles, même si ce chiffre a déjà énormément diminué depuis 5 ans avec la dématérialisation de certains travaux.
+Depuis leur arrivée en juin, beaucoup de nouveaux députés ==se sont émus de la quantité de papier utilisée== pendant l’examen des textes, avec des ==amendements systématiquement imprimés==. Avec environ ==52000 paquets utilisés chaque année==, l’Assemblée est gourmande en feuilles, même si ce chiffre a déjà énormément diminué depuis 5 ans avec la dématérialisation de certains travaux.
 
 **Question 15.** Pourquoi les députés utilisent-ils des tablettes numériques ?
 
@@ -2013,7 +2013,7 @@ All day long you’ll get tips from a professional who shows you Lyon’s hidden
 
 À Perpignan, le vélo est bien pratique. La « Maison de la bicyclette » encourage ce type de transport.
 
-Elle a ouvert ==un atelier où les personnes parlent de vélos et peuvent les réparer gratuitement==. Il y a aujourd’hui 800 personnes dans l’association.
+Elle a ouvert ==un atelier où les personnes parlent de vélos== et peuvent les réparer gratuitement. Il y a aujourd’hui 800 personnes dans l’association.
 
 **Question 11.** Pourquoi est-ce que les gens vont à la « maison de la bicyclette » ?
 
@@ -2142,7 +2142,7 @@ Today, Galeries Lafayette is the most visited place in Paris after the Louvre Mu
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Le soin d’origine naturelle « Nuit sommeil » est étudié pour les peaux fragiles==. ==Il corrige les signes de fatigue et réveille votre visage==. Votre peau est parfaite, même en plein hiver.
+==Le soin== d’origine naturelle « Nuit sommeil » est étudié pour ==les peaux fragiles==. ==Il corrige les signes de fatigue et réveille votre visage==. Votre peau est parfaite, même en plein hiver.
 
 **Question 9.** Qu’est-ce que « Nuit Sommeil » ?
 
@@ -2345,9 +2345,9 @@ ASSOCIATION En route pour l’école
 
 Pour 92 euros, ==aidez des enfants à aller à l’école== !
 
-Pour beaucoup d’entre eux, ==le collège est très loin== : ils se lèvent très tôt et rentrent tard. ==Avec une bicyclette, ils pourraient y aller plus facilement==.
+Pour beaucoup d’entre eux, le collège est très loin : ils se lèvent très tôt et rentrent tard. Avec une bicyclette, ils pourraient y aller plus facilement.
 
-==Faites un don à notre association pour leur offrir une bicyclette== !
+Faites un don à notre association ==pour leur offrir une bicyclette== !
 
 **Question 6.** Qu’est-ce que cette association voudrait faire ?
 

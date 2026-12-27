@@ -62,7 +62,7 @@ Read Q28 and Q39 twice. First find both explanations. Then look at *surtout* in 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Aujourd’hui, ==de nombreux enfants cumulent les activités en dehors des cours==. Selon une étude, l’origine de cette tendance serait liée aux mutations sociales contemporaines. Ainsi, recourir à de telles activités serait un moyen pour les parents de pallier l’absence des mères — de plus en plus souvent actives — et de développer les compétences des enfants pour les armer face à la compétitivité du marché du travail. Cependant, coûteuses en temps et en énergie, ==ces activités empiètent sur le quotidien de la maison et épuisent les enfants==. ==Elles n’en apparaissent pas moins aux parents comme des marqueurs de leur bonne parentalité==. Un phénomène qui s’entretient par l’expansion constante de l’offre ainsi que par la surenchère qui s’instaure entre les foyers.
+Aujourd’hui, de nombreux enfants cumulent les activités en dehors des cours. Selon une étude, l’origine de cette tendance serait liée aux mutations sociales contemporaines. Ainsi, recourir à de telles activités serait un moyen pour les parents de pallier l’absence des mères — de plus en plus souvent actives — et de développer les compétences des enfants pour les armer face à la compétitivité du marché du travail. Cependant, coûteuses en temps et en énergie, ces activités empiètent sur le quotidien de la maison et ==épuisent les enfants==. ==Elles n’en apparaissent pas moins aux parents comme des marqueurs de leur bonne parentalité==. Un phénomène qui s’entretient par l’expansion constante de l’offre ainsi que par la surenchère qui s’instaure entre les foyers.
 
 **Question 39.** Que veulent faire les parents ?
 
@@ -122,7 +122,7 @@ Today, many children take part in numerous activities outside school. According 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-À Julien, qui nous interroge sur l’emploi du franglais dans notre magazine, nous pouvons assurer que nous ==cherchons à éviter les anglicismes==, ==sans toutefois pouvoir les éradiquer==. Les réactions de nos lecteurs nous confortent dans notre vigilance, mais nous considérons aussi qu’==il est important de s’exprimer dans un langage commun==. Or, ==dans ce langage commun, des mots étrangers ont trouvé leur place==. ==Pour être compris de tous, il est parfois plus logique de parler de check-list que d’une liste d’actions à cocher==... Et, en comparaison à bien d’autres publications, la présence de si peu d’anglicismes dans nos colonnes devrait réjouir […]
+À Julien, qui nous interroge sur l’emploi du franglais dans notre magazine, nous pouvons assurer que nous cherchons à éviter les anglicismes, sans toutefois pouvoir les éradiquer. Les réactions de nos lecteurs nous confortent dans notre vigilance, mais nous considérons aussi qu’il est important de s’exprimer dans un langage commun. Or, ==dans ce langage commun, des mots étrangers ont trouvé leur place==. ==Pour être compris de tous, il est parfois plus logique de parler de check-list que d’une liste d’actions à cocher==... Et, en comparaison à bien d’autres publications, la présence de si peu d’anglicismes dans nos colonnes devrait réjouir […]
 
 **Question 38.** Quel est leur point de vue ?
 
@@ -181,7 +181,7 @@ In response to Julien, who asks about the use of Franglais in our magazine, we c
 <details lang="fr" markdown="1" data-layout="book">
 <summary>Document et question</summary>
 
-Maintenant elles étaient là. ==Non plus en éveil, en méfiance==, et rassemblées sous l’influence de la crainte par troupes, hardes, files et bandes, selon la race, la tribu, la famille, mais confondues et mêlées au sein d’==une sécurité ineffable== dans la trêve de l’eau, ==en paix== avec la brousse, elles-mêmes et l’aurore. À la distance où je me trouvais, ==il n’était pas possible de distinguer l’inflexion des mouvements, ou l’harmonie des couleurs==, ==mais cette distance ne m’empêchait pas de voir== que les bêtes se comptaient par centaines et centaines, que ==toutes les espèces voisinaient==, et que ==cet instant de leur vie ne connaissait pas la peur ou la hâte==. Gazelles, antilopes, girafes, gnous, zèbres, rhinocéros, buffles, éléphants : les animaux s’arrêtaient ou se déplaçaient ==au pas du loisir==, au gré de la soif, au goût du hasard.
+Maintenant elles étaient là. ==Non plus en éveil, en méfiance==, et rassemblées sous l’influence de la crainte par troupes, hardes, files et bandes, selon la race, la tribu, la famille, mais confondues et mêlées au sein d’==une sécurité ineffable== dans la trêve de l’eau, ==en paix== avec la brousse, elles-mêmes et l’aurore. À la distance où je me trouvais, il n’était pas possible de distinguer l’inflexion des mouvements, ou l’harmonie des couleurs, ==mais cette distance ne m’empêchait pas de voir== que les bêtes se comptaient par centaines et centaines, que ==toutes les espèces voisinaient==, et que ==cet instant de leur vie ne connaissait pas la peur ou la hâte==. Gazelles, antilopes, girafes, gnous, zèbres, rhinocéros, buffles, éléphants : les animaux s’arrêtaient ou se déplaçaient ==au pas du loisir==, au gré de la soif, au goût du hasard.
 Joseph Kessel, Le Lion.
 
 **Question 37.** Quelle phrase résume cet extrait ?
@@ -242,7 +242,7 @@ Now they were there. No longer alert and wary, gathered in groups, herds, lines 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Dans l’intérêt de leurs peuples, les gouvernements doivent répondre à la fois à des enjeux de court et de long terme. Cet exercice est si difficile que l’on peut comprendre qu’une certaine cacophonie règne au niveau politique. Pourtant, face aux périls, ==le mot « ensemble » est une arme souvent victorieuse==. ==Les stratégies de développement durable ont ainsi plus de chances de succès si elles sont harmonisées==. Pour commencer, ==cherchons à nous rapprocher, en tant qu’Européens==, ==pour mener de front la transition économique et la transition environnementale==, afin de mettre un bémol au dérèglement climatique et à la perte de biodiversité.
+Dans l’intérêt de leurs peuples, les gouvernements doivent répondre à la fois à des enjeux de court et de long terme. Cet exercice est si difficile que l’on peut comprendre qu’une certaine cacophonie règne au niveau politique. Pourtant, face aux périls, ==le mot « ensemble » est une arme souvent victorieuse==. ==Les stratégies de développement durable ont ainsi plus de chances de succès si elles sont harmonisées==. Pour commencer, ==cherchons à nous rapprocher, en tant qu’Européens==, pour mener de front la transition économique et la transition environnementale, afin de mettre un bémol au dérèglement climatique et à la perte de biodiversité.
 — Hubert Reeves
 
 **Question 36.** Quel point de vue défend l'auteur ?
@@ -302,7 +302,7 @@ For the good of their people, governments must address both short- and long-term
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Un cabinet de conseil en énergie annonce que ==des coupures de courant sont à prévoir== cet hiver dans l’Hexagone. ==En effet, l’Allemagne, qui approvisionne la France en électricité==, ==ne sera plus capable de faire face à la demande en raison de la fermeture de certains de ses réacteurs nucléaires==. Le gouvernement pourrait appeler au civisme des Français, leur demandant de modérer la consommation électrique des foyers, qui atteint des pics quotidiens autour de 19 h. Pourtant, la France possède l’un des plus grands parcs nucléaires du monde, mais ==elle exporte la quasi-totalité de l’énergie produite==.
+Un cabinet de conseil en énergie annonce que des coupures de courant sont à prévoir cet hiver dans l’Hexagone. ==En effet, l’Allemagne, qui approvisionne la France en électricité==, ==ne sera plus capable de faire face à la demande en raison de la fermeture de certains de ses réacteurs nucléaires==. Le gouvernement pourrait appeler au civisme des Français, leur demandant de modérer la consommation électrique des foyers, qui atteint des pics quotidiens autour de 19 h. Pourtant, la France possède l’un des plus grands parcs nucléaires du monde, mais elle exporte la quasi-totalité de l’énergie produite.
 D’après www.gro.fr
 
 **Question 35.** Pourquoi ces risques ?
@@ -362,7 +362,7 @@ An energy consultancy says power cuts are expected in mainland France this winte
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Je ne connais pas son prénom mais il y a, ==dans les Alpes==, une personne à la verve savoureuse. Elle émaille la visite des ==gravures rupestres==, dont les plus anciennes datent du Néolithique, de remises en perspective sur les prémices préhistoriques du capitalisme et de la domination masculine. Elle chantera peut-être, à condition que vous ne l’applaudissiez pas, pour vous permettre de ressentir l’acoustique d’==un cirque rocheux==. Elle vous proposera aussi de vous allonger et de fermer les yeux pour percevoir ==les vibrations du sol==, riche en uranium. Bref, ==elle guidera les êtres minuscules que vous êtes à travers les plis grandioses de l’écorce terrestre==.
+Je ne connais pas son prénom mais il y a, ==dans les Alpes==, une personne à la verve savoureuse. Elle émaille la visite des gravures rupestres, dont les plus anciennes datent du Néolithique, de remises en perspective sur les prémices préhistoriques du capitalisme et de la domination masculine. Elle chantera peut-être, à condition que vous ne l’applaudissiez pas, pour vous permettre de ressentir l’acoustique d’==un cirque rocheux==. Elle vous proposera aussi de vous allonger et de fermer les yeux pour percevoir ==les vibrations du sol==, riche en uranium. Bref, ==elle guidera les êtres minuscules que vous êtes à travers les plis grandioses de l’écorce terrestre==.
 
 **Question 34.** Où se trouve cette personne ?
 
@@ -422,7 +422,7 @@ I don’t know her first name, but in the Alps there is a person with a wonderfu
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-En France, entre 200 000 et 500 000 cas de troubles psychiques sont liés au monde du travail. L’apparition de nouvelles méthodes de travail, plus intenses et contraignantes, serait à l’origine de l’augmentation des cas de ==syndrome d’épuisement professionnel== : c’est le mal du siècle et pourtant, ==il n’est pas encore reconnu==. Les salariés, prisonniers de l’idéologie ambiante, s’imaginent trop souvent, quand ils craquent, qu’un collègue plus solide qu’eux aurait été capable de résister. Mais cela s’avère faux la plupart du temps. ==Une reconnaissance de la maladie obligerait les entreprises à réfléchir à leur fonctionnement== et ==représenterait une réelle mesure d’utilité publique==.
+En France, entre 200 000 et 500 000 cas de troubles psychiques sont liés au monde du travail. L’apparition de nouvelles méthodes de travail, plus intenses et contraignantes, serait à l’origine de l’augmentation des cas de syndrome d’épuisement professionnel : c’est le mal du siècle et pourtant, ==il n’est pas encore reconnu==. Les salariés, prisonniers de l’idéologie ambiante, s’imaginent trop souvent, quand ils craquent, qu’un collègue plus solide qu’eux aurait été capable de résister. Mais cela s’avère faux la plupart du temps. ==Une reconnaissance de la maladie obligerait les entreprises à réfléchir à leur fonctionnement et représenterait une réelle mesure d’utilité publique==.
 D’après capital.fr.
 
 **Question 33.** Quel constat est dressé sur ce syndrome ?
@@ -483,7 +483,7 @@ In France, between 200,000 and 500,000 cases of mental-health disorders are link
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le numérique bouleverse profondément l’enseignement, mais, d’après le philosophe Marcel Gauchet, on aura plus que jamais besoin de professeurs et d’écoles. Excellent moyen de stimuler la curiosité, le numérique pousse à chercher, à creuser encore. Surtout, il enseigne une chose essentielle : personne ne sait et, nulle part, il n’existe de détenteur ultime du savoir. Ainsi, les élèves sont de plus en plus en contact avec des ==sources hétéroclites== et cela constitue un changement majeur en termes pédagogiques. ==L’enseignant est alors celui qui va expliquer== qu’==il existe plusieurs versions d’une même chose== et que ==savoir, c’est se confronter à l’incertitude et non réciter bêtement des connaissances==.
+Le numérique bouleverse profondément l’enseignement, mais, d’après le philosophe Marcel Gauchet, on aura plus que jamais besoin de professeurs et d’écoles. Excellent moyen de stimuler la curiosité, le numérique pousse à chercher, à creuser encore. Surtout, il enseigne une chose essentielle : personne ne sait et, nulle part, il n’existe de détenteur ultime du savoir. Ainsi, les élèves sont de plus en plus en contact avec des sources hétéroclites et cela constitue un changement majeur en termes pédagogiques. ==L’enseignant est alors celui qui va expliquer qu’il existe plusieurs versions d’une même chose et que savoir, c’est se confronter à l’incertitude et non réciter bêtement des connaissances==.
 
 **Question 32.** Quel sera le rôle de l'enseignant ?
 
@@ -542,7 +542,7 @@ Digital technology is profoundly changing education, but, according to philosoph
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Il ne viendrait à personne l’idée d’entrer dans un cinéma ou un théâtre sans payer sa place==, ==ni à ces industries de ne pas rémunérer leurs auteurs==. De nombreux festivals ou lieux dédiés à la photographie se targuent ==pourtant de la gratuité de leurs expositions==. D’autant plus que, dans la majorité des cas, il est admis qu’==aucun budget ni aucun droit d’auteur ne soient prévus pour le photographe==. Même si le motif initial de rendre la photographie accessible à tous est plus que légitime, ==ce qui choquerait pour tout autre secteur ou corps de métier n’offusque personne dès lors qu’il s’agit du photographe==, pourtant producteur de la matière première de ces activités.
+Il ne viendrait à personne l’idée d’entrer dans un cinéma ou un théâtre sans payer sa place, ni à ces industries de ne pas rémunérer leurs auteurs. De nombreux festivals ou lieux dédiés à la photographie se targuent pourtant de la gratuité de leurs expositions. D’autant plus que, dans la majorité des cas, il est admis qu’==aucun budget ni aucun droit d’auteur ne soient prévus pour le photographe==. Même si le motif initial de rendre la photographie accessible à tous est plus que légitime, ==ce qui choquerait pour tout autre secteur ou corps de métier n’offusque personne dès lors qu’il s’agit du photographe==, pourtant producteur de la matière première de ces activités.
 
 **Question 31.** Que constate l'auteur ?
 
@@ -601,7 +601,7 @@ No one would think of entering a cinema or theater without paying, and those ind
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Chaque année, le 10 août, ==les habitants de l’île de la Guadeloupe== se retrouvent à Pointe-à-Pitre pour célébrer Saint Laurent, leur patron. Après une grande messe donnée à l’église de Saint Laurent, une procession de cuisinières vêtues de leurs plus beaux madras sillonne la ville avant de ==convier la population à un grand festin composé des meilleurs plats créoles==. Située dans le village du Gosier, à proximité de Pointe-à-Pitre, l’Auberge de la Vieille Tour, construite autour d’un moulin à vent du XVIIIe siècle, sera un lieu de séjour idéal pour assister à cette manifestation haute en couleur et pour ==goûter au vrai parfum des Antilles==.
+Chaque année, le 10 août, les habitants de l’île de la Guadeloupe se retrouvent à Pointe-à-Pitre pour célébrer Saint Laurent, leur patron. Après une grande messe donnée à l’église de Saint Laurent, une procession de cuisinières vêtues de leurs plus beaux madras sillonne la ville avant de ==convier la population à un grand festin composé des meilleurs plats créoles==. Située dans le village du Gosier, à proximité de Pointe-à-Pitre, l’Auberge de la Vieille Tour, construite autour d’un moulin à vent du XVIIIe siècle, sera un lieu de séjour idéal pour assister à cette manifestation haute en couleur et pour ==goûter au vrai parfum des Antilles==.
 
 **Question 30.** La célébration...
 
@@ -661,7 +661,7 @@ Every year on August 10, the people of Guadeloupe gather in Pointe-à-Pitre to c
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Deux mondes s’affrontent : ceux de l’ancienne agriculture et de la nouvelle. Le productivisme soutenu par la chimie a fait progresser comme jamais les rendements agricoles, nourri la planète et abaissé le prix des denrées. Mais il a fait son temps. Les tenants du passé, dont on peut comprendre les motivations, tant les agriculteurs travaillent sous la pression éreintante de la compétitivité, soutiennent qu’il n’existe pas d’autre solution. ==Notre enquête montre le contraire== : ==l’alliance de la technologie et de l’écologie pour remplacer des substances nocives par une panoplie de techniques inédites== offre ==une alternative originale, crédible et soutenable== à la dispersion incontrôlée de composants chimiques nuisibles à tous. ==C’est la voie de la sagesse autant que de la modernité==.
+Deux mondes s’affrontent : ceux de l’ancienne agriculture et de la nouvelle. Le productivisme soutenu par la chimie a fait progresser comme jamais les rendements agricoles, nourri la planète et abaissé le prix des denrées. Mais il a fait son temps. Les tenants du passé, dont on peut comprendre les motivations, tant les agriculteurs travaillent sous la pression éreintante de la compétitivité, soutiennent qu’il n’existe pas d’autre solution. Notre enquête montre le contraire : ==l’alliance de la technologie et de l’écologie pour remplacer des substances nocives par une panoplie de techniques inédites== offre ==une alternative originale, crédible et soutenable== à la dispersion incontrôlée de composants chimiques nuisibles à tous. C’est la voie de la sagesse autant que de la modernité.
 D’après Libération.fr.
 
 **Question 29.** Quel espoir exprime le journaliste ?
@@ -722,7 +722,7 @@ Two worlds are clashing: the old agriculture and the new. Intensive farming back
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La désillusion de la jeunesse française d’aujourd’hui est un fait préoccupant. Elle est ==surtout due à la crise internationale==, qui ==réduit les offres d’emploi, fait pression sur les salaires et raréfie les possibilités de promotion==. Mais on peut ==également l’attribuer à un conflit de générations== larvé : il oppose la classe d’âge des « baby-boomers », devenus aujourd’hui « papy boomers » triomphants tout au long de leurs parcours, à celle de leurs enfants et maintenant de leurs petits-enfants.
+La désillusion de la jeunesse française d’aujourd’hui est un fait préoccupant. Elle est ==surtout due à la crise internationale==, qui ==réduit les offres d’emploi, fait pression sur les salaires et raréfie les possibilités de promotion==. Mais on peut également l’attribuer à un conflit de générations larvé : il oppose la classe d’âge des « baby-boomers », devenus aujourd’hui « papy boomers » triomphants tout au long de leurs parcours, à celle de leurs enfants et maintenant de leurs petits-enfants.
 
 **Question 28.** D'où provient la désillusion des jeunes en France ?
 
@@ -781,7 +781,7 @@ The disillusionment of young people in France today is worrying. It is mainly ca
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La ville de Montreuil impose de nouvelles règles aux projets immobiliers du centre-ville ==pour promouvoir l’installation de commerces et d’ateliers d’artistes sur les axes centraux de la ville==. Cette solution favorise la ==mixité des usages==. En effet, la construction de logements est plus rentable que celle de locaux commerciaux ou artistiques, ce qui incite les promoteurs à ne construire que ce type de biens. ==Refusant de créer une ville-dortoir== et décidée à préserver l’identité artistique de la ville, la municipalité entend ==soutenir l’installation de ces activités en rez-de-chaussée==.
+La ville de Montreuil impose de nouvelles règles aux projets immobiliers du centre-ville ==pour promouvoir l’installation de commerces et d’ateliers d’artistes sur les axes centraux de la ville==. Cette solution favorise ==la mixité des usages==. En effet, la construction de logements est plus rentable que celle de locaux commerciaux ou artistiques, ce qui incite les promoteurs à ne construire que ce type de biens. Refusant de créer une ville-dortoir et décidée à préserver l’identité artistique de la ville, la municipalité entend soutenir l’installation de ces activités en rez-de-chaussée.
 
 **Question 27.** Quel est l'objectif de cette politique ?
 
@@ -840,7 +840,7 @@ The city of Montreuil is imposing new rules on downtown real-estate projects to 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Dans les familles, il y a des conflits entre les parents, tout simplement parce que chacun a son style éducatif, ses valeurs, son expérience et sa culture familiale. Chacun a ses idées sur le rôle d’un père, d’une mère, la place d’un enfant... Et quand chacun veut les mettre en application, il se heurte à celles de l’autre et ça crée des disputes dans le couple. C’est inévitable, tout à fait normal et il n’y a pas à s’en inquiéter. On peut parfaitement éduquer son enfant ==sans être d’accord sur tout==, ==à une condition== : ==que les parents s’entendent sur les valeurs fondamentales qu’ils veulent lui donner== et ==qu’ils respectent les méthodes éducatives de l’autre même s’ils ne les approuvent pas==.
+Dans les familles, il y a des conflits entre les parents, tout simplement parce que chacun a son style éducatif, ses valeurs, son expérience et sa culture familiale. Chacun a ses idées sur le rôle d’un père, d’une mère, la place d’un enfant... Et quand chacun veut les mettre en application, il se heurte à celles de l’autre et ça crée des disputes dans le couple. C’est inévitable, tout à fait normal et il n’y a pas à s’en inquiéter. On peut parfaitement éduquer son enfant sans être d’accord sur tout, ==à une condition== : ==que les parents s’entendent sur les valeurs fondamentales qu’ils veulent lui donner== et qu’ils respectent les méthodes éducatives de l’autre même s’ils ne les approuvent pas.
 
 **Question 26.** Que doivent faire les parents en matière d’éducation ?
 
@@ -899,7 +899,7 @@ In families, parents have conflicts simply because each has their own parenting 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le problème des grandes associations caritatives, c’est qu’elles n’ont pas de relation de proximité avec le public. Le Comité de la charte rétablit ce lien et ==redonne confiance aux donateurs== grâce à une charte de déontologie et à la nomination d’un censeur auprès de chaque organisation membre. Le système fonctionne comme un label : il faut se soumettre à ses contraintes. Pour donner confiance, il faut ==effectuer un travail pédagogique à destination des donateurs== et ==leur donner des informations sur les moyens dont disposent les associations== : elles fonctionnent bien entendu, avec des bénévoles, mais également avec ==des salariés, et ceux-ci doivent être correctement rémunérés== pour fournir un travail de qualité.
+Le problème des grandes associations caritatives, c’est qu’elles n’ont pas de relation de proximité avec le public. Le Comité de la charte rétablit ce lien et redonne confiance aux donateurs grâce à une charte de déontologie et à la nomination d’un censeur auprès de chaque organisation membre. Le système fonctionne comme un label : il faut se soumettre à ses contraintes. Pour donner confiance, il faut ==effectuer un travail pédagogique à destination des donateurs== et ==leur donner des informations sur les moyens dont disposent les associations== : elles fonctionnent bien entendu, avec des bénévoles, mais également avec ==des salariés, et ceux-ci doivent être correctement rémunérés== pour fournir un travail de qualité.
 
 **Question 25.** Quel est l'objectif du Comité ?
 
@@ -959,7 +959,7 @@ The problem with large charitable organizations is that they do not have a close
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La crèche Tanger a rouvert ses portes. Après un an de travaux, la crèche municipale Tanger accueille à nouveau depuis mai dernier des enfants de 3 mois à 3 ans. Elle a été complètement réaménagée et ses ==capacités d’accueil ont été augmentées==. Elle reçoit ==à présent 52 enfants==. Un passage permet aux « grands » d’accéder directement au jardin dont le revêtement au sol a été changé. Les enfants ont à leur disposition un nouveau toboggan et un double banc en forme de crocodile.
+La crèche Tanger a rouvert ses portes. Après un an de travaux, la crèche municipale Tanger accueille à nouveau depuis mai dernier des enfants de 3 mois à 3 ans. Elle a été complètement réaménagée et ==ses capacités d’accueil ont été augmentées==. ==Elle reçoit à présent 52 enfants==. Un passage permet aux « grands » d’accéder directement au jardin dont le revêtement au sol a été changé. Les enfants ont à leur disposition un nouveau toboggan et un double banc en forme de crocodile.
 
 **Question 24.** Pourquoi la crèche était-elle en travaux ?
 
@@ -1018,7 +1018,7 @@ La crèche Tanger a rouvert ses portes. Après un an de travaux, la crèche muni
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Hier soir, lors du dernier concert du festival de jazz organisé par la ville de Nancy, une chanteuse lorraine, ==Mell, a enthousiasmé le public== lors de la première partie. À tel point que ==le groupe prévu ensuite a dû décaler son horaire==. En effet, ==lorsque la chanteuse a quitté la scène==, la salle, noire de monde, ==s’est mise à hurler afin de l’empêcher de partir==.
+Hier soir, lors du dernier concert du festival de jazz organisé par la ville de Nancy, une chanteuse lorraine, ==Mell, a enthousiasmé le public== lors de la première partie. À tel point que le groupe prévu ensuite a dû décaler son horaire. En effet, lorsque la chanteuse a quitté la scène, ==la salle, noire de monde, s’est mise à hurler afin de l’empêcher de partir==.
 
 **Question 23.** Comment le public a-t-il réagi ?
 
@@ -1077,7 +1077,7 @@ Last night, at the final concert of the jazz festival organized by the city of N
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : coiffés d’un casque spécial, ==les participants doivent se remémorer une histoire personnelle== durant trente à soixante secondes. Des données ressortent alors sous forme d’algorithmes et ==sont analysées par un système de mesure émotionnelle==, ce qui permet de leur donner forme et couleur. Ainsi, des peintures virtuelles sont créées à partir des émotions de chacun. Et comme chaque histoire est unique, chaque œuvre l’est aussi !
+En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : coiffés d’un casque spécial, ==les participants doivent se remémorer une histoire personnelle== durant trente à soixante secondes. Des données ressortent alors sous forme d’algorithmes et sont analysées par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur. Ainsi, des peintures virtuelles sont créées à partir des émotions de chacun. Et comme chaque histoire est unique, chaque œuvre l’est aussi !
 
 **Question 22.** Quel est le rôle des participants ?
 
@@ -1136,7 +1136,7 @@ In Belgium, a creative technology studio is offering the public a new kind of ar
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Ralentissement du traitement de l’information, ==baisse de l’attention et de notre mémorisation à court terme==... Avec l’âge, le vieillissement du cerveau semble inévitable. ==Pourtant, notre santé cognitive dépend aussi de notre mode de vie==. Il est ainsi primordial, après la soixantaine, de ==conserver une vie active==, physiquement par une pratique sportive régulière et aussi intellectuellement ==en sollicitant nos fonctions mentales par un apprentissage permanent==. Pour cela, il est essentiel de garder une vie sociale riche d’interactions avec les autres et également de cultiver des activités, associatives ou sportives, par exemple.
+Ralentissement du traitement de l’information, ==baisse de l’attention et de notre mémorisation à court terme==... Avec l’âge, le vieillissement du cerveau semble inévitable. Pourtant, ==notre santé cognitive dépend aussi de notre mode de vie==. Il est ainsi primordial, après la soixantaine, de conserver une vie active, physiquement par une pratique sportive régulière et aussi intellectuellement ==en sollicitant nos fonctions mentales par un apprentissage permanent==. Pour cela, il est essentiel de garder une vie sociale riche d’interactions avec les autres et également de cultiver des activités, associatives ou sportives, par exemple.
 
 **Question 21.** Quel est l'objectif des conseils ?
 
@@ -1264,7 +1264,7 @@ sandrine.grun@collegerenoir.fr
 France
 astronomie/sciences de l’espace
 
-Un groupe d’élèves participant à ==un atelier d’astronomie== avec leur professeur de sciences physiques souhaiterait ==comparer les constellations des hémisphères nord et sud== et étudier leurs histoires. Ces élèves recherchent ==un groupe d’élèves situé dans l’hémisphère sud==, parlant français. Ils voudraient commencer le projet entre élèves à la rentrée de septembre. Mais le travail entre professeurs pourrait commencer avant.
+Un groupe d’élèves participant à ==un atelier d’astronomie== avec leur professeur de sciences physiques souhaiterait ==comparer les constellations des hémisphères nord et sud== et étudier leurs histoires. Ces élèves recherchent un groupe d’élèves situé dans l’hémisphère sud, parlant français. Ils voudraient commencer le projet entre élèves à la rentrée de septembre. Mais le travail entre professeurs pourrait commencer avant.
 Source : http://prof-inet.cslaval.qc.ca/
 
 **Question 19.** En quoi consiste le projet ?
@@ -1330,7 +1330,7 @@ Source: http://prof-inet.cslaval.qc.ca/
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’expérience « cours le matin, sport l’après-midi », qui a commencé à la rentrée, concerne 7000 élèves, dans 120 lycées. Les parents affirment que « la santé de leur enfant a peu varié par rapport à l’an dernier ». Ils semblent avoir meilleur appétit et « ==ils parlent plus de leurs activités avec leurs parents== ». ==Il n’y a pas d’influence sur la concentration ou les résultats scolaires==.
+L’expérience « cours le matin, sport l’après-midi », qui a commencé à la rentrée, concerne 7000 élèves, dans 120 lycées. Les parents affirment que « la santé de leur enfant a peu varié par rapport à l’an dernier ». Ils semblent avoir meilleur appétit et « ==ils parlent plus de leurs activités avec leurs parents== ». Il n’y a pas d’influence sur la concentration ou les résultats scolaires.
 
 **Question 18.** Quels sont les effets de cette expérience ?
 
@@ -1390,7 +1390,7 @@ The “classes in the morning, sports in the afternoon” experiment, which bega
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Internet est entré dans les habitudes de consommation, et aucun secteur ne semble pouvoir échapper à cette pratique ==sauf peut-être le milieu pharmaceutique==. Aujourd’hui, ==les trois quarts des Français déclarent ne pas être prêts à acheter un médicament sur Internet==. Car le médicament n’est pas une simple marchandise, et la personne qui entre dans une pharmacie ==n’y cherche pas seulement un remède==, ==mais un accompagnement et une assurance à la fois de sécurité et de santé==.
+Internet est entré dans les habitudes de consommation, et aucun secteur ne semble pouvoir échapper à cette pratique sauf peut-être le milieu pharmaceutique. Aujourd’hui, ==les trois quarts des Français déclarent ne pas être prêts à acheter un médicament sur Internet==. Car le médicament n’est pas une simple marchandise, et la personne qui entre dans une pharmacie n’y cherche pas seulement un remède, mais un accompagnement et une assurance à la fois de sécurité et de santé.
 
 **Question 17.** Qu'apprend-on sur l'achat de médicaments en ligne ?
 
@@ -1573,7 +1573,7 @@ Source: brochure.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Plusieurs types de cours de natation proposés dans les piscines de la ville pour enfants et adultes toute l’année sauf pendant les vacances scolaires. Il n’y a pas besoin de réserver. ==Les tarifs dépendent des activités== ==mais ils comprennent systématiquement le coût de l’entrée à la piscine et au sauna==. Après les cours, vous pourrez nager librement.
+Plusieurs types de cours de natation proposés dans les piscines de la ville pour enfants et adultes toute l’année sauf pendant les vacances scolaires. Il n’y a pas besoin de réserver. ==Les tarifs== dépendent des activités mais ==ils comprennent systématiquement le coût de l’entrée à la piscine et au sauna==. Après les cours, vous pourrez nager librement.
 
 **Question 14.** Qu'apprend-on sur les cours ?
 
@@ -1632,7 +1632,7 @@ Several types of swimming lessons are offered at the city’s pools for children
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Qu’ils soient étudiants ou salariés, ==de nombreux jeunes sont confrontés à des problèmes de logement==. Pendant ce temps, ==des retraités vivent dans une maison devenue trop grande pour eux==, souvent seuls. ==Faire se rencontrer ces générations==, c’est l’objectif de l’association Lien qui recherche ==des retraités qui ont chez eux une chambre pour accueillir un jeune entre 18 et 25 ans==. En contrepartie, le jeune peut effectuer…
+Qu’ils soient étudiants ou salariés, de nombreux jeunes sont confrontés à des problèmes de logement. Pendant ce temps, des retraités vivent dans une maison devenue trop grande pour eux, souvent seuls. ==Faire se rencontrer ces générations==, c’est l’objectif de l’association Lien qui recherche ==des retraités qui ont chez eux une chambre pour accueillir un jeune entre 18 et 25 ans==. En contrepartie, le jeune peut effectuer…
 
 **Question 13.** Quel est l'objectif de l'association Lien ?
 
@@ -1693,7 +1693,7 @@ Whether they are students or employees, many young people face housing problems.
 Un salon automobile est un lieu de rêve mais pas le salon de cette année-là.
 Voici mon classement des ==modèles les plus laids== :
 1. La V210 : ==un aspirateur sur quatre roues==.
-2. La Tata Aria : ==pas chère mais pas belle non plus==.
+2. La Tata Aria : pas chère mais ==pas belle non plus==.
 3. Le cabriolet Aurus : ==plus large que haut==.
 Vivement l’année prochaine !
 
@@ -1761,7 +1761,7 @@ I can’t wait for next year!
 
 Message
 Daniel,
-==Monsieur Dubois a appelé== pendant votre déjeuner. Il ne peut pas venir au rendez-vous vendredi. ==Il préfère vous voir la semaine prochaine== pour discuter du dossier. ==Vous devez lui envoyer un courriel demain avant 17h00 pour confirmer==.
+==Monsieur Dubois a appelé== pendant votre déjeuner. Il ne peut pas venir au rendez-vous vendredi. Il préfère vous voir la semaine prochaine pour discuter du dossier. ==Vous devez lui envoyer un courriel demain avant 17h00 pour confirmer==.
 Sarah.
 
 **Question 11.** Que doit faire Daniel demain ?
@@ -1824,7 +1824,7 @@ Sarah.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==L’Union européenne== va offrir une « Carte Jeunes » ==aux étudiants du continent== qui ont vingt ans cette année. Pendant un mois maximum, ==les jeunes pourront prendre le train gratuitement== ==pour visiter plus de quinze pays==.
+==L’Union européenne== va offrir une « Carte Jeunes » aux étudiants du continent qui ont vingt ans cette année. Pendant un mois maximum, ==les jeunes pourront prendre le train gratuitement== ==pour visiter plus de quinze pays==.
 
 **Question 10.** Qu'est-ce qui est proposé aux jeunes Européens ?
 
@@ -1883,7 +1883,7 @@ The European Union is going to offer a “Youth Card” to students on the conti
 <summary>Document et question</summary>
 
 Noël approche
-==Pour que vos colis arrivent avant les fêtes==, ==nous vous proposons de les transporter en mode express==.
+==Pour que vos colis arrivent== avant les fêtes, ==nous vous proposons de les transporter== en mode express.
 Renseignez-vous auprès de nos conseillers ou rendez-vous directement au guichet.
 
 **Question 9.** À quoi sert ce service ?
@@ -1944,7 +1944,7 @@ To make sure your parcels arrive before the holidays, we offer express delivery.
 <summary>Document et question</summary>
 
 Martine
-Je ne connaissais pas www.lamode.com mais sur un forum, ==j’ai lu des avis positifs==. Alors, ==je suis allée sur le site== et ==j’ai trouvé une jolie robe== pas chère du tout. ==Je l’ai commandée== et ==je la portais== 5 jours après. Je suis ravie.
+Je ne connaissais pas www.lamode.com mais sur un forum, j’ai lu des avis positifs. Alors, ==je suis allée sur le site et j’ai trouvé une jolie robe== pas chère du tout. ==Je l’ai commandée== et je la portais 5 jours après. Je suis ravie.
 
 **Question 8.** Qu'explique cette personne ?
 
@@ -2004,8 +2004,8 @@ I didn’t know www.lamode.com, but I read positive reviews on a forum. So I wen
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Vous avez peur en avion== ?
-Vous n’êtes pas le seul ! Les statistiques montrent qu’un quart des passagers sont inquiets quand ils prennent l’avion ! L’avion n’est pas un jeu ! ==Des stages peuvent vous aider à monter dans un avion sans avoir peur== ! Pour en savoir plus, ==contactez Airplus== au 09 48 36 22 11.
+Vous avez peur en avion ?
+Vous n’êtes pas le seul ! Les statistiques montrent qu’un quart des passagers sont inquiets quand ils prennent l’avion ! L’avion n’est pas un jeu ! ==Des stages peuvent vous aider à monter dans un avion sans avoir peur== ! Pour en savoir plus, contactez Airplus au 09 48 36 22 11.
 
 **Question 7.** Que propose Airplus ?
 
@@ -2065,7 +2065,7 @@ Are you afraid of flying? You’re not alone! Statistics show that a quarter of 
 <summary>Document et question</summary>
 
 Couleurs d’automne
-Vous avez des idées pour ==proposer des plats originaux== ==en choisissant des produits de saison==, ==une décoration et des couleurs qui rappellent l’automne== ?
+Vous avez des idées pour ==proposer des plats originaux== en choisissant des produits de saison, une décoration et des couleurs qui rappellent l’automne ?
 ==Inscrivez-vous au Parcours des chefs== en remplissant le formulaire joint.
 
 **Question 6.** Qu'est-ce qui est organisé ?
@@ -2374,7 +2374,7 @@ Learn a foreign language without going to class! Lingua Mobile offers several mo
 
 RENCONTRES INTERCULTURELLES — ASSOCIATION DEUX RIVES
 27–28 novembre
-==Faites connaissance avec des gens du monde entier== et ==découvrez d’autres cultures== !
+==Faites connaissance avec des gens du monde entier== et découvrez d’autres cultures !
 Au programme : musique, repas, expositions…
 15 € – 10 € (moins de 25 ans)
 Inscrivez-vous avant le 15 novembre. Venez nombreux !

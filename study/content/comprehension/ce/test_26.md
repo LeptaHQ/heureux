@@ -69,7 +69,7 @@ D’Alessandro Baricco
 
 Découvrez la vie de Lemon Novecento, un pianiste extraordinaire abandonné à sa naissance sur un paquebot qui fait la liaison entre l’Europe et l’Amérique. Il passera son existence à jouer pour les voyageurs, se nourrissant de leurs récits et de sa musique, sans trouver le courage de descendre à terre.
 
-Porté par l’écriture riche, fluide et musicale du texte de Baricco, ==le comédien principal nous entraîne avec une étonnante facilité dans un extraordinaire voyage où résonnent les notes de jazz==. (…)
+Porté par l’écriture riche, fluide et musicale du texte de Baricco, ==le comédien principal nous entraîne avec une étonnante facilité== dans un extraordinaire voyage où résonnent les notes de jazz. (…)
 
 **Question 39.** Quelle est, selon le texte, la qualité principale de ce spectacle ?
 
@@ -276,7 +276,7 @@ For several years now, debate has stirred the rapidly changing field of educatio
 
 Dans l’intérêt de leurs peuples, les gouvernements doivent répondre à la fois à des enjeux de court et de long terme. Cet exercice est si difficile que l’on peut comprendre qu’une certaine cacophonie règne au niveau politique.
 
-Pourtant, face aux périls, ==le mot « ensemble » est une arme souvent victorieuse==. ==Les stratégies de développement durable des pays ont ainsi plus de chance de succès si elles s’harmonisent==. Pour commencer, ==cherchons à nous rapprocher entre Européens==, ==pour mener de front transition économique et transition environnementale==, afin de mettre un bémol au dérèglement climatique et à la perte de biodiversité.
+Pourtant, face aux périls, ==le mot « ensemble » est une arme souvent victorieuse==. ==Les stratégies de développement durable des pays ont ainsi plus de chance de succès si elles s’harmonisent==. Pour commencer, ==cherchons à nous rapprocher entre Européens==, pour mener de front transition économique et transition environnementale, afin de mettre un bémol au dérèglement climatique et à la perte de biodiversité.
 Hubert Reeves
 
 **Question 36.** Quel point de vue défend l’auteur ?
@@ -342,11 +342,11 @@ Hubert Reeves
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Le discours écologique actuel est très factuel, « pratico-pratique »==, ==comme si on n’osait pas parler de cette beauté== dont nous avons pourtant besoin pour nous épanouir. C’est peut-être l’une des raisons pour lesquelles l’écologie politique ne rallie pas tant que ça.
+==Le discours écologique actuel est très factuel, « pratico-pratique »==, comme si on n’osait pas parler de cette beauté dont nous avons pourtant besoin pour nous épanouir. C’est peut-être l’une des raisons pour lesquelles l’écologie politique ne rallie pas tant que ça.
 
-Si on n’est pas sensible à la terre, aux végétaux, on devient un technicien de l’écologie. On emploie ==un langage neutre et rassurant==, fait d’« environnement » et de « développement durable ».
+Si on n’est pas sensible à la terre, aux végétaux, on devient un technicien de l’écologie. On emploie un langage neutre et rassurant, fait d’« environnement » et de « développement durable ».
 
-==Mais il faut pouvoir parler de la beauté spécifique de la nature== qui nous enchante, qui nous fait vibrer. Nous avons besoin de nous nourrir de sa splendeur, de son mystère, et ==pas seulement de ses aspects matériels, pratiques, biologiques==.
+Mais il faut pouvoir parler de la beauté spécifique de la nature qui nous enchante, qui nous fait vibrer. Nous avons besoin de nous nourrir de sa splendeur, de son mystère, et ==pas seulement de ses aspects matériels, pratiques, biologiques==.
 
 **Question 35.** Selon l’intervenant, qu’est-ce qui caractérise le discours écologique actuel ?
 
@@ -416,9 +416,9 @@ But we need to be able to talk about the particular beauty of nature that enchan
 
 La démocratie semble, dans son principe, une façon séduisante d’organiser le pouvoir dans une société. Le peuple se gouverne lui-même ou par ses représentants et chacun, étant à la fois gouverné et gouvernant, apprend à tenir compte de l’intérêt général aussi bien que de ses intérêts individuels.
 
-Un tel apprentissage n’a pas été facile : il a fallu ==beaucoup d’approximations et d’échecs avant de parvenir aux démocraties actuelles==. Face aux difficultés, ces constructions complexes et fragiles se sont montrées incroyablement résilientes, peut-être parce que leur légitimité s’enracine au plus profond des « passions du cœur de l’homme ».
+Un tel apprentissage n’a pas été facile : ==il a fallu beaucoup d’approximations et d’échecs avant de parvenir aux démocraties actuelles==. Face aux difficultés, ces constructions complexes et fragiles se sont montrées incroyablement résilientes, peut-être parce que leur légitimité s’enracine au plus profond des « passions du cœur de l’homme ».
 
-« ==Structurellement inachevée== », la démocratie surprend par ==sa capacité à se transformer== tout en restant fidèle à son ambition première. En dépit des critiques et des attaques, elle a su ==évoluer au gré des siècles== et affronte ==aujourd’hui de nouveaux défis==. Polymorphe, elle diffère également selon les pays, ==chaque expérience nationale ou régionale étant le fruit d’une histoire== qui dépend avant tout des peuples qui l’écrivent.
+« Structurellement inachevée », la démocratie surprend par sa capacité à se transformer tout en restant fidèle à son ambition première. En dépit des critiques et des attaques, ==elle a su évoluer au gré des siècles== et affronte aujourd’hui de nouveaux défis. Polymorphe, elle diffère également selon les pays, chaque expérience nationale ou régionale étant le fruit d’une histoire qui dépend avant tout des peuples qui l’écrivent.
 
 **Question 34.** Quelle est l’idée principale de cet article ?
 
@@ -483,7 +483,7 @@ This learning process has not been easy: it took many tentative attempts and fai
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Des taxes « vertes » ou taxes carbone sont envisagées ==pour faire face aux financements nécessaires d’énergies non polluantes==. Les mécanismes prévus dans le protocole de Kyoto concernent notamment un crédit carbone qui représente un volume d’émission de gaz à effet de serre (GES) évité et des permis d’émission négociables. ==Le crédit carbone est doté d’une valeur marchande et s’échange entre pays industrialisés==. ==Un pays n’arrivant pas à atteindre son objectif de réduction des GES pourrait acheter des crédits carbone à un autre qui aurait dépassé son objectif==. Ce système a été parfois qualifié de « ==permis à polluer== », car ==un pays riche pourrait « acheter » le droit de polluer à un autre ayant réellement réduit ses émissions==.
+Des taxes « vertes » ou taxes carbone sont envisagées pour faire face aux financements nécessaires d’énergies non polluantes. Les mécanismes prévus dans le protocole de Kyoto concernent notamment un crédit carbone qui représente un volume d’émission de gaz à effet de serre (GES) évité et des permis d’émission négociables. Le crédit carbone est doté d’une valeur marchande et s’échange entre pays industrialisés. ==Un pays n’arrivant pas à atteindre son objectif de réduction des GES pourrait acheter des crédits carbone== à un autre qui aurait dépassé son objectif. Ce système a été parfois qualifié de « permis à polluer », car ==un pays riche pourrait « acheter » le droit de polluer== à un autre ayant réellement réduit ses émissions.
 
 **Question 33.** Quel est le paradoxe de la taxe carbone ?
 
@@ -607,9 +607,9 @@ Once again this year, culture lovers hardly know where to turn or what to spend 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-On s’est habitué depuis belle lurette à ne plus rencontrer de poinçonneurs dans le métro ni de pompistes dans les stations-service. Mais la liste des professions en voie de disparition ne cesse de s’allonger. Caissières dans les supermarchés, guichetiers dans les banques, hôtesses dans les cinémas… ==Tous remplacés par des machines ? Pas si simple==.
+On s’est habitué depuis belle lurette à ne plus rencontrer de poinçonneurs dans le métro ni de pompistes dans les stations-service. Mais la liste des professions en voie de disparition ne cesse de s’allonger. Caissières dans les supermarchés, guichetiers dans les banques, hôtesses dans les cinémas… Tous remplacés par des machines ? Pas si simple.
 
-Comme l’analyse Thibaut Carpentier, directeur du cabinet de conseil Obstand, ==la tentation industrielle de réduire les frais de personnel est grande== ==mais cette logique se heurte à celle des consommateurs qui ont du mal à se passer d’une présence humaine==. D’ailleurs, toutes les entreprises concernées l’ont bien compris : ==pas de suppression de postes mais des redéploiements== avec élargissement des compétences.
+Comme l’analyse Thibaut Carpentier, directeur du cabinet de conseil Obstand, la tentation industrielle de réduire les frais de personnel est grande ==mais cette logique se heurte à celle des consommateurs qui ont du mal à se passer d’une présence humaine==. D’ailleurs, toutes les entreprises concernées l’ont bien compris : pas de suppression de postes mais des redéploiements avec élargissement des compétences.
 
 **Question 31.** Quel obstacle rencontre l’automatisation des services ?
 
@@ -674,7 +674,7 @@ As Thibaut Carpentier, director of the consultancy Obstand, explains, companies 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Diversification de l’offre, quête de nouveaux modèles économiques, redéfinition du métier de journaliste […]. L’espace médiatique français s’est profondément reconfiguré […]. À l’image des autres pays européens, la France est désormais marquée par une situation d’==hyper-concurrence entre supports et entreprises médiatiques==. L’entrée dans cette ère s’est déclinée en trois temps : ==la multiplication des titres de la presse magazine== depuis le milieu des années 1970 a été suivie par ==la libéralisation du secteur de l’audiovisuel== dans les années 1980 puis par ==l’expansion d’Internet et des services de téléphone mobile== au milieu des années 1990. ==La surabondance de l’offre médiatique intensifie la compétition pour la conquête des publics et des revenus publicitaires==.
+Diversification de l’offre, quête de nouveaux modèles économiques, redéfinition du métier de journaliste […]. L’espace médiatique français s’est profondément reconfiguré […]. À l’image des autres pays européens, la France est désormais marquée par une situation d’==hyper-concurrence entre supports et entreprises médiatiques==. L’entrée dans cette ère s’est déclinée en trois temps : la multiplication des titres de la presse magazine depuis le milieu des années 1970 a été suivie par la libéralisation du secteur de l’audiovisuel dans les années 1980 puis par l’expansion d’Internet et des services de téléphone mobile au milieu des années 1990. ==La surabondance de l’offre médiatique intensifie la compétition pour la conquête des publics et des revenus publicitaires==.
 
 **Question 30.** Quel est le thème principal de cet article ?
 
@@ -739,7 +739,7 @@ A wider range of offerings, a search for new business models, a redefinition of 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==La retouche de photo a toujours existé, mais cela prenait du temps== et la marge de manœuvre était limitée. ==Aujourd’hui retoucher, c’est « aussi banal que de manger de la salade »==, constate la directrice d’un magazine féminin. « ==On a beau demander les photos avant retouches, trop souvent on n’y a pas accès== », regrette-t-elle. Le lecteur aimerait-il qu’on lui mente ? ==Il s’est habitué en tout cas à ce que certaines stars comme Vanessa Paradis aient 20 ans… depuis vingt ans==…
+La retouche de photo a toujours existé, mais cela prenait du temps et la marge de manœuvre était limitée. ==Aujourd’hui retoucher, c’est « aussi banal que de manger de la salade »==, constate la directrice d’un magazine féminin. « On a beau demander les photos avant retouches, trop souvent on n’y a pas accès », regrette-t-elle. Le lecteur aimerait-il qu’on lui mente ? ==Il s’est habitué en tout cas à ce que certaines stars comme Vanessa Paradis aient 20 ans… depuis vingt ans==…
 
 **Question 29.** Qu’exprime le journaliste à propos des photos dans la presse féminine ?
 
@@ -803,7 +803,7 @@ Photo retouching has always existed, but it used to take time and there was only
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-À cause de l’homme, 56 400 espèces marines ont disparu subitement. ==Rayées d’un trait de plume== ! Il s’agit en réalité d’==un travail de recensement et de tri== accompli par les scientifiques en charge du ==registre mondial des espèces marines==. D’ores et déjà, l’existence de 120 000 espèces a été validée. Mais de très nombreuses autres, ==prétendues uniques, sont en réalité déjà connues et nommées==. Ainsi ==une modeste éponge s’est-elle vu attribuer 56 identités différentes== ! ==Redondances, confusions dans l’orthographe des noms latins et erreurs diverses== sont ainsi à l’origine de ==la suppression sur la liste de 56 400 espèces==.
+À cause de l’homme, 56 400 espèces marines ont disparu subitement. Rayées d’un trait de plume ! Il s’agit en réalité d’==un travail de recensement et de tri== accompli par les scientifiques en charge du registre mondial des espèces marines. D’ores et déjà, l’existence de 120 000 espèces a été validée. Mais de très nombreuses autres, ==prétendues uniques, sont en réalité déjà connues et nommées==. Ainsi ==une modeste éponge s’est-elle vu attribuer 56 identités différentes== ! ==Redondances, confusions dans l’orthographe des noms latins et erreurs diverses== sont ainsi à l’origine de ==la suppression sur la liste de 56 400 espèces==.
 
 **Question 28.** Qu’est-ce qui est à l’origine de la disparition de certaines espèces marines ?
 
@@ -870,9 +870,9 @@ Because of humans, 56,400 marine species have suddenly disappeared. Struck out w
 
 L’espoir des enfants
 
-Marguerite Barankitse est un exemple pour toutes les Burundaises. ==Pour sauver les enfants de la guerre==, elle se bat chaque jour. Ses actions ont d’abord été financées par des organismes allemands. Puis, la renommée mondiale de la fondatrice est devenue le carburant de l’association.
+Marguerite Barankitse est un exemple pour toutes les Burundaises. Pour sauver les enfants de la guerre, elle se bat chaque jour. Ses actions ont d’abord été financées par des organismes allemands. Puis, la renommée mondiale de la fondatrice est devenue le carburant de l’association.
 
-Aujourd’hui, ==elle voyage à travers le monde pour parler de son pays et de ses enfants, dans l’espoir d’obtenir des subventions==. Désormais, ==l’aide extérieure soutient la plupart des projets==. ==Elle a ainsi ouvert deux centres pour enfants et un hôpital==. Le travail de cette humanitaire débordante d’énergie a été couronné par de nombreux prix.
+Aujourd’hui, elle voyage à travers le monde pour parler de son pays et de ses enfants, ==dans l’espoir d’obtenir des subventions==. Désormais, ==l’aide extérieure soutient la plupart des projets==. ==Elle a ainsi ouvert deux centres pour enfants== et un hôpital. Le travail de cette humanitaire débordante d’énergie a été couronné par de nombreux prix.
 
 **Question 27.** Quel est le but des déplacements à l’étranger de M. Barankitse ?
 
@@ -940,7 +940,7 @@ Today she travels the world to speak about her country and its children in the h
 
 Il veut ==réhabiliter la charcuterie==.
 
-Le métier, bien sûr, mais aussi le produit. « ==On s’imagine un gros bonhomme avec un tablier taché de sang travaillant dans le froid==, ==ironise Ludovic==. ==C’est tout le contraire== ! ==On travaille avec des matières nobles, dans des labos modernes==. ==On s’éclate en cuisinant, on ne s’ennuie jamais==. Quand elle est naturelle, la charcuterie est un excellent aliment, les nutritionnistes devraient faire preuve de discernement. »
+Le métier, bien sûr, mais aussi le produit. « ==On s’imagine un gros bonhomme avec un tablier taché de sang travaillant dans le froid==, ironise Ludovic. ==C’est tout le contraire== ! On travaille avec des matières nobles, dans des labos modernes. On s’éclate en cuisinant, on ne s’ennuie jamais. Quand elle est naturelle, la charcuterie est un excellent aliment, les nutritionnistes devraient faire preuve de discernement. »
 
 Autre obsession de ce puriste : la frontière des métiers. « Comment peut-on se prétendre à la fois boucher, charcutier et traiteur ? C’est un non-sens ! »
 
@@ -1011,7 +1011,7 @@ Another of this purist’s preoccupations is the distinction between trades. “
 
 Au cœur de l’Histoire
 
-Revisiter l’histoire de France à la lumière de la société contemporaine, c’est le concept du nouveau magazine proposé par la chaîne de télévision France 5. ==Les citoyens sont invités à interagir== avec la présentatrice et ses invités ==en communiquant leurs propres témoignages et documents==. L’émission se décline en deux temps, avec un documentaire suivi d’un débat en public entre témoins anonymes et acteurs de l’Histoire. ==Ce débat est construit en amont grâce à des récits d’internautes sur le site de l’émission==. ==Tous ceux qui le souhaitent peuvent poster sur la Toile vidéos, photos et anecdotes personnelles== afin de croiser la petite et la grande Histoire.
+Revisiter l’histoire de France à la lumière de la société contemporaine, c’est le concept du nouveau magazine proposé par la chaîne de télévision France 5. Les citoyens sont invités à interagir avec la présentatrice et ses invités en communiquant leurs propres témoignages et documents. L’émission se décline en deux temps, avec un documentaire suivi d’un débat en public entre témoins anonymes et acteurs de l’Histoire. Ce débat est construit en amont grâce à ==des récits d’internautes sur le site de l’émission==. ==Tous ceux qui le souhaitent peuvent poster sur la Toile vidéos, photos et anecdotes personnelles== afin de croiser la petite et la grande Histoire.
 D’après Direct Matin
 
 **Question 25.** De quelle façon peut-on contribuer à cette nouvelle émission ?
@@ -1080,7 +1080,7 @@ Adapted from Direct Matin
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le problème des grandes associations caritatives, c’est qu’elles n’ont pas de relation de proximité avec le public. Le Comité de la Charte rétablit ce lien et ==redonne confiance aux donateurs== grâce à une charte de déontologie et à la nomination d’un censeur auprès de chaque organisation membre. Le système fonctionne comme un label : il faut se soumettre à ses contraintes. Pour redonner confiance, il faut ==effectuer un travail pédagogique à destination des donateurs== et ==leur donner des informations sur les moyens dont disposent les associations== : elles fonctionnent, bien entendu, avec des bénévoles, ==mais également avec des salariés et ceux-ci doivent être correctement rémunérés== pour fournir un travail de qualité.
+Le problème des grandes associations caritatives, c’est qu’elles n’ont pas de relation de proximité avec le public. Le Comité de la Charte rétablit ce lien et redonne confiance aux donateurs grâce à une charte de déontologie et à la nomination d’un censeur auprès de chaque organisation membre. Le système fonctionne comme un label : il faut se soumettre à ses contraintes. Pour redonner confiance, il faut ==effectuer un travail pédagogique à destination des donateurs== et ==leur donner des informations sur les moyens dont disposent les associations== : elles fonctionnent, bien entendu, avec des bénévoles, ==mais également avec des salariés et ceux-ci doivent être correctement rémunérés== pour fournir un travail de qualité.
 
 **Question 24.** Quel est l’objectif du Comité de la Charte ?
 
@@ -1145,7 +1145,7 @@ The problem with large charities is that they lack close ties with the public. T
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Selon les chercheurs spécialisés en climatologie, ==d’ici 2100==, ==les températures minimales de la saison des cultures==, dans les régions tropicales et subtropicales, ==seront plus élevées que tous les maxima enregistrés jusqu’à présent==, ==ce qui réduira de 20 % à 40 % les récoltes affectées par la chaleur==. Ce constat ne tient même pas compte de la diminution des quantités d’eau qui seront disponibles. Nous devons repenser le système agricole dans son ensemble, pas seulement en recourant à de nouvelles variétés (mieux adaptées à la chaleur et à la sécheresse), mais aussi en ne reconnaissant qu’une grande partie de la population, aujourd’hui employée dans le secteur agricole, devra changer d’activité.
+Selon les chercheurs spécialisés en climatologie, d’ici 2100, les températures minimales de la saison des cultures, dans les régions tropicales et subtropicales, seront plus élevées que tous les maxima enregistrés jusqu’à présent, ==ce qui réduira de 20 % à 40 % les récoltes affectées par la chaleur==. Ce constat ne tient même pas compte de la diminution des quantités d’eau qui seront disponibles. Nous devons repenser le système agricole dans son ensemble, pas seulement en recourant à de nouvelles variétés (mieux adaptées à la chaleur et à la sécheresse), mais aussi en ne reconnaissant qu’une grande partie de la population, aujourd’hui employée dans le secteur agricole, devra changer d’activité.
 
 **Question 23.** Que prédisent les spécialistes ?
 
@@ -1285,9 +1285,9 @@ All we can do now is rush out and buy some repellent!
 
 LA NÉO-RURALITÉ EST DEVENUE UN PHÉNOMÈNE DE SOCIÉTÉ.
 
-Cette dénomination date des années 70 : c’est « ==le retour à la terre== ».
+Cette dénomination date des années 70 : c’est « le retour à la terre ».
 
-Alors que la désertification des campagnes se poursuit, un mouvement de population inverse s’opère. Il concerne des personnes jeunes, sans enfant, portant les valeurs contestataires de mai 68. Issues de toutes les classes sociales, ==elles ne recherchent pas spécialement le confort==. ==Elles veulent avant tout vivre une expérience==, ce qui les différencie de la population locale et ne facilite pas leur intégration.
+Alors que la désertification des campagnes se poursuit, un mouvement de population inverse s’opère. Il concerne des personnes jeunes, sans enfant, portant les valeurs contestataires de mai 68. Issues de toutes les classes sociales, elles ne recherchent pas spécialement le confort. ==Elles veulent avant tout vivre une expérience==, ce qui les différencie de la population locale et ne facilite pas leur intégration.
 
 **Question 21.** Que veulent les néo-ruraux ?
 
@@ -1354,7 +1354,7 @@ As the countryside continues to empty out, some people are moving in the opposit
 
 Plus de peur que de mal pour ce petit garçon, près de Lorient, qui, dimanche soir, mangeait une part de fromage.
 
-« Papa, ==le fromage, il est dur== !!! » Dimanche, ==Youenn, 4 ans, mange une portion individuelle de fromage== dans la maison familiale. Ses parents, occupés dans la pièce d’à côté, l’entendent tousser. « Comme s’il voulait vomir », raconte Yann, son père. ==En fait, l’enfant est en train de recracher… un bout de plastique== qui aurait pu l’étouffer.
+« Papa, le fromage, il est dur !!! » Dimanche, ==Youenn, 4 ans, mange une portion individuelle de fromage== dans la maison familiale. Ses parents, occupés dans la pièce d’à côté, l’entendent tousser. « Comme s’il voulait vomir », raconte Yann, son père. En fait, ==l’enfant est en train de recracher… un bout de plastique== qui aurait pu l’étouffer.
 
 **Question 20.** Qu’est-il arrivé à Youenn ?
 
@@ -1419,7 +1419,7 @@ A little boy near Lorient had more of a scare than an injury while eating a piec
 
 Le Diamant d’Espelette
 
-Le piment d’Espelette, qui célèbre actuellement sa fête, est probablement aujourd’hui le produit le plus emblématique du Pays basque. Il a pourtant failli devenir un produit banal, c’est-à-dire le contraire absolu de ce qu’il est vraiment. Au début des années 90, on trouvait en effet et ==on produisait du piment, dit d’Espelette, en Afrique du Nord, en Corse, en Espagne==. Bref, partout où on aime ce goût puissant et peu piquant qui fait sa légitime réputation. Or ==les Basques n’aiment pas se faire voler leurs traditions==. Ils ont donc obtenu en juin 2000 ==l’appellation d’origine contrôlée (AOC) interdisant tout plagiat==. Aujourd’hui le diamant rouge d’Espelette est particulièrement apprécié de certains grands chefs qui l’utilisent pour faire « exploser » les saveurs.
+Le piment d’Espelette, qui célèbre actuellement sa fête, est probablement aujourd’hui le produit le plus emblématique du Pays basque. Il a pourtant failli devenir un produit banal, c’est-à-dire le contraire absolu de ce qu’il est vraiment. Au début des années 90, on trouvait en effet et ==on produisait du piment, dit d’Espelette, en Afrique du Nord, en Corse, en Espagne==. Bref, partout où on aime ce goût puissant et peu piquant qui fait sa légitime réputation. Or les Basques n’aiment pas se faire voler leurs traditions. Ils ont donc obtenu en juin 2000 ==l’appellation d’origine contrôlée (AOC) interdisant tout plagiat==. Aujourd’hui le diamant rouge d’Espelette est particulièrement apprécié de certains grands chefs qui l’utilisent pour faire « exploser » les saveurs.
 
 **Question 19.** L’appellation d’origine contrôlée accordée au piment d’Espelette permet aux Basques…
 
@@ -1485,7 +1485,7 @@ The Espelette pepper, whose festival is now under way, is probably the most icon
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Notre association peut aider ==les étudiants qui habitent seuls et les personnes qui ne gagnent pas beaucoup d’argent à payer leur loyer==. Cette aide peut aller ==jusqu’à 75 % de votre loyer== et vous permet d’obtenir une réduction sur les frais d’électricité et de gaz. Pour savoir si vous pouvez recevoir cette aide, plusieurs solutions s’offrent à vous :
+Notre association peut aider les étudiants qui habitent seuls et ==les personnes qui ne gagnent pas beaucoup d’argent à payer leur loyer==. Cette aide peut aller jusqu’à 75 % de votre loyer et vous permet d’obtenir une réduction sur les frais d’électricité et de gaz. Pour savoir si vous pouvez recevoir cette aide, plusieurs solutions s’offrent à vous :
 
 1. vous rencontrez un des conseillers de votre association qui ouvrira un dossier de demande avec vous ;
 2. vous remplissez le questionnaire allocation logement sur notre site internet.
@@ -1628,7 +1628,7 @@ Send a letter and résumé to proconseil@leweb.com.
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Dans le cadre d’un projet européen, une partie de la route nationale 12, en Bretagne, sera bientôt équipée de 200 boîtiers capables de ==détecter tout problème de trafic== (==ralentissement, bouchon, accident ou animal sur la route==). ==Ces boîtiers transmettront rapidement ces informations à une centrale==. ==Celle-ci, à son tour, les enverra vers 300 voitures-tests==. Objectif : expérimenter la première route intelligente. ==Plus sûre grâce à l’information en temps réel des automobilistes==.
+Dans le cadre d’un projet européen, une partie de la route nationale 12, en Bretagne, sera bientôt équipée de 200 boîtiers capables de ==détecter tout problème de trafic== (ralentissement, bouchon, accident ou animal sur la route). Ces boîtiers transmettront rapidement ces informations à une centrale. Celle-ci, à son tour, les enverra vers 300 voitures-tests. Objectif : expérimenter la première route intelligente. ==Plus sûre grâce à l’information en temps réel des automobilistes==.
 
 **Question 16.** Quelle solution est proposée pour augmenter la sécurité routière ?
 
@@ -1691,9 +1691,9 @@ As part of a European project, a section of the N12 highway in Brittany will soo
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-« Avec un Master Commerce en poche, je ne pensais pas qu’il serait à ce point ==difficile de trouver mon premier emploi==. Et pourtant… quel chemin semé d’embûches ! Tout le monde me disait : “Ne t’inquiète pas, dans deux ou trois mois tu auras trouvé !” ==Sept mois plus tard, toujours rien en vue==. À 26 ans, je me retrouve sans emploi, toujours chez mes parents. L’avenir ? Je le vois ailleurs, ==je prépare activement mon départ pour l’Angleterre==. »
+« Avec un Master Commerce en poche, je ne pensais pas qu’il serait à ce point ==difficile de trouver mon premier emploi==. Et pourtant… quel chemin semé d’embûches ! Tout le monde me disait : “Ne t’inquiète pas, dans deux ou trois mois tu auras trouvé !” Sept mois plus tard, toujours rien en vue. À 26 ans, je me retrouve sans emploi, toujours chez mes parents. L’avenir ? Je le vois ailleurs, ==je prépare activement mon départ pour l’Angleterre==. »
 
-==Amandine n’est pas une exception== chez les jeunes. ==Les diplômes ne suffisent plus à assurer une situation stable en France== et ==beaucoup de jeunes décident de partir à l’étranger pour obtenir un emploi==.
+Amandine n’est pas une exception chez les jeunes. ==Les diplômes ne suffisent plus à assurer une situation stable en France== et ==beaucoup de jeunes décident de partir à l’étranger pour obtenir un emploi==.
 
 **Question 15.** De quoi est-il question dans cet article ?
 
@@ -1760,7 +1760,7 @@ Amandine is no exception among young people. Qualifications alone are no longer 
 
 Lundi prochain, en France, les libraires organisent une soirée du livre de jeunesse.
 
-==Au programme==, des activités pour enfants et ==des dégustations de desserts==. On pourra aussi voir sur grand écran les princes et princesses du cinéma.
+Au programme, des activités pour enfants et ==des dégustations de desserts==. On pourra aussi voir sur grand écran les princes et princesses du cinéma.
 
 **Question 14.** Que pourra-t-on faire aux soirées du livre de jeunesse ?
 
@@ -1896,7 +1896,7 @@ The speaker will be Mr Étienne Borel, a local native and a professor at Paris 5
 
 La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous « Avenir jeunesse ». Comme tous les ans, ==son objectif a été de favoriser la rencontre entre les entreprises qui recrutent et les élèves==.
 
-Ces derniers ont pu ==se renseigner sur les différents secteurs d’activité== et ==déposer leur candidature pour les postes qui les intéressent==. Des ateliers conseil étaient animés par des professionnels.
+Ces derniers ont pu se renseigner sur les différents secteurs d’activité et ==déposer leur candidature pour les postes qui les intéressent==. Des ateliers conseil étaient animés par des professionnels.
 
 **Question 12.** Quel était le but de l’événement « Avenir jeunesse » ?
 
@@ -2033,7 +2033,7 @@ Check the weather forecast.
 
 Monsieur Belveau,
 
-==Vous quittez l’appartement que vous louez dans notre résidence universitaire samedi prochain==. Pouvez-vous passer samedi après-midi à mon bureau pour ==rendre votre clé et signer un document== ?
+==Vous quittez l’appartement que vous louez== dans notre résidence universitaire samedi prochain. Pouvez-vous passer samedi après-midi à mon bureau pour ==rendre votre clé== et signer un document ?
 
 Cordialement,
 Mars Drevet
@@ -2112,7 +2112,7 @@ Message :
 
 Salut Louise !
 
-==J’ai bien reçu ton mot, pas de problème==. ==On pourra vérifier ensemble le dossier de M. Lambera avant ton rendez-vous avec le directeur==. On en reparlera à midi à la cantine.
+J’ai bien reçu ton mot, ==pas de problème==. ==On pourra vérifier ensemble le dossier de M. Lambera== avant ton rendez-vous avec le directeur. On en reparlera à midi à la cantine.
 
 Cordialement,
 
@@ -2191,16 +2191,16 @@ René Duroc.
 
 Madame Charnet,
 
-Je vous prie de bien vouloir ==vous présenter au lieu, à la date et à l’heure indiqués== ci-dessous.
+Je vous prie de bien vouloir vous présenter au lieu, à la date et à l’heure indiqués ci-dessous.
 Merci de vous munir de ==cette convocation et d’une pièce d’identité qui vous seront demandées au début de l’épreuve==.
 
 Lycée Balzac,
 5, boulevard Heurteloup,
 37 000 Tours.
-==Certificat de langue française==
-==Salle 301==.
-==Lundi 25 mai à 8 h 30==.
-==Durée 1 h 30==.
+Certificat de langue française
+Salle 301.
+Lundi 25 mai à 8 h 30.
+Durée 1 h 30.
 
 Mme Soubrov
 Recteur de l’académie Orléans-Tours.
@@ -2347,7 +2347,7 @@ Michel, your hairdresser
 <summary>Document et question</summary>
 
 Sophie,
-==Viens me chercher au stade à 16 h après mon match de foot==. J’ai fini mes devoirs, on peut aller au cinéma.
+Viens me chercher ==au stade à 16 h après mon match de foot==. J’ai fini mes devoirs, on peut aller au cinéma.
 Marc
 
 **Question 6.** Que fait Marc jusqu’à 16 h ?
@@ -2471,7 +2471,7 @@ Free for children under 12
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Tous les étés, nous allons à la mer avec mon père et ma mère. Ma sœur et moi regardons les gens qui achètent des glaces sur la plage. ==Nos parents voudraient bien aussi manger des glaces== ==mais ils payent déjà cher pour la location== et ==on ne peut plus dépenser beaucoup==.
+Tous les étés, nous allons à la mer avec mon père et ma mère. Ma sœur et moi regardons les gens qui achètent des glaces sur la plage. Nos parents voudraient bien aussi manger des glaces ==mais ils payent déjà cher pour la location== et ==on ne peut plus dépenser beaucoup==.
 
 **Question 4.** Que savons-nous sur les parents ?
 

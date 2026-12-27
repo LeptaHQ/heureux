@@ -66,7 +66,7 @@ Try the same two questions on Q29, Q33 and Q36: what does the writer accept, and
 
 « Né sous la plume de Georges Simenon il y a 90 ans, le commissaire Maigret a été le héros de 75 romans et de 28 nouvelles. Sa silhouette massive aura hanté les couloirs du 36, quai des Orfèvres de 1931 à 1972. Armé de sa pipe et d’une intuition affûtée, le commissaire Jules Maigret continue de séduire lecteurs et spectateurs quatre-vingt-dix ans après sa naissance.
 
-Jacques Santamaria, scénariste et adaptateur de plusieurs enquêtes de Maigret, ==confie== : “Simenon décrit quelqu’un qui ressemble à ==un monolithe immobile==, ==alors que== son héros est ==intellectuellement== toujours en mouvement, son esprit est un rouage infini, ==il enregistre, réfléchit, analyse sans cesse==.” »
+==Jacques Santamaria, scénariste et adaptateur de plusieurs enquêtes de Maigret, confie== : “Simenon décrit ==quelqu’un qui ressemble à un monolithe immobile, alors que son héros est intellectuellement toujours en mouvement==, son esprit est un rouage infini, ==il enregistre, réfléchit, analyse sans cesse==.” »
 
 **Question 39.** Que souligne Jacques Santamaria chez ce personnage ?
 
@@ -133,9 +133,9 @@ Jacques Santamaria, a screenwriter who has adapted several of Maigret’s cases,
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-« La rhétorique de préservation de la planète est désormais omniprésente dans le discours public, elle capte l’attention des électeurs et des consommateurs. Parfois, elle relève d’une pratique qui consiste à utiliser l’argument écologique ==dans le seul but d’améliorer son image== et qui ne date pas d’hier, si l’on pense au principe très répandu de ==coller un logo== en forme de petite fleur ou d’ours polaire sur un emballage vert ou brun ==pour rassurer== quant à l’origine du produit.
+« La rhétorique de préservation de la planète est désormais omniprésente dans le discours public, elle capte l’attention des électeurs et des consommateurs. Parfois, elle relève d’une pratique qui consiste à ==utiliser l’argument écologique dans le seul but d’améliorer son image== et qui ne date pas d’hier, si l’on pense au principe très répandu de ==coller un logo en forme de petite fleur ou d’ours polaire sur un emballage vert ou brun pour rassurer quant à l’origine du produit==.
 
-Le bon sens et l’instinct permettent quasi toujours de déjouer les cas les plus flagrants, mais ==d’autres messages sont plus ambigus==. Dans ce contexte, une poignée de journalistes économiques et scientifiques ont élaboré un manuel permettant de déceler de tels cas d’==écoblanchiment==. »
+Le bon sens et l’instinct permettent quasi toujours de déjouer les cas les plus flagrants, mais ==d’autres messages sont plus ambigus==. Dans ce contexte, une poignée de journalistes économiques et scientifiques ont élaboré un manuel permettant de déceler ==de tels cas d’écoblanchiment==. »
 
 **Question 38.** Que critique cet article ?
 
@@ -202,9 +202,9 @@ Common sense and instinct almost always help us see through the most blatant cas
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les plateformes Internet, presque en temps réel, ajustent ce qui est offert à nos attentes. Or, une attente, c’est quelque chose qui ne vient pas tout de suite. Là, il y a un court-circuit : ==avant même que== je puisse attendre quelque chose, une proposition vient à moi, en fonction de ce que des machines ont calculé de ce qui devrait être mon attente ! On tape ==quelques lettres== et le moteur de recherche nous dit déjà ce qu’on veut savoir.
+Les plateformes Internet, presque en temps réel, ajustent ce qui est offert à nos attentes. Or, une attente, c’est quelque chose qui ne vient pas tout de suite. Là, il y a un court-circuit : ==avant même que je puisse attendre quelque chose, une proposition vient à moi, en fonction de ce que des machines ont calculé de ce qui devrait être mon attente== ! ==On tape quelques lettres et le moteur de recherche nous dit déjà ce qu’on veut savoir==.
 
-L’un des dangers est de ==conditionner nos attentes== pour qu’elles soient alignées sur ==les intérêts commerciaux plutôt que== suscitées par ==notre curiosité==. La curiosité consiste justement à essayer de ==dépasser ses attentes==. Aller vers le bizarre, l’étonnant, le non-aligné.
+L’un des dangers est de ==conditionner nos attentes pour qu’elles soient alignées sur les intérêts commerciaux plutôt que suscitées par notre curiosité==. La curiosité consiste justement à essayer de dépasser ses attentes. Aller vers le bizarre, l’étonnant, le non-aligné.
 
 **Question 37.** Que dénonce la personne interviewée à propos des moteurs de recherche Internet ?
 
@@ -272,9 +272,9 @@ One danger is that our expectations may be shaped to suit commercial interests r
 
 Les Gaulois étaient un peuple celte qui vivait sur le territoire aujourd’hui appelé France. Que sait-on d’eux ?
 
-« C’étaient d’excellents forgerons qui savaient fabriquer des armes solides, explique Joseph Le Gall, archéologue. Mais ce n’était ==pas qu’un peuple de valeureux guerriers==, c’étaient des paysans qui pratiquaient l’élevage, cultivaient la terre : une activité humaine, ==pacifique par nature==. S’ils sont cultivateurs, les Gaulois sont aussi ==habiles commerçants==. Ils sont encore excellents artisans : les outils, poteries ou bijoux retrouvés lors de fouilles archéologiques révèlent un peuple qui aime les belles choses. »
+« C’étaient d’excellents forgerons qui savaient fabriquer des armes solides, explique Joseph Le Gall, archéologue. ==Mais ce n’était pas qu’un peuple de valeureux guerriers==, ==c’étaient des paysans qui pratiquaient l’élevage, cultivaient la terre : une activité humaine, pacifique par nature==. S’ils sont cultivateurs, les Gaulois sont aussi habiles commerçants. Ils sont encore excellents artisans : les outils, poteries ou bijoux retrouvés lors de fouilles archéologiques révèlent un peuple qui aime les belles choses. »
 
-Qu’en est-il alors de cette ==réputation de bagarreurs== qu’on leur prête facilement ? « Il y a des conflits au temps des Gaulois, dit Joseph Le Gall, ==comme à toutes les époques==. »
+Qu’en est-il alors de ==cette réputation de bagarreurs== qu’on leur prête facilement ? « ==Il y a des conflits au temps des Gaulois, dit Joseph Le Gall, comme à toutes les époques.== »
 
 **Question 36.** Que remet en cause cet article à propos des Gaulois ?
 
@@ -341,9 +341,9 @@ So what about the reputation for picking fights that people so readily give them
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Ceux qui l’ont vu cet été aux Francofolies n’en sont pas revenus. Trente ans après ses débuts, le chanteur Joseph Many a subjugué l’assistance. ==Il lui a fallu du temps== pour ==se convaincre== que monter sur scène pour y pousser la chansonnette était ==encore de son âge==.
+Ceux qui l’ont vu cet été aux Francofolies n’en sont pas revenus. Trente ans après ses débuts, le chanteur Joseph Many a subjugué l’assistance. ==Il lui a fallu du temps pour se convaincre que monter sur scène pour y pousser la chansonnette était encore de son âge.==
 
-Les ritournelles des années 1970 l’avaient propulsé à son époque sur le devant de la scène, avec l’image d’un artiste terriblement proche de ==la jeunesse d’alors==. Puis sa brillante carrière d’écrivain l’avait convaincu de se consacrer à l’écriture, ==jusqu’à ce que l’inspiration musicale revienne==. Preuve en est son nouvel album. Une ode à la vie, à l’amour, aux femmes. Les atmosphères sont délicieuses. Au fil des ballades, on redevient, pour quelques minutes, adolescent.
+Les ritournelles des années 1970 l’avaient propulsé à son époque sur le devant de la scène, avec l’image d’un artiste terriblement proche de la jeunesse d’alors. Puis sa brillante carrière d’écrivain l’avait convaincu de se consacrer à l’écriture, jusqu’à ce que l’inspiration musicale revienne. Preuve en est son nouvel album. Une ode à la vie, à l’amour, aux femmes. Les atmosphères sont délicieuses. Au fil des ballades, on redevient, pour quelques minutes, adolescent.
 
 **Question 35.** Pourquoi Joseph Many a-t-il tardé à revenir sur scène ?
 
@@ -408,11 +408,11 @@ The catchy tunes of the 1970s had thrust him into the spotlight as an artist who
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Jadis== pourchassées pour hérésie ou cantonnées aux seconds rôles dans les contes de fées, les sorcières, ces figures de pouvoir et de liberté, ==reprennent du service==, notamment dans les ==fictions, essais et ouvrages historiques==.
+Jadis pourchassées pour hérésie ou cantonnées aux seconds rôles dans les contes de fées, ==les sorcières, ces figures de pouvoir et de liberté, reprennent du service==, notamment ==dans les fictions, essais et ouvrages historiques==.
 
-Après le best-seller de Mona Chollet, « Sorcières, la puissance invaincue des femmes », écoulé à plus de 136 000 exemplaires depuis sa sortie, en 2018, les éditeurs ont su ==s’emparer du filon==. Si ce succès est indéniablement lié au féminisme, le déclencheur vient d’abord d’un petit sorcier, Harry Potter. Il a marqué le retour en grâce de la magie, estime Mickael Palvin, directeur marketing d’Albin Michel.
+Après le best-seller de Mona Chollet, « Sorcières, la puissance invaincue des femmes », écoulé à plus de 136 000 exemplaires depuis sa sortie, en 2018, ==les éditeurs ont su s’emparer du filon==. Si ce succès est indéniablement lié au féminisme, le déclencheur vient d’abord d’un petit sorcier, Harry Potter. Il a marqué le retour en grâce de la magie, estime Mickael Palvin, directeur marketing d’Albin Michel.
 
-==Pendant des années==, on a cantonné la sorcellerie au rayon ésotérisme. Mais, ==depuis quelques mois==, on assiste à ==sa consécration== dans la littérature que les éditeurs mettent en avant à la rentrée littéraire.
+Pendant des années, on a cantonné la sorcellerie au rayon ésotérisme. ==Mais, depuis quelques mois, on assiste à sa consécration dans la littérature== que les éditeurs mettent en avant à la rentrée littéraire.
 
 **Question 34.** Qu’explique ce journaliste sur les sorcières en littérature ?
 
@@ -480,7 +480,7 @@ For years, witchcraft was confined to the esoteric section of bookshops. But in 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Une étude récente alerte sur les risques que la révolution digitale fait peser sur les emplois : quatre postes sur dix ==risqueraient== d’être robotisés d’ici vingt ans. Trois millions d’emplois ==pourraient== être détruits. ==Qu’en est-il en réalité== ? À n’en pas douter, la révolution numérique a déjà conduit à la suppression de nombreux emplois. ==Mais elle en a créé de nouveaux aussi==. Le paysage de l’emploi sera certainement impacté par une nouvelle génération de machines. ==Cependant==, la vérité est que ==personne ne peut anticiper== l’avenir technologique à l’horizon de dix ou vingt ans et ==encore moins mesurer== ses conséquences sur l’emploi.
+Une étude récente alerte sur les risques que la révolution digitale fait peser sur les emplois : quatre postes sur dix risqueraient d’être robotisés d’ici vingt ans. Trois millions d’emplois pourraient être détruits. ==Qu’en est-il en réalité ?== À n’en pas douter, ==la révolution numérique a déjà conduit à la suppression de nombreux emplois.== ==Mais elle en a créé de nouveaux aussi.== Le paysage de l’emploi sera certainement impacté par une nouvelle génération de machines. ==Cependant, la vérité est que personne ne peut anticiper l’avenir technologique à l’horizon de dix ou vingt ans et encore moins mesurer ses conséquences sur l’emploi.==
 
 **Question 33.** Quelle est la position de l’auteur au sujet de cette étude ?
 
@@ -544,11 +544,11 @@ A recent study warns of the risks the digital revolution poses to jobs: four job
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le numérique bouleverse profondément l’enseignement mais, d’après le philosophe Marcel Gauchet, on aura plus que jamais besoin de professeurs et d’écoles. Excellent moyen de stimuler la curiosité, le numérique pousse à chercher, à creuser encore. Surtout, il enseigne une chose essentielle : personne ne sait et, nulle part, il n’existe de ==détenteur ultime du savoir==.
+Le numérique bouleverse profondément l’enseignement mais, d’après le philosophe Marcel Gauchet, on aura plus que jamais besoin de professeurs et d’écoles. Excellent moyen de stimuler la curiosité, le numérique pousse à chercher, à creuser encore. Surtout, il enseigne une chose essentielle : personne ne sait et, nulle part, il n’existe de détenteur ultime du savoir.
 
-Ainsi, les élèves sont de plus en plus en contact avec des ==sources hétéroclites== et cela constitue un changement majeur en termes pédagogiques.
+Ainsi, les élèves sont de plus en plus en contact avec des sources hétéroclites et cela constitue un changement majeur en termes pédagogiques.
 
-L’enseignant est alors celui qui va expliquer qu’il existe ==plusieurs versions d’une même chose== et que savoir, c’est ==se confronter à l’incertitude== et non réciter bêtement des connaissances.
+==L’enseignant est alors celui qui va expliquer qu’il existe plusieurs versions d’une même chose et que savoir, c’est se confronter à l’incertitude et non réciter bêtement des connaissances.==
 
 **Question 32.** Selon Marcel Gauchet, quel va être le rôle de l’enseignant auprès des élèves ?
 
@@ -615,11 +615,11 @@ The teacher’s role then is to explain that there are several versions of the s
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les chutes d’attention et le relâchement musculaire signalent un besoin des plus naturels : dormir. Interrompre sa journée pour ==ce moment réparateur==, c’est compenser les nuits trop courtes et éviter que ce manque de sommeil ne grignote la santé physique et mentale.
+Les chutes d’attention et le relâchement musculaire signalent un besoin des plus naturels : dormir. Interrompre sa journée pour ce moment réparateur, c’est compenser les nuits trop courtes et éviter que ce manque de sommeil ne grignote la santé physique et mentale.
 
-Mais pourquoi ce remède ancestral est-il à ce point sous-estimé ? En fait, la sieste n’est ==pas tant incomprise que redoutée==. En effet, travailler exige de répondre à des impératifs extérieurs parfois au détriment des besoins intérieurs ou physiologiques et faire la sieste devient ==une transgression==.
+Mais pourquoi ce remède ancestral est-il à ce point sous-estimé ? En fait, ==la sieste n’est pas tant incomprise que redoutée==. En effet, ==travailler exige de répondre à des impératifs extérieurs parfois au détriment des besoins intérieurs ou physiologiques et faire la sieste devient une transgression==.
 
-Rituel de l’été, le petit somme ==reste inacceptable au travail== où le maître mot est ==la productivité et pourtant==, en aidant à rétablir l’équilibre physique, ne pourrait-il pas ==y contribuer== ?
+Rituel de l’été, ==le petit somme reste inacceptable au travail où le maître mot est la productivité== ==et pourtant, en aidant à rétablir l’équilibre physique, ne pourrait-il pas y contribuer ?==
 
 **Question 31.** Que suggère l’auteur au sujet de la sieste ?
 
@@ -688,9 +688,9 @@ A summer ritual, a short nap is still unacceptable at work, where productivity i
 
 À l’ère de l’écran généralisé, les images ont pris une place déterminante dans notre culture visuelle. En quelques années, elles ont connu une double évolution : d’une part, leur multiplication industrielle ; d’autre part, leur cumul et leur circulation planétaire grâce à Internet.
 
-Cette réalité pose des questions de plus en plus importantes en termes d’==éducation à l’image== et plus généralement aux médias. En effet, ==malgré== un nombre presque illimité d’informations disponibles, ==seules quelques-unes== nous sont diffusées ==en boucle==.
+==Cette réalité pose des questions de plus en plus importantes en termes d’éducation à l’image et plus généralement aux médias.== En effet, malgré un nombre presque illimité d’informations disponibles, seules quelques-unes nous sont diffusées en boucle.
 
-Il est donc absolument nécessaire de développer des médias-relais et d’==éclairer le public== par ==une pédagogie== visant à ==savoir choisir et interpréter== les médias et leurs images.
+Il est donc absolument nécessaire de développer des médias-relais et d’==éclairer le public par une pédagogie visant à savoir choisir et interpréter les médias et leurs images==.
 D’après scienceshumaines.com
 
 **Question 30.** Quel problème évoque le journaliste ?
@@ -757,9 +757,9 @@ It’s therefore essential to develop media outlets that can pass information on
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Selon une ancienne théorie== sur la différence entre cerveau gauche et cerveau droit, ==les individus pourraient être classés== selon leur dominance hémisphérique. Les « plus à gauche » seraient ainsi plus logiques et analytiques tandis que les « plus à droite » seraient créatifs et intuitifs.
+==Selon une ancienne théorie== sur la différence entre cerveau gauche et cerveau droit, ==les individus pourraient être classés selon leur dominance hémisphérique==. Les « plus à gauche » seraient ainsi plus logiques et analytiques tandis que les « plus à droite » seraient créatifs et intuitifs.
 
-S’il existe bel et bien une forme de dominance hémisphérique, elle dépend ==non pas de la personne==, mais ==du type d’activité en cours==. Par exemple, chez 99 % des droitiers et plus de 70 % des gauchers, le langage fait appel ==le plus souvent== à des neurones situés dans ==l’hémisphère gauche==.
+==S’il existe bel et bien une forme de dominance hémisphérique, elle dépend non pas de la personne, mais du type d’activité en cours.== Par exemple, chez 99 % des droitiers et plus de 70 % des gauchers, ==le langage fait appel le plus souvent à des neurones situés dans l’hémisphère gauche==.
 
 D’après Sciences Humaines
 
@@ -827,8 +827,8 @@ Adapted from Sciences Humaines.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Soyez vous-mêmes, ou sinon, devenez-le ! La rentrée de septembre voit s’afficher dans les couloirs du métro parisien et les vitrines des libraires les couvertures de livres de ==développement personnel== et autres ==introductions à la méditation==, destinés à faire passer la pilule du retour au bureau des corps vacanciers.
-Le nouveau film de Cédric Klapisch participe à sa manière à ==cette vague de bien-être== sur fond de grisaille. Vous y verrez défiler votre vie monotone, heureusement suspendue à la promesse d’un grand bonheur croisé in extremis. La référence principale du film reste la psychanalyse. La sérénité est au bout du chemin, avec son secret : ==apprendre à s’aimer== pour aimer quelqu’un d’autre.
+Soyez vous-mêmes, ou sinon, devenez-le ! La rentrée de septembre voit s’afficher dans les couloirs du métro parisien et les vitrines des libraires ==les couvertures de livres de développement personnel et autres introductions à la méditation==, destinés à faire passer la pilule du retour au bureau des corps vacanciers.
+Le nouveau film de Cédric Klapisch participe à sa manière à ==cette vague de bien-être== sur fond de grisaille. Vous y verrez défiler votre vie monotone, heureusement suspendue à la promesse d’un grand bonheur croisé in extremis. La référence principale du film reste la psychanalyse. La sérénité est au bout du chemin, avec ==son secret : apprendre à s’aimer pour aimer quelqu’un d’autre==.
 
 **Question 28.** Quelle tendance est dans l’air du temps ?
 
@@ -892,9 +892,9 @@ Cédric Klapisch’s new film contributes in its own way to this wave of well-be
 
 CACHE-CACHE GÉANT
 
-Un magasin de meubles, membre d’une chaîne bien connue, a dû faire intervenir la police dans ses rayons pour ==interrompre== une partie de cache-cache ==lancée via les réseaux sociaux== et intéressant plusieurs milliers de personnes.
+Un magasin de meubles, membre d’une chaîne bien connue, a dû ==faire intervenir la police dans ses rayons pour interrompre une partie de cache-cache lancée via les réseaux sociaux== et intéressant plusieurs milliers de personnes.
 
-Ironie de l’histoire, c’est pourtant ==la chaîne elle-même== qui ==avait lancé la mode== en proposant des jeux dans certains de ses magasins. 500 personnes y avaient alors participé. Un succès qui avait donné des idées et conduit à de nombreux autres événements du même genre un peu partout en Europe, ==sans l’autorisation de la firme==.
+Ironie de l’histoire, ==c’est pourtant la chaîne elle-même qui avait lancé la mode en proposant des jeux dans certains de ses magasins==. 500 personnes y avaient alors participé. Un succès qui avait donné des idées et conduit à ==de nombreux autres événements du même genre un peu partout en Europe, sans l’autorisation de la firme==.
 
 **Question 27.** De quoi est-il question dans cet article ?
 
@@ -961,9 +961,9 @@ Ironically, it was the chain itself that had started the craze by offering games
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les salariés européens seraient 74 % à ==songer à se reconvertir==, et seuls 8 % se déclarent satisfaits de leur carrière. La crise économique actuelle, ==loin de décourager== les aspirants au changement, semble même ==précipiter les réorientations professionnelles volontaires==.
+==Les salariés européens seraient 74 % à songer à se reconvertir==, et seuls 8 % se déclarent satisfaits de leur carrière. ==La crise économique actuelle, loin de décourager les aspirants au changement, semble même précipiter les réorientations professionnelles volontaires.==
 
-Ce mouvement est à la fois individuel et social. Certes, l’individu, majeur et responsable, demeure l’acteur principal de sa reconversion. Mais la société, à tant valoriser le changement personnel, transforme le changement professionnel en expérience sociale. L’idée qu’==une autre vie est possible== est admise dans tous les niveaux de la société.
+Ce mouvement est à la fois individuel et social. Certes, l’individu, majeur et responsable, demeure l’acteur principal de sa reconversion. Mais la société, à tant valoriser le changement personnel, transforme le changement professionnel en expérience sociale. L’idée qu’une autre vie est possible est admise dans tous les niveaux de la société.
 
 **Question 26.** Quel phénomène associé à la crise économique décrit ce texte ?
 
@@ -1031,11 +1031,11 @@ This trend is both individual and social. Admittedly, the individual, as a respo
 
 « Suggéré par la France, le Label du patrimoine européen met l’accent sur l’histoire des pays et sur la contribution des lieux à ==l’unité de l’Europe==.
 
-Il est décerné par l’Union européenne à des sites choisis pour ==leur valeur symbolique== et leur rôle historique. Ainsi, le quartier européen de Strasbourg a-t-il reçu ce label.
+Il est décerné par l’Union européenne à des sites choisis pour leur valeur symbolique et leur rôle historique. Ainsi, le quartier européen de Strasbourg a-t-il reçu ce label.
 
-Cette initiative ==a pour objectif== d’aider les citoyens européens à mieux comprendre les idéaux de l’Europe, à mieux connaître ==leur patrimoine culturel commun==, à mieux cerner ==les valeurs démocratiques== qui sous-tendent le processus d’intégration européenne.
+==Cette initiative a pour objectif d’aider les citoyens européens à mieux comprendre les idéaux de l’Europe==, ==à mieux connaître leur patrimoine culturel commun, à mieux cerner les valeurs démocratiques qui sous-tendent le processus d’intégration européenne==.
 
-Elle a également vocation à sensibiliser les citoyens, notamment les jeunes, aux droits de l’homme et à renforcer ==le dialogue interculturel== par l’éducation artistique et civilisationnelle. »
+Elle a également vocation à sensibiliser les citoyens, notamment les jeunes, aux droits de l’homme et à renforcer le dialogue interculturel par l’éducation artistique et civilisationnelle. »
 
 **Question 25.** Quel est l’intérêt de ce label ?
 
@@ -1105,9 +1105,9 @@ It also aims to raise citizens’ awareness of human rights, especially among yo
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le télétravail peut être bénéfique dans la mesure où le télétravailleur développe des compétences de planification et d’autogestion. Toutefois, pour qu’il soit vraiment profitable, il faut que ==ses modalités== soient clairement définies par l’entreprise. ==Sinon==, un climat de méfiance entre collègues, voire de rejet, risque de s’installer et d’inciter les télétravailleurs à ==s’investir plus intensément== que nécessaire.
+Le télétravail peut être bénéfique dans la mesure où le télétravailleur développe des compétences de planification et d’autogestion. Toutefois, pour qu’il soit vraiment profitable, il faut que ses modalités soient clairement définies par l’entreprise. Sinon, un climat de méfiance entre collègues, voire de rejet, risque de s’installer et d’inciter les télétravailleurs à s’investir plus intensément que nécessaire.
 
-Par ailleurs, le télétravail rend ==la frontière== entre domaine familial et univers professionnel ==plus floue==, il est ==difficile de déconnecter== de l’un ou de l’autre. Sur ce point, les chercheurs observent une différence entre les télétravailleurs qui ont beaucoup de ==responsabilités familiales==, et ceux qui en ont moins : les premiers connaissent plus de conflits en télétravail que les seconds.
+Par ailleurs, ==le télétravail rend la frontière entre domaine familial et univers professionnel plus floue, il est difficile de déconnecter de l’un ou de l’autre==. Sur ce point, les chercheurs observent une différence entre ==les télétravailleurs qui ont beaucoup de responsabilités familiales, et ceux qui en ont moins== : ==les premiers connaissent plus de conflits en télétravail que les seconds==.
 
 (D’après scienceshumaines.com)
 
@@ -1177,11 +1177,11 @@ Remote work also blurs the boundary between family and working life. It’s hard
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’enfant fréquente le musée ==par obligation==, avec ses parents ou son instituteur. L’adulte le vit par plaisir. Entre les deux, rien. Chez l’ado, la perspective de franchir ses portes, ==même gratuitement==, provoque la nausée. Il préfère le spectacle d’une toile de cinéma ou le plongeon dans la toile du cyberespace.
+L’enfant fréquente le musée par obligation, avec ses parents ou son instituteur. L’adulte le vit par plaisir. Entre les deux, rien. Chez l’ado, la perspective de franchir ses portes, ==même gratuitement==, provoque la nausée. Il préfère le spectacle d’une toile de cinéma ou le plongeon dans la toile du cyberespace.
 
 Les jeunes deviennent aujourd’hui pour les musées une cible prioritaire. Mais les inciter à venir n’est pas facile.
 
-==La culture Internet== a bouleversé ==leur relation au savoir==. Les musées ne peuvent plus s’accrocher aux réseaux traditionnels de la transmission des connaissances. Le temps est venu de ==réfléchir à de nouvelles approches adaptées à ce public==.
+==La culture Internet a bouleversé leur relation au savoir.== Les musées ne peuvent plus s’accrocher aux réseaux traditionnels de la transmission des connaissances. ==Le temps est venu de réfléchir à de nouvelles approches adaptées à ce public.==
 
 **Question 23.** Que suggère l’auteur pour attirer le jeune public au musée ?
 
@@ -1247,9 +1247,9 @@ Internet culture has transformed their relationship with knowledge. Museums can 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le « moustique urbain », c’est son nom, qui hibernait depuis octobre, ==s’est réveillé plus tôt==. Et une fois d’attaque, les mâles sont immédiatement allés féconder les femelles, qui se sont mises à pondre frénétiquement.
+Le « moustique urbain », c’est son nom, qui hibernait depuis octobre, s’est réveillé plus tôt. Et une fois d’attaque, les mâles sont immédiatement allés féconder les femelles, qui se sont mises à pondre frénétiquement.
 
-Là où l’on ne rit plus, c’est quand on sait que ==les larves se nourrissent de matières organiques== contenues dans ==les eaux stagnantes usées== qui leur servent de ==nurseries== et que, ==plus il fait chaud==, ==plus il y a de quoi profiter==. ==Ce qui donne des moustiques de taille XXL==…
+Là où l’on ne rit plus, c’est quand on sait que ==les larves se nourrissent de matières organiques contenues dans les eaux stagnantes usées== qui leur servent de nurseries et que, ==plus il fait chaud, plus il y a de quoi profiter==. ==Ce qui donne des moustiques de taille XXL==…
 
 **Question 22.** Pourquoi les moustiques sont-ils plus grands que d’habitude ?
 
@@ -1316,7 +1316,7 @@ LA NÉO-RURALITÉ EST DEVENUE UN PHÉNOMÈNE DE SOCIÉTÉ.
 
 Cette dénomination date des années 70 : c’est « ==le retour à la terre== ».
 
-Alors que la désertification des campagnes se poursuit, ==un mouvement de population inverse== s’opère. Il concerne des personnes jeunes, sans enfant, portant les valeurs contestataires de mai 68. Issues de toutes les classes sociales, elles ==ne recherchent pas spécialement le confort==. Elles veulent ==avant tout vivre une expérience==, ce qui les différencie de la population locale et ne facilite pas ==leur intégration==.
+Alors que la désertification des campagnes se poursuit, un mouvement de population inverse s’opère. Il concerne des personnes jeunes, sans enfant, portant les valeurs contestataires de mai 68. Issues de toutes les classes sociales, ==elles ne recherchent pas spécialement le confort==. ==Elles veulent avant tout vivre une expérience==, ce qui les différencie de la population locale et ne facilite pas leur intégration.
 
 **Question 21.** Que veulent les néo-ruraux ?
 
@@ -1353,7 +1353,7 @@ As the countryside continues to empty out, some people are moving in the opposit
 
 **C.** *Leur intégration* concerns a difficulty they encounter after moving. Joining local organizations isn’t presented as a reason to move.
 
-**D.** *Avant tout* introduces their priority: *vivre une expérience*. **They want to try a different kind of life**, which is what *tenter une nouvelle aventure* means here.
+**D.** *Le retour à la terre* describes moving to the countryside. Comfort isn’t the main attraction. What they want *avant tout* is to *vivre une expérience*, to try life there for themselves. **That desire to try a different way of life is the “new adventure” in the answer.**
 
 </details>
 
@@ -1381,15 +1381,15 @@ As the countryside continues to empty out, some people are moving in the opposit
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Plus de peur que de mal== pour ce petit garçon, près de Lorient, qui, dimanche soir, mangeait une part de fromage.
+Plus de peur que de mal pour ce petit garçon, près de Lorient, qui, dimanche soir, ==mangeait une part de fromage==.
 
 « Papa, le fromage, il est dur !!!… »
 
-Dimanche, Youenn, 4 ans, mange une portion individuelle de fromage dans la maison familiale. Ses parents, occupés dans la pièce d’à côté, ==l’entendent tousser==.
+Dimanche, Youenn, 4 ans, mange une portion individuelle de fromage dans la maison familiale. Ses parents, occupés dans la pièce d’à côté, l’entendent tousser.
 
 « ==Comme s’il voulait vomir== », raconte Yann, son père.
 
-==En fait==, l’enfant est en train de ==recracher==… ==un bout de plastique== qui aurait pu l’étouffer.
+==En fait, l’enfant est en train de recracher… un bout de plastique qui aurait pu l’étouffer.==
 
 (Source : Ouest France)
 
@@ -1456,11 +1456,11 @@ A little boy near Lorient had more of a scare than an injury while eating a piec
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Par une erreur d’inattention ==en réservant leurs billets== via Internet, trois touristes étrangers ont découvert la campagne verdoyante de Rodez, en France, ==au lieu des plages== ensoleillées de Rhodes, en Grèce.
+==Par une erreur d’inattention en réservant leurs billets via Internet==, trois touristes étrangers ont découvert la campagne verdoyante de Rodez, en France, au lieu des plages ensoleillées de Rhodes, en Grèce.
 
-==Ils ont en effet confondu les deux destinations==.
+==Ils ont en effet confondu les deux destinations.==
 
-==Ils ont== donc pris l’avion pour se rendre sur l’île grecque et c’est avec surprise qu’==ils ont== atterri ==dans l’Aveyron==.
+Ils ont donc pris l’avion pour se rendre sur l’île grecque et c’est avec surprise qu’ils ont atterri dans l’Aveyron.
 
 C’est joli aussi, mais il n’y a pas la mer !
 
@@ -1534,9 +1534,9 @@ According to the airport, about ten tourists have this kind of adventure every y
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Depuis 1997, des passionnés construisent un château fort en utilisant exclusivement les techniques du Moyen Âge. Devenu célèbre, le chantier de Guédelon accueille 300 000 visiteurs annuels. ==Qui sont les bâtisseurs== de ce monument sorti du passé ? Hajera Mohammad, qui les a rencontrés pour France Inter, ==interroge ces artisans==.
+Depuis 1997, des passionnés construisent un château fort en utilisant exclusivement les techniques du Moyen Âge. Devenu célèbre, le chantier de Guédelon accueille 300 000 visiteurs annuels. Qui sont les bâtisseurs de ce monument sorti du passé ? ==Hajera Mohammad, qui les a rencontrés pour France Inter, interroge ces artisans.==
 
-Dans son reportage, ==la star n’est pas le château== mais ==ceux qui le construisent==, et qui racontent leur envie d’exercer ==un métier manuel==. Beaucoup de bénévoles parisiens se joignent pour quelques jours à cette entreprise où tout prend plus de temps que dans la vie moderne.
+==Dans son reportage, la star n’est pas le château mais ceux qui le construisent, et qui racontent leur envie d’exercer un métier manuel.== Beaucoup de bénévoles parisiens se joignent pour quelques jours à cette entreprise où tout prend plus de temps que dans la vie moderne.
 
 **Question 18.** Sur quel aspect du chantier de Guédelon Hajera Mohammad a-t-elle mis l’accent ?
 
@@ -1601,9 +1601,9 @@ In her report the star isn’t the castle but the people building it, who talk a
 
 Mal de tête, de ventre ou de dos, allergies… Combien de fois ces petits désagréments du quotidien vous ont-ils conduit à consulter votre médecin ?
 
-Un neurochirurgien parisien a imaginé une application capable de fournir ==un pré-diagnostic== et de conseiller la personne sur ==la marche à suivre== à partir d’une série de questions.
+Un neurochirurgien parisien a imaginé ==une application capable de fournir un pré-diagnostic et de conseiller la personne sur la marche à suivre== à partir d’une série de questions.
 
-« Bien sûr, ==il ne s’agit pas de remplacer== les médecins généralistes ou les spécialistes », rassure le créateur. L’idée est simplement de ==faire un tri== entre ==les petits maux du quotidien==, qui peuvent être traités ==par les gens eux-mêmes==, et les maladies plus graves qui nécessitent une visite médicale.
+« Bien sûr, ==il ne s’agit pas de remplacer les médecins généralistes ou les spécialistes== », rassure le créateur. L’idée est simplement de ==faire un tri entre les petits maux du quotidien, qui peuvent être traités par les gens eux-mêmes, et les maladies plus graves qui nécessitent une visite médicale==.
 
 (D’après Sciences Humaines)
 
@@ -1644,7 +1644,7 @@ Adapted from Sciences Humaines.
 
 **C.** It can suggest that a visit is needed. That’s different from finding a doctor with a free appointment and booking it.
 
-**D.** *Les petits maux* are minor ailments, the same idea as *des affections bénignes*. *Par les gens eux-mêmes* means by the people themselves. **The app helps users recognize which minor problems they can manage on their own.** It doesn’t provide the treatment.
+**D.** The app aims to distinguish *les petits maux du quotidien* that people can deal with themselves from illnesses requiring a doctor. **It helps users decide when self-care may be appropriate**, which is the limited sense of D. It gives preliminary guidance, not treatment, and the creator explicitly says it does not replace doctors.
 
 </details>
 
@@ -1734,12 +1734,12 @@ Our hotel offers five charming rooms. Just five minutes from the city centre, it
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Vous avez besoin d’==aller à l’aéroport== de Marseille ?
+Vous avez besoin d’==aller à l’aéroport de Marseille== ?
 ==Le parking coûte trop cher== ?
 
-Avec notre société, ==payez seulement le nombre de kilomètres== nécessaires.
+==Avec notre société, payez seulement le nombre de kilomètres nécessaires.==
 
-Appelez-nous tous les jours, ==24 h sur 24==.
+Appelez-nous tous les jours, 24 h sur 24.
 
 **Question 15.** Quel service propose cette société ?
 
@@ -1805,11 +1805,11 @@ Call us any day, 24 hours a day.
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Message aux locataires== :
+Message aux locataires :
 
-Jérôme, ==notre gardien==, part bientôt à la retraite. ==Nous avons besoin d’aide pour préparer== sa soirée de départ samedi à 20 h (==décoration, cuisine==…).
+Jérôme, notre gardien, part bientôt à la retraite. ==Nous avons besoin d’aide pour préparer sa soirée de départ samedi à 20 h (décoration, cuisine…).==
 
-Si vous voulez participer, ==appelez-nous== au 07 34 34 21 09.
+==Si vous voulez participer, appelez-nous== au 07 34 34 21 09.
 
 Les voisins du premier étage.
 
@@ -1884,9 +1884,9 @@ De : Ressources humaines
 
 Chers collègues,
 
-Veuillez rendre ==au plus tard vendredi midi== votre ==feuille de demande de congés==.
+==Veuillez rendre au plus tard vendredi midi votre feuille de demande de congés.==
 
-Nous vous rappelons qu’il est essentiel pour le bon fonctionnement de notre société ==pendant la période estivale== et pour satisfaire toutes vos demandes que ces feuilles soient dûment complétées et ==remises== le plus tôt possible ==à votre responsable==.
+Nous vous rappelons qu’il est essentiel pour le bon fonctionnement de notre société pendant la période estivale et pour satisfaire toutes vos demandes que ==ces feuilles soient dûment complétées et remises le plus tôt possible à votre responsable==.
 
 Nous vous remercions de votre collaboration et nous vous souhaitons une bonne semaine.
 
@@ -1966,7 +1966,7 @@ Human Resources Management.
 
 CuisineAZ.com vous propose de ==gagner des appareils de cuisine== qui facilitent la vie !
 
-N’hésitez pas, ==allez sur notre site==, c’est gratuit !
+N’hésitez pas, ==allez sur notre site, c’est gratuit== !
 
 ==Bonne chance== !
 
@@ -2032,9 +2032,9 @@ Good luck!
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Vous souhaitez vivre une expérience qui sort de l’ordinaire ? ==Réservez une nuit== dans l’une de ==nos maisons dans les arbres== !
+Vous souhaitez vivre une expérience qui sort de l’ordinaire ? ==Réservez une nuit dans l’une de nos maisons dans les arbres !==
 
-==Intérieur confortable==, ==sensation d’aventure==, ==réveil aux bruits de la nature==, tout est prévu pour un séjour inoubliable !
+Intérieur confortable, sensation d’aventure, ==réveil aux bruits de la nature==, tout est prévu pour un séjour inoubliable !
 
 **Question 11.** Qu’est-ce que cette annonce propose ?
 
@@ -2098,7 +2098,7 @@ A comfortable interior, a sense of adventure, waking up to the sounds of nature:
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-La commune de Saint-Brieuc participe au concours Europan sur le thème « De la gare à la mer ». De jeunes architectes ont imaginé ==la ville de demain==, avec ==de nouveaux espaces publics==, ==un meilleur partage de l’espace entre piétons, vélos et véhicules==. Les gagnants présenteront leur projet ==aux habitants== qui choisiront le plus intéressant.
+La commune de Saint-Brieuc participe au concours Europan sur le thème « De la gare à la mer ». ==De jeunes architectes ont imaginé la ville de demain, avec de nouveaux espaces publics, un meilleur partage de l’espace entre piétons, vélos et véhicules.== Les gagnants présenteront leur projet aux habitants qui choisiront le plus intéressant.
 
 **Question 10.** Quel est le but du concours Europan ?
 
@@ -2162,11 +2162,11 @@ The town of Saint-Brieuc is taking part in the Europan competition on the theme 
 
 Studio Céline
 
-L’école de danse « Studio Céline » ==ouvre ses portes au public== le 16 septembre.
+L’école de danse « Studio Céline » ouvre ses portes au public le 16 septembre.
 
-C’EST ==GRATUIT== : ==venez essayer nos cours toute la journée==.
+C’EST GRATUIT : ==venez essayer nos cours toute la journée==.
 
-Au programme : ==salsa==, ==tango==, danse moderne et un goûter (boissons et gâteaux) !
+==Au programme : salsa, tango, danse moderne== et un goûter (boissons et gâteaux) !
 
 **Question 9.** Qu’est-ce que cette école de danse propose ?
 
@@ -2237,7 +2237,7 @@ On the programme: salsa, tango, modern dance and an afternoon snack with drinks 
 
 Salut Lucie,
 
-==Je t’écris de l’île d’Yeu== où ==je passe une semaine formidable== : plage, mer, soleil et surtout ==beaucoup de calme== et ==de repos==. J’espère que tu vas bien, ==à bientôt==.
+==Je t’écris de l’île d’Yeu où je passe une semaine formidable== : ==plage, mer, soleil et surtout beaucoup de calme et de repos==. J’espère que tu vas bien, à bientôt.
 
 Je t’embrasse,
 
@@ -2310,11 +2310,11 @@ Agathe.
 
 Vous parlez arabe, chinois, espagnol, etc. ?
 
-Participez au ==pique-nique international== et ==faites connaissance avec des étudiants du monde entier== !
+Participez au pique-nique international et ==faites connaissance avec des étudiants du monde entier== !
 
-Préparez quelque chose à manger, ==les boissons sont offertes== !
+Préparez quelque chose à manger, les boissons sont offertes !
 
-Rendez-vous ==au Jardin des Plantes==, en face de l’université, le 25 mai.
+Rendez-vous au Jardin des Plantes, en face de l’université, le 25 mai.
 
 **Question 7.** Qu’est-ce que cette annonce propose ?
 
@@ -2383,11 +2383,11 @@ Meet at the Jardin des Plantes, opposite the university, on May 25.
 
 ASSOCIATION En route pour l’école
 
-Pour 92 euros, aidez des enfants à aller à l’école !
+Pour 92 euros, ==aidez des enfants à aller à l’école== !
 
-Pour beaucoup d’entre eux, ==le collège est très loin== : ils se lèvent très tôt et rentrent tard. ==Avec une bicyclette==, ils pourraient ==y aller== plus facilement.
+Pour beaucoup d’entre eux, ==le collège est très loin== : ils se lèvent très tôt et rentrent tard. ==Avec une bicyclette, ils pourraient y aller plus facilement==.
 
-==Faites un don== à notre association ==pour leur offrir une bicyclette== !
+==Faites un don à notre association pour leur offrir une bicyclette== !
 
 **Question 6.** Qu’est-ce que cette association voudrait faire ?
 
@@ -2456,7 +2456,7 @@ Make a donation to our association so we can give them a bicycle!
 Résidence Bellevue
 Rue de l’Océan 25013 Mer Sur l’Isle
 
-==Facture== N°13
+Facture N°13
 Entreprise Jolifleur Bruxelles
 
 Désignation :
@@ -2610,7 +2610,7 @@ festival-arts-rue@mairie_tours.com
 
 Thierry,
 
-Peux-tu ==passer à la boulangerie== et ==prendre du pain pour le dîner== ?
+==Peux-tu passer à la boulangerie et prendre du pain pour le dîner ?==
 
 Bises.
 
@@ -2681,9 +2681,9 @@ Michèle.
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-« Sur le site Internet www.medico.fr, vous pouvez ==prendre rendez-vous== rapidement avec ==un professionnel de santé==.
+« Sur le site Internet www.medico.fr, vous pouvez ==prendre rendez-vous rapidement avec un professionnel de santé==.
 
-Vous pouvez aussi ==télécharger gratuitement== l’application sur votre téléphone et avoir ==une consultation vidéo de chez vous==. »
+Vous pouvez aussi ==télécharger gratuitement l’application sur votre téléphone et avoir une consultation vidéo de chez vous==. »
 
 **Question 2.** Qu’est-ce qu’on peut faire sur ce site Internet ?
 
@@ -2748,11 +2748,11 @@ You can also download the app to your phone free of charge and have a video cons
 
 ==Chère Mamie==,
 
-==Cet été==, ==j’ai pris le bateau== pour l’île d’Arz, ==en Bretagne==.
+==Cet été, j’ai pris le bateau pour l’île d’Arz, en Bretagne.==
 
 ==J’y ai fait du camping==, j’ai profité des belles plages et j’ai mangé des crêpes bretonnes délicieuses !
 
-==J’ai rencontré== Benjamin et ses copains. ==Nous avons fait du vélo== ensemble, c’était super !
+J’ai rencontré Benjamin et ses copains. ==Nous avons fait du vélo ensemble, c’était super !==
 
 Je t’embrasse !
 

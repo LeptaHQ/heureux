@@ -62,7 +62,7 @@ Compare *plutôt que* in Q36 with *non seulement… mais aussi* in Q33. In which
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’histoire des sociétés humaines tourne autour de la recherche d’un monde plus juste. Les idéologies religieuses et politiques ont toujours visé une certaine forme de justice et d’égalité. Les êtres humains ont besoin de donner un sens à leur existence, notamment sociale : ils se soucient forcément de la vie des autres et veulent trouver une raison d’être à l’état de la société. Aucune élite ne peut se contenter de posséder ==davantage d’argent ou de pouvoir que les autres== de façon explicitement arbitraire. De ce fait, l’organisation sociale est expliquée et ==justifiée par un discours sophistiqué==. Ce discours doit être ==un minimum plausible== et repose souvent sur ==un mélange de sincérité et d’hypocrisie==.
+L’histoire des sociétés humaines tourne autour de la recherche d’un monde plus juste. Les idéologies religieuses et politiques ont toujours visé une certaine forme de justice et d’égalité. Les êtres humains ont besoin de donner un sens à leur existence, notamment sociale : ils se soucient forcément de la vie des autres et veulent trouver une raison d’être à l’état de la société. ==Aucune élite ne peut se contenter de posséder davantage d’argent ou de pouvoir que les autres de façon explicitement arbitraire==. ==De ce fait, l’organisation sociale est expliquée et== ==justifiée par un discours sophistiqué==. Ce discours doit être ==un minimum plausible== et repose souvent sur ==un mélange de sincérité et d’hypocrisie==.
 
 **Question 39.** Qu'explique l'auteur sur les inégalités ?
 
@@ -91,9 +91,9 @@ The history of human societies revolves around the search for a fairer world. Re
 
 **A.** The historical search for justice does not establish that inequality is decreasing everywhere.
 
-**B.** The passage explains how people justify inequality, not how social structures produce it.
+**B.** *De ce fait* leads from an existing inequality to the story told to justify it. The author is explaining why people defend the gap, not how society created it.
 
-**C.** Sincerity is an ingredient of the justification, not a proposed way to fight injustice.
+**C.** *Sincérité* appears alongside *hypocrisie* in the arguments used to defend inequality. The author isn’t recommending sincerity as a way to fight it.
 
 **D.** People in power need a convincing explanation for why they have more than others. The writer says it often mixes *sincérité* with *hypocrisie*. Some of it may be sincere, but the rest can mislead. **An argument that sounds convincing yet misleads** is *un argument fallacieux*.
 
@@ -123,7 +123,7 @@ The history of human societies revolves around the search for a fairer world. Re
 <summary>Document et question</summary>
 
 La révolution numérique aura, selon le philosophe Michel Serres, des effets au moins aussi considérables qu’en leur temps l’invention de l’écriture, puis celle de l’imprimerie. Les notions de temps et d’espace en sont transformées et les façons d’accéder à la connaissance profondément modifiées.
-À cet égard, chaque grande rupture dans l’histoire de l’humanité conduit à ==priver l’homme de facultés== (« ==il perd== »), mais chaque révolution ==lui en apporte de nouvelles== (« ==il gagne== »). Pour chaque perte d’une part de ==mémoire et de capacité de traitement de l’information== liée à la diffusion des technologies numériques, l’homme gagne ==une possibilité nouvelle de mise en relation== (entre les individus et entre les savoirs) ainsi qu’==une faculté décuplée d’invention et de création==.
+À cet égard, ==chaque grande rupture dans l’histoire de l’humanité== conduit à ==priver l’homme de facultés== (« ==il perd== »), mais chaque révolution ==lui en apporte de nouvelles== (« ==il gagne== »). Pour chaque perte d’une part de ==mémoire et de capacité de traitement de l’information== liée à la diffusion des technologies numériques, l’homme gagne ==une possibilité nouvelle de mise en relation== (==entre les individus et entre les savoirs==) ainsi qu’==une faculté décuplée d’invention et de création==.
 
 **Question 38.** Sur quoi Michel Serres attire-t-il l'attention ?
 
@@ -155,7 +155,7 @@ In this respect, every major turning point in human history deprives people of s
 
 **B.** Connecting individuals and ideas does not imply that scientific research has become global.
 
-**C.** The means of accessing knowledge change; the author does not say that fundamental knowledge itself changes.
+**C.** In *les façons d’accéder à la connaissance*, it’s the ways of reaching knowledge that change. Serres doesn’t say the underlying facts or ideas have themselves been transformed.
 
 **D.** Writing and printing are historical comparisons, not examples of a campaign to preserve heritage.
 
@@ -184,7 +184,7 @@ In this respect, every major turning point in human history deprives people of s
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La bataille de Bouvines, remportée le 27 juillet 1214 par le roi de France Philippe Auguste sur un empereur allemand, est l’un des actes fondateurs de la dynastie capétienne et l’un des épisodes les plus célèbres du « roman national » français. Du XIIIe siècle à nos jours, elle a été à l’origine de multiples légendes que le spécialiste du monde médiéval, Dominique Barthélemy, confronte à la réalité des faits. À l’issue d’une enquête approfondie, il décrit un affrontement plus modeste et ==moins épique== que celui construit et enrichi au gré des ==nécessités politiques==. Ainsi, il nous invite à poursuivre la réflexion sur l’idée que ==les Français se font d’eux-mêmes==.
+La bataille de Bouvines, remportée le 27 juillet 1214 par le roi de France Philippe Auguste sur un empereur allemand, est l’un des actes fondateurs de la dynastie capétienne et l’un des épisodes les plus célèbres du ==« roman national » français==. Du XIIIe siècle à nos jours, elle a été à l’origine ==de multiples légendes== que le spécialiste du monde médiéval, Dominique Barthélemy, ==confronte à la réalité des faits==. À l’issue d’une enquête approfondie, il décrit ==un affrontement plus modeste et moins épique== que celui ==construit et enrichi au gré des nécessités politiques==. Ainsi, il nous invite à poursuivre la réflexion sur ==l’idée que les Français se font d’eux-mêmes==.
 
 **Question 37.** Selon l'article, que fait Dominique Barthélemy ?
 
@@ -213,7 +213,7 @@ The Battle of Bouvines, won on 27 July 1214 by the French king Philip Augustus a
 
 **A.** The dynasty gives the battle historical context; the study is not an account of the dynasty’s establishment.
 
-**B.** He compares several legends across centuries rather than tracing one medieval legend to its origin.
+**B.** Barthélemy compares *de multiples légendes* with what happened. He then asks what centuries of retelling reveal about the French, which goes beyond tracing the origin of a single story.
 
 **C.** The battle was *moins épique* than later accounts suggest. Why tell a grander story? The ending turns to the image *les Français se font d’eux-mêmes*. **The historian explores how those stories helped shape French identity.**
 
@@ -243,7 +243,7 @@ The Battle of Bouvines, won on 27 July 1214 by the French king Philip Augustus a
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-De nombreuses théories du complot circulent sur Internet. ==Plutôt que== de purement les contredire, la première saison de « Mécaniques du complotisme » — nouveau podcast de France Culture — en décortique ==l’origine et les ramifications==. Le présentateur, Roman Bornstein, nous explique : « Nous avons voulu autopsier un délire collectif et montrer qu’il ne s’agissait pas simplement de délires d’adolescents passionnés d’informatique dans une cave. Le complotisme n’est jamais innocent et son histoire explique beaucoup de notre époque ». En s’appuyant sur un site Internet de surveillance des théories du complot, il raconte ==leur propagation==, dans un discours efficace, mené à la manière d’un roman d’espionnage.
+De nombreuses théories du complot circulent sur Internet. ==Plutôt que de purement les contredire==, la première saison de « Mécaniques du complotisme » — nouveau podcast de France Culture — ==en décortique l’origine et les ramifications==. Le présentateur, Roman Bornstein, nous explique : « Nous avons voulu autopsier un délire collectif et montrer qu’il ne s’agissait pas simplement de délires d’adolescents passionnés d’informatique dans une cave. Le complotisme n’est jamais innocent et ==son histoire explique beaucoup de notre époque== ». En s’appuyant sur un site Internet de surveillance des théories du complot, ==il raconte leur propagation==, dans un discours efficace, mené à la manière d’un roman d’espionnage.
 
 **Question 36.** Quel est le but de cette émission sur le complotisme ?
 
@@ -276,7 +276,7 @@ Many conspiracy theories circulate online. Rather than simply refuting them, the
 
 **C.** The speaker quoted is the presenter; the description promises no interviews with people spreading theories.
 
-**D.** Bornstein rejects the notion that conspiracy thinking is simply a teenage pastime. Its prevalence among teenagers is not his subject.
+**D.** *Il ne s’agissait pas simplement de* rejects the narrow idea that this is just a teenage obsession. The presenter is tracing the history of conspiracy theories, not measuring how popular they are among teenagers.
 
 </details>
 
@@ -304,7 +304,7 @@ Many conspiracy theories circulate online. Rather than simply refuting them, the
 
 Côté BD
 Adaptée d’un polar de Pierre Siniac, la bande dessinée « Le secret de l’étrangleur » de Jacques Tardi est un succès sa version en feuilleton, cet été, sous la forme de cinq journaux, tirés à 50.000 exemplaires chacun, avait intrigué les premiers lecteurs, âgés de 15 à 35 ans.
-L’album, déjà vendu à 130.000 exemplaires, est remarquable par son originalité. En effet, il faut ==découper les dernières pages== du livre pour en connaître la fin sachant que ==plusieurs dénouements sont possibles==.
+L’album, déjà vendu à 130.000 exemplaires, est remarquable par son originalité. En effet, il faut ==découper les dernières pages du livre pour en connaître la fin== sachant que ==plusieurs dénouements sont possibles==.
 
 **Question 35.** Quelle est la particularité de cette BD ?
 
@@ -339,7 +339,7 @@ The book, which has already sold 130,000 copies, is notable for its originality.
 
 **C.** The endings are already in the book; the reader need not wait for a later publication.
 
-**D.** *“Plusieurs dénouements sont possibles”* means that **the author devised alternative endings**. Cutting the last pages reveals the different possibilities.
+**D.** A *dénouement* is how a story ends. *Plusieurs* tells us there’s more than one possible ending in the book. **The author has written different ways for the story to turn out.**
 
 </details>
 
@@ -365,7 +365,7 @@ The book, which has already sold 130,000 copies, is notable for its originality.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Une surenchère médiatique accable le tourisme d’activité sympathique, il devient une cible à abattre. Pourtant, depuis la généralisation des congés payés, le tourisme représente une expression positive de la société de consommation. Il a permis à des millions de personnes de visiter d’autres territoires. Il n’y a pas de « surtourisme ». Il n’y a que des personnes qui ne savent pas gérer les équilibres de leurs territoires. ==La cause ? L’appât du gain==. Tous les maillons de la chaîne sont concernés : élus qui votent des plans de développement massifs, professionnels qui veulent ==leur part du gâteau== sans penser à la saturation, habitants qui profitent de la flambée immobilière pour vendre leur bien ==à prix d’or==.
+Une surenchère médiatique accable le tourisme d’activité sympathique, il devient une cible à abattre. Pourtant, depuis la généralisation des congés payés, le tourisme représente une expression positive de la société de consommation. Il a permis à des millions de personnes de visiter d’autres territoires. Il n’y a pas de « surtourisme ». Il n’y a que des personnes qui ne savent pas gérer les équilibres de leurs territoires. ==La cause ? L’appât du gain==. ==Tous les maillons de la chaîne sont concernés== : ==élus qui votent des plans de développement massifs==, ==professionnels qui veulent leur part du gâteau sans penser à la saturation==, ==habitants qui profitent de la flambée immobilière pour vendre leur bien à prix d’or==.
 D’après lemonde.fr
 
 **Question 34.** Que déplore l'auteur de cet article ?
@@ -396,7 +396,7 @@ Escalating media criticism has turned tourism from a pleasant activity into a ta
 
 **A.** Media criticism frames the debate, but the author’s examples target the people who profit from overcrowding.
 
-**B.** *“La cause ? L’appât du gain”* identifies **financial self-interest**. Development plans, profits and property sales illustrate that motive across the sector.
+**B.** *L’appât du gain* means the lure of money. Businesses want *leur part du gâteau*, their share of the profits, and owners sell at sky-high prices. **The writer faults people throughout the tourism sector for putting profit ahead of what a place can cope with.**
 
 **C.** The author blames the decisions of officials, professionals and residents, not tourists’ disregard for the environment.
 
@@ -426,7 +426,7 @@ Escalating media criticism has turned tourism from a pleasant activity into a ta
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le désintérêt pour la lecture d’un grand nombre d’enfants a plusieurs facteurs d’explication. D’abord, beaucoup d’enfants délaissent la lecture quand ils s’aperçoivent que d’autres élèves sont meilleurs qu’eux. Ensuite, c’est lorsque l’on demande à l’enfant ==non seulement de déchiffrer mais aussi de comprendre==, qu’==il lâche prise==. ==Absence de compréhension rime en général avec manque de plaisir==. Selon certains psychologues, si les enfants peinent à comprendre, c’est parce qu’ils ont des lacunes de culture générale. Or, celle-ci s’acquiert justement en lisant.
+Le désintérêt pour la lecture d’un grand nombre d’enfants a plusieurs facteurs d’explication. D’abord, beaucoup d’enfants délaissent la lecture quand ils s’aperçoivent que d’autres élèves sont meilleurs qu’eux. Ensuite, c’est lorsque l’on demande à l’enfant ==non seulement de déchiffrer mais aussi de comprendre==, qu’==il lâche prise==. ==Absence de compréhension rime en général avec manque de plaisir==. Selon certains psychologues, ==si les enfants peinent à comprendre, c’est parce qu’ils ont des lacunes de culture générale==. Or, celle-ci s’acquiert justement en lisant.
 Comment sortir de ce cercle vicieux ? Les psychologues conseillent de mettre des livres en évidence à la maison et d’introduire, à l’école, des temps de lecture « plaisir », où chaque enfant peut se plonger dans l’ouvrage de son choix.
 
 **Question 33.** Selon ce texte, quelle est l'une des raisons qui découragent les enfants de lire ?
@@ -461,7 +461,7 @@ How can this vicious circle be broken? Psychologists recommend displaying books 
 
 **C.** Enjoyable reading periods at school are proposed as a remedy, not evidence that teaching methods cause the problem.
 
-**D.** Noticing that classmates are better readers does not mean those classmates tease anyone.
+**D.** Children may stop reading when they notice classmates doing better. That’s a comparison the children make themselves, not evidence that anyone mocked them.
 
 </details>
 
@@ -487,7 +487,7 @@ How can this vicious circle be broken? Psychologists recommend displaying books 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Mon souci a toujours été d’inciter mes étudiants à ne pas s’enfermer dans une seule vision du monde. Parce que finalement chacun vit dans sa prison. C’est à la fin de mon livre : « Il faut parler deux langues au moins pour savoir qu’on en parle une, que c’est une langue que l’on parle ». J’ai toujours dit à mes étudiants que le monde ne se limitait pas à notre manière de vivre. Accepter de n’exister qu’avec une langue, qu’avec une culture, c’est ==se priver de liberté==. En choisissant d’étudier une autre langue, on se donne une chance inouïe : tout d’un coup, on voit apparaître ==cette prison== dans laquelle on vivait ==sans forcément s’en rendre compte==.
+Mon souci a toujours été d’inciter mes étudiants à ==ne pas s’enfermer dans une seule vision du monde==. Parce que finalement chacun vit dans sa prison. C’est à la fin de mon livre : « Il faut parler deux langues au moins pour savoir qu’on en parle une, que c’est une langue que l’on parle ». J’ai toujours dit à mes étudiants que le monde ne se limitait pas à notre manière de vivre. ==Accepter de n’exister qu’avec une langue, qu’avec une culture, c’est se priver de liberté==. ==En choisissant d’étudier une autre langue==, on se donne une chance inouïe : tout d’un coup, ==on voit apparaître cette prison dans laquelle on vivait sans forcément s’en rendre compte==.
 
 **Question 32.** Qu'explique cette personne sur l'apprentissage d'une langue étrangère ?
 
@@ -516,7 +516,7 @@ I have always wanted to encourage my students not to shut themselves inside a si
 
 **A.** The speaker describes a change in perspective rather than an increase in the number of words known.
 
-**B.** The students need not move abroad; the point is to recognize the limits of their own cultural viewpoint.
+**B.** Here *prison* is a way of describing one’s own limited outlook. Students discover that limit by studying another language; they don’t have to move or settle abroad.
 
 **C.** *Cette prison* is a metaphor for the limits of seeing the world through just one language. *Sans forcément s’en rendre compte* means people may not even notice those limits. **Learning another language makes that hidden constraint visible.**
 
@@ -548,7 +548,7 @@ I have always wanted to encourage my students not to shut themselves inside a si
 <summary>Document et question</summary>
 
 Là où leurs prédécesseurs rêvaient d’un contrat à durée indéterminée, les Millennials (génération née entre 1980 et 2000) sont en quête d’expériences diversifiées. Beaucoup ont déjà connu le chômage et ont conscience de l’obsolescence de leurs compétences et de leur diplôme, d’où leur sentiment de n’avoir rien à perdre.
-L’heure n’est plus à la relation de ==subordination==, mais à la ==coopération==. Au quotidien, il y a de quoi déconcerter les managers... Un Millennial accepte qu’on lui explique ==le sens du travail== mais ==pas la manière== de le faire. Face à ces collaborateurs qui font rimer bien-être professionnel avec connexion, confiance, autonomie et flexibilité, il faut en finir avec le syndrome de la ==hiérarchie pyramidale==.
+==L’heure n’est plus à la relation de subordination, mais à la coopération==. Au quotidien, il y a de quoi déconcerter les managers... ==Un Millennial accepte qu’on lui explique le sens du travail mais pas la manière de le faire==. Face à ces collaborateurs qui font rimer bien-être professionnel avec connexion, confiance, autonomie et flexibilité, ==il faut en finir avec le syndrome de la hiérarchie pyramidale==.
 D’après lesechos.fr
 
 **Question 31.** Qu'apprend-on sur les Millennials dans le travail ?
@@ -578,13 +578,13 @@ The time for subordination is over; the time for cooperation has arrived. In eve
 
 **Answer: A**
 
-**A.** The shift from *“subordination”* to *“coopération”* **changes who decides how work is done**. Employees accept an explanation of the goal but want control over the method.
+**A.** A manager can explain the purpose of the job, *mais pas la manière de le faire*: the employee wants to choose how to do it. Moving from taking orders to working together **changes the balance of authority at work**.
 
 **B.** Wanting autonomy does not imply avoiding roles that carry responsibility.
 
 **C.** The text describes different expectations without comparing levels of motivation.
 
-**D.** Permanent contracts were the dream of the preceding generation; Millennials are said to seek varied experiences.
+**D.** *Leurs prédécesseurs* means the workers who came before them. They wanted permanent contracts, whereas the Millennials described here want varied experiences.
 
 </details>
 
@@ -612,7 +612,7 @@ The time for subordination is over; the time for cooperation has arrived. In eve
 <summary>Document et question</summary>
 
 LES REQUINS N’ONT PAS FINI DE NOUS SURPRENDRE !
-Tapis dans les fonds océaniques d’Amérique du Nord, les requins-houle possèdent une peau marron ou grisâtre à deux tons, l’un foncé et l’autre clair. Une équipe de chercheurs américains a découvert une molécule fabriquée exclusivement dans les zones claires de leur peau : elle absorbe la lumière bleue — la seule à subsister à une telle profondeur — pour émettre du vert. Les requins se parent alors, dans le noir des profondeurs, de ==motifs vert fluorescent== auxquels ils sont particulièrement sensibles. « Comme ==leur vision se limite précisément aux couleurs bleu et vert==, ce phénomène ==pourrait aider les individus à s’identifier== », présume Jason Crawford, de l’université de Yale.
+Tapis dans les fonds océaniques d’Amérique du Nord, les requins-houle possèdent une peau marron ou grisâtre à deux tons, l’un foncé et l’autre clair. Une équipe de chercheurs américains a découvert une molécule fabriquée exclusivement dans les zones claires de leur peau : ==elle absorbe la lumière bleue== — la seule à subsister à une telle profondeur — ==pour émettre du vert==. Les requins se parent alors, dans le noir des profondeurs, de ==motifs vert fluorescent auxquels ils sont particulièrement sensibles==. « Comme ==leur vision se limite précisément aux couleurs bleu et vert==, ==ce phénomène pourrait aider les individus à s’identifier== », présume Jason Crawford, de l’université de Yale.
 
 **Question 30.** Quelle hypothèse font les chercheurs sur les requins-houle ?
 
@@ -646,7 +646,7 @@ Lurking in the ocean depths off North America, swell sharks have brownish or gra
 
 **C.** Recognizing another shark does not establish that sharks normally travel in groups.
 
-**D.** The sharks can see *bleu et vert*, and their skin gives off green light. That makes the patterns visible to other sharks. *Pourrait aider les individus à s’identifier* suggests **the glow may help them recognize one another**.
+**D.** The sharks’ skin produces green patterns, and green is one of the two colours they can see. The patterns could therefore act as a visual signal. *Pourrait* means “could”: **recognising one another by that glow is the hypothesis**, not a proven fact.
 
 </details>
 
@@ -673,7 +673,7 @@ Lurking in the ocean depths off North America, swell sharks have brownish or gra
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Plus de 40% des espèces d’insectes sont en déclin et un tiers sont menacées. Leur taux de mortalité est huit fois plus rapide que celui des mammifères. À ce rythme, s’inquiètent les scientifiques, les insectes pourraient disparaître d’ici un siècle. Cette prévision est préoccupante car ils sont essentiels au bon fonctionnement de tous les écosystèmes. Ils pollinisent les plantes, recyclent les nutriments et servent de nourriture aux autres animaux. Leur disparition « aura des conséquences catastrophiques à la fois pour les écosystèmes de la planète et pour la survie de l’humanité ». « ==Si les modes de production alimentaire ne changent pas==, les insectes dans leur ensemble s’engageront sur la voie de l’==extinction== dans quelques décennies », écrivent les chercheurs.
+Plus de 40% des espèces d’insectes sont en déclin et un tiers sont menacées. Leur taux de mortalité est huit fois plus rapide que celui des mammifères. À ce rythme, s’inquiètent les scientifiques, ==les insectes pourraient disparaître d’ici un siècle==. Cette prévision est préoccupante car ils sont essentiels au bon fonctionnement de tous les écosystèmes. Ils pollinisent les plantes, recyclent les nutriments et servent de nourriture aux autres animaux. Leur disparition « aura des conséquences catastrophiques à la fois pour les écosystèmes de la planète et pour la survie de l’humanité ». « ==Si les modes de production alimentaire ne changent pas, les insectes dans leur ensemble s’engageront sur la voie de l’extinction== dans quelques décennies », écrivent les chercheurs.
 D’après lemonde.fr
 
 **Question 29.** D'après l'article, qu'est-ce qui est à l'origine de la disparition des insectes ?
@@ -704,7 +704,7 @@ More than 40% of insect species are in decline and a third are threatened. Their
 
 **A.** The researchers name food production, not changes in temperature or rainfall, as the factor that must change.
 
-**B.** The condition *“Si les modes de production alimentaire ne changent pas”* points to **how food is produced**. Farming methods are the closest match.
+**B.** The warning starts with *si*: insects are heading for extinction **if we keep producing food the same way**. Growing crops is part of food production, so *les méthodes de culture* is the closest match. The researchers don’t name any particular technique.
 
 **C.** Insects feed other animals, but that ecological role does not establish that birds are causing the decline.
 
@@ -734,7 +734,7 @@ More than 40% of insect species are in decline and a third are threatened. Their
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Au sein du groupe des 16 — un rassemblement regroupant syndicats enseignants et représentants de parents d’élèves — l’idée d’une ==journée de grève n’a pas fait l’unanimité==. Même si la dernière mobilisation a été bonne, les enseignants regardent désormais à deux fois dans leur portefeuille, avant de sacrifier une journée de salaire. « On a la crainte de ne pas être assez nombreux », reconnaît le co-secrétaire général du Syndicat national des enseignements au second degré. Résultat, ==une autre forme d’action== est à l’étude comme « Les jeudis de l’éducation » : un rendez-vous hebdomadaire qui associerait familles et enseignants autour d’une réflexion sur le devenir de l’école.
+Au sein du groupe des 16 — un rassemblement regroupant syndicats enseignants et représentants de parents d’élèves — l’idée d’une ==journée de grève n’a pas fait l’unanimité==. Même si la dernière mobilisation a été bonne, les enseignants regardent désormais à deux fois dans leur portefeuille, avant de sacrifier une journée de salaire. « ==On a la crainte de ne pas être assez nombreux== », reconnaît le co-secrétaire général du Syndicat national des enseignements au second degré. Résultat, ==une autre forme d’action est à l’étude== comme « Les jeudis de l’éducation » : ==un rendez-vous hebdomadaire qui associerait familles et enseignants== autour d’une réflexion sur le devenir de l’école.
 
 **Question 28.** Sur quoi les avis de ces acteurs de l'éducation divergent-ils ?
 
@@ -765,7 +765,7 @@ Within the Group of 16, a coalition of teachers’ unions and parent representat
 
 **B.** The passage identifies the unions involved but never debates what their professional role should be.
 
-**C.** The group questions the form of protest, not the substance of its demands.
+**C.** A strike and weekly meetings are two different ways of acting. *Une autre forme d’action* tells us it’s the format they’re reconsidering, not what they want to ask for.
 
 **D.** The future of schooling is a proposed discussion topic, not a disputed teaching method.
 
@@ -793,8 +793,8 @@ Within the Group of 16, a coalition of teachers’ unions and parent representat
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Prenant acte des bilans économiques moroses qui se succèdent, et plus particulièrement d’un résultat catastrophique pour le chiffre d’affaires des libraires l’an dernier — au point que l’on a même entendu un éditeur suggérer de mettre fin à cette authentique institution qu’est la rentrée littéraire en France… —, l’édition a décidé, cette année, d’opter pour la sobriété : ==524 nouveaux romans== paraîtront entre la mi-août et octobre parmi lesquels 336 romans français et 188 romans traduits.
-On est certes encore loin de la diète, et même de la simple frugalité, mais il s’agit tout de même de la rentrée française ==la plus modeste en nombre de titres depuis vingt ans==.
+Prenant acte des bilans économiques moroses qui se succèdent, et plus particulièrement d’un résultat catastrophique pour le chiffre d’affaires des libraires l’an dernier — au point que l’on a même entendu un éditeur suggérer de mettre fin à cette authentique institution qu’est la rentrée littéraire en France… —, ==l’édition a décidé, cette année, d’opter pour la sobriété== : ==524 nouveaux romans paraîtront== entre la mi-août et octobre parmi lesquels 336 romans français et 188 romans traduits.
+On est certes encore loin de la diète, et même de la simple frugalité, mais il s’agit tout de même de ==la rentrée française la plus modeste en nombre de titres depuis vingt ans==.
 
 **Question 27.** Quelle est la particularité de la nouvelle rentrée littéraire ?
 
@@ -828,7 +828,7 @@ The industry is hardly on a strict diet, or even showing much restraint, but it 
 
 **C.** The revealing comparison is *la plus modeste en nombre de titres depuis vingt ans*: this is the fewest titles in twenty years. The 524 novels are new releases, so **fewer books are due to come out**.
 
-**D.** Suggesting that the tradition be ended is not the same as refusing to participate this year.
+**D.** One publisher suggested ending the tradition altogether. That’s a suggestion about the future of the event, not a statement that the publisher won’t take part this year.
 
 </details>
 
@@ -856,7 +856,7 @@ The industry is hardly on a strict diet, or even showing much restraint, but it 
 <summary>Document et question</summary>
 
 LE PARTAGE, UN NOUVEAU MODE DE CONSOMMATION
-La consommation collaborative, basée sur l’échange, le partage, la location plutôt que la possession, n’est plus l’apanage de pionniers engagés. « Nous faisons face à ==un mouvement de fond==, analyse le sociologue Erwan Lecoeur. Partager n’est pas nouveau. Mais cet acte, longtemps le fait d’une minorité, est récupéré par des acteurs intermédiaires : entreprises, grandes associations, institutions. Par exemple, les parkings-relais se multiplient pour favoriser le covoiturage. De telles initiatives légitiment ces pratiques. » Faut-il y voir ==un effet de la crise== ? « ==Non==, répond cet observateur, la consommation collaborative vient juste conforter ==une nouvelle façon== d’appréhender la consommation. »
+La consommation collaborative, basée sur l’échange, le partage, la location plutôt que la possession, ==n’est plus l’apanage de pionniers engagés==. « Nous faisons face à ==un mouvement de fond==, analyse le sociologue Erwan Lecoeur. Partager n’est pas nouveau. Mais cet acte, longtemps le fait d’une minorité, est récupéré par des acteurs intermédiaires : entreprises, grandes associations, institutions. Par exemple, ==les parkings-relais se multiplient pour favoriser le covoiturage==. De telles initiatives légitiment ces pratiques. » Faut-il y voir un effet de la crise ? « Non, répond cet observateur, ==la consommation collaborative vient juste conforter une nouvelle façon d’appréhender la consommation==. »
 D’après lemonde.fr
 
 **Question 26.** Que constate Erwan Lecoeur sur la consommation collaborative ?
@@ -888,9 +888,9 @@ Collaborative consumption, based on exchange, sharing, and renting rather than o
 
 **A.** *“N’est plus”* rules out the idea that sharing still concerns only a few activists.
 
-**B.** What sharing reinforces is a new approach to consumption, not the established system.
+**B.** What follows *conforter* (“reinforce”) is *une nouvelle façon*, a new approach. That’s the opposite of reinforcing the existing system.
 
-**C.** *Un mouvement de fond* means a lasting trend. Places set up specifically for carpooling show that people are organizing their lives around sharing. **The service fits a wider change in how people consume.**
+**C.** What used to be a minority habit is now *un mouvement de fond*, a lasting trend. Even car parks are being set up for people to share rides. **Sharing rather than owning fits the way people increasingly want to consume.**
 
 **D.** Lecoeur explicitly answers *“Non”* when asked whether the economic crisis caused the change.
 
@@ -918,7 +918,7 @@ Collaborative consumption, based on exchange, sharing, and renting rather than o
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le son aigu des petites voix résonne au rythme des couverts. Chaque midi, les enfants de l’école maternelle Rochechouart à Paris s’asseyent autour des tables du restaurant scolaire avec une nouvelle habitude : trier leurs déchets à l’issue du déjeuner. Pour instaurer ce nouveau geste, les enfants ont appris ce qu’étaient les biodéchets. Ils deviennent ainsi des ==ambassadeurs du tri==. ==Les parents== risquent désormais de se faire ==rappeler à l’ordre== s’ils ne trient pas leurs déchets à la maison. Plus on vieillit, plus il est difficile de changer ses habitudes, d’où l’intérêt de commencer dès le plus jeune âge.
+Le son aigu des petites voix résonne au rythme des couverts. Chaque midi, les enfants de l’école maternelle Rochechouart à Paris s’asseyent autour des tables du restaurant scolaire avec une nouvelle habitude : ==trier leurs déchets à l’issue du déjeuner==. Pour instaurer ce nouveau geste, les enfants ont appris ce qu’étaient les biodéchets. ==Ils deviennent ainsi des ambassadeurs du tri==. ==Les parents risquent désormais de se faire rappeler à l’ordre s’ils ne trient pas leurs déchets à la maison==. Plus on vieillit, plus il est difficile de changer ses habitudes, d’où l’intérêt de commencer dès le plus jeune âge.
 
 **Question 25.** Que constate-t-on quand les enfants apprennent à trier leurs déchets ?
 
@@ -949,9 +949,9 @@ The high-pitched sound of little voices echoes in time with the clatter of cutle
 
 **B.** Lunch is when the routine is practiced, not something the children are said to anticipate eagerly.
 
-**C.** The example concerns the children’s parents, not older pupils.
+**C.** The writer mentions how hard it is to change habits as we grow older. But the people the children might correct are explicitly *les parents*, not older pupils.
 
-**D.** The children become *ambassadeurs du tri*. They even remind their parents to sort the rubbish when the adults forget. That’s what *rappeler à l’ordre* means here. **They encourage the people around them to follow their example.**
+**D.** At school the children learn to sort waste. At home it’s the parents who may *se faire rappeler à l’ordre*, be reminded to do it properly. **The children now encourage others to follow their example.**
 
 </details>
 
@@ -978,7 +978,7 @@ The high-pitched sound of little voices echoes in time with the clatter of cutle
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-C’est le défi quotidien du consommateur soucieux de son alimentation. Comment déchiffrer ce qui se cache derrière les sigles et les obscurs tableaux des étiquettes ? En France, l’État a bien décidé la mise en place d’un affichage simple, le Nutri-score, qui, avec ==une lettre et une couleur==, informe le consommateur sur ==la qualité nutritionnelle== d’un produit. Mais vous le verrez peu dans les rayons : son utilisation ==facultative== est basée sur le volontariat de l’industrie agroalimentaire.
+C’est le défi quotidien du consommateur soucieux de son alimentation. ==Comment déchiffrer ce qui se cache derrière les sigles et les obscurs tableaux des étiquettes== ? En France, l’État a bien décidé la mise en place d’==un affichage simple, le Nutri-score==, qui, ==avec une lettre et une couleur, informe le consommateur sur la qualité nutritionnelle d’un produit==. Mais vous le verrez peu dans les rayons : son utilisation facultative est basée sur le volontariat de l’industrie agroalimentaire.
 
 **Question 24.** Qu'apprend-on sur l'affichage du Nutri-score ?
 
@@ -1005,7 +1005,7 @@ This is the daily challenge for consumers who care about what they eat: how can 
 
 **Answer: B**
 
-**A.** *“Utilisation facultative”* means that displaying the label is optional.
+**A.** *Facultative* means optional. Although the government introduced the system, manufacturers choose whether to put it on their products.
 
 **B.** *Une lettre et une couleur* give shoppers a quick way to judge *la qualité nutritionnelle*. They no longer have to work through a table of figures to compare products. **That makes food labels easier to read.**
 
@@ -1038,7 +1038,7 @@ This is the daily challenge for consumers who care about what they eat: how can 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-En dix ans, ==le nombre de sources lumineuses sur la voie publique== — panneaux publicitaires, lampadaires — ==a progressé en France de 30 %==. Première conséquence de cette consommation électrique : 50 % de la population ==ne peut plus voir les étoiles==. Seconde conséquence : ==la disparition des papillons, moustiques et autres insectes==, qui tournent jusqu’à épuisement la nuit sous les lampadaires ou meurent grillés.
+==En dix ans, le nombre de sources lumineuses sur la voie publique== — panneaux publicitaires, lampadaires — ==a progressé en France de 30 %==. Première conséquence de cette consommation électrique : ==50 % de la population ne peut plus voir les étoiles==. Seconde conséquence : ==la disparition des papillons, moustiques et autres insectes==, qui tournent jusqu’à épuisement la nuit sous les lampadaires ou meurent grillés.
 
 **Question 23.** Que déplore l'auteur du texte ?
 
@@ -1067,7 +1067,7 @@ In ten years, the number of light sources in public spaces in France—advertisi
 
 **A.** The *nombre de sources lumineuses* on public streets has risen by 30%. Fewer visible stars and the loss of insects are the consequences the writer lists. **What the writer regrets is the increase in public lighting that caused them.**
 
-**B.** The insects are disappearing rather than multiplying.
+**B.** *Disparition* means insects are dying out. It’s the number of lights that has risen by 30%, not the number of insects.
 
 **C.** Advertising panels are listed as light sources, not as displays being removed.
 
@@ -1098,8 +1098,8 @@ In ten years, the number of light sources in public spaces in France—advertisi
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Faire des horaires à rallonge, venir travailler même malade… Depuis quelques années, le présentéisme — une présence excessive au travail — s’étend dans les entreprises. En cause : une idée typiquement française selon laquelle la valeur de son travail dépend du nombre d’heures qu’on y passe.
-Favorisé par la crainte de perdre son emploi, le présentéisme est un phénomène difficile à repérer, mais qui représente un vrai danger pour les salariés et les entreprises. Contrairement à ce que l’on croit souvent, un salarié ==trop présent== risque d’être ==moins efficace==, car ==il s’épuisera avec des horaires trop importants==, ==perdra sa concentration== et ==sera démotivé==.
+Faire des horaires à rallonge, venir travailler même malade… Depuis quelques années, ==le présentéisme — une présence excessive au travail== — s’étend dans les entreprises. En cause : une idée typiquement française selon laquelle la valeur de son travail dépend du nombre d’heures qu’on y passe.
+Favorisé par la crainte de perdre son emploi, le présentéisme est un phénomène difficile à repérer, mais qui représente un vrai danger pour les salariés et les entreprises. Contrairement à ce que l’on croit souvent, ==un salarié trop présent risque d’être moins efficace==, car ==il s’épuisera avec des horaires trop importants, perdra sa concentration et sera démotivé==.
 
 **Question 22.** Qu'apprend-on sur le présentéisme ?
 
@@ -1133,7 +1133,7 @@ Encouraged by the fear of losing one’s job, presenteeism is difficult to detec
 
 **C.** *“Difficile à repérer”* directly contradicts the claim that the behavior is easy to detect.
 
-**D.** Fear of losing a job encourages the behavior. That does not mean the behavior reduces employment.
+**D.** Notice the direction of the link: *la crainte de perdre son emploi* makes people stay at work too long. The author doesn’t say that staying longer causes job losses.
 
 </details>
 
@@ -1162,7 +1162,7 @@ Encouraged by the fear of losing one’s job, presenteeism is difficult to detec
 
 Paris, le 13 mars
 Madame, Monsieur,
-Ce courrier fait suite à mon achat d’un téléphone le 5 mars dernier. Après réflexion, je souhaiterais le rendre car j’ai finalement décidé d’acheter un appareil avec messagerie intégrée. ==Ainsi==, je vous prie de bien vouloir ==me restituer la somme de 80 euros==, correspondant à la somme versée le 5 mars par chèque. Dans l’attente de votre réponse, je vous transmets, Madame, Monsieur, mes meilleures salutations.
+Ce courrier fait suite à mon achat d’un téléphone le 5 mars dernier. Après réflexion, ==je souhaiterais le rendre== car j’ai finalement décidé d’acheter un appareil avec messagerie intégrée. Ainsi, je vous prie de bien vouloir ==me restituer la somme de 80 euros, correspondant à la somme versée le 5 mars== par chèque. Dans l’attente de votre réponse, je vous transmets, Madame, Monsieur, mes meilleures salutations.
 André Cellier
 
 **Question 21.** Quel est l'objet de la lettre de monsieur ?
@@ -1195,7 +1195,7 @@ André Cellier
 
 **A.** *Me restituer la somme de 80 euros* means “give me back the 80 euros.” It’s the money the customer paid for the item, so **the customer wants a refund**.
 
-**B.** The writer plans to buy a different device but does not ask the store to exchange phones.
+**B.** He explains that he’d prefer another phone, but that’s his reason for returning this one. What he actually asks the shop to give him is €80, not a replacement phone.
 
 **C.** The cheque describes the original payment method. No mailing arrangements are requested.
 
@@ -1225,7 +1225,7 @@ André Cellier
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-C’est une tendance qui a envahi Lyon ces derniers mois. ==Dorénavant==, les végétariens (voire végétaliens) peuvent sortir dans des restaurants et commander des plats originaux et goûteux. Terminé le remplacement des viandes par une poêlée de légumes sans âme. « Maintenant, un végétarien peut vraiment manger à Lyon qui a longtemps été une ville viandante ! Il existe de véritables alternatives aux plats carnés » assure Stéphanie Iguna, spécialiste des tendances en matière de nourriture à Lyon. Le point d’orgue de cette évolution réside probablement dans le succès du restaurant Culina Hortus, qui a ouvert il y a un peu plus d’un an. Ce ==restaurant gastronomique végétarien== pourrait concourir à l’obtention d’une étoile sans rougir. Un grand pas dans une ville qui ne jure ==historiquement== que par la cochonnaille.
+C’est une tendance qui a envahi Lyon ces derniers mois. ==Dorénavant, les végétariens (voire végétaliens) peuvent sortir dans des restaurants et commander des plats originaux et goûteux==. ==Terminé le remplacement des viandes par une poêlée de légumes sans âme==. « Maintenant, un végétarien peut vraiment manger à Lyon qui a longtemps été une ville viandante ! ==Il existe de véritables alternatives aux plats carnés== » assure Stéphanie Iguna, spécialiste des tendances en matière de nourriture à Lyon. Le point d’orgue de cette évolution réside probablement dans le ==succès du restaurant Culina Hortus==, qui a ouvert il y a un peu plus d’un an. Ce ==restaurant gastronomique végétarien== pourrait concourir à l’obtention d’une étoile sans rougir. Un grand pas dans une ville qui ==ne jure historiquement que par la cochonnaille==.
 
 **Question 20.** Que constate l'auteur concernant la nouvelle tendance dans la restauration lyonnaise ?
 
@@ -1256,7 +1256,7 @@ A trend has swept through Lyon in recent months. Vegetarians (and even vegans) c
 
 **B.** A vegetarian restaurant is described as a possible contender for a star, not as evidence of declining quality.
 
-**C.** The writer describes alternatives to a meat-loving tradition rather than its disappearance.
+**C.** *Alternatives aux plats carnés* means people now have options besides meat. Adding vegetarian choices doesn’t mean traditional dishes are disappearing.
 
 **D.** The quoted food specialist welcomes the change; no local critics voice hostility.
 
@@ -1284,7 +1284,7 @@ A trend has swept through Lyon in recent months. Vegetarians (and even vegans) c
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La ville de Clermont-Ferrand fait maintenant partie des « villes apprenantes » de l’UNESCO. Cette organisation apporte son aide aux projets pour ==une éducation de qualité tout au long de la vie==. Clermont-Ferrand devient ainsi la première cité française de cette association mondiale réunissant ==177 autres villes==, situées dans 41 pays, qui partagent leur expérience sur ce type d’apprentissage.
+==La ville de Clermont-Ferrand fait maintenant partie des « villes apprenantes » de l’UNESCO==. Cette organisation apporte son aide aux projets pour ==une éducation de qualité tout au long de la vie==. Clermont-Ferrand devient ainsi la première cité française de cette association mondiale réunissant 177 autres villes, situées dans 41 pays, ==qui partagent leur expérience sur ce type d’apprentissage==.
 
 **Question 19.** Que cherche à promouvoir la ville ?
 
@@ -1313,7 +1313,7 @@ The city of Clermont-Ferrand is now part of UNESCO’s “Learning Cities.” Th
 
 **A.** The cities share experience with one another, but they are not creating cultural venues.
 
-**B.** *“Une éducation de qualité tout au long de la vie”* means education throughout life. **Continuing education** expresses that aim.
+**B.** Clermont-Ferrand has joined a network that supports education *tout au long de la vie*, “throughout life”. Learning continues beyond the school years. **That’s what the city is promoting through continuing education.**
 
 **C.** The project concerns lifelong learning, with no objective of changing jobs or careers.
 
@@ -1348,7 +1348,7 @@ Agence Immo Paris
 Tél. : 01 48 55 21 36
 
 Chers locataires,
-Comme chaque année, nous vous demandons de bien vouloir ==nous adresser votre nouvelle attestation== d’assurance responsabilité civile locataire pour l’année à venir. Ce document nous permettra de mettre à jour votre dossier. Si toutefois vous nous l’avez ==déjà adressée==, merci de ne pas tenir compte de ce courrier. Vous remerciant par avance, nous vous prions d’accepter nos sincères salutations.
+Comme chaque année, ==nous vous demandons de bien vouloir nous adresser votre nouvelle attestation d’assurance responsabilité civile locataire== pour l’année à venir. ==Ce document nous permettra de mettre à jour votre dossier==. ==Si toutefois vous nous l’avez déjà adressée, merci de ne pas tenir compte de ce courrier==. Vous remerciant par avance, nous vous prions d’accepter nos sincères salutations.
 
 Aline Vaquet
 
@@ -1387,7 +1387,7 @@ Aline Vaquet
 
 **A.** *“Adresser”* here means to send a document. The agency is not notifying tenants of an address.
 
-**B.** The request to send a new insurance certificate, *“nous adresser votre nouvelle attestation,”* asks for **documentation to update the tenant’s file**.
+**B.** An *attestation d’assurance* is a certificate proving you have insurance. *Nous adresser* asks tenants to send it to the agency for their file. **The agency wants proof of cover**, and anyone who has already sent it needn’t do anything.
 
 **C.** The tenants are expected to have insurance already; the agency offers no new policy.
 
@@ -1417,10 +1417,10 @@ Aline Vaquet
 <details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-DU 4 AU 26 JUIN, ==VENEZ VISITER== LE ==SALON DE L’AGRICULTURE== À STRASBOURG
+DU 4 AU 26 JUIN, ==VENEZ VISITER LE SALON DE L’AGRICULTURE== À STRASBOURG
 
-==Ateliers== pour les adultes, balades avec des animaux pour les enfants.
-==Stands== de nourriture et boissons sur place.
+==Ateliers pour les adultes, balades avec des animaux pour les enfants==.
+==Stands de nourriture et boissons== sur place.
 Tarif spécial pour les groupes et enfants de moins de 12 ans.
 Informations sur salon-agriculture-strasbourg.fr
 
@@ -1456,11 +1456,11 @@ Information at salon-agriculture-strasbourg.fr.
 
 **A.** Children’s activities are part of the agricultural fair, not evidence of an amusement park.
 
-**B.** Special family-related admission rates do not amount to a prize trip.
+**B.** *Tarif spécial* is a reduced or special admission price for certain visitors. It’s not a chance to win a family holiday.
 
 **C.** A walk with animals is one fair activity; the venue is not described as a farm.
 
-**D.** The *“Salon de l’agriculture”* brings workshops, animal activities and food stands together at one fair. **A large exhibition captures the full event.**
+**D.** Here *salon* means a fair or exhibition. *Venez visiter* invites people to the whole agricultural fair, with workshops, animals and stands. **The offer is to visit a large exhibition**, not just one attraction.
 
 </details>
 
@@ -1485,9 +1485,9 @@ Information at salon-agriculture-strasbourg.fr.
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-La Ville de Paris lance un concours mondial de créations urbaines innovantes. Ouvert à tous, professionnel ou citoyen, du moment qu’un architecte est associé au projet, le concours a pour objectif d’imaginer le Paris de demain en innovant.
+La Ville de Paris ==lance un concours mondial de créations urbaines innovantes==. ==Ouvert à tous, professionnel ou citoyen, du moment qu’un architecte est associé au projet==, le concours a pour objectif d’==imaginer le Paris de demain== en innovant.
 
-« Faire autrement, explique l’adjoint en charge de l’urbanisme, c’est utiliser plus de matière grise pour consommer moins de matière première, sélectionner les bons matériaux, tendre vers le zéro déchet, produire localement, ==co-construire la ville avec les citoyens== en s’inspirant des ==idées des riverains==. »
+« Faire autrement, explique l’adjoint en charge de l’urbanisme, c’est utiliser plus de matière grise pour consommer moins de matière première, sélectionner les bons matériaux, tendre vers le zéro déchet, produire localement, ==co-construire la ville avec les citoyens en s’inspirant des idées des riverains==. »
 
 **Question 16.** Que propose la mairie de Paris ?
 
@@ -1516,7 +1516,7 @@ The City of Paris is launching a worldwide competition for innovative urban desi
 
 **Answer: A**
 
-**A.** Paris invites **professionals and residents to develop innovative designs with an architect**. *“Co-construire la ville avec les citoyens”* confirms the collaborative goal.
+**A.** *Co-construire* means building something together. Residents and professionals can enter the competition as long as an architect is involved. **Paris wants people to work together on new projects for the city.**
 
 **B.** Participants are asked to design projects, not simply comment on new buildings.
 
@@ -1549,7 +1549,7 @@ The City of Paris is launching a worldwide competition for innovative urban desi
 
 LA TROISIÈME ÉDITION DU GRAND CULTURO AURA LIEU LE PREMIER DIMANCHE DE MAI.
 
-Le Grand Culturo c’est l’échange entre particuliers de livres, de bandes dessinées, de disques, de DVD, de petits objets design, de jeux vidéo, d’affiches, de tableaux ou d’instruments de musique... ==Les échanges== se font ==sans intermédiaire== et ==sans argent==. Un rendez-vous culturel ouvert à tous et entièrement gratuit.
+Le Grand Culturo c’est ==l’échange entre particuliers== ==de livres, de bandes dessinées, de disques, de DVD==, de petits objets design, ==de jeux vidéo, d’affiches, de tableaux ou d’instruments de musique==... ==Les échanges se font sans intermédiaire et sans argent==. Un rendez-vous culturel ouvert à tous et entièrement gratuit.
 
 **Question 15.** Que peut-on faire à cet événement ?
 
@@ -1578,7 +1578,7 @@ The Grand Culturo is an exchange between individuals of books, comic books, reco
 
 **Answer: C**
 
-**A.** *“Sans argent”* excludes purchasing items, even at low prices.
+**A.** *Sans argent* means no money changes hands. Visitors get things by swapping, not by buying them at a discount.
 
 **B.** A wide variety of items is available for exchange, but rare collections are not advertised.
 
@@ -1610,7 +1610,7 @@ The Grand Culturo is an exchange between individuals of books, comic books, reco
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Attention : la bibliothèque sera ==fermée l’après-midi== pour un mois pendant les travaux. Les réservations de livres sont possibles en ligne sur labiblio.fr. Vous pouvez venir sur place ==seulement== pour chercher ou déposer vos livres ==entre 9 h et 12 h 30==. Les inscriptions ne seront pas possibles.
+Attention : ==la bibliothèque sera fermée l’après-midi pour un mois pendant les travaux==. Les réservations de livres sont possibles en ligne sur labiblio.fr. ==Vous pouvez venir sur place seulement pour chercher ou déposer vos livres entre 9 h et 12 h 30==. Les inscriptions ne seront pas possibles.
 La direction
 
 **Question 14.** Qu'est-ce qui est annoncé ?
@@ -1641,7 +1641,7 @@ Management
 
 **A.** The library will be *fermée l’après-midi*, closed in the afternoons. You can still return or collect books *entre 9 h et 12 h 30*. **The opening hours are changing temporarily**, not disappearing altogether.
 
-**B.** The notice gives no prices or change in fees.
+**B.** The numbers refer to the **length of the closure and the hours for visits**. The library doesn’t give a price or announce a fee change.
 
 **C.** The website is a way to reserve books, not a newly launched service.
 
@@ -1671,7 +1671,7 @@ Management
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Un projet surprenant : José, 13 ans, a gagné le Prix du Climat l’an dernier. Il a imaginé une banque écologique dans son pays. Si chaque mois, un enfant ==ramasse== une certaine quantité de ==déchets== (plastique, carton...), on lui donne une monnaie qu’il peut ==échanger contre de l’argent réel==.
+Un projet surprenant : José, 13 ans, a gagné le Prix du Climat l’an dernier. ==Il a imaginé une banque écologique== dans son pays. ==Si chaque mois, un enfant ramasse une certaine quantité de déchets== (plastique, carton...), ==on lui donne une monnaie qu’il peut échanger contre de l’argent réel==.
 
 **Question 13.** De quoi parle cet article ?
 
@@ -1702,7 +1702,7 @@ A surprising project: José, 13, won the Climate Prize last year. He came up wit
 
 **B.** Each child *ramasse* waste and gets a currency they can *échanger contre de l’argent réel*, exchange for real money. **Paying children for the waste they collect is José’s new way of encouraging recycling.**
 
-**C.** The conditional *“si”* explains how to earn a reward, not a requirement that children work.
+**C.** *Si* introduces the condition for getting the reward: a child who collects enough waste can earn money. It doesn’t say children have to work.
 
 **D.** The article presents a practical solution without describing the harm caused by waste.
 
@@ -1730,7 +1730,7 @@ A surprising project: José, 13, won the Climate Prize last year. He came up wit
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Vous travaillez à la mairie de Rouen, vous êtes musicien et ==vous jouez== d’un instrument depuis plusieurs années ? ==Rejoignez l’orchestre== des agents de la ville de Rouen ! ==Les répétitions== reprennent en septembre (à la fin des congés d’été) et ont lieu les jeudis entre 12h et 13h30 au conservatoire de la ville.
+Vous travaillez à la mairie de Rouen, ==vous êtes musicien== et ==vous jouez d’un instrument depuis plusieurs années== ? ==Rejoignez l’orchestre des agents de la ville de Rouen== ! ==Les répétitions reprennent en septembre== (à la fin des congés d’été) et ont lieu les jeudis entre 12h et 13h30 au conservatoire de la ville.
 
 **Question 12.** Qu'est-ce qui est proposé aux agents ?
 
@@ -1759,9 +1759,9 @@ Do you work for the City of Rouen? Are you a musician who has played an instrume
 
 **A.** A concert would have an audience; this invitation is to musicians for recurring rehearsals.
 
-**B.** *Rejoignez l’orchestre* means “join the orchestra.” The invitation asks what instrument you play and mentions rehearsals. **It’s asking you to become a member**, not to come and listen.
+**B.** *Rejoignez* means “join”. The city is looking for employees who already play an instrument and can attend rehearsals. **They’re invited to play in the municipal orchestra.**
 
-**C.** September is when rehearsals resume, not the start of music lessons.
+**C.** What starts again in September is *les répétitions*, rehearsals. The invitation is aimed at people who’ve already been playing for years.
 
 **D.** The conservatory is the rehearsal venue, not a place employees are invited to tour.
 
@@ -1823,7 +1823,7 @@ For information, call 06 35 75 67 80.
 
 **B.** *Étudiante* tells you who placed the ad. *Donne cours d’anglais* tells you what she offers: she gives English lessons. **She wants to teach a language**, not take lessons herself.
 
-**C.** *“Donne”* puts her in the teacher’s role, not the learner’s.
+**C.** *Étudiante* is her occupation, not what she wants to do in this ad. She *donne* (gives) lessons, whereas a learner would take them.
 
 **D.** The advertisement supplies a contact number for lessons, not a destination or travel plan.
 
@@ -1853,7 +1853,7 @@ For information, call 06 35 75 67 80.
 Nouveau message
 
 Bonjour Alice,
-Votre facture d’électricité du mois de novembre est disponible ==sur Internet==. Pour vous connecter à ==votre compte==, ==consulter et régler== votre facture, utilisez votre numéro de client et le mot de passe reçu par message téléphonique.
+==Votre facture d’électricité du mois de novembre est disponible sur Internet==. Pour ==vous connecter à votre compte==, ==consulter et régler votre facture==, utilisez votre numéro de client et le mot de passe reçu par message téléphonique.
 
 Cordialement.
 L’entreprise Electrica.
@@ -1891,7 +1891,7 @@ Electrica company.
 
 **A.** In *consulter et régler*, the two verbs mean “view” and “pay.” Since Alice can do both *sur Internet*, **she can pay her electricity bill online**.
 
-**B.** Alice is being asked to pay the company, not offered money back.
+**B.** With *régler votre facture*, money would go from Alice to the electricity company. A refund would go in the opposite direction.
 
 **C.** The email concerns a regular November bill and offers no discount.
 
@@ -1925,7 +1925,7 @@ Electrica company.
 Objet : Formation à l’informatique
 
 Mademoiselle Brun,
-Nous avons bien enregistré votre dossier en ligne. Pour votre participation à notre prochain stage de formation, ==nous vous attendons== donc le 12 octobre à 9 heures. Nous vous rappelons que ==la présentation de vos diplômes est obligatoire==.
+==Nous avons bien enregistré votre dossier en ligne==. Pour votre participation à notre prochain stage de formation, ==nous vous attendons donc le 12 octobre== à 9 heures. Nous vous rappelons que ==la présentation de vos diplômes est obligatoire==.
 
 Cordialement,
 Muriel Simonet
@@ -1964,7 +1964,7 @@ Muriel Simonet
 
 **A.** *La présentation de vos diplômes* means showing your diplomas, and *obligatoire* makes that a requirement. **She has to bring the documents with her**, even though she has already registered.
 
-**B.** The application has already been registered. The email requests no further confirmation.
+**B.** *Nous avons bien enregistré* means the office has already recorded her application. The message confirms it to her, not the other way round.
 
 **C.** Her online file is already recorded, and the only paperwork requested is proof of qualifications.
 
@@ -1995,7 +1995,7 @@ Muriel Simonet
 <summary>Document et question</summary>
 
 PREMIER FESTIVAL « TOUT EN MUSIQUE » DE STRASBOURG
-==Une compétition de danse traditionnelle== est organisée par la mairie de notre belle ville. Nous invitons les personnes intéressées à aller au centre culturel pour les ==inscriptions==. ==Les gagnants== partiront une semaine à Berlin.
+==Une compétition de danse traditionnelle== est organisée par la mairie de notre belle ville. Nous invitons les personnes intéressées à aller au centre culturel pour les inscriptions. ==Les gagnants partiront une semaine à Berlin==.
 
 **Question 8.** Qu'est-ce que cette affiche propose ?
 
@@ -2023,7 +2023,7 @@ A traditional dance competition is being organized by the town hall of our beaut
 
 **Answer: C**
 
-**A.** The town hall is the organizer, not the stated venue. Registration takes place at the cultural center.
+**A.** *Organisée par la mairie* tells us who is organising the competition. It doesn’t say the dancers will perform at the town hall.
 
 **B.** Berlin is a prize for winners, not the activity offered to all entrants.
 
@@ -2055,8 +2055,8 @@ A traditional dance competition is being organized by the town hall of our beaut
 <summary>Document et question</summary>
 
 Dimanche 21 mai,
-venez faire connaissance avec ==les habitants du quartier== !!
-L’association « Immeubles en fête » vous donne rendez-vous vers midi. Apportez ==un plat et une boisson== et ==partageons-les== ensemble !
+==venez faire connaissance avec les habitants du quartier== !!
+L’association « Immeubles en fête » vous donne rendez-vous ==vers midi==. ==Apportez un plat et une boisson et partageons-les ensemble== !
 Animation : Tennis de Table à 15 h, Place de la Victoire.
 
 **Question 7.** Qu'est-ce que l'association « Immeubles en fête » propose ?
@@ -2091,7 +2091,7 @@ Activity: table tennis at 3 p.m., Place de la Victoire.
 
 **B.** *Les habitants du quartier* are neighbours. In *partageons-les*, “let’s share them,” *les* refers to the food and drink everyone brings. **The neighbours are invited to share a meal.**
 
-**C.** Table tennis is on the program, but nobody is asked to enroll.
+**C.** The poster lists table tennis as entertainment at 3 p.m. The actual request, *apportez*, is to bring food and a drink, not to register for an activity.
 
 **D.** The invitation is about meeting residents, not touring their homes.
 
@@ -2120,7 +2120,7 @@ Activity: table tennis at 3 p.m., Place de la Victoire.
 <summary>Document et question</summary>
 
 Salut Samira,
-==La fête du cinéma== commence samedi prochain, ça t’intéresse ? Viens chez moi après le travail ==vendredi==, on choisira ==ce qu’on ira voir== samedi ou dimanche. Réponds-moi vite !
+==La fête du cinéma commence samedi prochain==, ça t’intéresse ? Viens chez moi après le travail vendredi, ==on choisira ce qu’on ira voir samedi ou dimanche==. Réponds-moi vite !
 Lali
 
 **Question 6.** Que veut faire Lali ?
@@ -2154,9 +2154,9 @@ Lali
 
 **B.** Friday’s visit is for choosing a film; there is no dinner invitation.
 
-**C.** Saturday and Sunday are possible screening days, not dates for a trip away.
+**C.** *Samedi ou dimanche* offers a choice of days to see a film. It doesn’t mean the friends plan to leave town for the weekend.
 
-**D.** The cinema festival and the plan to choose *“ce qu’on ira voir”* together point to **watching films over the weekend**.
+**D.** *Ce qu’on ira voir* means “what we’ll go and see”. Since *la fête du cinéma* starts on Saturday, what they’ll choose on Friday is a film. **Lali wants to go to the cinema with Samira over the weekend.**
 
 </details>
 
@@ -2182,7 +2182,7 @@ Lali
 <summary>Document et question</summary>
 
 Les silences du Général
-Découvrez les secrets de la vie du général de Gaulle sur Politike, ==la chaîne== de la vie politique française, ==vendredi à 20 h==. Un documentaire étonnant, suivi de ==la diffusion du film== L’Armée des ombres réalisé par Jean-Pierre Melville.
+Découvrez les secrets de la vie du général de Gaulle ==sur Politike, la chaîne de la vie politique française==, ==vendredi à 20 h==. ==Un documentaire étonnant, suivi de la diffusion du film== L’Armée des ombres réalisé par Jean-Pierre Melville.
 
 **Question 5.** Quel média va donner des informations sur de Gaulle ?
 
@@ -2214,7 +2214,7 @@ Discover the secrets of General de Gaulle’s life on Politike, the French polit
 
 **B.** A documentary and film scheduled in sequence are not newspaper articles.
 
-**C.** Radio has scheduled broadcasts, but the announced showing of a film points to a visual medium.
+**C.** A radio programme could also start at 8 p.m. What settles it is *suivi de la diffusion du film*: viewers will be able to watch a film straight after the documentary.
 
 **D.** *La chaîne* names a channel, and *vendredi à 20 h* gives the broadcast time. A documentary followed by *la diffusion du film* is **a television schedule**.
 
@@ -2243,7 +2243,7 @@ Discover the secrets of General de Gaulle’s life on Politike, the French polit
 <summary>Document et question</summary>
 
 Vous n’avez pas pu voyager pendant la grève ?
-Vous pouvez ==demander le remboursement== de votre billet de train sur notre site Internet à l’adresse : « www.montrain.fr ». Vous recevrez ==un virement== sur votre compte en banque. Pour un ==remboursement en espèces==, allez à un guichet dans une gare. Il n’y aura pas de ==remboursement== par chèques ou par carte bancaire.
+Vous pouvez ==demander le remboursement de votre billet de train sur notre site Internet== à l’adresse : « www.montrain.fr ». Vous recevrez ==un virement sur votre compte en banque==. ==Pour un remboursement en espèces, allez à un guichet dans une gare==. ==Il n’y aura pas de remboursement par chèques ou par carte bancaire==.
 
 **Question 4.** Quel est l'objectif de cette annonce ?
 
@@ -2277,7 +2277,7 @@ You can request a refund for your train ticket on our website at “www.montrain
 
 **C.** The instructions concern a ticket already bought, not changing a travel plan.
 
-**D.** *“Demander le remboursement”* and the choice of a transfer or cash explain **how passengers can recover their ticket money**.
+**D.** *Remboursement* means getting back money you’ve already paid. Passengers who couldn’t travel can apply online for a bank transfer or go to a station counter for cash. **Both instructions explain how to get the ticket money back.**
 
 </details>
 
@@ -2303,9 +2303,9 @@ You can request a refund for your train ticket on our website at “www.montrain
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Ne jetez pas== vos vieux jouets, livres, ou vêtements d’enfants !
-L’association « Un Noël pour tous » ==les offre en cadeau== à des enfants pour les fêtes de fin d’année.
-Vous pouvez ==les apporter== tous les mercredis matin à la mairie.
+==Ne jetez pas vos vieux jouets, livres, ou vêtements d’enfants== !
+L’association « Un Noël pour tous » ==les offre en cadeau à des enfants== pour les fêtes de fin d’année.
+==Vous pouvez les apporter== tous les mercredis matin à la mairie.
 
 **Question 3.** Que propose ce texte ?
 
@@ -2334,7 +2334,7 @@ You can bring them to the town hall every Wednesday morning.
 
 **Answer: B**
 
-**A.** Donors receive nothing in return, so this is not a book exchange.
+**A.** Books are only one of the things families can bring. *En cadeau* means a gift: the children receive the items without giving anything back.
 
 **B.** *Ne jetez pas* asks families to save things they no longer use. The association *les offre en cadeau*: it gives those items to children as presents. **The collection is a way to give children gifts.**
 
@@ -2366,8 +2366,8 @@ You can bring them to the town hall every Wednesday morning.
 <details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-Salut tout le monde, Camilo ==est né==.
-==Le bébé et la maman== vont bien. Ils vous attendent dans la ==chambre 335== au 3e étage.
+Salut tout le monde, ==Camilo est né==.
+==Le bébé et la maman vont bien==. Ils vous attendent dans la ==chambre 335 au 3e étage==.
 Gabin.
 
 **Question 2.** Où se trouvent probablement les personnes ?
@@ -2401,7 +2401,7 @@ Gabin.
 
 **B.** *Chambre 335* gives a room number, but it’s *est né* and the news about *le bébé et la maman* that tell us what kind of room. Visitors are coming to see a newborn and his mother, most likely **in a hospital maternity ward**.
 
-**C.** Hotels also have numbered rooms, but the newborn and the health update point to medical care rather than travel.
+**C.** *Chambre 335* could fit a hotel. But the visitors are being given news of a birth and the mother’s and baby’s health, not details of a trip. That makes a maternity ward more likely.
 
 **D.** An office would not explain why visitors are being directed to a room to see a mother and newborn.
 
@@ -2464,7 +2464,7 @@ Robert
 
 **A.** *“Marions-nous !”* means “Let’s get married!” Robert has already said he loves Sophie. These last words turn that declaration into **a proposal of marriage**.
 
-**B.** The compliments lead to a proposal, not encouragement to face a difficulty.
+**B.** *Tu es jolie, intelligente, merveilleuse* sounds encouraging on its own. The next two lines explain why Robert is praising Sophie: he loves her and wants to marry her.
 
 **C.** Robert speaks about love and marriage, not a job opening.
 

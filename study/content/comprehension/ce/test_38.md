@@ -64,9 +64,9 @@ Try writing a headline for Q25, Q35 and Q38. Could you defend every word of it? 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Treize jeunes cinéastes==, achevant leur formation dans les plus prestigieuses écoles d’animation, ont planché sur ==quelques vers de Paul Éluard==, livrant ==leur vision originale== de son univers poétique.
+Treize jeunes cinéastes, achevant leur formation dans les plus prestigieuses écoles d’animation, ont planché sur ==quelques vers de Paul Éluard==, livrant leur vision originale de son univers poétique.
 
-S’inscrivant ==dans la suite des programmes== de courts-métrages dédiés à Prévert et Apollinaire, ce nouveau florilège de la série « En sortant de l’école » ==met en lumière l’œuvre== d’un « apparenté surréaliste » dont la notoriété est souvent, hélas, réduite au seul – et incontournable – poème « ==Liberté== »… ==Sa délicatesse==, en amour comme en fantaisie, s’avère un combustible merveilleux pour de jeunes cinéastes.
+S’inscrivant dans la suite des programmes de courts-métrages dédiés à Prévert et Apollinaire, ==ce nouveau florilège de la série « En sortant de l’école » met en lumière l’œuvre d’un « apparenté surréaliste » dont la notoriété est souvent, hélas, réduite au seul – et incontournable – poème « Liberté »==… Sa délicatesse, en amour comme en fantaisie, s’avère un combustible merveilleux pour de jeunes cinéastes.
 
 **Question 39.** Selon cette critique, quel est l’apport de ce dernier ensemble de courts-métrages ?
 
@@ -133,13 +133,13 @@ Following programmes of short films devoted to Prévert and Apollinaire, this ne
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Une époque inimaginable pour un enfant d’aujourd’hui : ce temps où les parents n’avaient pas Internet et leur progéniture, pas de portable. Les parents les plus au fait s’informaient sur le monde ==une, voire deux fois par jour==.
+Une époque inimaginable pour un enfant d’aujourd’hui : ce temps où ==les parents n’avaient pas Internet et leur progéniture, pas de portable==. ==Les parents les plus au fait s’informaient sur le monde une, voire deux fois par jour==.
 
-==Maintenant== nous savons qu’il va mal tout le temps. ==Chaque seconde==, une mauvaise nouvelle tombe ==de l’autre bout du globe== dans notre smartphone.
+==Maintenant nous savons qu’il va mal tout le temps==. ==Chaque seconde, une mauvaise nouvelle tombe de l’autre bout du globe dans notre smartphone==.
 
-En quelques années, nous avons basculé dans un nouveau monde. Plus grand, immense même, tissé de rencontres improbables et d’opportunités fabuleuses, ==mais aussi== surpeuplé de contrées hostiles et de tribus numériques agressives.
+En quelques années, nous avons basculé dans un nouveau monde. Plus grand, immense même, tissé de rencontres improbables et d’opportunités fabuleuses, mais aussi surpeuplé de contrées hostiles et de tribus numériques agressives.
 
-Notre nouvelle vie est absolument excitante, vertigineuse même. Mais, justement, il tient à nous de ==dompter ce vertige==.
+Notre nouvelle vie est absolument excitante, vertigineuse même. Mais, justement, il tient à nous de dompter ce vertige.
 
 **Question 38.** Que constate ce journaliste ?
 
@@ -174,7 +174,7 @@ Our new life is tremendously exciting, dizzyingly so. But that’s precisely why
 
 **A.** The journalist mentions hostile online groups but also unexpected encounters and wonderful opportunities. Those mixed observations don’t establish that social relationships generally have deteriorated.
 
-**B.** The writer contrasts checking the news once or twice a day with receiving alerts *chaque seconde* from around the world. The key takes this wider, constant access as suggesting **more sources of information**. B is the closest option, not an exact restatement: one source could send many alerts, so frequency alone doesn’t prove a rise in the number of sources.
+**B.** News once arrived *“une, voire deux fois par jour”*; now it reaches a phone *“chaque seconde”* from around the world. **B is the closest description of this expanded access to information.** Still, the text directly establishes greater frequency and reach, not a count of sources: one outlet could send many alerts.
 
 **C.** Children appear to illustrate how unfamiliar the pre-Internet era would seem to them. There’s no assessment of screen use and child development.
 
@@ -209,7 +209,7 @@ Our new life is tremendously exciting, dizzyingly so. But that’s precisely why
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les champs de mise en œuvre des robots sont légion : production, services, gestion des données, vie urbaine, sécurité, loisirs, domotique… Leur arrivée donne lieu à des transformations inédites et à des problématiques nouvelles, souvent mythifiées. Un univers professionnel où tout serait régi par des robots ? Voilà qui est encore loin de la réalité. Si l’==automatisation== a fait disparaître des emplois, ==elle en a aussi créé d’autres==. ==Surtout==, elle ==a bouleversé le fonctionnement de l’entreprise==, faisant peser une forte pression sur les salariés, tenus de maintenir la continuité de la production dans des ==processus toujours plus complexes==.
+Les champs de mise en œuvre des robots sont légion : production, services, gestion des données, vie urbaine, sécurité, loisirs, domotique… Leur arrivée donne lieu à des transformations inédites et à des problématiques nouvelles, souvent mythifiées. Un univers professionnel où tout serait régi par des robots ? Voilà qui est encore loin de la réalité. ==Si l’automatisation a fait disparaître des emplois, elle en a aussi créé d’autres==. ==Surtout, elle a bouleversé le fonctionnement de l’entreprise==, ==faisant peser une forte pression sur les salariés==, ==tenus de maintenir la continuité de la production dans des processus toujours plus complexes==.
 
 **Question 37.** Qu’a permis l’informatisation ?
 
@@ -270,9 +270,9 @@ Robots are being used in many areas: production, services, data management, urba
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-On connaît Cézanne ==surtout pour ses paysages==, mais le Musée d’Orsay montre, pour la première fois, ==une partie méconnue== de l’œuvre de l’artiste. On y croisera ainsi ==le visage de son épouse==, seul motif autant étudié par le peintre que la montagne Sainte-Victoire.
+==On connaît Cézanne surtout pour ses paysages==, mais le Musée d’Orsay montre, pour la première fois, ==une partie méconnue de l’œuvre== de l’artiste. On y croisera ainsi ==le visage de son épouse, seul motif autant étudié par le peintre que la montagne Sainte-Victoire==.
 
-Au fil des versions, Hortense Fiquet devient l’objet d’une recherche plastique, de mise en scène et de ==géométrisation des formes==. Mais Cézanne peut aussi avoir ==le pinceau cruel==. Dès ses débuts, les figures de son père et de sa mère sont tourmentées. Lui-même ==se représente== à 27 ans, patibulaire, et le regard injecté de sang.
+Au fil des versions, Hortense Fiquet devient l’objet d’une recherche plastique, de mise en scène et de ==géométrisation des formes==. Mais ==Cézanne peut aussi avoir le pinceau cruel==. Dès ses débuts, ==les figures de son père et de sa mère sont tourmentées==. ==Lui-même se représente à 27 ans, patibulaire, et le regard injecté de sang==.
 
 À la fin de sa vie, Cézanne choisit des anonymes du monde rural. Ses tableaux ne sont alors qu’une autre forme de paysage.
 
@@ -307,7 +307,7 @@ Towards the end of his life, Cézanne chooses unnamed people from the countrysid
 
 **A.** Hortense Fiquet and the painter’s parents appear as subjects. There is no discussion of how other artists of his time influenced him.
 
-**B.** The exhibition moves from the familiar landscapes to *une partie méconnue*, a less familiar side of Cézanne’s work. The geometric treatment of his wife’s face and his unsparing self-portrait show **what makes his portraits distinctive**.
+**B.** Cézanne is known *surtout pour ses paysages*, mainly for landscapes. Here the subjects are faces. He studies his wife’s face as closely as a mountain, experiments with geometric shapes and even paints himself with bloodshot eyes. **The exhibition brings out his distinctive way of painting portraits.**
 
 **C.** Landscapes are the part of Cézanne’s work the public already knows. Even the closing comparison to a landscape describes paintings of people from the countryside.
 
@@ -344,9 +344,9 @@ Towards the end of his life, Cézanne chooses unnamed people from the countrysid
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-« Un produit qui ==ne s’userait pas== serait une tragédie pour les affaires », lisait-on dans une ancienne revue américaine. Des années plus tard, le concept d’obsolescence programmée n’a pas pris une ride ! Il s’agit pour les fabricants de ==réduire volontairement la durée de vie== ou d’emploi d’un produit afin d’en augmenter le ==taux de remplacement==. Ici se cache le cœur de la course à la consommation.
+« ==Un produit qui ne s’userait pas serait une tragédie pour les affaires== », lisait-on dans une ancienne revue américaine. Des années plus tard, le concept d’obsolescence programmée n’a pas pris une ride ! ==Il s’agit pour les fabricants de réduire volontairement la durée de vie ou d’emploi d’un produit afin d’en augmenter le taux de remplacement==. Ici se cache le cœur de la course à la consommation.
 
-Le bilan écologique est également sans appel : les matières que contiennent nos appareils finissent en grande partie en ==déchets incinérés ou enfouis==. L’exemple du téléphone portable en dit long : dans un rapport, une sénatrice souligne que « la conception des téléphones est délibérément défavorable au réemploi et au recyclage ».
+Le bilan écologique est également sans appel : ==les matières que contiennent nos appareils finissent en grande partie en déchets incinérés ou enfouis==. L’exemple du téléphone portable en dit long : dans un rapport, une sénatrice souligne que « ==la conception des téléphones est délibérément défavorable au réemploi et au recyclage== ».
 
 **Question 35.** Que constate ce journaliste à propos des articles proposés par les fabricants ?
 
@@ -375,11 +375,11 @@ The environmental verdict is equally clear: much of the material in our devices 
 
 **Answer: A**
 
-**A.** The article defines planned obsolescence as *réduire volontairement la durée de vie* so people replace products sooner. A describes **products wearing out after a time**. It’s the recorded answer and the closest match to that definition, though it leaves out the important fact that the shorter life is deliberate.
+**A.** *Réduire volontairement la durée de vie* means deliberately shortening a product’s useful life so people replace it sooner. **A describes the result: products wear out after a limited time.** That’s the main point about design. C is also supported, but describes the environmental consequence of throwing so many products away.
 
 **B.** The passage discusses what happens to discarded materials, but it doesn’t identify a danger to the health of people using these products.
 
-**C.** This is also supported. The author describes waste being burnt or buried and phones designed to be hard to reuse or recycle. **Environmental harm is a genuine second observation.** The key favours A because it describes the product lifespan at the centre of the article, but the broad question doesn’t rule out C.
+**C.** The author says discarded materials become *“déchets incinérés ou enfouis”* and describes phones designed against reuse and recycling. **Environmental harm is therefore supported too.** A fits the central definition of planned obsolescence more closely, but this broadly worded question does not clearly exclude C.
 
 **D.** Manufacturers want customers to replace products more frequently. A higher replacement rate tells us nothing about the price of each item.
 
@@ -412,9 +412,9 @@ The environmental verdict is equally clear: much of the material in our devices 
 
 La démocratie semble, dans son principe, une façon séduisante d’organiser le pouvoir dans une société. Le peuple se gouverne lui-même ou par ses représentants et chacun, étant à la fois gouverné et gouvernant, apprend à tenir compte de l’intérêt général aussi bien que de ses intérêts individuels.
 
-Un tel apprentissage n’a pas été facile : il a fallu ==beaucoup d’approximations et d’échecs== avant de parvenir aux démocraties actuelles. Face aux difficultés, ces constructions complexes et fragiles se sont montrées incroyablement résilientes, peut-être parce que leur légitimité s’enracine au plus profond des « passions du cœur de l’homme ».
+Un tel apprentissage n’a pas été facile : ==il a fallu beaucoup d’approximations et d’échecs avant de parvenir aux démocraties actuelles==. Face aux difficultés, ces constructions complexes et fragiles se sont montrées incroyablement résilientes, peut-être parce que leur légitimité s’enracine au plus profond des « passions du cœur de l’homme ».
 
-« ==Structurellement inachevée== », la démocratie surprend par sa capacité à se transformer tout en restant fidèle à son ambition première. En dépit des critiques et des attaques, elle a su évoluer ==au gré des siècles== et affronte ==aujourd’hui de nouveaux défis==. Polymorphe, elle diffère également selon les pays, chaque expérience nationale ou régionale étant le fruit d’une histoire qui dépend avant tout des peuples qui l’écrivent.
+« Structurellement inachevée », la démocratie surprend par sa capacité à se transformer tout en restant fidèle à son ambition première. En dépit des critiques et des attaques, ==elle a su évoluer au gré des siècles et affronte aujourd’hui de nouveaux défis==. Polymorphe, elle diffère également selon les pays, chaque expérience nationale ou régionale étant le fruit d’une histoire qui dépend avant tout des peuples qui l’écrivent.
 
 **Question 34.** Quelle est l’idée principale de cet article ?
 
@@ -479,9 +479,9 @@ This learning process has not been easy: it took many tentative attempts and fai
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le stress est ==l’ennemi numéro 1== du bien-être. Quand il prend le dessus, ==on perd sa motivation== et on manque continuellement d’énergie.
+Le stress est l’ennemi numéro 1 du bien-être. ==Quand il prend le dessus, on perd sa motivation et on manque continuellement d’énergie==.
 
-Les médecins sont formels : le stress est souvent à l’origine de dysfonctionnements physiques. C’est aussi une cause directe du vieillissement prématuré. Une personne stressée ==se replie sur elle-même== et renonce progressivement à profiter de certaines de ses capacités mentales. Voici comment ==canaliser ce stress== pour ==le transformer en énergie positive== : ==apprendre à bien respirer==, ne plus gaspiller ses forces à réfléchir aux actions du passé, changer les mauvaises habitudes et finalement ==savoir se ménager== au quotidien.
+Les médecins sont formels : le stress est souvent à l’origine de dysfonctionnements physiques. C’est aussi une cause directe du vieillissement prématuré. Une personne stressée se replie sur elle-même et renonce progressivement à profiter de certaines de ses capacités mentales. ==Voici comment canaliser ce stress pour le transformer en énergie positive== : apprendre à bien respirer, ne plus gaspiller ses forces à réfléchir aux actions du passé, changer les mauvaises habitudes et finalement savoir se ménager au quotidien.
 
 **Question 33.** Qu’apprend-on sur le stress dans cet article ?
 
@@ -545,9 +545,9 @@ Doctors are clear: stress often causes physical problems. It is also a direct ca
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les additifs et conservateurs, ces poudres de perlimpinpin, rendent appétissant un produit médiocre ==afin de mieux le vendre==. C’est le cas des colorants si la préparation est terne, des exhausteurs de goût de type glutamate si elle est fade, des agents de texture si elle est sans consistance, ou des arômes si elle est insipide ou a carrément mauvais goût.
+Les additifs et conservateurs, ces poudres de perlimpinpin, ==rendent appétissant un produit médiocre afin de mieux le vendre==. C’est le cas des colorants si la préparation est terne, des exhausteurs de goût de type glutamate si elle est fade, des agents de texture si elle est sans consistance, ou des arômes si elle est insipide ou a carrément mauvais goût.
 
-==On vous dit que== les conservateurs ou antioxydants (sorbates, nitrites, sulfites…) servent à vous protéger de possibles intoxications bactériennes, ==mais ils servent surtout== à ==prolonger les dates limites== de consommation, afin de laisser plus de temps aux industriels et aux supermarchés pour ==commercialiser== leur marchandise.
+==On vous dit que les conservateurs ou antioxydants== (sorbates, nitrites, sulfites…) ==servent à vous protéger de possibles intoxications bactériennes==, ==mais ils servent surtout à prolonger les dates limites de consommation==, ==afin de laisser plus de temps aux industriels et aux supermarchés pour commercialiser leur marchandise==.
 
 **Question 32.** Que dénonce l’auteur de l’article ?
 
@@ -580,7 +580,7 @@ You’re told that preservatives or antioxidants (sorbates, nitrites, sulphites 
 
 **B.** The issue is the explanation shoppers are given, not whether they can read the print on a label.
 
-**C.** Shoppers are told preservatives protect them from food poisoning. After *mais*, the author says the main benefit is more time for companies to sell their stock. **Presenting a commercial advantage as concern for the customer** is the hypocrisy the writer condemns.
+**C.** *On vous dit* introduces the reason shoppers hear: protection against food poisoning. *Mais ils servent surtout* introduces what the writer sees as the main purpose: a longer shelf life gives sellers more time to sell. **The writer objects to presenting a commercial advantage as concern for the customer.**
 
 **D.** Bacterial food poisoning is what preservatives are said to prevent. The author doesn’t describe an illness caused by the added substances themselves.
 
@@ -613,11 +613,11 @@ You’re told that preservatives or antioxidants (sorbates, nitrites, sulphites 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Quarante terrains de football. C’est la superficie que les forêts perdent chaque minute à travers le monde. ==La destruction de la forêt tropicale provoque== chaque année plus de rejets ==dans l’atmosphère que l’ensemble du secteur des transports==.
+Quarante terrains de football. C’est la superficie que les forêts perdent chaque minute à travers le monde. ==La destruction de la forêt tropicale provoque chaque année plus de rejets dans l’atmosphère que l’ensemble du secteur des transports==.
 
-L’imaginaire collectif rendrait volontiers le commerce du bois principal responsable de la déforestation, alors qu’il n’en est rien. L’acteur majeur de ce phénomène est l’agriculture, ==responsable à 80 %== des déboisements dans les zones tropicales. Le marché illégal du bois a aussi sa part de responsabilité. Il est un facteur déclenchant, et s’alimente des autres activités.
+L’imaginaire collectif rendrait volontiers le commerce du bois principal responsable de la déforestation, alors qu’il n’en est rien. L’acteur majeur de ce phénomène est l’agriculture, responsable à 80 % des déboisements dans les zones tropicales. Le marché illégal du bois a aussi sa part de responsabilité. Il est un facteur déclenchant, et s’alimente des autres activités.
 
-Quelque 1,6 milliard d’habitants ==dépendent directement des forêts==, et contribuent pourtant à sa raréfaction, voire à sa disparition.
+Quelque 1,6 milliard d’habitants dépendent directement des forêts, et contribuent pourtant à sa raréfaction, voire à sa disparition.
 
 **Question 31.** Selon cet article, sur quoi la déforestation a-t-elle un impact ?
 
@@ -688,7 +688,7 @@ Some 1.6 billion people depend directly on forests, yet they also contribute to 
 <summary>Document et question</summary>
 
 Chère Madame,
-Je vous remercie de votre commande, mais ==votre règlement ne couvre pas totalement le montant de votre achat==. Plutôt que de vous faire supporter des frais supplémentaires, je vous expédie votre colis dès aujourd’hui et ==je vous demande de me faire parvenir un chèque de 20 euros==, à réception.
+Je vous remercie de votre commande, mais ==votre règlement ne couvre pas totalement le montant de votre achat==. Plutôt que de vous faire supporter des frais supplémentaires, je vous expédie votre colis dès aujourd’hui et ==je vous demande de me faire parvenir un chèque de 20 euros, à réception==.
 Bien sincèrement.
 
 **Question 30.** Quel est l’objet de ce courriel ?
@@ -751,9 +751,9 @@ Yours sincerely.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-J’ai beau être un styliste très reconnu, je ne dirai jamais que j’ai créé la robe parfaite ! Je n’aime pas la perfection, ni les gens parfaits. Je hais que l’on me dise : « ==Oui, tout va très bien== ! », alors qu’il y a des problèmes.
+J’ai beau être un styliste très reconnu, je ne dirai jamais que j’ai créé la robe parfaite ! Je n’aime pas la perfection, ni les gens parfaits. Je hais que l’on me dise : « Oui, tout va très bien ! », alors qu’il y a des problèmes.
 
-Quand je suis arrivé à Paris, le mot que j’ai le plus entendu était « non ». J’aime vivre avec ce « non » car j’ai peur de la perfection. Elle est synonyme de fin puisque c’est ==le doute et l’insatisfaction== qui font ==revenir à l’atelier== et tout recommencer, ==tout améliorer==. Le « non » ne cache pas la réalité, et ==cela stimule==.
+Quand je suis arrivé à Paris, le mot que j’ai le plus entendu était « non ». J’aime vivre avec ce « non » car j’ai peur de la perfection. Elle est synonyme de fin puisque ==c’est le doute et l’insatisfaction qui font revenir à l’atelier et tout recommencer, tout améliorer==. ==Le « non » ne cache pas la réalité, et cela stimule==.
 
 D’après Madame Figaro
 
@@ -824,7 +824,7 @@ Adapted from Madame Figaro
 
 Serge Ravet est catégorique : « Demain, on étudiera dans un autre monde, un monde virtuel », affirme le directeur de l’Institut européen de l’e-learning, convaincu que les nouvelles technologies vont « révolutionner la manière d’apprendre et d’enseigner ».
 
-Avec l’e-learning (ou formation en ligne), l’étudiant devient effectivement ==acteur de sa formation==. Grâce aux ==outils de communication== – messagerie instantanée, tchat, visioconférence – et de collaboration – wikis, forums –, il peut entretenir une relation nouvelle avec ses professeurs. « Curieusement, la distance physique peut être un avantage car la technologie ==facilite les interactions==, signale Serge Ravet. Il est souvent ==moins intimidant== d’interpeller un prof derrière son écran qu’==en amphithéâtre== ! »
+==Avec l’e-learning (ou formation en ligne), l’étudiant devient effectivement acteur de sa formation==. Grâce aux outils de communication – messagerie instantanée, tchat, visioconférence – et de collaboration – wikis, forums –, il peut entretenir une relation nouvelle avec ses professeurs. « Curieusement, la distance physique peut être un avantage car ==la technologie facilite les interactions==, signale Serge Ravet. ==Il est souvent moins intimidant d’interpeller un prof derrière son écran qu’en amphithéâtre== ! »
 
 **Question 28.** Que constate-t-on au sujet des élèves qui suivent des cours en ligne ?
 
@@ -888,11 +888,11 @@ With e-learning, or online education, students do indeed take an active role in 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les publicités vantant les vertus supposées des produits alimentaires sur la santé seront soumises à des règles strictes. Les allégations liées à la santé se multiplient et sont de nature à ==tromper le public==, car des aliments sont présentés comme des antidotes.
+Les publicités vantant les vertus supposées des produits alimentaires sur la santé seront soumises à des règles strictes. Les allégations liées à la santé se multiplient et sont de nature à tromper le public, car des aliments sont présentés comme des antidotes.
 
-Ainsi, une marque de yaourts ==suggère les effets antibactériens== de son produit en montrant un enfant qui remet à la bouche ==son gâteau tombé dans le sable==.
+Ainsi, ==une marque de yaourts suggère les effets antibactériens de son produit en montrant un enfant qui remet à la bouche son gâteau tombé dans le sable==.
 
-==Ce spot a été interdit d’antenne==. Il serait criminel de ==laisser croire que l’aliment immunise l’enfant== alors qu’il vient d’un endroit qui pullule de bactéries.
+==Ce spot a été interdit d’antenne==. ==Il serait criminel de laisser croire que l’aliment immunise l’enfant== alors qu’il vient d’un endroit qui pullule de bactéries.
 
 **Question 27.** Pourquoi la publicité a-t-elle été interdite ?
 
@@ -960,9 +960,9 @@ The commercial was banned from the airwaves. It would be criminal to let viewers
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le lieu de travail doit-il être un espace où il faut ==en permanence== être souriant et heureux ? L’idée qu’il est essentiel de constamment se présenter ==sous son meilleur jour== est depuis longtemps ancrée dans les mentalités. Pour cette raison, les employeurs cherchent souvent comment faire pour stimuler le moral de leurs employés.
+Le lieu de travail doit-il être un espace où il faut en permanence être souriant et heureux ? ==L’idée qu’il est essentiel de constamment se présenter sous son meilleur jour== est depuis longtemps ancrée dans les mentalités. Pour cette raison, les employeurs cherchent souvent comment faire pour stimuler le moral de leurs employés.
 
-Il vient ==pourtant== d’être prouvé que cela était ==contre-productif== : s’autoriser à ne pas toujours être aimable peut mener les employés à faire ==moins d’erreurs== et à améliorer leurs capacités de communication.
+==Il vient pourtant d’être prouvé que cela était contre-productif : s’autoriser à ne pas toujours être aimable peut mener les employés à faire moins d’erreurs et à améliorer leurs capacités de communication==.
 
 **Question 26.** Quelle idée est remise en question par cet auteur ?
 
@@ -1026,7 +1026,7 @@ Yet this has just been shown to be counterproductive: allowing themselves not to
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La population d’insectes volants, essentiels aux écosystèmes, a diminué de plus de 75 % en près de trente ans en Allemagne ==sans que les scientifiques== ne parviennent à en déterminer la cause ==avec certitude==. Les chercheurs, qui ont mené leur étude dans des zones protégées en Allemagne depuis 1989, ==suspectent les pesticides agricoles== d’être responsables de ce phénomène préoccupant. Selon leurs conclusions publiées dans la revue Plos One, ce fort déclin a été observé ==quels que soient les changements météorologiques==, le type d’exploitation des sols ou les caractéristiques de l’habitat.
+La population d’insectes volants, essentiels aux écosystèmes, a diminué de plus de 75 % en près de trente ans en Allemagne ==sans que les scientifiques ne parviennent à en déterminer la cause avec certitude==. ==Les chercheurs, qui ont mené leur étude dans des zones protégées en Allemagne depuis 1989, suspectent les pesticides agricoles d’être responsables de ce phénomène préoccupant==. Selon leurs conclusions publiées dans la revue Plos One, ce fort déclin a été observé quels que soient les changements météorologiques, le type d’exploitation des sols ou les caractéristiques de l’habitat.
 
 **Question 25.** Quelle est la cause de la disparition des abeilles ?
 
@@ -1090,9 +1090,9 @@ The population of flying insects, which are essential to ecosystems, has fallen 
 
 Le festival Étonnants Voyageurs de Saint-Malo ouvrira ses portes vendredi 27 mai.
 
-Comme chaque année, ce rendez-vous soutenu par de nombreux sponsors réunit des écrivains du voyage. En revanche, la thématique qui, jusqu’à présent, était de rigueur, ==a été abandonnée== cette année.
+Comme chaque année, ce rendez-vous soutenu par de nombreux sponsors réunit des écrivains du voyage. En revanche, la thématique qui, jusqu’à présent, était de rigueur, a été abandonnée cette année.
 
-==Pas de pays à l’honneur, mais le monde==, car si l’identité propre à tout groupe humain n’est pas contestée, ==les frontières posent problème==. Quelle légitimité y a-t-il en effet à mettre en valeur un pays, alors que l’une des revendications de ces écrivains qui ont fondé le collectif « Pour une littérature voyageuse » est d’être ==citoyen du monde== ? C’est donc le rapport à la route qui est questionné cette année, ==sans souci de localisation précise==.
+==Pas de pays à l’honneur, mais le monde==, car si l’identité propre à tout groupe humain n’est pas contestée, ==les frontières posent problème==. Quelle légitimité y a-t-il en effet à mettre en valeur un pays, alors que ==l’une des revendications de ces écrivains qui ont fondé le collectif « Pour une littérature voyageuse » est d’être citoyen du monde== ? C’est donc le rapport à la route qui est questionné cette année, ==sans souci de localisation précise==.
 
 **Question 24.** Pourquoi le festival Étonnants Voyageurs a-t-il cessé de mettre un pays à l’honneur ?
 
@@ -1158,9 +1158,9 @@ No single country is being honoured. Instead, the focus is on the world, because
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Un salarié qui avale un sandwich devant l’écran ==en guise de pause déjeuner== offre à son employeur 128 heures de ==travail non rémunéré==, soit seize jours pleins, ont calculé des chercheurs britanniques.
+Un salarié qui avale un sandwich devant l’écran en guise de pause déjeuner offre à son employeur 128 heures de travail non rémunéré, soit seize jours pleins, ont calculé des chercheurs britanniques.
 
-Interrogés sur leurs motivations, ces salariés expliquent ==se sentir trop coupables== de s’arrêter de travailler. En ces temps de compétition exacerbée entre les salariés, ce ==serait interprété comme un manque d’efficacité==. Un médecin rappelle pourtant que « faire des pauses régulières, se lever et marcher aide à s’aérer l’esprit » pendant sa journée de travail. « Prendre une pause déjeuner prépare à une après-midi productive », poursuit-il.
+Interrogés sur leurs motivations, ==ces salariés expliquent se sentir trop coupables de s’arrêter de travailler==. ==En ces temps de compétition exacerbée entre les salariés, ce serait interprété comme un manque d’efficacité==. Un médecin rappelle pourtant que « faire des pauses régulières, se lever et marcher aide à s’aérer l’esprit » pendant sa journée de travail. « Prendre une pause déjeuner prépare à une après-midi productive », poursuit-il.
 
 D’après lexpress.fr
 
@@ -1228,9 +1228,9 @@ Adapted from lexpress.fr
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Pendant un an==, la journaliste allemande Greta Taubert a décidé de quitter la société de consommation ==sans quitter son appartement berlinois==. Pendant cette expérience, elle a bu, mangé, s’est habillée ==sans payer== : elle a échangé jupes et pantalons avec ses voisines, planté des légumes dans un jardin collectif. Pour ses vacances, elle est allée chez des amis en faisant de l’auto-stop.
+==Pendant un an==, la journaliste allemande Greta Taubert a décidé de quitter la société de consommation ==sans quitter son appartement berlinois==. Pendant cette expérience, ==elle a bu, mangé, s’est habillée sans payer== : elle a échangé jupes et pantalons avec ses voisines, planté des légumes dans un jardin collectif. Pour ses vacances, elle est allée chez des amis en faisant de l’auto-stop.
 
-« ==Aujourd’hui==, ==je suis contente de ne plus== vivre aussi radicalement, ==c’était difficile==, mais je cherche à intégrer dans mon quotidien ce que j’ai appris », explique-t-elle.
+« ==Aujourd’hui, je suis contente de ne plus vivre aussi radicalement, c’était difficile==, mais je cherche à intégrer dans mon quotidien ce que j’ai appris », explique-t-elle.
 
 **Question 22.** Selon ce texte, vivre en autarcie, est-ce possible ?
 
@@ -1297,7 +1297,7 @@ German journalist Greta Taubert decided to opt out of consumer society for a yea
 Parents mode d’emploi
 Série télévisée – du lundi au vendredi à 20 h 40
 
-Nous découvrons ==le quotidien== de Gaby et Isa, les personnages principaux, ==quadragénaires== d’aujourd’hui, qui cherchent un mode d’emploi pour être ==de bons parents== ! Ils essaient de contrôler la situation et seraient même prêts à nous donner des conseils, ==mais== comme tous les parents, ==ils font de grosses erreurs==… ce qui ==nous amuse et nous fait rire==, pour notre plus grand plaisir !
+Nous découvrons ==le quotidien de Gaby et Isa==, les personnages principaux, quadragénaires d’aujourd’hui, ==qui cherchent un mode d’emploi pour être de bons parents== ! Ils essaient de contrôler la situation et seraient même prêts à nous donner des conseils, ==mais comme tous les parents, ils font de grosses erreurs… ce qui nous amuse et nous fait rire==, pour notre plus grand plaisir !
 
 D’après www.elephant-groupe.com
 
@@ -1365,9 +1365,9 @@ Adapted from www.elephant-groupe.com
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Des études de marché récentes montrent que les frites signent leur grand retour. Leur cote de popularité ne se dément pas, mais elles doivent être préparées ==dans les règles de l’art== : pour des frites dorées, ==moelleuses dedans==, ==croustillantes dehors==, ==il faut les cuire deux fois, puis les frire en deux temps==.
+Des études de marché récentes montrent que les frites signent leur grand retour. Leur cote de popularité ne se dément pas, mais elles doivent être préparées dans les règles de l’art : ==pour des frites dorées, moelleuses dedans, croustillantes dehors, il faut les cuire deux fois, puis les frire en deux temps==.
 
-Si la Belgique et la France s’en disputent la paternité, ==on n’en a toujours pas trouvé l’origine==. Avec le bond spectaculaire du burger dont elles sont l’accompagnement idéal, les frites sont fortement consommées au restaurant.
+Si la Belgique et la France s’en disputent la paternité, on n’en a toujours pas trouvé l’origine. Avec le bond spectaculaire du burger dont elles sont l’accompagnement idéal, les frites sont fortement consommées au restaurant.
 
 **Question 20.** Que révèle cet article sur les frites ?
 
@@ -1430,11 +1430,11 @@ Although Belgium and France both claim to have invented them, their origins have
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le projet de tunnel sous l’Atlantique « Transatlantic » faisait croire à un train fantôme dans ==un faux tunnel==, mais ==une vraie campagne== de communication.
+Le projet de tunnel sous l’Atlantique « Transatlantic » faisait croire à un train fantôme dans un faux tunnel, mais une vraie campagne de communication.
 
-Tout le monde en a parlé : des affiches partout en France présentaient ce projet de tunnel qui mettrait New York à 8 heures de train de Paris. ==La plaisanterie== a bien fonctionné. Mais qui se cachait donc derrière ce projet ?
+Tout le monde en a parlé : des affiches partout en France présentaient ce projet de tunnel qui mettrait New York à 8 heures de train de Paris. La plaisanterie a bien fonctionné. Mais qui se cachait donc derrière ce projet ?
 
-Aujourd’hui, le publicitaire et son client, la SNCF, avouent tout en révélant qu’« ==on ne peut pas aller partout en train== ». C’est pourquoi « voyages SNCF » ==vend aussi== « de l’avion et des séjours », à New York notamment. En attendant, les deux plaisantins en ont fait rêver plus d’un.
+Aujourd’hui, le publicitaire et son client, la SNCF, avouent tout en révélant qu’« ==on ne peut pas aller partout en train== ». ==C’est pourquoi « voyages SNCF » vend aussi « de l’avion et des séjours »==, à New York notamment. En attendant, les deux plaisantins en ont fait rêver plus d’un.
 
 **Question 19.** Quel était le but de la SNCF en lançant cette campagne publicitaire ?
 
@@ -1500,11 +1500,11 @@ Now the advertiser and its client, the French rail company SNCF, are coming clea
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-« Beaucoup d’aliments pour enfants sont ==testés par des adultes== », explique le délégué régional du projet « DisMoiGoût ». Leur avis intéresse pourtant ceux qui cherchent à développer des gammes de produits dédiés aux petits.
+« Beaucoup d’aliments pour enfants sont testés par des adultes », explique le délégué régional du projet « DisMoiGoût ». Leur avis intéresse pourtant ceux qui cherchent à développer des gammes de produits dédiés aux petits.
 
-L’école agroalimentaire nantaise a ainsi entrepris de ==sonder les goûts des bambins== et leur perception des aliments. ==Objectif== : ==cerner plus subtilement leur profil alimentaire==.
+==L’école agroalimentaire nantaise a ainsi entrepris de sonder les goûts des bambins et leur perception des aliments==. ==Objectif : cerner plus subtilement leur profil alimentaire==.
 
-Les résultats de cette étude devraient permettre, ==à terme==, d’élaborer des produits bons pour leur santé, c’est-à-dire conformes aux recommandations du Programme national de nutrition, mais aussi bons pour leur goût.
+Les résultats de cette étude devraient permettre, à terme, d’élaborer des produits bons pour leur santé, c’est-à-dire conformes aux recommandations du Programme national de nutrition, mais aussi bons pour leur goût.
 
 **Question 18.** Quelle est la vocation du projet « DisMoiGoût » ?
 
@@ -1572,9 +1572,9 @@ The findings should eventually make it possible to develop products that are goo
 
 Le sport arrive largement en tête des nombreuses activités extrascolaires proposées aux 12-16 ans.
 
-Les parents se font ==une obligation sociale== d’inscrire leurs enfants à ces activités et de ==montrer aux autres== qu’ils sont de « ==bons parents== » qui veillent à l’épanouissement global de leurs enfants.
+==Les parents se font une obligation sociale d’inscrire leurs enfants à ces activités et de montrer aux autres qu’ils sont de « bons parents »== qui veillent à l’épanouissement global de leurs enfants.
 
-==Ils leur permettent ainsi== de se divertir, de se dépenser, et de s’initier à un sport individuel ou collectif. C’est également l’occasion pour les enfants de découvrir et d’accepter ==leurs propres limites==.
+Ils leur permettent ainsi de se divertir, de se dépenser, et de s’initier à un sport individuel ou collectif. C’est également l’occasion pour les enfants de découvrir et d’accepter leurs propres limites.
 
 **Question 17.** Qu’est-ce qui incite les parents à inscrire leurs enfants à des activités sportives ?
 
@@ -1643,9 +1643,9 @@ In doing so, they give their children a chance to have fun, burn off energy and 
 
 NATURE +
 
-Vous êtes-vous déjà promené en forêt ==après le coucher du soleil== ? C’est un moyen unique de redécouvrir la forêt autrement, d’écouter les oiseaux et le bruit des animaux, de reconnaître les arbres et les plantes ==par le toucher==. Vous serez accompagné d’==un guide== spécialiste de la région. Nature+ vous propose ==une promenade à pied ou à cheval==.
+Vous êtes-vous déjà ==promené en forêt après le coucher du soleil== ? ==C’est un moyen unique de redécouvrir la forêt autrement==, ==d’écouter les oiseaux et le bruit des animaux, de reconnaître les arbres et les plantes par le toucher==. ==Vous serez accompagné d’un guide spécialiste de la région==. Nature+ vous propose une promenade à pied ou à cheval.
 
-Il faut prévoir un vêtement chaud et ==une lampe de poche==. Vous pouvez réserver en ligne dès à présent.
+Il faut prévoir un vêtement chaud et une lampe de poche. Vous pouvez réserver en ligne dès à présent.
 
 **Question 16.** Que propose Nature+ ?
 
@@ -1678,7 +1678,7 @@ You’ll need to bring something warm to wear and a flashlight. You can book onl
 
 **A.** *Après le coucher du soleil* tells us when the outing takes place. It doesn’t say that anyone will sleep in the forest.
 
-**B.** A guide takes visitors through the forest after sunset. They listen for animals and identify plants by touch instead of relying on sight. **That unusual way of exploring a familiar place** explains *une visite originale*.
+**B.** The outing starts *après le coucher du soleil*, after sunset. With a guide, visitors listen for animals and identify plants *par le toucher*, by touch. **Exploring the forest through sound and touch rather than sight makes this an unusual tour.**
 
 **C.** Going on horseback may sound adventurous, but it’s just one way to take the *promenade*. There’s no programme of adventure training.
 
@@ -1712,9 +1712,9 @@ You’ll need to bring something warm to wear and a flashlight. You can book onl
 
 Chers collègues,
 
-Nous vous invitons à une rencontre sur le thème « Organisation et conduite de conférences internationales » ==les 3 et 4 mai== prochains. De nombreux spécialistes interviendront lors d’==ateliers en petits groupes==. ==Ce stage== n’est pas obligatoire mais il est ==fortement recommandé== aux collègues du service des relations internationales.
+Nous vous invitons à une rencontre sur le thème ==« Organisation et conduite de conférences internationales »== ==les 3 et 4 mai prochains==. ==De nombreux spécialistes interviendront lors d’ateliers en petits groupes==. ==Ce stage n’est pas obligatoire mais il est fortement recommandé aux collègues du service des relations internationales==.
 
-Vous obtiendrez ==le programme== sur simple demande auprès de Madame Dupré.
+Vous obtiendrez le programme sur simple demande auprès de Madame Dupré.
 
 Cordialement,
 La direction.
@@ -1755,7 +1755,7 @@ Management.
 
 **B.** *Internationales* describes the conferences that staff will learn to organize. The invitation gives dates but no destination or travel plans.
 
-**C.** Management calls the event *ce stage* and describes two days of workshops with specialists. **Learning how to run conferences in workshops is professional training.** That supports C for the invitation actually supplied. It never names Erasmus, so it cannot establish what that programme offers.
+**C.** The invitation calls the event *ce stage*, a training course. Specialists will run small-group workshops on organising conferences over two days. **Participants can receive professional training.** That answers the invitation on the page, but it never mentions Erasmus, the programme named in the question.
 
 **D.** The international relations department is the group especially encouraged to attend. No one is being offered a job or an overseas posting.
 
@@ -1786,9 +1786,9 @@ Management.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La loi interdit de mettre à disposition ==des mineurs== des appareils de bronzage. Nous avons envoyé trois jeunes filles, âgées de quinze ans, dans ==vingt-cinq solariums== (centres de bronzage). Elles disaient qu’elles souhaitaient faire des séances de bronzage.
+==La loi interdit de mettre à disposition des mineurs des appareils de bronzage==. Nous avons envoyé trois jeunes filles, âgées de quinze ans, dans ==vingt-cinq solariums== (centres de bronzage). Elles disaient qu’elles souhaitaient faire des séances de bronzage.
 
-Le bilan de leurs visites est affligeant : ==un seul centre a refusé== en expliquant que les bancs solaires sont interdits aux mineurs. ==Vingt-deux== n’ont même pas demandé l’âge de ces jeunes filles et étaient prêts à les accepter. Deux se sont renseignés sur leur âge, ajoutant que si leurs mères étaient d’accord, il n’y avait pas de problème. Or ==l’interdiction est totale==, même en cas d’accord parental.
+Le bilan de leurs visites est affligeant : ==un seul centre a refusé== en expliquant que les bancs solaires sont interdits aux mineurs. Vingt-deux n’ont même pas demandé l’âge de ces jeunes filles et étaient prêts à les accepter. Deux se sont renseignés sur leur âge, ajoutant que si leurs mères étaient d’accord, il n’y avait pas de problème. Or ==l’interdiction est totale, même en cas d’accord parental==.
 
 **Question 14.** Qu’apprend-on dans cet article ?
 
@@ -1856,9 +1856,9 @@ Message :
 
 Monsieur le Directeur,
 
-Conformément au devis (en pièce jointe) ==qui a reçu votre accord==, notre équipe interviendra le 20 juin prochain pour effectuer les opérations nécessaires dans l’aile droite du bâtiment principal de votre société.
+Conformément au devis (en pièce jointe) qui a reçu votre accord, notre équipe interviendra le 20 juin prochain pour effectuer les opérations nécessaires dans l’aile droite du bâtiment principal de votre société.
 
-Le chantier nécessite l’utilisation de ==produits à risque== et d’==un appareillage bruyant==. Pour la sécurité et le confort de votre personnel, ==il serait préférable== que les services du bâtiment concerné ==soient suspendus la journée du 20==.
+==Le chantier nécessite l’utilisation de produits à risque et d’un appareillage bruyant==. ==Pour la sécurité et le confort de votre personnel, il serait préférable que les services du bâtiment concerné soient suspendus la journée du 20==.
 
 Merci par avance de me faire part de votre avis sur ce point.
 
@@ -1938,7 +1938,7 @@ Head of Maintenance
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-On savait déjà que le chocolat était bon pour la tension. Les scientifiques affirment maintenant qu’« une consommation de chocolat ==pourrait être== une stratégie efficace de protection contre les rayons du soleil ». Pour cela, il n’est ==pas nécessaire== de recouvrir son corps de cacao : d’après les chercheurs, ==il suffirait de consommer trois carrés par jour== pour bénéficier des bienfaits du chocolat. Cela n’empêche pas de se protéger avec de ==la crème solaire== et d’avoir une bonne alimentation.
+On savait déjà que le chocolat était bon pour la tension. Les scientifiques affirment maintenant qu’« une consommation de chocolat pourrait être une stratégie efficace de protection contre les rayons du soleil ». Pour cela, il n’est pas nécessaire de recouvrir son corps de cacao : ==d’après les chercheurs, il suffirait de consommer trois carrés par jour pour bénéficier des bienfaits du chocolat==. ==Cela n’empêche pas de se protéger avec de la crème solaire== et d’avoir une bonne alimentation.
 
 **Question 12.** Que conseillent ces chercheurs ?
 
@@ -1999,7 +1999,7 @@ It was already known that chocolate was good for blood pressure. Scientists now 
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Au mois de mai, les élèves des classes de première du lycée Louise Michel partent une semaine en Angleterre. ==Pour payer une partie de leur voyage==, ils organisent samedi prochain un concours gastronomique ==dans le gymnase==. Venez ==voter pour le meilleur plat== ! Entrée : ==5 euros par personne==.
+Au mois de mai, les élèves des classes de première du lycée Louise Michel partent une semaine en Angleterre. ==Pour payer une partie de leur voyage, ils organisent samedi prochain un concours gastronomique== dans le gymnase. Venez voter pour le meilleur plat ! ==Entrée : 5 euros par personne==.
 
 **Question 11.** Qu’est-ce que les élèves de première veulent faire ?
 
@@ -2059,7 +2059,7 @@ In May, the second-to-last-year students at Lycée Louise Michel are going to En
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Quand vous cuisinez, prévoyez ==de grandes quantités== et préparez ainsi ==plusieurs repas en une fois==, ==c’est plus économique==. Pour ne pas manger le même plat deux fois de suite, ==congelez-en une partie== pour un autre jour.
+==Quand vous cuisinez, prévoyez de grandes quantités et préparez ainsi plusieurs repas en une fois, c’est plus économique==. Pour ne pas manger le même plat deux fois de suite, congelez-en une partie pour un autre jour.
 
 **Question 10.** Que propose ce livre ?
 
@@ -2121,11 +2121,11 @@ When you cook, plan to make large quantities so you can prepare several meals at
 
 Studio Céline
 
-L’école de danse « Studio Céline » ==ouvre ses portes au public== le 16 septembre.
+L’école de danse « Studio Céline » ouvre ses portes au public le 16 septembre.
 
-C’est ==GRATUIT== : ==venez essayer nos cours toute la journée==.
+C’est GRATUIT : ==venez essayer nos cours toute la journée==.
 
-Au programme : ==salsa==, ==tango==, danse moderne et un goûter (boissons et gâteaux) !
+Au programme : salsa, tango, danse moderne et un goûter (boissons et gâteaux) !
 
 **Question 9.** Que propose ce centre ?
 
@@ -2196,7 +2196,7 @@ On the programme: salsa, tango, modern dance and an afternoon snack with drinks 
 
 Chers étudiants,
 
-Nous avons le plaisir de vous informer que notre centre vous offre ==moins 10 % sur le prix== de ses cours de français. Vous pouvez bénéficier de cette offre spéciale pour ==un stage d’une ou plusieurs semaines de juin à septembre==.
+Nous avons le plaisir de vous informer que ==notre centre vous offre moins 10 % sur le prix de ses cours de français==. ==Vous pouvez bénéficier de cette offre spéciale pour un stage d’une ou plusieurs semaines de juin à septembre==.
 
 Vous trouverez le calendrier et le programme des formations sur notre site : www.coursdefrancais.org
 
@@ -2272,7 +2272,7 @@ The course coordinator
 
 Bonjour,
 
-==Votre colis vous attend dans votre magasin pendant sept jours==. Allez ==à l’accueil== où vous présenterez ==ce courriel==. ==Si vous n’avez pas le temps== de passer, vous pouvez demander ==un envoi à domicile== sur www.envoyez-moi.com
+==Votre colis vous attend dans votre magasin pendant sept jours==. Allez à l’accueil où vous présenterez ce courriel. Si vous n’avez pas le temps de passer, vous pouvez demander un envoi à domicile sur www.envoyez-moi.com
 
 Merci pour votre confiance.
 
@@ -2346,7 +2346,7 @@ De : cannelle@lilo.com
 
 Salut Elke,
 
-C’est bientôt la fête de nos 20 ans de mariage ! Beaucoup d’invités viendront ==avec leurs enfants==. Comme ==tu adores les petits==, ==pourrais-tu t’occuper d’eux en journée== ? ==Quand ils seront couchés==, nous pourrons danser tous ensemble !
+C’est bientôt la fête de nos 20 ans de mariage ! ==Beaucoup d’invités viendront avec leurs enfants==. ==Comme tu adores les petits, pourrais-tu t’occuper d’eux en journée== ? ==Quand ils seront couchés==, nous pourrons danser tous ensemble !
 
 Merci, bisous.
 
@@ -2421,13 +2421,13 @@ Cannelle
 <details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-==Salon gastronomique== le 17 mars.
+Salon gastronomique le 17 mars.
 
-Venez à la rencontre des agriculteurs, producteurs et ==chefs de votre région== !
+Venez à la rencontre des ==agriculteurs, producteurs et chefs de votre région== !
 
-Vous pourrez discuter avec eux et ==goûter leurs délicieux produits== : ==pommes, fromages, beurre, miel==, etc. !
+Vous pourrez discuter avec eux et ==goûter leurs délicieux produits : pommes, fromages, beurre, miel==, etc. !
 
-Participez au ==concours de la meilleure recette== !
+Participez au concours de la meilleure recette !
 
 **Question 5.** Qu’est-ce qu’on peut faire dans ce salon ?
 
@@ -2493,9 +2493,9 @@ Enter the competition for the best recipe!
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Des élèves français ont envoyé un message sur Internet afin de recevoir des cartes postales ==du monde entier==. Ils ont reçu 8 000 réponses.
+Des élèves français ont envoyé un message sur Internet afin de recevoir des cartes postales du monde entier. Ils ont reçu 8 000 réponses.
 
-L’instituteur explique : « ==En classe==, les élèves cherchent ==d’où viennent les cartes== et ils découvrent ==des capitales et des pays==. »
+L’instituteur explique : « En classe, ==les élèves cherchent d’où viennent les cartes et ils découvrent des capitales et des pays==. »
 
 **Question 4.** Qu’est-ce que ces élèves font avec les cartes postales ?
 
@@ -2633,7 +2633,7 @@ Nouveau message
 
 Mathilde,
 
-Je t’attends ==devant l’entrée du stade== rue Victor Hugo. ==Fais vite==, ==le match va commencer== !
+Je t’attends ==devant l’entrée du stade== rue Victor Hugo. Fais vite, ==le match va commencer== !
 
 Laura
 
@@ -2705,13 +2705,13 @@ Objet : Nouveau message
 
 Message :
 
-Salut Justine,
+==Salut Justine==,
 
-Est-ce que tu es ==libre samedi== ? ==J’organise une soirée pour mes 25 ans==. Ce sera ==chez moi à partir de 20 h==. Il y aura de la musique et on pourra danser.
+Est-ce que tu es libre samedi ? ==J’organise une soirée pour mes 25 ans==. Ce sera chez moi à partir de 20 h. ==Il y aura de la musique et on pourra danser==.
 
-Bastien
+==Bastien==
 
-PS : Est-ce que tu pourrais ==apporter un gâteau== ?
+PS : ==Est-ce que tu pourrais apporter un gâteau== ?
 
 **Question 1.** À quoi Delphine invite-t-elle Antoine ?
 

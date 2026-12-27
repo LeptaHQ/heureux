@@ -66,7 +66,7 @@ For Q31 and Q38, imagine a free exhibition of ancient graffiti. Whose work goes 
 
 Depuis l’adolescence, je fréquente assidûment les dictionnaires.
 
-Chaque fois que ==je bute sur un mot==, que je suis dans le flou culturel, ils m’apportent la réponse et ==ouvrent de nouveaux horizons à ma curiosité en me renvoyant souvent à d’autres ouvrages==. J’en possède une centaine et chacun est une bibliothèque à lui seul. Tous sont autant de béquilles de ma culture. Par exemple, quand vous cherchez le mot juste, rien de tel qu’un dictionnaire des synonymes ! On ouvre un dictionnaire pour se renseigner sur une question précise ==comme on lirait la notice== d’un produit pharmaceutique destiné à soigner ceci ou cela. C’est le self-service de la pensée !
+Chaque fois que je bute sur un mot, que je suis dans le flou culturel, ==ils m’apportent la réponse et ouvrent de nouveaux horizons à ma curiosité en me renvoyant souvent à d’autres ouvrages==. J’en possède une centaine et chacun est une bibliothèque à lui seul. Tous sont autant de béquilles de ma culture. Par exemple, quand vous cherchez le mot juste, rien de tel qu’un dictionnaire des synonymes ! On ouvre un dictionnaire pour se renseigner sur une question précise comme on lirait la notice d’un produit pharmaceutique destiné à soigner ceci ou cela. C’est le self-service de la pensée !
 Jean-Claude Siméon, éditeur
 
 **Question 39.** Pourquoi Jean-Claude Siméon aime-t-il les dictionnaires ?
@@ -135,9 +135,9 @@ Jean-Claude Siméon, publisher
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les tagueurs (1) pourront en prendre de la graine. ==Ils n’ont rien inventé==. Universelle, l’envie de laisser une trace de son passage ou d’apostropher l’autre à travers les siècles. Alix Barbet, fondatrice du Centre d’étude des peintures murales gallo-romaines, en apporte une preuve éclatante en explorant les tags (2) d’il y a… ==deux mille ans==.
+Les tagueurs (1) pourront en prendre de la graine. Ils n’ont rien inventé. Universelle, l’envie de laisser une trace de son passage ou d’apostropher l’autre à travers les siècles. Alix Barbet, fondatrice ==du Centre d’étude des peintures murales gallo-romaines==, en apporte une preuve éclatante ==en explorant les tags (2) d’il y a… deux mille ans==.
 
-Ces témoignages fragiles constituent, selon l’auteur, ==un matériau archéologique== d’autant plus exceptionnel qu’ils sont « tout ce qui nous reste de l’humeur, de l’écriture et du langage quotidien, ==des petites gens== pour la plupart, et qui contrebalance la vision que l’on pourrait avoir de la culture gallo-romaine dans les provinces à travers ==les documents officiels== qui nous sont parvenus. »
+Ces témoignages fragiles constituent, selon l’auteur, un matériau archéologique d’autant plus exceptionnel qu’ils sont « ==tout ce qui nous reste de l’humeur, de l’écriture et du langage quotidien, des petites gens pour la plupart==, et qui contrebalance la vision que l’on pourrait avoir de la culture gallo-romaine dans les provinces à travers les documents officiels qui nous sont parvenus. »
 
 (1) Tagueur : personne qui dessine des tags, graffiteur.
 (2) Tag : signature codée formant un dessin d’intention décorative sur une surface (mur, voiture de métro…) ; graffiti.
@@ -213,9 +213,9 @@ The author sees these fragile traces as exceptional archaeological evidence beca
 
 La bioéthique fait l’objet d’une polémique qui confronte deux écoles.
 
-==Pour la première==, composée de chercheurs et de rationalistes, le progrès scientifique ne saurait être limité. La recherche entraînera l’éradication des maladies génétiques et permettra même de les prévoir. On en viendra à un eugénisme contrôlé qui améliorera l’espèce humaine et les dépenses de santé publique ==seront allégées==.
+Pour la première, composée de chercheurs et de rationalistes, le progrès scientifique ne saurait être limité. La recherche entraînera l’éradication des maladies génétiques et permettra même de les prévoir. On en viendra à un eugénisme contrôlé qui améliorera l’espèce humaine et les dépenses de santé publique seront allégées.
 
-==La seconde école==, des philosophes ou des ecclésiastiques, affirme ==ses craintes== en ce qui concerne la pratique d’un eugénisme scientifique : il permettra la sélection efficace des embryons et ouvrira de plus en plus largement ==ses critères de choix== à ==des exigences non pathologiques==. Pour eux, il est impossible de déterminer les tares inconciliables avec l’humain, puisque certains individus en ont fait l’origine même de leur génie.
+==La seconde école, des philosophes ou des ecclésiastiques, affirme ses craintes en ce qui concerne la pratique d’un eugénisme scientifique== : ==il permettra la sélection efficace des embryons et ouvrira de plus en plus largement ses critères de choix à des exigences non pathologiques==. Pour eux, il est impossible de déterminer les tares inconciliables avec l’humain, puisque certains individus en ont fait l’origine même de leur génie.
 
 **Question 37.** Sur quoi portent les réserves des partisans de la seconde école ?
 
@@ -252,7 +252,7 @@ The second group, philosophers or members of the clergy, voices fears about the 
 
 **C.** The money mentioned is spending on public health. Neither side says who should pay for research or how that money should be raised.
 
-**D.** The worry is that selection could start with disease and gradually extend to traits that have nothing to do with illness. Who gets to label a trait undesirable if it might even be the source of someone’s genius? **That move beyond medical criteria is the potential abuse** meant by *dérives*.
+**D.** *Des exigences non pathologiques* means criteria unrelated to disease. The second group fears that embryo selection will expand beyond preventing illness to choosing other traits. **That widening of selection criteria is the potential abuse**, not the development of medical treatments.
 
 </details>
 
@@ -287,9 +287,9 @@ The second group, philosophers or members of the clergy, voices fears about the 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Ceux qui l’ont vu cet été aux Francofolies n’en sont pas revenus. Trente ans après ses débuts, le chanteur Joseph Many a subjugué l’assistance. ==Il lui a fallu du temps== pour ==se convaincre== que monter sur scène pour y pousser la chansonnette était ==encore de son âge==.
+Ceux qui l’ont vu cet été aux Francofolies n’en sont pas revenus. Trente ans après ses débuts, le chanteur Joseph Many a subjugué l’assistance. ==Il lui a fallu du temps pour se convaincre que monter sur scène pour y pousser la chansonnette était encore de son âge==.
 
-Les ritournelles des années 1970 l’avaient propulsé à son époque sur le devant de la scène, avec l’image d’un artiste terriblement proche de ==la jeunesse d’alors==. Puis sa brillante carrière d’écrivain l’avait convaincu de se consacrer à l’écriture, ==jusqu’à ce que l’inspiration musicale revienne==. Preuve en est son nouvel album. Une ode à la vie, à l’amour, aux femmes. Les atmosphères sont délicieuses. Au fil des ballades, on redevient, pour quelques minutes, adolescent.
+Les ritournelles des années 1970 l’avaient propulsé à son époque sur le devant de la scène, avec l’image d’un artiste terriblement proche de la jeunesse d’alors. Puis sa brillante carrière d’écrivain l’avait convaincu de se consacrer à l’écriture, jusqu’à ce que l’inspiration musicale revienne. Preuve en est son nouvel album. Une ode à la vie, à l’amour, aux femmes. Les atmosphères sont délicieuses. Au fil des ballades, on redevient, pour quelques minutes, adolescent.
 
 **Question 36.** Pourquoi Joseph Many a-t-il tardé à revenir sur scène ?
 
@@ -358,9 +358,9 @@ Bonjour,
 
 Vous parlez dans votre article du risque de coupure générale d’électricité pour la Bretagne du fait d’une surconsommation. Or, cette région ne possède pas de source de production locale, ce qui implique une dépendance vis-à-vis du réseau et des lignes à haute tension ! La pression est forte à chaque épisode de grand froid…
 
-==Le risque est réel==, cependant ==les Bretons se serrent la ceinture== ! La Bretagne s’est toujours montrée en avance dans l’action, comme un village d’irréductibles Gaulois entouré par les Romains !
+Le risque est réel, cependant ==les Bretons se serrent la ceinture== ! La Bretagne s’est toujours montrée en avance dans l’action, comme un village d’irréductibles Gaulois entouré par les Romains !
 
-==Ce qui est agaçant==, c’est que, pendant qu’ils ==jettent la pierre aux particuliers==, les médias ne dénoncent pas ==l’absence d’efforts== des milieux industriels ! C’est même écœurant de le constater, ils ne subissent ==aucune restriction== à ce jour !
+==Ce qui est agaçant, c’est que, pendant qu’ils jettent la pierre aux particuliers, les médias ne dénoncent pas l’absence d’efforts des milieux industriels== ! ==C’est même écœurant de le constater, ils ne subissent aucune restriction à ce jour== !
 
 Qui consomme réellement plus ?
 
@@ -436,9 +436,9 @@ André, a regular reader
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Quel visage Paris pourrait-il prendre en 2100 ? C’est ce que le collectif d’architectes « Et alors » a imaginé au travers de vingt cartes postales géantes, exposées à Paris. Ce qui donne un résultat surprenant, ==parfois utopique, parfois réaliste==.
+Quel visage Paris pourrait-il prendre en 2100 ? C’est ce que le collectif d’architectes « Et alors » a imaginé au travers de vingt cartes postales géantes, exposées à Paris. Ce qui donne un résultat surprenant, parfois utopique, parfois réaliste.
 
-Ainsi l’idée d’une centrale hydrothermique pour ==chauffer et refroidir tout un quartier==, ==projet de la Compagnie Parisienne du Chauffage Urbain==. Des potagers « partagés » au pied des immeubles en plein centre-ville, cela ressemble plus à ==un clin d’œil malicieux==… Le vélo a également la part belle : ==les architectes imaginent== des voies rapides sur les toits de Paris, au milieu de toitures végétalisées et de jardins.
+Ainsi ==l’idée d’une centrale hydrothermique pour chauffer et refroidir tout un quartier, projet de la Compagnie Parisienne du Chauffage Urbain==. Des potagers « partagés » au pied des immeubles en plein centre-ville, cela ressemble plus à un clin d’œil malicieux… Le vélo a également la part belle : les architectes imaginent des voies rapides sur les toits de Paris, au milieu de toitures végétalisées et de jardins.
 
 **Question 34.** Quel projet est présenté comme réalisable ?
 
@@ -505,7 +505,7 @@ Take the idea of a hydrothermal plant to heat and cool an entire neighbourhood, 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Des taxes « vertes » ou taxes carbone sont envisagées pour faire face aux financements nécessaires d’énergies non polluantes. Les mécanismes prévus dans le protocole de Kyoto concernent notamment un crédit carbone qui représente un volume d’émission de gaz à effet de serre (GES) évité et des permis d’émission négociables. Le crédit carbone est doté d’une valeur marchande et s’échange entre pays industrialisés. Un pays ==n’arrivant pas à atteindre son objectif== de réduction des GES ==pourrait acheter des crédits carbone== à un autre qui aurait dépassé son objectif. Ce système a été parfois qualifié de « ==permis à polluer== », car un pays riche pourrait « acheter » le droit de polluer à un autre ==ayant réellement réduit ses émissions==.
+Des taxes « vertes » ou taxes carbone sont envisagées ==pour faire face aux financements nécessaires d’énergies non polluantes==. Les mécanismes prévus dans le protocole de Kyoto concernent notamment un crédit carbone qui représente un volume d’émission de gaz à effet de serre (GES) évité et des permis d’émission négociables. ==Le crédit carbone est doté d’une valeur marchande et s’échange entre pays industrialisés==. ==Un pays n’arrivant pas à atteindre son objectif de réduction des GES pourrait acheter des crédits carbone à un autre qui aurait dépassé son objectif==. Ce système a été parfois qualifié de « ==permis à polluer== », car ==un pays riche pourrait « acheter » le droit de polluer à un autre ayant réellement réduit ses émissions==.
 
 **Question 33.** Quel est le paradoxe de la taxe carbone ?
 
@@ -536,7 +536,7 @@ Des taxes « vertes » ou taxes carbone sont envisagées pour faire face aux fin
 
 **B.** The opening says the aim is to fund non-polluting energy. The criticism that follows concerns who actually cuts emissions, not an obstacle to using renewables.
 
-**C.** A country *n’arrivant pas à atteindre son objectif* can buy credits instead of making all the cuts itself. **Its own emissions can remain above the original target**, even as it covers the shortfall with credits. That’s the *permis à polluer* paradox. The question calls it a tax, but the example is about trading credits, not paying a tax.
+**C.** A country *n’arrivant pas à atteindre son objectif* can buy credits from one that cut emissions more than required. **The buyer can meet the requirement on paper while its own emissions remain above the original target.** That’s why critics call it a *permis à polluer*, a licence to pollute. The question says “tax”, but the example describes trading credits.
 
 **D.** The example pairs a country that has cut more than required with one that has cut less. It says nothing about the rate of development in emerging economies.
 
@@ -568,9 +568,9 @@ Des taxes « vertes » ou taxes carbone sont envisagées pour faire face aux fin
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Depuis un an, l’association du Théâtre de la Poudrerie, située à Sevran, à quelques kilomètres de Paris, organise ==des représentations gratuites à domicile== d’une pièce inédite. Pour cela, l’association a convié une auteure professionnelle à venir en résidence pour l’écrire. Elle a recueilli ==le témoignage== d’une trentaine d’habitantes sur le thème du pouvoir féminin, puis écrit son texte à partir de cette matière première.
+Depuis un an, l’association du Théâtre de la Poudrerie, située à Sevran, à quelques kilomètres de Paris, organise des représentations gratuites à domicile d’une pièce inédite. Pour cela, l’association a convié une auteure professionnelle à venir en résidence pour l’écrire. Elle a recueilli le témoignage d’une trentaine d’habitantes sur le thème du pouvoir féminin, puis écrit son texte à partir de cette matière première.
 
-==L’enjeu pour cette association== est que les spectateurs ==s’approprient la pièce== : quand il y a un phénomène d’identification, ==la parole se libère== lors de ==la rencontre qui suit== la représentation. Ce phénomène est amplifié par ce cadre intimiste qui favorise le rapprochement des spectateurs et des comédiens.
+==L’enjeu pour cette association est que les spectateurs s’approprient la pièce== : ==quand il y a un phénomène d’identification, la parole se libère lors de la rencontre qui suit la représentation==. Ce phénomène est amplifié par ==ce cadre intimiste qui favorise le rapprochement des spectateurs et des comédiens==.
 
 **Question 32.** Quel objectif poursuit cette association avec ce projet ?
 
@@ -635,11 +635,11 @@ The association’s aim is for audience members to make the play their own: when
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Il ne viendrait à personne l’idée d’entrer dans un cinéma ou un théâtre ==sans payer sa place==, ni à ces industries de ne pas ==rémunérer leurs auteurs==.
+==Il ne viendrait à personne l’idée d’entrer dans un cinéma ou un théâtre sans payer sa place, ni à ces industries de ne pas rémunérer leurs auteurs==.
 
-==De nombreux festivals== ou lieux dédiés à la photographie se targuent pourtant de la gratuité de leurs expositions. D’autant plus que, dans la majorité des cas, il est admis qu’==aucun budget ni aucun droit d’auteur== ne soient prévus pour le photographe.
+De nombreux festivals ou lieux dédiés à la photographie se targuent pourtant de la gratuité de leurs expositions. D’autant plus que, ==dans la majorité des cas, il est admis qu’aucun budget ni aucun droit d’auteur ne soient prévus pour le photographe==.
 
-Même si le motif initial de rendre la photographie accessible à tous est plus que légitime, ce qui choquerait pour tout autre secteur ou corps de métier ==n’offusque personne== dès lors qu’il s’agit du photographe, pourtant producteur de la matière première de ces activités.
+Même si le motif initial de rendre la photographie accessible à tous est plus que légitime, ==ce qui choquerait pour tout autre secteur ou corps de métier n’offusque personne dès lors qu’il s’agit du photographe==, pourtant producteur de la matière première de ces activités.
 
 **Question 31.** Que constate l’auteur de l’article ?
 
@@ -708,11 +708,11 @@ The original aim of making photography accessible to everyone is entirely legiti
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les recherches actuelles sur la motivation indiquent que la confiance en ses capacités permet d’agir efficacement et joue un rôle crucial dans l’engagement et les performances d’un élève. Cette confiance peut varier d’un domaine à l’autre ainsi que ==d’une matière scolaire à l’autre==.
+Les recherches actuelles sur la motivation indiquent que la confiance en ses capacités permet d’agir efficacement et joue un rôle crucial dans l’engagement et les performances d’un élève. Cette confiance peut varier d’un domaine à l’autre ainsi que d’une matière scolaire à l’autre.
 
-Tout comme on peut se sentir très à l’aise avec des instruments de musique, mais maladroit sur un terrain de basket, on peut se sentir ==très compétent en français==, mais peu brillant en mathématiques.
+Tout comme on peut se sentir très à l’aise avec des instruments de musique, mais maladroit sur un terrain de basket, on peut se sentir très compétent en français, mais peu brillant en mathématiques.
 
-Les recherches ont montré que les élèves confiants en leurs capacités ==dans une matière== choisissent de préférence des activités présentant pour eux ==un défi== et leur donnant l’occasion de ==développer leurs habiletés==. ==Inversement==, ils ont tendance à se désintéresser des activités dans lesquelles ils se sentent peu efficaces.
+Les recherches ont montré que ==les élèves confiants en leurs capacités dans une matière choisissent de préférence des activités présentant pour eux un défi et leur donnant l’occasion de développer leurs habiletés==. Inversement, ils ont tendance à se désintéresser des activités dans lesquelles ils se sentent peu efficaces.
 
 **Question 30.** Comment réagissent les élèves qui sont confiants dans certaines disciplines ?
 
@@ -783,9 +783,9 @@ Research has shown that pupils who feel confident in a subject prefer to choose 
 
 Monsieur,
 
-Nous avons ==bien reçu== votre offre de collaboration. ==Nous allons l’étudier dans les prochains jours==.
+==Nous avons bien reçu votre offre de collaboration==. ==Nous allons l’étudier dans les prochains jours==.
 
-Sans nouvelles de notre part ==d’ici trois semaines==, vous pourrez considérer que votre candidature ==n’aura pas été retenue==. Néanmoins, et ==sauf avis contraire== de votre part, nous la conserverons au cas où de nouvelles opportunités se présentent.
+Sans nouvelles de notre part d’ici trois semaines, vous pourrez considérer que votre candidature n’aura pas été retenue. Néanmoins, et sauf avis contraire de votre part, nous la conserverons au cas où de nouvelles opportunités se présentent.
 
 Nous tenons à vous remercier de l’intérêt que vous avez porté à notre société.
 Sincères salutations,
@@ -824,13 +824,13 @@ The Recruitment Department
 
 **Answer: C**
 
-**A.** The company confirms receipt and promises a review, not selection. *N’aura pas été retenue* describes a possible unsuccessful outcome if there is no reply within three weeks; it is not an announcement that the application has been selected now.
+**A.** The company has received the application and **will review it before deciding**. *Sans nouvelles… d’ici trois semaines* sets a condition for assuming rejection later; it does not announce selection now.
 
 **B.** *Nous avons bien reçu* means “we have received,” not “we have accepted.” The thanks at the end are polite acknowledgment of his interest, not agreement to employ him or accept his proposal.
 
 **C.** *Nous allons l’étudier* means “we’re going to look it over.” The *l’* stands for the offer the applicant sent. **The company will review his application before deciding.** C describes that step. The letter is more precise about timing: the review is due in the next few days and may not have started yet.
 
-**D.** The letter gives no agreed job or start date that has been postponed. Three weeks is the window after which silence should be read as an unsuccessful application. Keeping the file for possible future openings, unless the applicant objects, is not a promise of delayed employment.
+**D.** Three weeks is **a deadline for interpreting silence as rejection**, not a postponed start date. Keeping the file for future openings does not mean a job has already been agreed.
 
 </details>
 
@@ -863,7 +863,7 @@ The Recruitment Department
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’inverse de George Balanchine, maître du ballet russe qui gagna New York pour réviser ses classiques, William Forsythe ==quitta les États-Unis== pour jouer les électrons libres de la scène chorégraphique européenne. ==À la tête du Ballet de Francfort==, William Forsythe s’attache ==depuis quinze ans== à décomposer le ballet, ses codes et ses rites. Son écriture flirte avec le virtuel — le chorégraphe n’hésitant pas à utiliser des logiciels pour composer ses pièces de danse — autant qu’avec le théâtre, dont les textes répondant aux préoccupations des interprètes. Il nous revient avec un travail visionnaire autour du corps en mouvement. Réinventant les pointes ou déconstruisant la ligne du buste. Il n’est jamais vraiment là où on l’attend. ==Paris, qui le suit depuis une décennie== lui passe beaucoup de choses, ==sauf une : son absence==. ==Le voici donc sur la scène==.
+L’inverse de George Balanchine, maître du ballet russe qui gagna New York pour réviser ses classiques, William Forsythe quitta les États-Unis pour jouer les électrons libres de la scène chorégraphique européenne. ==À la tête du Ballet de Francfort, William Forsythe s’attache depuis quinze ans à décomposer le ballet, ses codes et ses rites==. Son écriture flirte avec le virtuel — le chorégraphe n’hésitant pas à utiliser des logiciels pour composer ses pièces de danse — autant qu’avec le théâtre, dont les textes répondant aux préoccupations des interprètes. Il nous revient avec un travail visionnaire autour du corps en mouvement. Réinventant les pointes ou déconstruisant la ligne du buste. Il n’est jamais vraiment là où on l’attend. ==Paris, qui le suit depuis une décennie lui passe beaucoup de choses, sauf une : son absence==. Le voici donc sur la scène.
 
 **Question 28.** Ses œuvres sont représentées…
 
@@ -929,9 +929,9 @@ Unlike George Balanchine, the master of Russian ballet who went to New York to r
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Une enquête réalisée auprès de professeurs révèle que le manuel scolaire numérique est préféré pour ==l’étude d’images==, de photos, de cartes… ==Au contraire==, ==le papier== est privilégié pour la réalisation d’exercices, l’étude de textes et ==les évaluations==. Les professeurs choisissent ainsi l’outil ==le mieux adapté à leurs besoins==.
+Une enquête réalisée auprès de professeurs révèle que ==le manuel scolaire numérique est préféré pour l’étude d’images, de photos, de cartes==… ==Au contraire, le papier est privilégié pour la réalisation d’exercices, l’étude de textes et les évaluations==. ==Les professeurs choisissent ainsi l’outil le mieux adapté à leurs besoins==.
 
-Par ailleurs, les enseignants voient le manuel numérique comme un moyen de capter l’attention des élèves et d’améliorer ==la participation== en classe.
+Par ailleurs, les enseignants voient le manuel numérique comme un moyen de capter l’attention des élèves et d’améliorer la participation en classe.
 
 **Question 27.** Quelle information donne cette enquête sur les pratiques des enseignants ?
 
@@ -996,16 +996,16 @@ Teachers also see digital textbooks as a way to capture pupils’ attention and 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Journée « ==Portes Ouvertes== » à Polytech’Tours
+==Journée « Portes Ouvertes » à Polytech’Tours==
 
 Venez rencontrer les étudiants, enseignants et associations de Polytech’Tours.
 
 Le samedi 12 février, de 9 h à 16 h, sans interruption.
 
 → Espaces d’information présents sur les trois sites de l’école.
-→ ==Présentation des études== et des ==métiers d’ingénieur== par les responsables des spécialités ==sur chaque site==.
+→ ==Présentation des études et des métiers d’ingénieur par les responsables des spécialités== sur chaque site.
 → Visites guidées des salles de travaux pratiques, des centres de documentation, des laboratoires de recherche et de langues.
-→ Démonstration des ==projets réalisés dans nos cursus==.
+→ Démonstration des projets réalisés dans nos cursus.
 → Présentation des associations étudiantes.
 
 **Question 26.** Quel est l’objectif de cette journée ?
@@ -1079,7 +1079,7 @@ Saturday, February 12, from 9 a.m. to 4 p.m., with no break.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le sport est ==avant tout un loisir== et doit le rester. Pour chacun, quelle que soit sa pratique, pour que celle-ci reste toujours agréable, une règle de base : ==se préparer==. Avant tout, assurez-vous que vous êtes apte à faire du sport. Les interdictions sont essentiellement liées à l’âge ou à des pathologies préexistantes. L’entraînement doit être régulier. Il faut ==progresser lentement== dans la durée et dans l’intensité. C’est la meilleure garantie pour ==ne pas souffrir== en faisant du sport, à condition aussi de savoir s’échauffer ==avant chaque séance==. Il va sans dire que le matériel doit être bien ==adapté à votre taille== et à votre niveau sportif.
+==Le sport est avant tout un loisir et doit le rester==. Pour chacun, quelle que soit sa pratique, ==pour que celle-ci reste toujours agréable, une règle de base : se préparer==. Avant tout, assurez-vous que vous êtes apte à faire du sport. Les interdictions sont essentiellement liées à l’âge ou à des pathologies préexistantes. L’entraînement doit être régulier. ==Il faut progresser lentement dans la durée et dans l’intensité==. ==C’est la meilleure garantie pour ne pas souffrir en faisant du sport, à condition aussi de savoir s’échauffer avant chaque séance==. Il va sans dire que ==le matériel doit être bien adapté à votre taille et à votre niveau sportif==.
 
 **Question 25.** Quel titre convient le mieux à cet article ?
 
@@ -1145,13 +1145,13 @@ Sport is above all a leisure activity and should remain one. Whatever sport you 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Il change le clavier de ses deux ordinateurs ==tous les six mois==. Les touches cèdent sous ses mains qui, telles des araignées possédées, tissent ==roman après roman==.
+Il change le clavier de ses deux ordinateurs tous les six mois. Les touches cèdent sous ses mains qui, telles des araignées possédées, tissent roman après roman.
 
-En vingt ans, il a écrit ==près de mille cent titres==. C’est ==un touche-à-tout== : il pond ==aussi bien== de la littérature pour herboristes que de la pharmacopée policière.
+==En vingt ans, il a écrit près de mille cent titres==. ==C’est un touche-à-tout== : ==il pond aussi bien de la littérature pour herboristes que de la pharmacopée policière==.
 
 Cet ancien chirurgien a abandonné le festin sanglant des blocs opératoires pour les joies de la graphomanie.
 
-« Je me suis lassé de la médecine. Mais j’écris mes romans avec toute ==la passion que j’avais pour la chirurgie== », explique-t-il.
+« Je me suis lassé de la médecine. Mais j’écris mes romans avec toute la passion que j’avais pour la chirurgie », explique-t-il.
 
 **Question 24.** Quelle est la particularité de cet écrivain ?
 
@@ -1222,7 +1222,7 @@ This former surgeon gave up the bloody feast of the operating theatre for the jo
 
 Madame,
 
-Je vous remercie pour les fiches de lecture que vous m’avez envoyées pour ==enrichir ma thèse==. À première vue, elles viennent à point appuyer le concept de ma troisième partie. Cependant, des événements d’ordre privé ==ayant perturbé mon emploi du temps==, ==je ne serai pas en mesure d’achever mes lectures avant notre prochain rendez-vous==. Dans ces conditions, je pense qu’il est ==préférable de le reporter==. Je vous demande de bien vouloir m’excuser pour ce contretemps. J’espère reprendre contact avec vous très prochainement pour enfin pouvoir échanger avec vous mes impressions sur ces lectures.
+Je vous remercie pour les fiches de lecture que vous m’avez envoyées pour enrichir ma thèse. À première vue, elles viennent à point appuyer le concept de ma troisième partie. Cependant, ==des événements d’ordre privé ayant perturbé mon emploi du temps, je ne serai pas en mesure d’achever mes lectures avant notre prochain rendez-vous==. ==Dans ces conditions, je pense qu’il est préférable de le reporter==. Je vous demande de bien vouloir m’excuser pour ce contretemps. J’espère reprendre contact avec vous très prochainement pour enfin pouvoir échanger avec vous mes impressions sur ces lectures.
 
 Cordialement,
 Géraldine Dupont
@@ -1295,9 +1295,9 @@ Géraldine Dupont
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Dans un monde rationnel, l’innovation technologique ==devrait découler d’un besoin== et y apporter une solution.
+Dans un monde rationnel, ==l’innovation technologique devrait découler d’un besoin et y apporter une solution==.
 
-Depuis quelques décennies, nous observons l’inverse, aussi bien dans le monde professionnel que dans celui de la vie privée. Nous nous voyons proposer un nouveau type de produit à la technologie révolutionnaire, nous lui trouvons ==avec jubilation== une place dans notre vie, puis ==nous en devenons souvent prisonniers==. De cette manière, ce que nous appelons le progrès devient incontrôlable et nous en devenons ==les suiveurs inconscients==. Mon propos n’est certainement pas de condamner ni le progrès ni la consommation, mais de faire un plaidoyer pour que nous en soyons ==les maîtres et non les esclaves==.
+==Depuis quelques décennies, nous observons l’inverse==, aussi bien dans le monde professionnel que dans celui de la vie privée. Nous nous voyons proposer un nouveau type de produit à la technologie révolutionnaire, nous lui trouvons avec jubilation une place dans notre vie, puis ==nous en devenons souvent prisonniers==. De cette manière, ce que nous appelons le progrès devient incontrôlable et nous en devenons les suiveurs inconscients. Mon propos n’est certainement pas de condamner ni le progrès ni la consommation, mais de faire ==un plaidoyer pour que nous en soyons les maîtres et non les esclaves==.
 
 **Question 22.** Quelle est l’idée de ce texte ?
 
@@ -1326,9 +1326,9 @@ For several decades, we have been seeing the reverse, both at work and in privat
 
 **Answer: C**
 
-**A.** The writer is not explaining how new technologies bring about progress. The concern is that what we call progress can become *incontrôlable*. This choice misses that critical distinction between a useful innovation and a product that ends up controlling its users.
+**A.** The writer contrasts what innovation *devrait* do—meet a need—with what actually happens. **The point is dependence on technology, not simply that technology produces progress.**
 
-**B.** *Avec jubilation* does describe the excitement of adopting something new, but that is only the beginning of the sequence. The central problem comes afterwards: dependence. The writer also argues for regaining control, rather than simply declaring the attraction unavoidable.
+**B.** *Avec jubilation* describes the initial excitement, but *puis* takes us to the problem: becoming dependent. **The attraction of novelty is only one step in the argument**, not its conclusion.
 
 **C.** Ideally, we’d start with a need and find a tool to meet it. Instead, we get a new tool, find a use for it and end up its *prisonniers*. **We let technology run our lives instead of deciding how it can serve us.** That’s why the writer wants us to be *les maîtres*, the ones in control.
 
@@ -1366,7 +1366,7 @@ For several decades, we have been seeing the reverse, both at work and in privat
 
 Le CENTQUATRE a ouvert ses portes
 
-Samedi dernier, voisins et passants, artistes et curieux, professionnels et amateurs, ==ont été invités== à pénétrer dans le nouvel ==établissement artistique== de la ville de Paris : le CENTQUATRE. Ce lieu de ==résidence et de création artistiques==, ==unique au monde==, ==s’étend sur== près de 40 000 m² entre le 104 rue d’Aubervilliers et le 5, rue Curial à Paris (19°).
+Samedi dernier, voisins et passants, artistes et curieux, professionnels et amateurs, ont été invités à pénétrer dans le nouvel établissement artistique de la ville de Paris : le CENTQUATRE. ==Ce lieu de résidence et de création artistiques==, unique au monde, s’étend sur près de 40 000 m² entre le 104 rue d’Aubervilliers et le 5, rue Curial à Paris (19°).
 
 **Question 21.** D’après cette annonce, à quoi sert le CENTQUATRE ?
 
@@ -1433,7 +1433,7 @@ Last Saturday, neighbours and passers-by, artists and curious visitors, professi
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Pour lutter efficacement contre le changement climatique, il est essentiel de trouver des réponses technologiques à notre consommation d’énergie. ==Néanmoins==, il est également nécessaire de ==concilier== mesures environnementales et activités économiques. Si nous ne respectons pas ce point, nous n’atteindrons pas nos objectifs. Ainsi, le futur Plan Climat devra être mis en place ==en concertation== avec ==les habitants== mais également avec ==les entreprises== implantées dans la région, afin que ==chacun ait un objectif à atteindre== dans la lutte contre le changement climatique.
+Pour lutter efficacement contre le changement climatique, il est essentiel de trouver des réponses technologiques à notre consommation d’énergie. Néanmoins, il est également nécessaire de concilier mesures environnementales et activités économiques. Si nous ne respectons pas ce point, nous n’atteindrons pas nos objectifs. Ainsi, ==le futur Plan Climat devra être mis en place en concertation avec les habitants mais également avec les entreprises implantées dans la région, afin que chacun ait un objectif à atteindre== dans la lutte contre le changement climatique.
 
 **Question 20.** Que faudrait-il faire pour lutter efficacement contre le changement climatique ?
 
@@ -1502,7 +1502,7 @@ LA NÉO-RURALITÉ EST DEVENUE UN PHÉNOMÈNE DE SOCIÉTÉ.
 
 Cette dénomination date des années 70 : c’est « ==le retour à la terre== ».
 
-Alors que la désertification des campagnes se poursuit, ==un mouvement de population inverse== s’opère. Il concerne des personnes jeunes, sans enfant, portant les valeurs contestataires de mai 68. Issues de toutes les classes sociales, elles ==ne recherchent pas spécialement le confort==. Elles veulent ==avant tout vivre une expérience==, ce qui les différencie de la population locale et ne facilite pas ==leur intégration==.
+Alors que la désertification des campagnes se poursuit, un mouvement de population inverse s’opère. Il concerne des personnes jeunes, sans enfant, portant les valeurs contestataires de mai 68. Issues de toutes les classes sociales, ==elles ne recherchent pas spécialement le confort==. ==Elles veulent avant tout vivre une expérience==, ce qui les différencie de la population locale et ne facilite pas leur intégration.
 
 **Question 19.** Que veulent les néo-ruraux ?
 
@@ -1539,7 +1539,7 @@ As the countryside continues to empty out, some people are moving in the opposit
 
 **C.** *Leur intégration* concerns a difficulty they encounter after moving. Joining local organizations isn’t presented as a reason to move.
 
-**D.** *Avant tout* introduces their priority: *vivre une expérience*. **They’re moving to try a different way of life.** Calling that a new adventure captures the appeal of the experience itself.
+**D.** *Le retour à la terre* describes moving to the countryside. Comfort isn’t the main attraction. What they want *avant tout* is to *vivre une expérience*, to try life there for themselves. **That desire to try a different way of life is the “new adventure” in the answer.**
 
 </details>
 
@@ -1570,7 +1570,7 @@ As the countryside continues to empty out, some people are moving in the opposit
 Parents mode d’emploi
 Série télévisée – Du lundi au vendredi à 20 h 40
 
-Nous découvrons ==le quotidien== de Gaby et Isa, les personnages principaux, ==quadragénaires== d’aujourd’hui, qui cherchent un mode d’emploi pour être ==de bons parents== ! Ils essayent de contrôler la situation et seraient même prêts à nous donner des conseils, ==mais== comme tous les parents, ils font ==de grosses erreurs==… ==ce qui nous amuse et nous fait rire==, pour notre plus grand plaisir !
+==Nous découvrons le quotidien de Gaby et Isa==, les personnages principaux, quadragénaires d’aujourd’hui, ==qui cherchent un mode d’emploi pour être de bons parents== ! Ils essayent de contrôler la situation et seraient même prêts à nous donner des conseils, ==mais comme tous les parents, ils font de grosses erreurs… ce qui nous amuse et nous fait rire==, pour notre plus grand plaisir !
 
 **Question 18.** Quel est l’objectif de cette série télévisée ?
 
@@ -1636,7 +1636,7 @@ We follow the everyday lives of Gaby and Isa, the two main characters, a modern 
 
 Job d’été, la première expérience
 
-Quand une entreprise fait appel ==pour la première fois== à un jeune, elle n’a pas d’attente vis-à-vis de ses compétences professionnelles, c’est donc sur ==son comportement== que vont se porter ses critères d’évaluation. Même saisonnier, il faut ==montrer qu’on a vraiment envie de décrocher un job==. Les jeunes ==sans expérience== ont tout intérêt à parler de leur passion et à ==démontrer leur motivation==. Pour un employeur, c’est ce qui reste souvent le critère le plus important.
+Quand une entreprise fait appel pour la première fois à un jeune, elle n’a pas d’attente vis-à-vis de ses compétences professionnelles, c’est donc sur son comportement que vont se porter ses critères d’évaluation. Même saisonnier, ==il faut montrer qu’on a vraiment envie de décrocher un job==. ==Les jeunes sans expérience ont tout intérêt à parler de leur passion et à démontrer leur motivation==. Pour un employeur, c’est ce qui reste souvent le critère le plus important.
 
 **Question 17.** Selon l’article, que faut-il faire pour trouver un job d’été ?
 
@@ -1700,9 +1700,9 @@ When a company takes on a young person for the first time, it has no particular 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les termes « intelligence artificielle » entraînent généralement des inquiétudes. ==Pourtant==, une étude menée auprès de 14 078 salariés, dans onze pays différents et dans plusieurs secteurs d’activités (santé, transports, énergie…), tente de prouver que l’intelligence artificielle ==pourrait augmenter de 10 %== en moyenne ==les effectifs== des entreprises ==ayant investi== dans cette technologie.
+Les termes « intelligence artificielle » entraînent généralement des inquiétudes. Pourtant, une étude menée auprès de 14 078 salariés, dans onze pays différents et dans plusieurs secteurs d’activités (santé, transports, énergie…), tente de prouver que ==l’intelligence artificielle pourrait augmenter de 10 % en moyenne les effectifs des entreprises ayant investi dans cette technologie==.
 
-De plus, elle donnerait lieu à un changement radical de modèle et ouvrirait la possibilité pour les entreprises d’inventer des services et de s’ouvrir à ==de nouvelles opportunités==.
+De plus, elle donnerait lieu à un changement radical de modèle et ouvrirait la possibilité pour les entreprises d’inventer des services et de s’ouvrir à de nouvelles opportunités.
 
 D’après lefigaro.fr.
 
@@ -1773,7 +1773,7 @@ It could also bring about a radical change in business models and give companies
 
 Cher confrère,
 
-==Ci-joint notre catalogue de boissons pour cette année==. En espérant que vous pourrez satisfaire ==votre clientèle==, nous vous remercions pour ==vos futurs achats==.
+==Ci-joint notre catalogue de boissons pour cette année==. En espérant que vous pourrez satisfaire votre clientèle, nous vous remercions pour vos futurs achats.
 
 Avec nos salutations les plus cordiales,
 Entreprise Labayle et Chandon.
@@ -1843,9 +1843,9 @@ Labayle and Chandon
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Location temporaire. ==Chambre individuelle de 20 m²== dans un ==appartement de 65 m²== proche de Paris. Meublé tout confort (lave-linge, lave-vaisselle, écran plat/DVD).
+Location temporaire. ==Chambre individuelle de 20 m²== dans un appartement de 65 m² proche de Paris. Meublé tout confort (lave-linge, lave-vaisselle, écran plat/DVD).
 
-==Colocation== pour l’été ==du 1er juillet au 31 août seulement==. Quartier calme et transports à proximité (métro, bus, RER). 550 € toutes charges comprises (eau, électricité, chauffage, Internet).
+==Colocation pour l’été du 1er juillet au 31 août seulement==. Quartier calme et transports à proximité (métro, bus, RER). 550 € toutes charges comprises (eau, électricité, chauffage, Internet).
 
 Personne sérieuse et garanties demandées !
 Contacter Julie au 06 76 34 39 01.
@@ -1921,7 +1921,7 @@ Madame Pierre,
 
 ==Nous avons bien reçu votre demande de documentation concernant nos services de téléphonie==.
 
-==Un conseiller prendra contact== avec vous très prochainement au numéro de téléphone que vous nous avez communiqué. Nous vous remercions de votre confiance.
+Un conseiller prendra contact avec vous très prochainement au numéro de téléphone que vous nous avez communiqué. Nous vous remercions de votre confiance.
 
 Cordialement,
 Service clients, PX
@@ -1995,9 +1995,9 @@ PX Customer Service
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les petits Allemands ont de la chance. Depuis quelques années, leurs établissements, de la maternelle au lycée, ont de nouvelles chaises aux formes arrondies et colorées. Ces chaises, pensées pour les besoins des écoliers, répondent à ==une nouvelle philosophie de l’enseignement==.
+Les petits Allemands ont de la chance. Depuis quelques années, leurs établissements, de la maternelle au lycée, ont de nouvelles chaises aux formes arrondies et colorées. ==Ces chaises, pensées pour les besoins des écoliers, répondent à une nouvelle philosophie de l’enseignement==.
 
-Avant, il fallait ==rester immobile== et écouter. Aujourd’hui les psychologues pensent qu’il faut ==laisser les écoliers bouger==, en particulier les très jeunes enfants, car ==le mouvement aide à la concentration==. Il renforce ==également== la construction musculaire.
+==Avant, il fallait rester immobile et écouter==. ==Aujourd’hui les psychologues pensent qu’il faut laisser les écoliers bouger, en particulier les très jeunes enfants, car le mouvement aide à la concentration==. Il renforce également la construction musculaire.
 
 **Question 12.** Pourquoi a-t-on remplacé le mobilier dans les écoles allemandes ?
 
@@ -2063,9 +2063,9 @@ Children used to have to sit still and listen. Today psychologists think pupils,
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Nous sommes tous, ==peu ou prou==, sujets au trac. C’est une réaction à la fois physique et mentale, une paralysie qui nous saisit sans nous prévenir. Le trac n’est autre que le résultat de notre désir de bien faire, ==mais== il est possible de ==le surmonter==.
+Nous sommes tous, peu ou prou, sujets au trac. C’est une réaction à la fois physique et mentale, une paralysie qui nous saisit sans nous prévenir. Le trac n’est autre que le résultat de notre désir de bien faire, ==mais il est possible de le surmonter==.
 
-==Inutile== d’absorber des substances plus ou moins efficaces. ==Il suffit de bien respirer==, de visualiser la scène idéale et de se reposer avant l’épreuve.
+==Inutile d’absorber des substances plus ou moins efficaces==. ==Il suffit de bien respirer, de visualiser la scène idéale et de se reposer avant l’épreuve==.
 
 **Question 11.** Selon cet article, est-il possible de lutter contre le trac ?
 
@@ -2134,7 +2134,7 @@ There’s no need to take substances of varying effectiveness. All you need to d
 
 ==Chers collègues==,
 
-Nous vous informons que ==la réunion parents-professeurs== des classes de seconde prévue pour ce samedi est reportée au samedi prochain à midi. ==Votre présence est obligatoire==.
+Nous vous informons que ==la réunion parents-professeurs== des classes de seconde prévue pour ce samedi est reportée au samedi prochain à midi. Votre présence est obligatoire.
 
 ==La direction du lycée==
 
@@ -2273,9 +2273,9 @@ The Personnel Office
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Vous voulez rire== ?
+Vous voulez rire ?
 
-Découvrez Mimiquette et Théophilou, des personnages de bande dessinée que tous les petits adorent ==parce qu’ils sont gais==, aiment ==inventer des jeux== et mettent souvent ==leurs parents en colère== : comme tous les enfants !
+Découvrez ==Mimiquette et Théophilou==, des personnages de bande dessinée que tous les petits adorent ==parce qu’ils sont gais==, ==aiment inventer des jeux== et mettent souvent leurs parents en colère : comme tous les enfants !
 
 **Question 8.** Comment sont les personnages Mimiquette et Théophilou ?
 
@@ -2310,7 +2310,7 @@ Meet Mimiquette and Théophilou, two comic-strip characters young children love 
 
 **C.** Nothing in the description puts the characters in danger or shows them facing a fear.
 
-**D.** The author says *ils sont gais*. Here **gais and joyeux both mean cheerful**. It’s their parents who sometimes get angry.
+**D.** *Ils sont gais* describes Mimiquette and Théophilou. They love making up games. **The two characters are cheerful**, which is what *joyeux* means. It’s their parents who sometimes get angry.
 
 </details>
 
@@ -2340,7 +2340,7 @@ Meet Mimiquette and Théophilou, two comic-strip characters young children love 
 
 À l’attention des élèves de 5e B
 
-==Le cours de mathématiques== aura ==exceptionnellement== lieu ==à 15 heures ce jour==, dans ==la salle habituelle==.
+==Le cours de mathématiques aura exceptionnellement lieu à 15 heures ce jour, dans la salle habituelle==.
 
 Merci de votre compréhension.
 
@@ -2416,7 +2416,7 @@ Mr Valmont
 <summary>Document et question</summary>
 
 Salut Samira.
-==La fête du cinéma== commence samedi prochain, ça t’intéresse ? Viens chez moi après le travail ==vendredi==, on choisira ==ce qu’on ira voir== samedi ou dimanche. Réponds-moi vite !
+==La fête du cinéma commence samedi prochain==, ça t’intéresse ? Viens chez moi après le travail vendredi, ==on choisira ce qu’on ira voir samedi ou dimanche==. Réponds-moi vite !
 Lali
 
 **Question 6.** Que veut faire Lali ?
@@ -2545,9 +2545,9 @@ Ariane.
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Musique jazz et brésilienne== durant tout l’été dans le quartier du Musée d’Art Moderne !
+==Musique jazz et brésilienne durant tout l’été== dans le quartier du Musée d’Art Moderne !
 
-Chaque jeudi et vendredi de 17 h à 19 h, ==profitez d’un été musical== sur les nombreuses terrasses de notre beau quartier.
+==Chaque jeudi et vendredi de 17 h à 19 h, profitez d’un été musical== sur les nombreuses terrasses de notre beau quartier.
 
 **Question 4.** Qu’est-ce qu’on peut faire dans ce quartier ?
 
@@ -2676,14 +2676,14 @@ Pierre
 <details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-ÉTUDIANTS INTERNATIONAUX : ==NE RESTEZ PAS SEULS== !
+==ÉTUDIANTS INTERNATIONAUX : NE RESTEZ PAS SEULS== !
 
 Inscrivez-vous dans l’association de l’Université pour :
 • ==discuter avec des étudiants français== ;
-• participer à des ==groupes de conversation== ;
-• faire des activités ==ensemble== : sport, shopping, visite, sorties…
+• participer à des groupes de conversation ;
+• ==faire des activités ensemble== : sport, shopping, visite, sorties…
 
-ET ==TOUT EST GRATUIT== !
+ET TOUT EST GRATUIT !
 
 **Question 2.** Que propose cette association ?
 

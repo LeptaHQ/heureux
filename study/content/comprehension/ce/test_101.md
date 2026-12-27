@@ -66,9 +66,9 @@ Read Q30 and Q39 for two different kinds of evidence. Which word shows a scienti
 
 – Vous avez traduit J.K. Rowling, Ta-Nehisi Coates, William T. Vollmann… Dans quelle mesure, cela influe-t-il sur votre écriture ?
 
-– ==On aurait tort de croire== que la traduction ne permet pas l’invention.
+– On aurait tort de croire que la traduction ne permet pas l’invention.
 
-Les deux ne sont pas du tout antinomiques. Traduire induit un autre genre de contrainte, vous force à chaque phrase à ==inventer des stratagèmes== pour coller à l’esprit de l’auteur, tout en restant compréhensible par le lecteur. La traduction est une lecture poussée à l’extrême et ==elle influe fatalement sur mon style==. ==Je suis une éponge== influencée par ce qu’elle transcrit. En revanche, je ne veux pas écrire et traduire en même temps car ==je suis trop parasité==.
+Les deux ne sont pas du tout antinomiques. Traduire induit un autre genre de contrainte, vous force à chaque phrase à inventer des stratagèmes pour coller à l’esprit de l’auteur, tout en restant compréhensible par le lecteur. ==La traduction est une lecture poussée à l’extrême et elle influe fatalement sur mon style==. ==Je suis une éponge influencée par ce qu’elle transcrit==. En revanche, ==je ne veux pas écrire et traduire en même temps car je suis trop parasité==.
 
 **Question 39.** Qu’explique cet auteur et traducteur au sujet de la traduction ?
 
@@ -139,7 +139,7 @@ The two are by no means incompatible. Translating imposes a different kind of co
 <details lang="fr" markdown="1" data-layout="book">
 <summary>Document et question</summary>
 
-Depuis toute petite, je me suis habituée à m’identifier à ==des personnages qui ne me ressemblent pas==. Je n’avais pas le choix, c’est ce que proposent encore en grande majorité les livres jeunesse. C’est aussi ==cette absence== qui m’a poussée à écrire plutôt qu’à lire. Et quand on pointe du doigt ces manquements, on est taxé de communautarisme. On nous accuse de refuser de nous identifier à des personnages qui ne nous ressemblent pas. ==Or c’est ce qu’on fait depuis toujours==. La littérature jeunesse n’est pas universaliste, elle se contente juste de nous proposer ==un certain visage comme universel==. Il en va de la responsabilité de la littérature de contrecarrer ces imaginaires qui ==cristallisent les stéréotypes==.
+Depuis toute petite, je me suis habituée à m’identifier à ==des personnages qui ne me ressemblent pas==. ==Je n’avais pas le choix==, c’est ce que proposent encore en grande majorité les livres jeunesse. C’est aussi ==cette absence qui m’a poussée à écrire== plutôt qu’à lire. Et quand on pointe du doigt ces manquements, on est taxé de communautarisme. On nous accuse de refuser de nous identifier à des personnages qui ne nous ressemblent pas. ==Or c’est ce qu’on fait depuis toujours==. La littérature jeunesse n’est pas universaliste, elle se contente juste de nous proposer ==un certain visage comme universel==. Il en va de la responsabilité de la littérature de ==contrecarrer ces imaginaires qui cristallisent les stéréotypes==.
 
 **Question 38.** Qu’est-ce que cette autrice souhaite voir émerger dans la littérature ?
 
@@ -208,9 +208,9 @@ Ever since I was a little girl, I’ve grown used to identifying with characters
 
 Les mini-forêts d’Akira Miyawaki.
 
-Si nous donnions à nos villes un bol d’air frais en y plantant des forêts ? Désireux de ==redonner vie aux forêts naturelles de son pays==, le botaniste japonais Akira Miyawaki a conçu une méthode pour ==faire pousser une forêt native en un temps record== sur ==des terrains urbanisés ou dégradés== par l’homme.
+Si nous donnions à nos villes un bol d’air frais en y plantant des forêts ? Désireux de ==redonner vie aux forêts naturelles de son pays==, le botaniste japonais Akira Miyawaki a conçu une méthode pour ==faire pousser une forêt native en un temps record sur des terrains urbanisés ou dégradés par l’homme==.
 
-Les ingrédients de son succès ? La sélection d’un grand nombre d’==essences autochtones== qui existaient avant l’intervention de l’homme sur le site de plantation et la densité de plantation. Les forêts Miyawaki doivent cependant rester fermées au public pour éviter piétinement et tassement des sols. Et elles sont réservées aux espaces éloignés des habitations, les essences locales étant souvent allergisantes.
+Les ingrédients de son succès ? La sélection d’un grand nombre d’==essences autochtones qui existaient avant l’intervention de l’homme== sur le site de plantation et la densité de plantation. Les forêts Miyawaki doivent cependant rester fermées au public pour éviter piétinement et tassement des sols. Et elles sont réservées aux espaces éloignés des habitations, les essences locales étant souvent allergisantes.
 
 **Question 37.** Quel est l’objectif de ce botaniste ?
 
@@ -245,7 +245,7 @@ The secrets of his success? Choosing a wide variety of native tree species that 
 
 **B.** In *essences autochtones*, the adjective *autochtones* describes tree species native to the site. The botanist selects trees. He isn’t training local people to farm.
 
-**C.** Miyawaki wants to *redonner vie aux forêts* by growing a native forest on land people have altered. Restoring tree cover to a plot is *reboiser une parcelle*. **He wants to do it very quickly**: *en un temps record* means in record time.
+**C.** The trees are species that grew there before people changed the land. Bringing them back is *reboiser*, restoring forest cover. *En un temps record* adds the second part of the goal: **reforest those plots very quickly.**
 
 **D.** The opening question mentions cities, but the botanist’s stated aim concerns the forests *de son pays*. Nothing extends his goal to urban areas *du monde entier*, all over the world.
 
@@ -281,7 +281,7 @@ The secrets of his success? Choosing a wide variety of native tree species that 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-De nombreuses théories du complot circulent sur Internet. ==Plutôt que== de purement les contredire, la première saison de « Mécaniques du complotisme » — nouveau podcast de France Culture — ==en décortique l’origine et les ramifications==. Le présentateur, Roman Bornstein, nous explique : « Nous avons voulu autopsier un délire collectif et montrer qu’il ne s’agissait pas simplement de délires d’adolescents passionnés d’informatique dans une cave. Le complotisme n’est jamais innocent et son histoire explique beaucoup de notre époque ». En s’appuyant sur un site Internet de surveillance des théories du complot, il raconte ==leur propagation==, dans un discours efficace, mené à la manière d’un roman d’espionnage.
+De nombreuses théories du complot circulent sur Internet. ==Plutôt que de purement les contredire==, la première saison de « Mécaniques du complotisme » — nouveau podcast de France Culture — ==en décortique l’origine et les ramifications==. Le présentateur, Roman Bornstein, nous explique : « Nous avons voulu autopsier un délire collectif et montrer qu’il ne s’agissait pas simplement de délires d’adolescents passionnés d’informatique dans une cave. Le complotisme n’est jamais innocent et ==son histoire explique beaucoup de notre époque== ». En s’appuyant sur un site Internet de surveillance des théories du complot, ==il raconte leur propagation==, dans un discours efficace, mené à la manière d’un roman d’espionnage.
 
 **Question 36.** Quel est le but de cette émission sur les théories du complot ?
 
@@ -308,7 +308,7 @@ Many conspiracy theories circulate online. Rather than simply refuting them, the
 
 **Answer: B**
 
-**A.** The monitoring website is a research tool. The program goes beyond finding theories online to explain their origins.
+**A.** A website that tracks conspiracy theories supplies the material. What the presenter then does with it is trace how the theories began and spread, not simply find them online.
 
 **B.** *En décortique l’origine* means the podcast takes each theory apart to see where it started. Bornstein then traces how it spread and what its history tells us about today. **He’s explaining the historical roots of conspiracy theories.**
 
@@ -342,7 +342,7 @@ Many conspiracy theories circulate online. Rather than simply refuting them, the
 
 Omniprésent dans notre société, le plastique est de plus en plus pointé du doigt, accusé d’être ==un danger pour l’environnement mais aussi pour la santé==.
 
-Il existe différentes catégories de plastique, ==plus ou moins toxiques==, toutes employées dans l’industrie agroalimentaire : bouteilles d’eau, pots de yaourt, plats préparés… Heureusement, on peut savoir ==laquelle on a entre les mains== grâce à un système de marquage présent sur chaque emballage. En effet, en regardant le contenant de plus près, on trouvera ==un pictogramme== indiquant à quelle sorte de plastique on a affaire.
+Il existe ==différentes catégories de plastique, plus ou moins toxiques==, toutes employées dans l’industrie agroalimentaire : bouteilles d’eau, pots de yaourt, plats préparés… Heureusement, on peut savoir laquelle on a entre les mains grâce à ==un système de marquage présent sur chaque emballage==. En effet, en regardant le contenant de plus près, on trouvera ==un pictogramme indiquant à quelle sorte de plastique on a affaire==.
 
 **Question 35.** Pourquoi est-il intéressant de pouvoir identifier les différents types de plastique ?
 
@@ -413,9 +413,9 @@ There are different types of plastic, some more toxic than others, all used in t
 
 La démocratie semble, dans son principe, une façon séduisante d’organiser le pouvoir dans une société. Le peuple se gouverne lui-même ou par ses représentants et chacun, étant à la fois gouverné et gouvernant, apprend à tenir compte de l’intérêt général aussi bien que de ses intérêts individuels.
 
-Un tel apprentissage n’a pas été facile : il a fallu ==beaucoup d’approximations et d’échecs== avant de parvenir aux démocraties actuelles. Face aux difficultés, ces constructions complexes et fragiles se sont montrées incroyablement résilientes, peut-être parce que leur légitimité s’enracine au plus profond des « passions du cœur de l’homme ».
+Un tel apprentissage n’a pas été facile : il a fallu ==beaucoup d’approximations et d’échecs avant de parvenir aux démocraties actuelles==. Face aux difficultés, ces constructions complexes et fragiles se sont montrées incroyablement résilientes, peut-être parce que leur légitimité s’enracine au plus profond des « passions du cœur de l’homme ».
 
-« ==Structurellement inachevée== », la démocratie surprend par sa capacité à se transformer tout en restant fidèle à son ambition première. En dépit des critiques et des attaques, elle a su évoluer ==au gré des siècles== et affronte ==aujourd’hui de nouveaux défis==. Polymorphe, elle diffère également selon les pays, chaque expérience nationale ou régionale étant le fruit d’une histoire qui dépend avant tout des peuples qui l’écrivent.
+« ==Structurellement inachevée== », la démocratie surprend par ==sa capacité à se transformer== tout en restant fidèle à son ambition première. En dépit des critiques et des attaques, elle a su ==évoluer au gré des siècles== et affronte ==aujourd’hui de nouveaux défis==. Polymorphe, elle diffère également selon les pays, ==chaque expérience nationale ou régionale étant le fruit d’une histoire== qui dépend avant tout des peuples qui l’écrivent.
 
 **Question 34.** Quelle est l’idée principale de cet article ?
 
@@ -480,7 +480,7 @@ This learning process has not been easy: it took many tentative attempts and fai
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le linguiste Alain Rey explique le sentiment de honte à l’idée de faire une faute par le fait qu’avoir une bonne orthographe fait partie ==des comportements attendus== : la mauvaise orthographe est devenue problématique à partir du moment où tout le monde est allé à l’école. On peut tolérer une orthographe incertaine ==dans les lettres privées== ou dans les SMS, mais une faute ==dans le milieu professionnel== a plus de conséquences : on risque de donner une mauvaise image de soi et donc d’==être mal jugé==.
+Le linguiste Alain Rey explique le sentiment de honte à l’idée de faire une faute par le fait qu’==avoir une bonne orthographe fait partie des comportements attendus== : la mauvaise orthographe est devenue problématique à partir du moment où tout le monde est allé à l’école. ==On peut tolérer une orthographe incertaine dans les lettres privées ou dans les SMS==, ==mais une faute dans le milieu professionnel a plus de conséquences== : ==on risque de donner une mauvaise image de soi et donc d’être mal jugé==.
 
 **Question 33.** Comment Alain Rey explique-t-il l’importance d’avoir une bonne orthographe ?
 
@@ -547,9 +547,9 @@ Linguist Alain Rey explains that people feel ashamed at the thought of making a 
 
 Dans le monde de l’entreprise, les jeunes et les seniors éprouvent des sentiments analogues d’éviction et de dévalorisation.
 
-Pourtant, des actions de mentorat, menées par des seniors pour ==guider les jeunes== sur le marché du travail ou lors de la création de leur entreprise, existent depuis de nombreuses années. Plus étonnant, est apparu récemment le mentorat renversé, où ==les jeunes habitués aux outils numériques initient les seniors== à leur usage. Les seniors y gagnent ==de nouvelles compétences==, et les jeunes ==élargissent leur réseau==.
+Pourtant, des actions de mentorat, ==menées par des seniors pour guider les jeunes sur le marché du travail== ou lors de la création de leur entreprise, existent depuis de nombreuses années. Plus étonnant, est apparu récemment ==le mentorat renversé, où les jeunes habitués aux outils numériques initient les seniors à leur usage==. ==Les seniors y gagnent de nouvelles compétences, et les jeunes élargissent leur réseau==.
 
-En période de crise, cette coopération peut constituer un moyen de désamorcer les tensions sociales. Favoriser les échanges intergénérationnels, c’est contribuer à établir des relations où chacun prend conscience qu’il peut ==apporter quelque chose à l’autre==.
+En période de crise, cette coopération peut constituer un moyen de désamorcer les tensions sociales. Favoriser les échanges intergénérationnels, c’est contribuer à établir des relations où ==chacun prend conscience qu’il peut apporter quelque chose à l’autre==.
 
 **Question 32.** Quel est l’intérêt des mentorats décrits ?
 
@@ -584,7 +584,7 @@ In times of crisis, this cooperation can help defuse social tensions. Encouragin
 
 **B.** Both age groups can feel undervalued at work. The specific benefit named for older workers is learning new skills, not finding company to relieve loneliness.
 
-**C.** An older colleague can help a younger one get started in business. The younger colleague can show the older one how to use digital tools and gain contacts in the process. **Each side has something to offer and something to gain.** That’s *la réciprocité*.
+**C.** In one direction, older colleagues guide younger ones at work. In the other, younger colleagues teach digital skills. *Les seniors y gagnent de nouvelles compétences, et les jeunes élargissent leur réseau*: one group gains skills and the other makes contacts. **Both give and both benefit.** That’s *la réciprocité*.
 
 **D.** The article compares two generations working together now. It says nothing about how long people live or how employers might adapt to a longer lifespan.
 
@@ -619,7 +619,7 @@ In times of crisis, this cooperation can help defuse social tensions. Encouragin
 <summary>Document et question</summary>
 
 Là où leurs prédécesseurs rêvaient d’un contrat à durée indéterminée, les Millennials (génération née entre 1980 et 2000) sont en quête d’expériences diversifiées. Beaucoup ont déjà connu le chômage et ont conscience de l’obsolescence de leurs compétences et de leur diplôme, d’où leur sentiment de n’avoir rien à perdre.
-L’heure n’est plus à la relation de ==subordination==, mais à la ==coopération==. Au quotidien, il y a de quoi déconcerter les managers... Un Millennial accepte qu’on lui explique ==le sens du travail== mais ==pas la manière== de le faire. Face à ces collaborateurs qui font rimer bien-être professionnel avec connexion, confiance, autonomie et flexibilité, il faut en finir avec le syndrome de la ==hiérarchie pyramidale==.
+==L’heure n’est plus à la relation de subordination, mais à la coopération==. Au quotidien, il y a de quoi déconcerter les managers... ==Un Millennial accepte qu’on lui explique le sens du travail mais pas la manière de le faire==. Face à ces collaborateurs qui font rimer bien-être professionnel avec connexion, confiance, autonomie et flexibilité, ==il faut en finir avec le syndrome de la hiérarchie pyramidale==.
 D’après lesechos.fr
 
 **Question 31.** Qu’apprend-on sur les Millennials dans le monde du travail ?
@@ -655,7 +655,7 @@ The time for subordination is over; the time for cooperation has arrived. In eve
 
 **C.** The text describes different expectations without comparing levels of motivation.
 
-**D.** Permanent contracts were the dream of the preceding generation; Millennials are said to seek varied experiences.
+**D.** *Leurs prédécesseurs* means the workers who came before them. They wanted permanent contracts, whereas the Millennials described here want varied experiences.
 
 </details>
 
@@ -683,7 +683,7 @@ The time for subordination is over; the time for cooperation has arrived. In eve
 <summary>Document et question</summary>
 
 LES REQUINS N’ONT PAS FINI DE NOUS SURPRENDRE !
-Tapis dans les fonds océaniques d’Amérique du Nord, les requins-houle possèdent une peau marron ou grisâtre à deux tons, l’un foncé et l’autre clair. Une équipe de chercheurs américains a découvert une molécule fabriquée exclusivement dans les zones claires de leur peau : elle absorbe la lumière bleue — la seule à subsister à une telle profondeur — pour émettre du vert. Les requins se parent alors, dans le noir des profondeurs, de ==motifs vert fluorescent== auxquels ils sont particulièrement sensibles. « Comme ==leur vision se limite précisément aux couleurs bleu et vert==, ce phénomène ==pourrait aider les individus à s’identifier== », présume Jason Crawford, de l’université de Yale.
+Tapis dans les fonds océaniques d’Amérique du Nord, les requins-houle possèdent une peau marron ou grisâtre à deux tons, l’un foncé et l’autre clair. Une équipe de chercheurs américains a découvert une molécule fabriquée exclusivement dans les zones claires de leur peau : ==elle absorbe la lumière bleue== — la seule à subsister à une telle profondeur — ==pour émettre du vert==. Les requins se parent alors, dans le noir des profondeurs, de ==motifs vert fluorescent auxquels ils sont particulièrement sensibles==. « Comme ==leur vision se limite précisément aux couleurs bleu et vert==, ==ce phénomène pourrait aider les individus à s’identifier== », présume Jason Crawford, de l’université de Yale.
 
 **Question 30.** Quelle hypothèse font les chercheurs sur les requins-houle ?
 
@@ -713,7 +713,7 @@ Lurking in the ocean depths off North America, swell sharks have brownish or gra
 
 **A.** The light emitted is explained by absorption of blue light, not by a response to danger.
 
-**B.** The molecule is described by its optical properties; nothing suggests toxicity.
+**B.** The molecule absorbs blue light and gives off green light. Those are properties of light, not evidence that the substance is harmful.
 
 **C.** Recognizing another shark does not establish that sharks normally travel in groups.
 
@@ -744,7 +744,7 @@ Lurking in the ocean depths off North America, swell sharks have brownish or gra
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Plus de 40 % des espèces d’insectes sont en déclin et un tiers sont menacées. Leur taux de mortalité est huit fois plus rapide que celui des mammifères. À ce rythme, s’inquiètent les scientifiques, les insectes pourraient disparaître d’ici un siècle. Cette prévision est préoccupante car ils sont essentiels au bon fonctionnement de tous les écosystèmes. Ils pollinisent les plantes, recyclent les nutriments et servent de nourriture aux autres animaux. Leur disparition « aura des conséquences catastrophiques à la fois pour les écosystèmes de la planète et pour la survie de l’humanité ». « ==Si les modes de production alimentaire ne changent pas==, les insectes dans leur ensemble s’engageront sur la voie de l’==extinction== dans quelques décennies », écrivent les chercheurs.
+Plus de 40 % des espèces d’insectes sont en déclin et un tiers sont menacées. Leur taux de mortalité est huit fois plus rapide que celui des mammifères. À ce rythme, s’inquiètent les scientifiques, ==les insectes pourraient disparaître d’ici un siècle==. Cette prévision est préoccupante car ils sont essentiels au bon fonctionnement de tous les écosystèmes. Ils pollinisent les plantes, recyclent les nutriments et servent de nourriture aux autres animaux. Leur disparition « aura des conséquences catastrophiques à la fois pour les écosystèmes de la planète et pour la survie de l’humanité ». « ==Si les modes de production alimentaire ne changent pas, les insectes dans leur ensemble s’engageront sur la voie de l’extinction== dans quelques décennies », écrivent les chercheurs.
 D’après lemonde.fr
 
 **Question 29.** D’après l’article, qu’est-ce qui est à l’origine de la disparition des insectes ?
@@ -777,7 +777,7 @@ More than 40% of insect species are in decline and a third are threatened. Their
 
 **B.** Read the warning backwards: insects are heading towards extinction **if we keep producing food the same way**. The researchers are pointing to *les modes de production alimentaire*, which include how we grow crops. That’s the link to *les méthodes de culture*. The article doesn’t single out any one farming technique.
 
-**C.** Insects feed other animals, but that ecological role does not establish that birds are causing the decline.
+**C.** *Servent de nourriture aux autres animaux* tells you why the loss of insects would matter to other animals. It doesn’t identify birds as the cause of that loss.
 
 **D.** The warning concerns production practices, not decisions by public authorities.
 
@@ -805,9 +805,9 @@ More than 40% of insect species are in decline and a third are threatened. Their
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Au sein du groupe des 16 — un rassemblement regroupant syndicats enseignants et représentants de parents d’élèves — l’idée d’==une journée de grève n’a pas fait l’unanimité==. Même si la dernière mobilisation a été bonne, les enseignants regardent désormais à deux fois dans leur portefeuille, avant de ==sacrifier une journée de salaire==. « On a la crainte de ne ==pas être assez nombreux== », reconnaît le co-secrétaire général du Syndicat national des enseignements du second degré.
+Au sein du groupe des 16 — un rassemblement regroupant syndicats enseignants et représentants de parents d’élèves — l’idée d’==une journée de grève n’a pas fait l’unanimité==. Même si la dernière mobilisation a été bonne, les enseignants regardent désormais à deux fois dans leur portefeuille, avant de ==sacrifier une journée de salaire==. « On a ==la crainte de ne pas être assez nombreux== », reconnaît le co-secrétaire général du Syndicat national des enseignements du second degré.
 
-Résultat, ==une autre forme d’action est à l’étude== comme « Les jeudis de l’éducation » : un rendez-vous ==hebdomadaire== qui associerait familles et enseignants autour d’une réflexion sur le devenir de l’école.
+Résultat, ==une autre forme d’action est à l’étude== comme « Les jeudis de l’éducation » : ==un rendez-vous hebdomadaire qui associerait familles et enseignants== autour d’une réflexion sur le devenir de l’école.
 
 **Question 28.** Sur quoi les avis de ces acteurs de l’éducation diffèrent-ils ?
 
@@ -836,7 +836,7 @@ As a result, another form of action is under consideration, such as “Education
 
 **Answer: A**
 
-**A.** *Une journée de grève n’a pas fait l’unanimité* and *une autre forme d’action est à l’étude*. A strike costs a day’s pay; a weekly meeting offers another way to act. **They disagree over how to take action together.**
+**A.** *N’a pas fait l’unanimité* means not everyone agreed to the strike. Teachers worry about losing a day’s pay and a low turnout, so the group is considering weekly meetings instead. **The disagreement is about how to act together.**
 
 **B.** Unions and parents’ representatives are named so we know who is discussing the strike. No one questions what the organizations should do for their members.
 
@@ -873,9 +873,9 @@ As a result, another form of action is under consideration, such as “Education
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Prenant acte des bilans économiques moroses qui se succèdent, et plus particulièrement d’un résultat catastrophique pour ==le chiffre d’affaires des libraires l’an dernier== - au point que l’on a même entendu un éditeur suggérer de mettre fin à cette authentique institution qu’est la rentrée littéraire en France… -, l’édition a décidé, ==cette année==, d’opter pour la sobriété : ==524 nouveaux romans== paraîtront entre la mi-août et octobre parmi lesquels 336 romans français et 188 romans traduits.
+Prenant acte des bilans économiques moroses qui se succèdent, et plus particulièrement d’un résultat catastrophique pour le chiffre d’affaires des libraires l’an dernier - au point que l’on a même entendu un éditeur suggérer de mettre fin à cette authentique institution qu’est la rentrée littéraire en France… -, ==l’édition a décidé, cette année, d’opter pour la sobriété== : ==524 nouveaux romans paraîtront== entre la mi-août et octobre parmi lesquels 336 romans français et 188 romans traduits.
 
-On est certes encore loin de la diète, et même de la simple frugalité, mais il s’agit tout de même de la rentrée française ==la plus modeste en nombre de titres depuis vingt ans==.
+On est certes encore loin de la diète, et même de la simple frugalité, mais il s’agit tout de même de ==la rentrée française la plus modeste en nombre de titres depuis vingt ans==.
 
 **Question 27.** Quelle est la particularité de la nouvelle rentrée littéraire ?
 
@@ -908,7 +908,7 @@ Admittedly, this is hardly a starvation diet, or even particularly frugal. Even 
 
 **B.** *Catastrophique* qualifies the previous year’s sales result. It isn’t a review of this year’s novels.
 
-**C.** The total of 524 might sound large, but it’s *la plus modeste en nombre de titres depuis vingt ans*. **Fewer books are due out this season than in any other season in that comparison.**
+**C.** Is 524 a lot? *La plus modeste en nombre de titres depuis vingt ans* gives the comparison: **this season has the fewest new titles in twenty years.** It’s the number of books coming out that’s fallen.
 
 **D.** One publisher *suggested* ending the tradition. There’s no report that this publisher is personally boycotting it.
 
@@ -940,7 +940,7 @@ Admittedly, this is hardly a starvation diet, or even particularly frugal. Even 
 <summary>Document et question</summary>
 
 LE PARTAGE, UN NOUVEAU MODE DE CONSOMMATION
-La consommation collaborative, basée sur l’échange, le partage, la location plutôt que la possession, n’est plus l’apanage de pionniers engagés. « Nous faisons face à ==un mouvement de fond==, analyse le sociologue Erwan Lecoeur. Partager n’est pas nouveau. Mais cet acte, longtemps le fait d’une minorité, est récupéré par des acteurs intermédiaires : entreprises, grandes associations, institutions. Par exemple, les parkings-relais se multiplient pour favoriser le covoiturage. De telles initiatives légitiment ces pratiques. » Faut-il y voir ==un effet de la crise== ? « ==Non==, répond cet observateur, la consommation collaborative vient juste conforter ==une nouvelle façon== d’appréhender la consommation. »
+La consommation collaborative, basée sur l’échange, le partage, la location plutôt que la possession, ==n’est plus l’apanage de pionniers engagés==. « Nous faisons face à ==un mouvement de fond==, analyse le sociologue Erwan Lecoeur. Partager n’est pas nouveau. Mais cet acte, longtemps le fait d’une minorité, est récupéré par des acteurs intermédiaires : entreprises, grandes associations, institutions. Par exemple, ==les parkings-relais se multiplient pour favoriser le covoiturage==. De telles initiatives légitiment ces pratiques. » Faut-il y voir un effet de la crise ? « Non, répond cet observateur, ==la consommation collaborative vient juste conforter une nouvelle façon d’appréhender la consommation==. »
 D’après lemonde.fr
 
 **Question 26.** Que constate Erwan Lecoeur sur la consommation collaborative ?
@@ -972,7 +972,7 @@ Collaborative consumption, based on exchange, sharing, and renting rather than o
 
 **A.** *“N’est plus”* rules out the idea that sharing still concerns only a few activists.
 
-**B.** What sharing reinforces is a new approach to consumption, not the established system.
+**B.** What follows *conforter* (“reinforce”) is *une nouvelle façon*, a new approach. That’s the opposite of reinforcing the existing system.
 
 **C.** Lecoeur calls sharing *un mouvement de fond*, a lasting shift. Even institutions now provide car parks to help people share rides. **Sharing fits the way more people now want to consume:** they can use something together instead of each buying their own.
 
@@ -1004,7 +1004,7 @@ Collaborative consumption, based on exchange, sharing, and renting rather than o
 
 Le son aigu des petites voix résonne au rythme des couverts.
 
-Chaque midi, les enfants de l’école maternelle Rochechouart à Paris s’asseyent autour des tables du restaurant scolaire avec une nouvelle habitude : trier leurs déchets à l’issue du déjeuner. Pour instaurer ce nouveau geste, les enfants ont appris ce qu’étaient les biodéchets. Ils deviennent ainsi des ==ambassadeurs du tri==. ==Les parents== risquent désormais de ==se faire rappeler à l’ordre== s’ils ne trient pas leurs déchets à la maison. Plus on vieillit, plus il est difficile de changer ses habitudes, d’où l’intérêt de commencer dès le plus jeune âge.
+Chaque midi, les enfants de l’école maternelle Rochechouart à Paris s’asseyent autour des tables du restaurant scolaire avec une nouvelle habitude : ==trier leurs déchets à l’issue du déjeuner==. Pour instaurer ce nouveau geste, les enfants ont appris ce qu’étaient les biodéchets. ==Ils deviennent ainsi des ambassadeurs du tri==. ==Les parents risquent désormais de se faire rappeler à l’ordre s’ils ne trient pas leurs déchets à la maison==. Plus on vieillit, plus il est difficile de changer ses habitudes, d’où l’intérêt de commencer dès le plus jeune âge.
 
 **Question 25.** Que constate-t-on quand les enfants très jeunes apprennent à trier leurs déchets ?
 
@@ -1067,8 +1067,8 @@ Every lunchtime, the children at Rochechouart preschool in Paris sit down at the
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-C’est le défi quotidien du consommateur soucieux de son alimentation. Comment déchiffrer ce qui se cache derrière les sigles et ==les obscurs tableaux== des étiquettes ?
-En France, l’État a bien décidé la mise en place d’un ==affichage simple==, le Nutri-score, qui, avec ==une lettre et une couleur==, informe le consommateur sur la qualité nutritionnelle d’un produit. Mais vous le verrez peu dans les rayons : son ==utilisation facultative== est basée sur le volontariat de l’industrie agroalimentaire.
+C’est le défi quotidien du consommateur soucieux de son alimentation. ==Comment déchiffrer ce qui se cache derrière les sigles et les obscurs tableaux des étiquettes== ?
+En France, l’État a bien décidé la mise en place d’==un affichage simple, le Nutri-score==, qui, ==avec une lettre et une couleur, informe le consommateur sur la qualité nutritionnelle d’un produit==. Mais vous le verrez peu dans les rayons : son utilisation facultative est basée sur le volontariat de l’industrie agroalimentaire.
 
 **Question 24.** Qu’apprend-on sur l’affichage du Nutri-Score ?
 
@@ -1096,13 +1096,13 @@ In France, the state decided to introduce a simple label, the Nutri-Score, which
 
 **Answer: B**
 
-**A.** This conflicts with *facultative*: food companies can choose whether to display the label.
+**A.** *Facultative* means optional. Companies can choose whether to put the Nutri-Score on their products.
 
 **B.** The passage contrasts confusing abbreviations and tables with a *“simple”* label that uses one letter and one colour to show nutritional quality. **That makes label information easier to understand.**
 
-**C.** This confuses who introduced the system with who chooses to use it. The state decided to introduce it; manufacturers decide whether to participate.
+**C.** *L’État a bien décidé* identifies who introduced the system: the government. Manufacturers only decide whether to use it.
 
-**D.** This reads *rayons* as a plan to reorganize shop aisles. The word simply indicates where shoppers may rarely see the label.
+**D.** *Vous le verrez peu dans les rayons* means shoppers won’t see the label very often on the shelves. It’s the label’s presence, not the arrangement of the shelves, that’s in question.
 
 </details>
 
@@ -1130,7 +1130,7 @@ In France, the state decided to introduce a simple label, the Nutri-Score, which
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-En dix ans, ==le nombre de sources lumineuses sur la voie publique== — panneaux publicitaires, lampadaires — ==a progressé en France de 30 %==. Première conséquence de cette consommation électrique : 50 % de la population ==ne peut plus voir les étoiles==. Seconde conséquence : ==la disparition des papillons, moustiques et autres insectes==, qui tournent jusqu’à épuisement la nuit sous les lampadaires ou meurent grillés.
+==En dix ans, le nombre de sources lumineuses sur la voie publique== — panneaux publicitaires, lampadaires — ==a progressé en France de 30 %==. Première conséquence de cette consommation électrique : ==50 % de la population ne peut plus voir les étoiles==. Seconde conséquence : ==la disparition des papillons, moustiques et autres insectes==, qui tournent jusqu’à épuisement la nuit sous les lampadaires ou meurent grillés.
 
 **Question 23.** Que déplore l’auteur du texte ?
 
@@ -1159,7 +1159,7 @@ In ten years, the number of light sources in public spaces in France—advertisi
 
 **A.** *Le nombre de sources lumineuses sur la voie publique* means the number of lights in public spaces. That number rose by 30%. The writer then shows the cost: people can’t see the stars and insects die under streetlights. **It’s the spread of public lighting the writer regrets.**
 
-**B.** The insects are disappearing rather than multiplying.
+**B.** *Disparition* means insects are dying out. It’s the number of lights that has risen by 30%, not the number of insects.
 
 **C.** Advertising panels are listed as light sources, not as displays being removed.
 
@@ -1190,8 +1190,8 @@ In ten years, the number of light sources in public spaces in France—advertisi
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Faire des horaires à rallonge, venir travailler même malade... Depuis quelques années, le présentéisme — une présence excessive au travail — s’étend dans les entreprises. En cause : une idée typiquement française selon laquelle la valeur de son travail dépend du nombre d’heures qu’on y passe.
-Favorisé par ==la crainte de perdre son emploi==, le présentéisme est un phénomène ==difficile à repérer==, mais qui représente un vrai danger pour les salariés et les entreprises. Contrairement à ce que l’on croit souvent, un salarié ==trop présent== risque d’être ==moins efficace==, car ==il s’épuisera avec des horaires trop importants==, ==perdra sa concentration== et ==sera démotivé==.
+Faire des horaires à rallonge, venir travailler même malade... Depuis quelques années, ==le présentéisme — une présence excessive au travail== — s’étend dans les entreprises. En cause : une idée typiquement française selon laquelle la valeur de son travail dépend du nombre d’heures qu’on y passe.
+Favorisé par la crainte de perdre son emploi, le présentéisme est un phénomène difficile à repérer, mais qui représente un vrai danger pour les salariés et les entreprises. Contrairement à ce que l’on croit souvent, ==un salarié trop présent risque d’être moins efficace==, car ==il s’épuisera avec des horaires trop importants, perdra sa concentration et sera démotivé==.
 
 **Question 22.** Qu’apprend-on sur le présentéisme ?
 
@@ -1219,13 +1219,13 @@ Fueled by fear of losing one’s job, presenteeism is difficult to detect, but p
 
 **Answer: B**
 
-**A.** This generalizes to the whole world. The passage discusses a belief described as typically French and provides no worldwide evidence.
+**A.** *Une idée typiquement française* gives a French example. The article doesn’t tell us how common the practice is in other countries.
 
-**B.** A tired employee *perdra sa concentration* and will be *moins efficace*. Losing focus means getting less useful work done, even after hours at the office. **That’s a drop in productivity.**
+**B.** The extra hours wear employees out and they lose concentration. *Risque d’être moins efficace* means they may get less done despite staying longer. **Excessive time at work can reduce productivity.**
 
-**C.** This contradicts *difficile à repérer*, which means that the behavior is hard to detect.
+**C.** *Difficile à repérer* means hard to spot, the exact opposite of easy to detect.
 
-**D.** This reverses the causal link. Fear of losing a job can lead to excessive hours; the passage does not say the habit destroys jobs.
+**D.** *La crainte de perdre son emploi* is a reason people stay too long at work. It isn’t a report that working long hours destroys jobs.
 
 </details>
 
@@ -1253,9 +1253,9 @@ Fueled by fear of losing one’s job, presenteeism is difficult to detect, but p
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-C’est une tendance qui a envahi Lyon ces derniers mois. ==Dorénavant==, les végétariens (voire végétaliens) peuvent sortir dans des restaurants et commander ==des plats originaux et goûteux==. ==Terminé== le remplacement des viandes par une poêlée de légumes sans âme.
+C’est une tendance qui a envahi Lyon ces derniers mois. ==Dorénavant, les végétariens (voire végétaliens) peuvent sortir dans des restaurants et commander des plats originaux et goûteux==. ==Terminé le remplacement des viandes par une poêlée de légumes sans âme==.
 
-« Maintenant, un végétarien peut vraiment manger à Lyon qui a longtemps été une ville viandante ! Il existe ==de véritables alternatives aux plats carnés== » assure Stéphanie Iguna, spécialiste des tendances en matière de nourriture à Lyon. Le point d’orgue de cette évolution réside probablement dans le succès du restaurant Culina Hortus, qui a ouvert il y a un peu plus d’un an. Ce restaurant gastronomique végétarien ==pourrait concourir== à l’obtention d’une étoile sans rougir. Un grand pas dans une ville qui ne jure historiquement que par ==la cochonnaille==.
+« Maintenant, un végétarien peut vraiment manger à Lyon qui a longtemps été une ville viandante ! ==Il existe de véritables alternatives aux plats carnés== » assure Stéphanie Iguna, spécialiste des tendances en matière de nourriture à Lyon. Le point d’orgue de cette évolution réside probablement dans le ==succès du restaurant Culina Hortus==, qui a ouvert il y a un peu plus d’un an. Ce ==restaurant gastronomique végétarien== pourrait concourir à l’obtention d’une étoile sans rougir. Un grand pas dans une ville qui ==ne jure historiquement que par la cochonnaille==.
 
 **Question 21.** Que constate l’auteur concernant la nouvelle tendance de la restauration lyonnaise ?
 
@@ -1320,9 +1320,9 @@ It’s a trend that’s swept through Lyon in recent months. Vegetarians and eve
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-C’est dans un restaurant singapourien que de la viande artificielle, élaborée en laboratoire par l’entreprise Eat Just, a été servie pour la première fois. ==Pour Eat Just==, cette première « nous rapproche d’un monde où la majorité de la viande que nous mangerons ne nécessitera ==aucune destruction de forêt==, ==ni aucun déplacement d’habitat d’animal==. » La consommation de viande mondiale devrait augmenter sensiblement dans les années à venir et, selon Eat Just, la viande artificielle pourrait répondre à une partie de la demande.
+C’est dans un restaurant singapourien que de la viande artificielle, élaborée en laboratoire par l’entreprise Eat Just, a été servie pour la première fois. ==Pour Eat Just==, cette première « nous rapproche d’un monde où ==la majorité de la viande que nous mangerons ne nécessitera aucune destruction de forêt, ni aucun déplacement d’habitat d’animal==. » La consommation de viande mondiale devrait augmenter sensiblement dans les années à venir et, selon Eat Just, la viande artificielle pourrait répondre à une partie de la demande.
 
-==Le coût très élevé== de la production de viande artificielle est cependant vu comme ==un frein== à sa démocratisation.
+Le coût très élevé de la production de viande artificielle est cependant vu comme un frein à sa démocratisation.
 
 **Question 20.** Quel argument l’entreprise Eat Just met-elle en avant pour promouvoir la viande artificielle ?
 
@@ -1357,7 +1357,7 @@ However, the very high cost of producing lab-grown meat is seen as an obstacle t
 
 **C.** The final paragraph mentions *le coût très élevé*, the very high cost of production. It calls this *un frein*: an obstacle to making the meat widely available, not a selling point.
 
-**D.** Eat Just imagines production with *aucune destruction de forêt* and no *déplacement d’habitat d’animal*. Forests would be left standing and animals could keep their habitats. **The benefit the company is promoting is protection of the environment.**
+**D.** *Pour Eat Just* introduces the company’s claim. It imagines a future in which producing most meat would no longer mean clearing forests or displacing animals from their habitats. **The selling point is protecting the environment.** That’s the company’s argument, not a measured result.
 
 </details>
 
@@ -1391,7 +1391,7 @@ However, the very high cost of producing lab-grown meat is seen as an obstacle t
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La société vieillit, les employés aussi… mais dans les entreprises, on semble toujours aussi défavorable à cette évolution. Les seniors restent mal aimés, ==victimes de stéréotypes== toujours solides : ils sont ==contre les changements, notamment technologiques==, et ==par conséquent moins productifs==. Pour bon nombre d’employeurs, l’âge est avant tout ==perçu comme un handicap==. La France se place en tête des pays les plus méfiants vis-à-vis de ses travailleurs âgés, selon une étude publiée par une autorité administrative.
+La société vieillit, les employés aussi… mais dans les entreprises, on semble toujours aussi défavorable à cette évolution. ==Les seniors restent mal aimés, victimes de stéréotypes toujours solides== : ==ils sont contre les changements, notamment technologiques==, et ==par conséquent moins productifs==. ==Pour bon nombre d’employeurs, l’âge est avant tout perçu comme un handicap==. La France se place en tête des pays les plus méfiants vis-à-vis de ses travailleurs âgés, selon une étude publiée par une autorité administrative.
 
 **Question 19.** De quel préjugé sont victimes les seniors dans les entreprises françaises ?
 
@@ -1458,11 +1458,11 @@ Society is getting older, and so are employees… but companies seem just as opp
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Partez à la découverte== d’==un Paris méconnu==, celui des ==passages secrets==, des ==curiosités historiques==, des panoramas étonnants, et même des beautés naturelles en pleine ville.
+==Partez à la découverte d’un Paris méconnu==, celui des ==passages secrets, des curiosités historiques, des panoramas étonnants==, et même des beautés naturelles en pleine ville.
 
-Redressez le dos, levez la tête, admirez le ciel, les toits et l’horizon ! Petits et grands, femmes et hommes, sportifs et paresseux, bébés en poussette, handicapés en fauteuil… venez nous rejoindre ! ==Vous êtes tous invités== ce dimanche à une matinée en famille, entre amis, ou même seuls aux côtés d’inconnus qui ne demandent qu’à faire connaissance.
+Redressez le dos, levez la tête, admirez le ciel, les toits et l’horizon ! Petits et grands, femmes et hommes, sportifs et paresseux, bébés en poussette, handicapés en fauteuil… ==venez nous rejoindre== ! ==Vous êtes tous invités ce dimanche== à une matinée en famille, entre amis, ou même seuls aux côtés d’inconnus qui ne demandent qu’à faire connaissance.
 
-==Rendez-vous place de la Bastille== à 7 heures 30.
+==Rendez-vous place de la Bastille à 7 heures 30==.
 
 **Question 18.** Quel événement est annoncé ?
 
@@ -1495,7 +1495,7 @@ Meet at Place de la Bastille at 7:30 a.m.
 
 **A.** The invitation explicitly includes *sportifs et paresseux*, babies and wheelchair users. It gives no rankings, finish line or competitive objective; physical performance is not the point.
 
-**B.** The promised activity is discovering *un Paris méconnu*, including hidden passageways, historical sights and unusual views, from an organized meeting point. **An unusual city tour fits that programme.** No individual guide is named, but the organized exploration is what makes B the best description.
+**B.** *Un Paris méconnu* promises a side of Paris visitors rarely see, including secret passages. A set meeting point and time bring the group together. **An organised tour off the usual tourist route** fits those clues best, although the notice doesn’t explicitly mention a guide.
 
 **C.** *Redressez le dos, levez la tête* encourages people to look up at the city around them. Those instructions are followed by things to admire, not a programme of exercises.
 
@@ -1527,9 +1527,9 @@ Meet at Place de la Bastille at 7:30 a.m.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les termes « intelligence artificielle » entraînent généralement des inquiétudes. ==Pourtant==, une étude menée auprès de 14 078 salariés, dans onze pays différents et dans plusieurs secteurs d’activités (santé, transports, énergie…), tente de prouver que l’intelligence artificielle ==pourrait augmenter de 10 %== en moyenne ==les effectifs== des entreprises ==ayant investi== dans cette technologie.
+Les termes « intelligence artificielle » entraînent généralement des inquiétudes. Pourtant, une étude menée auprès de 14 078 salariés, dans onze pays différents et dans plusieurs secteurs d’activités (santé, transports, énergie…), tente de prouver que ==l’intelligence artificielle pourrait augmenter de 10 % en moyenne les effectifs des entreprises ayant investi dans cette technologie==.
 
-De plus, elle donnerait lieu à un changement radical de modèle et ouvrirait la possibilité pour les entreprises d’inventer des services et de s’ouvrir à ==de nouvelles opportunités==.
+De plus, elle donnerait lieu à un changement radical de modèle et ouvrirait la possibilité pour les entreprises d’inventer des services et de s’ouvrir à de nouvelles opportunités.
 
 D’après lefigaro.fr.
 
@@ -1564,7 +1564,7 @@ It could also bring about a radical change in business models and give companies
 
 **A.** *Salariés* means employees, not *salaires*, wages. The study counts people and says nothing about cutting their pay.
 
-**B.** *Les effectifs* means the number of people on staff. If a firm goes from 100 employees to 110, it has ten more jobs. **That’s how an increase in staff numbers translates into job creation.** *Pourrait* makes it a possibility, not a guarantee.
+**B.** *Les effectifs* is the number of employees. A 10% increase would mean going from 100 jobs to 110, for example. **AI investment could therefore create jobs.** *Pourrait* makes that a possibility, not a promise to every company.
 
 **C.** A change in business model is mentioned, but there’s no description of how duties would be shared among workers.
 
@@ -1602,15 +1602,15 @@ LE VAL D’OISE C’EST NOUS
 
 LE MAGAZINE DU CONSEIL GÉNÉRAL
 
-FORUMS DES COLLÉGIENS POUR UNE ORIENTATION RÉUSSIE
+FORUMS DES COLLÉGIENS ==POUR UNE ORIENTATION RÉUSSIE==
 
 C’EST QUOI ?
 
-Pour des collégiens se destinant à des ==filières professionnelles==, une information de qualité est gage d’==une orientation pertinente==. Cela vise autant une approche ==du métier envisagé== qu’une bonne connaissance des ==filières==.
+Pour des collégiens se destinant à des ==filières professionnelles==, ==une information de qualité est gage d’une orientation pertinente==. Cela vise autant ==une approche du métier envisagé== qu’==une bonne connaissance des filières==.
 
 Chaque année, quatre forums accueillant quelque 8 000 collégiens sont organisés dans cette perspective. Ils s’inscrivent dans des dispositifs mis en place ou soutenus par le Conseil Général dans le domaine des actions éducatives.
 
-Les élèves préparent ces rendez-vous avec leurs professeurs ou ==les conseillers d’orientation== pour tirer le meilleur profit de ==rencontres avec des professionnels==.
+Les élèves préparent ces rendez-vous avec leurs professeurs ou les conseillers d’orientation pour tirer le meilleur profit de ==rencontres avec des professionnels==.
 
 **Question 16.** Que permettent ces forums aux collégiens ?
 
@@ -1651,7 +1651,7 @@ Pupils prepare for these events with their teachers or guidance counsellors so t
 
 **A.** Pupils explore a *métier envisagé*, an occupation they’re considering. The professionals provide information, not immediate job offers.
 
-**B.** They learn both what a job involves and which *filières* lead to it. **That information helps them choose a training programme that fits their plans.**
+**B.** The forums connect the *métier envisagé*, the job a pupil is considering, with the *filières*, the training routes that lead to it. **Knowing both helps pupils choose training that suits their career plans.**
 
 **C.** The council supports the fairs, but the meetings described are *avec des professionnels*. The text doesn’t identify elected officials as the people pupils interview.
 
@@ -1686,7 +1686,7 @@ Pupils prepare for these events with their teachers or guidance counsellors so t
 Cédric Klapisch
 vient de réaliser Paris, un film construit sur des stéréotypes de la capitale française.
 
-« ==Je n’ai pas voulu éviter ces stéréotypes==. ==J’ai tenu à montrer== Notre-Dame, la tour Eiffel, la rue de Rivoli. Tous ces lieux qui font des cartes postales dès qu’on y installe une caméra. Et je m’amuse avec ça. Quand je filme la tour Eiffel ou un personnage en boulangère, autre cliché s’il en est, je suis ==dans le stéréotype, mais également dans le réel==. Si je vais au bord de la mer et que je vois le soleil se coucher sur la ligne d’horizon, je ne vais pas tourner le dos ==uniquement pour être original==. »
+« ==Je n’ai pas voulu éviter ces stéréotypes==. ==J’ai tenu à montrer Notre-Dame, la tour Eiffel, la rue de Rivoli==. Tous ces lieux qui font des cartes postales dès qu’on y installe une caméra. Et je m’amuse avec ça. Quand je filme la tour Eiffel ou un personnage en boulangère, autre cliché s’il en est, ==je suis dans le stéréotype, mais également dans le réel==. Si je vais au bord de la mer et que je vois le soleil se coucher sur la ligne d’horizon, ==je ne vais pas tourner le dos uniquement pour être original==. »
 
 **Question 15.** Quelle idée défend le réalisateur à propos des stéréotypes ?
 
@@ -1756,9 +1756,9 @@ has just directed Paris, a film built around stereotypical images of the French 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Il nous est tous arrivé de parler à voix haute ==alors que nous sommes seuls==. Mais pourquoi nous mettons-nous à nous exprimer ainsi et ne nous contentons-nous pas de penser silencieusement dans notre tête ?
+Il nous est tous arrivé de parler à voix haute alors que nous sommes seuls. Mais pourquoi nous mettons-nous à nous exprimer ainsi et ne nous contentons-nous pas de penser silencieusement dans notre tête ?
 
-À l’oral, tout ne peut pas être dit ==en même temps==, contrairement à ce qui se passe dans la tête, où les pensées viennent ==simultanément== et peuvent s’exclure les unes les autres. À l’oral, il faut ==choisir les mots==, énoncer les choses ==dans l’ordre==, les mettre à plat ==pour organiser notre réflexion==, comme l’explique le psychologue Sébastien Dupont.
+==À l’oral, tout ne peut pas être dit en même temps==, contrairement à ce qui se passe dans la tête, où ==les pensées viennent simultanément et peuvent s’exclure les unes les autres==. À l’oral, ==il faut choisir les mots, énoncer les choses dans l’ordre, les mettre à plat pour organiser notre réflexion==, comme l’explique le psychologue Sébastien Dupont.
 
 **Question 14.** D’après ce psychologue, pourquoi se parle-t-on à voix haute ?
 
@@ -1787,7 +1787,7 @@ When we speak, we can’t say everything at once, unlike what happens in our hea
 
 **Answer: A**
 
-**A.** Thoughts can arrive together and even conflict. Speaking forces us to put one idea after another *pour organiser notre réflexion*. **Putting thoughts in order makes them clearer.**
+**A.** Thoughts can arrive *simultanément*, all at once, and even contradict each other. To speak, we have to choose words and express one thought at a time. **Putting ideas in order makes them clearer.**
 
 **B.** *Alors que nous sommes seuls* tells us when this happens. Being alone doesn’t necessarily mean feeling lonely, and the psychologist doesn’t say we’re seeking company.
 
@@ -1821,7 +1821,7 @@ When we speak, we can’t say everything at once, unlike what happens in our hea
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Attention : la bibliothèque sera ==fermée l’après-midi== pour un mois pendant les travaux. Les réservations de livres sont possibles en ligne sur labiblio.fr. Vous pouvez venir sur place ==seulement== pour chercher ou déposer vos livres ==entre 9 h et 12 h 30==. Les inscriptions ne seront pas possibles.
+Attention : ==la bibliothèque sera fermée l’après-midi pour un mois pendant les travaux==. Les réservations de livres sont possibles en ligne sur labiblio.fr. ==Vous pouvez venir sur place seulement pour chercher ou déposer vos livres entre 9 h et 12 h 30==. Les inscriptions ne seront pas possibles.
 La direction
 
 **Question 13.** Qu’est-ce qui est annoncé ?
@@ -1852,7 +1852,7 @@ Management
 
 **A.** The library will be *fermée l’après-midi*, closed in the afternoons. You can still return or collect books *entre 9 h et 12 h 30*. **The opening hours are changing temporarily**, not disappearing altogether.
 
-**B.** The notice gives no prices or change in fees.
+**B.** One month is the duration of the works, and 9 to 12:30 are the hours for visiting. None of the numbers refers to a price.
 
 **C.** The website is a way to reserve books, not a newly launched service.
 
@@ -1882,9 +1882,9 @@ Management
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-CuisineAZ.com vous propose de ==gagner des appareils de cuisine== qui facilitent la vie !
+CuisineAZ.com ==vous propose de gagner des appareils de cuisine== qui facilitent la vie !
 
-N’hésitez pas, ==allez sur notre site==, c’est gratuit !
+N’hésitez pas, ==allez sur notre site, c’est gratuit== !
 
 ==Bonne chance== !
 
@@ -1917,7 +1917,7 @@ Good luck!
 
 **Answer: A**
 
-**A.** Combine *gagner* with *Bonne chance !* There’s a prize, and winning isn’t certain. **The site is inviting readers to enter a contest.**
+**A.** *Gagner des appareils de cuisine* tells you what’s at stake: kitchen appliances. *Bonne chance* means “good luck”, so not everyone who visits the site will win. **The invitation is to enter a prize competition.**
 
 **B.** *Cuisine* tells us what the appliances are used for. Readers are sent to a website, not asked to cook a meal.
 
@@ -1950,9 +1950,9 @@ Good luck!
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous « Avenir jeunesse ». Comme tous les ans, ==son objectif== a été de ==favoriser la rencontre== entre ==les entreprises qui recrutent== et les élèves.
+La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous « Avenir jeunesse ». Comme tous les ans, ==son objectif a été de favoriser la rencontre entre les entreprises qui recrutent et les élèves==.
 
-==Ces derniers== ont pu se renseigner sur les différents secteurs d’activité et ==déposer leur candidature== pour ==les postes== qui les intéressent. Des ateliers conseil étaient animés par des professionnels.
+Ces derniers ont pu ==se renseigner sur les différents secteurs d’activité== et ==déposer leur candidature pour les postes qui les intéressent==. Des ateliers conseil étaient animés par des professionnels.
 
 **Question 11.** Quel était le but de l’événement « Avenir jeunesse » ?
 
@@ -1987,7 +1987,7 @@ The students were able to learn about different industries and apply for positio
 
 **C.** *Comme tous les ans* tells you the event happens every year. It doesn’t connect the event to the start of a university term.
 
-**D.** The workshops offer advice and students learn about industries. The things they can apply for are *des postes*, jobs, not courses.
+**D.** The workshops offer advice, but look at what follows *déposer leur candidature*: students apply for *les postes*, job openings, not for training courses.
 
 </details>
 
@@ -2021,7 +2021,7 @@ Nouveau Message
 
 Monsieur Belveau,
 
-==Vous quittez l’appartement que vous louez== dans notre résidence universitaire ==samedi prochain==. Pouvez-vous passer samedi après-midi à mon bureau pour ==rendre votre clé== et ==signer un document== ?
+==Vous quittez l’appartement que vous louez dans notre résidence universitaire samedi prochain==. Pouvez-vous passer samedi après-midi à mon bureau pour ==rendre votre clé et signer un document== ?
 
 Cordialement,
 Marc Drevet
@@ -2103,7 +2103,7 @@ De : René Duroc
 Objet : M. Lambera
 Message : Salut Louise !
 
-==J’ai bien reçu ton mot==. ==Pas de problème==, on pourra ==vérifier ensemble le dossier== de M. Lambera ==avant ton rendez-vous== avec le directeur. ==On en reparlera== à midi à la cantine.
+==J’ai bien reçu ton mot==. ==Pas de problème, on pourra vérifier ensemble le dossier de M. Lambera avant ton rendez-vous avec le directeur==. On en reparlera à midi à la cantine.
 
 Cordialement,
 
@@ -2145,7 +2145,7 @@ René Duroc.
 
 **Answer: A**
 
-**A.** *Pas de problème* sounds like agreement. The next sentence tells us what René has agreed to: *vérifier ensemble le dossier*. **He’ll help Louise check the file before she sees the director.**
+**A.** *Pas de problème* is René’s way of saying yes. *Ensemble* tells Louise she won’t have to go over the file alone. **He’s agreed to help her check it before her appointment.**
 
 **B.** René says he’s received Louise’s note and tells her what they can do. He doesn’t ask her for any information.
 
@@ -2182,15 +2182,15 @@ René Duroc.
 
 Madame Charnet,
 
-Je vous prie de bien vouloir ==vous présenter== au lieu, à la date et à l’heure indiqués ci-dessous.
-Merci de ==vous munir de cette convocation== et d’==une pièce d’identité== qui vous seront demandées ==au début de l’épreuve==.
+Je vous prie de bien vouloir ==vous présenter au lieu, à la date et à l’heure indiqués== ci-dessous.
+Merci de vous munir de ==cette convocation et d’une pièce d’identité qui vous seront demandées au début de l’épreuve==.
 
 Lycée Balzac,
 5, boulevard Heurteloup,
 37 000 Tours.
 ==Certificat de langue française==
-Salle 301.
-Lundi 25 mai à 8 h 30.
+==Salle 301==.
+==Lundi 25 mai à 8 h 30==.
 ==Durée 1 h 30==.
 
 Mme Soubrov
@@ -2270,7 +2270,7 @@ Head of the Orléans-Tours education authority
 
 Félicitations !
 C’est ==bientôt votre anniversaire== !
-Venez vite ==retirer votre surprise== dans notre boutique.
+==Venez vite retirer votre surprise dans notre boutique==.
 À très bientôt.
 Votre coiffeur Michel
 
@@ -2309,7 +2309,7 @@ Michel, your hairdresser
 
 **C.** Birthdays are often celebrated over a meal, but Michel says to come to his shop for a surprise, not to join him for dinner.
 
-**D.** The customer can *retirer* the surprise, meaning pick it up. Couple that with the birthday greeting and **Michel is promising a birthday gift**, even though he keeps its contents a secret.
+**D.** *Retirer votre surprise* means the customer can come and collect something. Why now? Their birthday is coming up. **Michel is promising a birthday present** without revealing what it is.
 
 </details>
 
@@ -2338,7 +2338,7 @@ Michel, your hairdresser
 <summary>Document et question</summary>
 
 Sophie,
-Viens me chercher ==au stade== à 16 h ==après mon match de foot==. J’ai fini mes devoirs, on peut aller au cinéma.
+==Viens me chercher au stade à 16 h après mon match de foot==. J’ai fini mes devoirs, on peut aller au cinéma.
 Marc
 
 **Question 6.** Que fait Marc jusqu’à 16 h ?
@@ -2372,7 +2372,7 @@ Marc
 
 **B.** *J’ai fini mes devoirs* puts his homework behind him. It’s the reason he’s free to go out later.
 
-**C.** Sophie is to collect him at four *après mon match de foot*. The match comes just before the pickup. **Playing football is the sport Marc is doing until then.**
+**C.** *Après mon match de foot* puts Marc’s football match just before the 4 p.m. pickup at the stadium. **He’s playing sport until then.** The cinema is a plan for later.
 
 **D.** *On peut aller au cinéma* is a suggestion for when they’re together. Marc isn’t already watching a film.
 
@@ -2403,9 +2403,9 @@ Marc
 
 Bonjour Monsieur Duhamel,
 
-J’ai un rendez-vous ==chez le docteur== demain matin et Madame Belmont est en congés. ==Vous serez seul au magasin==. ==Les prix sont marqués== et tout est rangé. N’oubliez pas : ==pas de paiement par chèque ou à crédit== !
+J’ai un rendez-vous chez le docteur demain matin et ==Madame Belmont est en congés==. ==Vous serez seul au magasin==. ==Les prix sont marqués et tout est rangé==. N’oubliez pas : ==pas de paiement par chèque ou à crédit== !
 
-En cas de problème, ==appelez-moi==.
+==En cas de problème, appelez-moi==.
 
 À demain après-midi,
 
@@ -2485,7 +2485,7 @@ Laetitia Villerette
 
 Cher Adrien,
 
-Je te souhaite une bonne et heureuse année. Moi, c’est décidé, cette année, j’essaye de ==changer mes habitudes== : ==du sport tous les jours==, ==plus de fruits et légumes==, ==moins de viande==. Mon problème, c’est le portable. Le soir, je n’arrive pas à l’éteindre donc ==je ne dors pas assez== et je suis fatiguée le lendemain.
+Je te souhaite une bonne et heureuse année. Moi, c’est décidé, ==cette année, j’essaye de changer mes habitudes== : ==du sport tous les jours, plus de fruits et légumes, moins de viande==. Mon problème, c’est le portable. Le soir, je n’arrive pas à l’éteindre donc ==je ne dors pas assez et je suis fatiguée le lendemain==.
 
 Amitiés et à bientôt,
 
@@ -2526,7 +2526,7 @@ Pauline
 
 **B.** *Moins de viande* means “less meat.” She could still eat meat occasionally and keep that resolution. Becoming a vegetarian would mean cutting it out altogether.
 
-**C.** Pauline wants *du sport tous les jours* and *plus de fruits et légumes*. She also notices that too little sleep leaves her tired. **Looking after her health is the goal that connects exercise, diet and sleep.**
+**C.** *Du sport tous les jours* is a plan to exercise daily, and Pauline also wants more fruit and vegetables and less meat. **Her resolutions are about looking after her health.** She mentions lack of sleep as a problem, not as another promise she’s already made.
 
 **D.** The difficulty is switching her phone off *le soir*, in the evening. She doesn’t say she’ll get rid of it or live without one.
 
@@ -2562,13 +2562,13 @@ Pauline
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Pour vos fêtes de famille pensez à commander vos gâteaux pour votre repas !
+Pour vos fêtes de famille pensez à ==commander vos gâteaux== pour votre repas !
 
-Vous pouvez ==trouver et compléter le bon de commande en ligne==.
+==Vous pouvez trouver et compléter le bon de commande en ligne==.
 
-==Pour toute question==, consultez notre site bondesserts.com ou ==appelez-nous==.
+Pour toute question, consultez notre site bondesserts.com ou appelez-nous.
 
-==Nous vous enverrons un SMS quand votre commande sera prête==.
+Nous vous enverrons un SMS quand votre commande sera prête.
 
 **Question 3.** Comment est-ce qu’on peut passer commande ?
 
@@ -2607,7 +2607,7 @@ We’ll send you a text when your order is ready.
 
 **C.** *Appelez-nous* does invite you to call, but look at the start of that sentence: *Pour toute question*. The call is for enquiries, not for placing an order.
 
-**D.** A *bon de commande* is an order form. Customers can *trouver et compléter* it, find it and fill it out, *en ligne*. **You can place the order online, which is what sur Internet means.**
+**D.** The *bon de commande* is the order form. *Compléter… en ligne* tells you where to fill it in: **you place the order online**. The phone and text message serve different purposes.
 
 </details>
 
@@ -2678,7 +2678,7 @@ Vincent
 
 **A.** *À 20 heures* means at 8 p.m. That’s in the evening, well past lunchtime.
 
-**B.** *Viens avec ta petite amie* tells Julien whom to bring. Vincent doesn’t suggest going out for a walk together.
+**B.** Vincent tells Julien to bring his girlfriend *chez moi*, to his home. The occasion is a birthday party, not a walk.
 
 **C.** Vincent says *j’organise une fête pour mes 25 ans*: he’s throwing a birthday party. It starts *à 20 heures*, at 8 p.m. **A party held in the evening** is *une soirée*.
 
@@ -2716,7 +2716,7 @@ Vincent
 
 ATTENTION
 
-Traversée du parc ==interdite aux voitures==, ==aux vélomoteurs== et ==aux bicyclettes==.
+Traversée du parc ==interdite aux voitures, aux vélomoteurs et aux bicyclettes==.
 
 **Question 1.** Comment peut-on se promener dans ce parc ?
 
@@ -2745,9 +2745,9 @@ Cars, mopeds and bicycles may not cross the park.
 
 **Answer: B**
 
-**A.** A *vélomoteur* is a moped, not exactly a *moto*. The sign bans motorized two-wheelers of that kind. It gives no reason to think a motorcycle is an exception.
+**A.** *Vélomoteur* means a moped, not every kind of motorcycle. The sign doesn’t settle the status of a larger motorcycle, so you can’t confidently infer that riding one is allowed.
 
-**B.** *Interdite* introduces a list of vehicles. **You can walk through the park without using any of them.** That makes *à pied* the one unambiguous way to comply with the sign.
+**B.** *Interdite* applies to cars, mopeds and bicycles. **Walking is the one clearly compatible way to cross the park** because it doesn’t involve any vehicle. The sign lists restrictions rather than explicitly saying “pedestrians only”.
 
 **C.** *Vélo* is the everyday word for *bicyclette*. Even a bicycle without a motor is on the list.
 

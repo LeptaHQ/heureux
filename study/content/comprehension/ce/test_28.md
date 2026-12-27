@@ -64,9 +64,9 @@ Try guiding a visitor through Q33, Q36 and Q39. Where are the artists showing th
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Treize jeunes cinéastes==, achevant leur formation dans les plus prestigieuses écoles d’animation, ont planché sur ==quelques vers de Paul Éluard==, livrant ==leur vision originale== de son univers poétique.
+Treize jeunes cinéastes, achevant leur formation dans les plus prestigieuses écoles d’animation, ont planché sur ==quelques vers de Paul Éluard==, livrant leur vision originale de son univers poétique.
 
-S’inscrivant ==dans la suite des programmes== de courts-métrages dédiés à Prévert et Apollinaire, ce nouveau florilège de la série « En sortant de l’école » ==met en lumière l’œuvre== d’un « apparenté surréaliste » dont ==la notoriété est souvent==, hélas, ==réduite au seul== – et incontournable – poème « ==Liberté== »… Sa délicatesse, en amour comme en fantaisie, s’avère un combustible merveilleux pour de jeunes cinéastes.
+S’inscrivant dans la suite des programmes de courts-métrages dédiés à Prévert et Apollinaire, ==ce nouveau florilège de la série « En sortant de l’école » met en lumière l’œuvre d’un « apparenté surréaliste » dont la notoriété est souvent, hélas, réduite au seul – et incontournable – poème « Liberté »==… Sa délicatesse, en amour comme en fantaisie, s’avère un combustible merveilleux pour de jeunes cinéastes.
 
 **Question 39.** Selon cette critique, quel est l’apport de ce dernier ensemble de courts-métrages ?
 
@@ -135,13 +135,13 @@ Following programmes of short films devoted to Prévert and Apollinaire, this ne
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Une époque inimaginable pour un enfant d’aujourd’hui : ce temps où les parents n’avaient pas Internet et leur progéniture, pas de portable. Les parents les plus au fait s’informaient sur le monde ==une, voire deux fois par jour==.
+Une époque inimaginable pour un enfant d’aujourd’hui : ce temps où ==les parents n’avaient pas Internet et leur progéniture, pas de portable==. ==Les parents les plus au fait s’informaient sur le monde une, voire deux fois par jour==.
 
-==Maintenant== nous savons qu’il va mal tout le temps. ==Chaque seconde==, une mauvaise nouvelle tombe ==de l’autre bout du globe== dans notre smartphone.
+==Maintenant nous savons qu’il va mal tout le temps==. ==Chaque seconde, une mauvaise nouvelle tombe de l’autre bout du globe dans notre smartphone==.
 
-En quelques années, nous avons basculé dans un nouveau monde. Plus grand, immense même, tissé de rencontres improbables et d’opportunités fabuleuses, ==mais aussi== surpeuplé de contrées hostiles et de tribus numériques agressives.
+En quelques années, nous avons basculé dans un nouveau monde. Plus grand, immense même, tissé de rencontres improbables et d’opportunités fabuleuses, mais aussi surpeuplé de contrées hostiles et de tribus numériques agressives.
 
-Notre nouvelle vie est absolument excitante, vertigineuse même. Mais, justement, il tient à nous de ==dompter ce vertige==.
+Notre nouvelle vie est absolument excitante, vertigineuse même. Mais, justement, il tient à nous de dompter ce vertige.
 
 **Question 38.** Que constate ce journaliste ?
 
@@ -211,11 +211,11 @@ Our new life is tremendously exciting, dizzyingly so. But that’s precisely why
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Suite à un accident chimique sur un site minier, les pouvoirs publics ont décidé d’obliger les sociétés minières à financer des programmes de recherche et à replanter les surfaces exploitées. Et de fait, les compagnies minières ==jouent très bien le jeu==.
+Suite à un accident chimique sur un site minier, les pouvoirs publics ont décidé d’obliger les sociétés minières à financer des programmes de recherche et à replanter les surfaces exploitées. Et de fait, les compagnies minières jouent très bien le jeu.
 
-Comme ==il serait bien naïf== de penser que leurs dirigeants soient tout à coup ==devenus philanthropes==, il faut chercher la raison de cet intérêt ailleurs. Il se trouve qu’un scientifique, Anthony Van der Hent, ==a prouvé== que des « super-plants » avaient la faculté d’extraire du sol des métaux économiquement exploitables.
+Comme ==il serait bien naïf de penser que leurs dirigeants soient tout à coup devenus philanthropes==, il faut chercher la raison de cet intérêt ailleurs. Il se trouve qu’un scientifique, Anthony Van der Hent, a prouvé que ==des « super-plants » avaient la faculté d’extraire du sol des métaux économiquement exploitables==.
 
-C’est donc la possibilité d’allier la régénération de sites industriels à des assurances ==de gains financiers supplémentaires qui motive== tant les industriels.
+==C’est donc la possibilité d’allier la régénération de sites industriels à des assurances de gains financiers supplémentaires qui motive tant les industriels==.
 
 **Question 37.** Sur quel point porte le scepticisme du journaliste ?
 
@@ -282,9 +282,9 @@ So what makes these companies so keen is the prospect of combining the restorati
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-On connaît Cézanne ==surtout pour ses paysages==, mais le Musée d’Orsay montre, pour la première fois, ==une partie méconnue== de l’œuvre de l’artiste. On y croisera ainsi ==le visage de son épouse==, seul motif autant étudié par le peintre que la montagne Sainte-Victoire.
+==On connaît Cézanne surtout pour ses paysages==, mais le Musée d’Orsay montre, pour la première fois, ==une partie méconnue de l’œuvre== de l’artiste. On y croisera ainsi ==le visage de son épouse, seul motif autant étudié par le peintre que la montagne Sainte-Victoire==.
 
-Au fil des versions, Hortense Fiquet devient l’objet d’une recherche plastique, de mise en scène et de ==géométrisation des formes==. Mais Cézanne peut aussi avoir ==le pinceau cruel==. Dès ses débuts, les figures de son père et de sa mère sont tourmentées. Lui-même ==se représente== à 27 ans, patibulaire, et le regard injecté de sang.
+Au fil des versions, Hortense Fiquet devient l’objet d’une recherche plastique, de mise en scène et de ==géométrisation des formes==. Mais ==Cézanne peut aussi avoir le pinceau cruel==. Dès ses débuts, ==les figures de son père et de sa mère sont tourmentées==. ==Lui-même se représente à 27 ans, patibulaire, et le regard injecté de sang==.
 
 À la fin de sa vie, Cézanne choisit des anonymes du monde rural. Ses tableaux ne sont alors qu’une autre forme de paysage.
 
@@ -319,7 +319,7 @@ Towards the end of his life, Cézanne chooses unnamed people from the countrysid
 
 **A.** The people named or described are the subjects of the paintings. The text shows how Cézanne portrayed them, not how other artists of his time influenced his work.
 
-**B.** Cézanne studies his wife’s face as intently as a mountain, experiments with geometric shapes and even paints himself with bloodshot eyes. **The exhibition shows his very particular way of painting people.** The faces supply the idea of *portraits* even though the passage never uses that word.
+**B.** Cézanne is known *surtout pour ses paysages*, mainly for landscapes. Here the subjects are faces. He studies his wife’s face as closely as a mountain, experiments with geometric shapes and even paints himself with bloodshot eyes. **The exhibition brings out his distinctive way of painting portraits.**
 
 **C.** Landscapes are what visitors already know him for. Even at the end, when the writer calls the paintings “another kind of landscape,” the subjects are still people from the countryside.
 
@@ -356,11 +356,11 @@ Towards the end of his life, Cézanne chooses unnamed people from the countrysid
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le discours écologique actuel est ==très factuel==, « ==pratico-pratique== », comme si on n’osait pas parler de cette beauté dont nous avons pourtant besoin pour nous épanouir. C’est peut-être l’une des raisons pour lesquelles l’écologie politique ne rallie pas tant que ça.
+==Le discours écologique actuel est très factuel, « pratico-pratique », comme si on n’osait pas parler de cette beauté dont nous avons pourtant besoin pour nous épanouir==. C’est peut-être l’une des raisons pour lesquelles l’écologie politique ne rallie pas tant que ça.
 
-Si on n’est pas sensible à la terre, aux végétaux, on devient un technicien de l’écologie, on emploie ==un langage neutre et rassurant==, fait d’« environnement » et de « développement durable ».
+Si on n’est pas sensible à la terre, aux végétaux, on devient un technicien de l’écologie, on emploie un langage neutre et rassurant, fait d’« environnement » et de « développement durable ».
 
-==Mais il faut pouvoir parler== de la beauté spécifique de la nature qui nous enchante, ==qui nous fait vibrer==. Nous avons besoin de nous nourrir de sa splendeur, de son mystère, et ==pas seulement de ses aspects matériels==, pratiques, biologiques.
+Mais il faut pouvoir parler de la beauté spécifique de la nature qui nous enchante, qui nous fait vibrer. ==Nous avons besoin de nous nourrir de sa splendeur, de son mystère, et pas seulement de ses aspects matériels, pratiques, biologiques==.
 
 **Question 35.** Selon l’intervenant, qu’est-ce qui caractérise le discours écologique actuel ?
 
@@ -428,7 +428,7 @@ But we need to be able to talk about the particular beauty of nature that enchan
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Je ne connais pas son prénom, mais il y a, ==dans les Alpes==, une personne à la verve savoureuse. Elle émaille la visite des ==gravures rupestres==, dont les plus anciennes datent du Néolithique, de remises en perspective sur les prémices préhistoriques du capitalisme et de la domination masculine. Elle chantera peut-être, à condition que vous ne l’applaudissiez pas, pour vous permettre de ressentir ==l’acoustique d’un cirque rocheux==. Elle vous proposera aussi de vous allonger et de fermer les yeux pour percevoir ==les vibrations du sol==, riche en uranium. Bref, elle guidera les êtres minuscules que vous êtes à travers ==les plis grandioses de l’écorce terrestre==.
+Je ne connais pas son prénom, mais il y a, ==dans les Alpes==, une personne à la verve savoureuse. Elle émaille ==la visite des gravures rupestres==, dont les plus anciennes datent du Néolithique, de remises en perspective sur les prémices préhistoriques du capitalisme et de la domination masculine. Elle chantera peut-être, à condition que vous ne l’applaudissiez pas, pour vous permettre de ressentir ==l’acoustique d’un cirque rocheux==. Elle vous proposera aussi de vous allonger et de fermer les yeux pour percevoir les vibrations du sol, riche en uranium. Bref, ==elle guidera les êtres minuscules que vous êtes à travers les plis grandioses de l’écorce terrestre==.
 
 **Question 34.** Où exerce la personne décrite ?
 
@@ -490,9 +490,9 @@ I don’t know her first name, but there’s someone in the Alps with a wonderfu
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-C’est un joli coup de peinture… ==avant fermeture== !
+C’est un joli coup de peinture… avant fermeture !
 
-Le vieil hôpital psychiatrique du Mans, construit en 1828 est classé aux Monuments historiques depuis 2004, a vu l’arrivée de drôles de troupes. Promis à la destruction et à la rénovation, le bâtiment a été ==investi par des artistes==. L’occasion était belle pour le collectif associatif « Espace provisoire » d’envahir les salles et de leur redonner une seconde vie. Plus de 1 000 m² ont été occupés par une soixantaine d’artistes : musiciens, peintres, sculpteurs, photographes…, tous prêts à ==accueillir des visiteurs==, des curieux. L’objectif, non avoué, est de prouver que ==la culture est à sa place partout==.
+==Le vieil hôpital psychiatrique du Mans==, construit en 1828 est classé aux Monuments historiques depuis 2004, a vu l’arrivée de drôles de troupes. Promis à la destruction et à la rénovation, ==le bâtiment a été investi par des artistes==. L’occasion était belle pour le collectif associatif « Espace provisoire » d’envahir les salles et de leur redonner une seconde vie. Plus de 1 000 m² ont été occupés par une soixantaine d’artistes : musiciens, peintres, sculpteurs, photographes…, ==tous prêts à accueillir des visiteurs, des curieux==. ==L’objectif, non avoué, est de prouver que la culture est à sa place partout==.
 
 **Question 33.** Que cherche à faire le collectif « Espace provisoire » ?
 
@@ -559,11 +559,11 @@ The old psychiatric hospital in Le Mans, built in 1828 and listed as a historic 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Au début de l’adolescence, vers 11-12 ans, les enfants aspirent à l’autonomie. C’est à cette période que les écrans jouent un rôle important au niveau de leur intégration sociale mais aussi que ==les risques d’excès== se profilent.
+Au début de l’adolescence, vers 11-12 ans, les enfants aspirent à l’autonomie. C’est à cette période que les écrans jouent un rôle important au niveau de leur intégration sociale mais aussi que les risques d’excès se profilent.
 
-« Les parents doivent abandonner leur position de prescription et passer à ==une position d’accompagnement==. » Le docteur Huerre leur recommande donc d’explorer ==avec leur enfant== les jeux qui l’intéressent et la manière qu’il a de circuler sur la toile, ==afin de faciliter les échanges==.
+« ==Les parents doivent abandonner leur position de prescription et passer à une position d’accompagnement==. » ==Le docteur Huerre leur recommande donc d’explorer avec leur enfant les jeux qui l’intéressent et la manière qu’il a de circuler sur la toile, afin de faciliter les échanges==.
 
-« Au lieu d’avoir peur des jeux vidéo, demandez-lui ==de vous les montrer== et n’hésitez pas à ==jouer avec lui==. Certains procurent un réel plaisir visuel et esthétique », conseille-t-il.
+« Au lieu d’avoir peur des jeux vidéo, ==demandez-lui de vous les montrer et n’hésitez pas à jouer avec lui==. Certains procurent un réel plaisir visuel et esthétique », conseille-t-il.
 
 **Question 32.** Que préconise le médecin aux parents ?
 
@@ -632,11 +632,11 @@ At the start of adolescence, around the age of 11 or 12, children long for indep
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Paul Bocuse ==n’était pas le plus créatif== ni le meilleur technicien de cette génération de chefs d’exception qui a vu éclore des cuisiniers de renommée internationale. Mais il avait une vision, ==du culot== et ==un véritable talent de meneur==.
+Paul Bocuse ==n’était pas le plus créatif ni le meilleur technicien== de cette génération de chefs d’exception qui a vu éclore des cuisiniers de renommée internationale. ==Mais il avait une vision, du culot et un véritable talent de meneur==.
 
 Histoire de donner une stature plus imposante aux cuisiniers, il a lancé la mode de la fameuse veste blanche « grand chef », avec le nom brodé sur la poitrine et le port de la toque démesurée qui évoque la coiffe des pharaons.
 
-Dès ses débuts, ==sa personnalité== et son sens de la formule ==ont fait mouche== auprès de la presse, qui a publié de nombreux portraits flatteurs, ==faisant affluer les clients== dans son restaurant.
+Dès ses débuts, ==sa personnalité et son sens de la formule ont fait mouche auprès de la presse, qui a publié de nombreux portraits flatteurs, faisant affluer les clients dans son restaurant==.
 
 **Question 31.** D’après ce journaliste, quelle a été la clé du succès de Paul Bocuse ?
 
@@ -705,11 +705,11 @@ From the very beginning, his personality and his way with words were a hit with 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Ils sont dix et ils sont « dys ». Comme dyslexiques, dysphasiques… Âgés de 11 à 13 ans, ces enfants souffrant de troubles du langage sont accueillis depuis la rentrée au collège Petite-Lande dans ==une classe intégrée==, entourés d’==une équipe de professionnels==.
+Ils sont dix et ils sont « dys ». Comme dyslexiques, dysphasiques… Âgés de 11 à 13 ans, ==ces enfants souffrant de troubles du langage sont accueillis depuis la rentrée au collège Petite-Lande dans une classe intégrée, entourés d’une équipe de professionnels==.
 
-« Les enfants ==ne suivent pas une formation classique==, mais, ==durant quatre ans==, ils vont donc acquérir les bases scolaires, de l’autonomie au quotidien, et choisir une orientation professionnelle grâce à des stages en entreprise. »
+« ==Les enfants ne suivent pas une formation classique==, mais, durant quatre ans, ils vont donc acquérir les bases scolaires, de l’autonomie au quotidien, et choisir une orientation professionnelle grâce à des stages en entreprise. »
 
-Au sein du collège, ils peuvent fréquenter des jeunes de leur âge, participer à ==certaines activités== et projets en commun (cours de sport, sorties…).
+Au sein du collège, ils peuvent fréquenter des jeunes de leur âge, participer à certaines activités et projets en commun (cours de sport, sorties…).
 
 **Question 30.** Que peuvent faire ces jeunes grâce à ce projet ?
 
@@ -746,7 +746,7 @@ At the school they can mix with young people their own age and share in some act
 
 **C.** *Depuis la rentrée au collège Petite-Lande* places them at the school already. Their placements help prepare for a future career, not for admission to this school.
 
-**D.** The pupils *ne suivent pas une formation classique*, so their programme differs from the standard one. *Une équipe de professionnels* works with them in the school. **They receive specialized support while learning alongside their peers.**
+**D.** An *“équipe de professionnels”* supports these pupils, and they *“ne suivent pas une formation classique”*: their programme is adapted rather than standard. **They get specialized educational support**, while sharing selected activities with other pupils at the school.
 
 </details>
 
@@ -776,11 +776,11 @@ At the school they can mix with young people their own age and share in some act
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’abandon de l’énergie nucléaire ne peut s’entreprendre sur la base de motivations uniquement idéologiques et politiques. La question de la substitution des énergies ==doit être posée préalablement== et particulièrement pour la filière bois.
+L’abandon de l’énergie nucléaire ne peut s’entreprendre sur la base de motivations uniquement idéologiques et politiques. ==La question de la substitution des énergies doit être posée préalablement== et particulièrement pour la filière bois.
 
-Cette dernière, ==à condition d’y être préparée==, a vraisemblablement les moyens d’assurer ==une partie importante== de la transition énergétique au moment de l’arrêt progressif des centrales nucléaires.
+==Cette dernière, à condition d’y être préparée, a vraisemblablement les moyens d’assurer une partie importante de la transition énergétique== au moment de l’arrêt progressif des centrales nucléaires.
 
-==Dans le cas contraire==, la sortie du nucléaire pourrait s’apparenter, contrairement à l’idée communément admise, à un mal pour un mal.
+==Dans le cas contraire, la sortie du nucléaire pourrait s’apparenter, contrairement à l’idée communément admise, à un mal pour un mal==.
 
 **Question 29.** Quelle est l’idée développée par l’auteur ?
 
@@ -849,9 +849,9 @@ Otherwise, contrary to popular belief, moving away from nuclear power could amou
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Avez-vous déjà observé des familles en train de remplir des sachets de bonbons sur un stand de confiserie ? Un chercheur américain a montré qu’elles en achètent plus quand les bonbons sont ==de couleurs différentes==.
+Avez-vous déjà observé des familles en train de remplir des sachets de bonbons sur un stand de confiserie ? Un chercheur américain a montré qu’==elles en achètent plus quand les bonbons sont de couleurs différentes==.
 
-De nombreuses observations similaires prouvent que les entreprises agroalimentaires ==connaissent nos comportements== et la manière dont nous prenons certaines de nos décisions. Par exemple, ==elles exploitent notre préférence innée pour le sucre==, à tous les âges. Elles savent que l’éducation nutritionnelle des enfants et des jeunes est défaillante dans certaines familles et ==en profitent==.
+De nombreuses observations similaires prouvent que ==les entreprises agroalimentaires connaissent nos comportements et la manière dont nous prenons certaines de nos décisions==. Par exemple, ==elles exploitent notre préférence innée pour le sucre==, à tous les âges. ==Elles savent que l’éducation nutritionnelle des enfants et des jeunes est défaillante dans certaines familles et en profitent==.
 
 **Question 28.** Que dénonce l’auteur de cet article ?
 
@@ -920,9 +920,9 @@ Many similar observations show that food companies know how we behave and how we
 
 Renaissance : un mot porteur de sens à de nombreux égards
 
-Historiquement, elle symbolise le passage vers une ère nouvelle, créatrice, effervescente. ==Un retour aux sources== et des artistes humanistes nourris par l’idée de temps nouveaux faits d’espoir et de confiance en l’homme. Ces multiples lectures ont été source d’inspiration pour ==la nouvelle collection==. C’est aussi l’énergie nouvelle, un regain de vitalité.
+Historiquement, elle symbolise le passage vers une ère nouvelle, créatrice, effervescente. Un retour aux sources et des artistes humanistes nourris par l’idée de temps nouveaux faits d’espoir et de confiance en l’homme. Ces multiples lectures ont été ==source d’inspiration pour la nouvelle collection==. C’est aussi l’énergie nouvelle, un regain de vitalité.
 
-Avec ==une ligne plus urbaine==, hommes et femmes trouveront dans ==des coupes près du corps== aux ==couleurs toniques des tenues== à leurs mesures pour ==affronter l’hiver== avec sourire et imagination.
+==Avec une ligne plus urbaine, hommes et femmes trouveront dans des coupes près du corps aux couleurs toniques des tenues à leurs mesures pour affronter l’hiver== avec sourire et imagination.
 
 **Question 27.** D’où est tiré ce texte ?
 
@@ -988,9 +988,9 @@ With a more urban look, this line offers men and women close-fitting cuts and li
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Longtemps délaissées==, les algues semblent ==peu à peu== séduire les consommateurs
+==Longtemps délaissées, les algues semblent peu à peu séduire les consommateurs==
 
-En raison de leur confusion avec les algues vertes qui polluent le littoral, ces légumes de mer sont parfois mal considérés. Pourtant, si les algues ne font pas encore partie de notre univers culturel alimentaire, ==leur consommation est en progression==. « Les Occidentaux sont-ils prêts à en faire un produit courant ? » questionne le docteur Arnaud Cocaul. Pas sûr. « Malgré leurs bienfaits nutritionnels, leur consommation ==restera sans doute limitée== », estime ce nutritionniste.
+En raison de leur confusion avec les algues vertes qui polluent le littoral, ces légumes de mer sont parfois mal considérés. Pourtant, si les algues ne font pas encore partie de notre univers culturel alimentaire, ==leur consommation est en progression==. « Les Occidentaux sont-ils prêts à en faire un produit courant ? » questionne le docteur Arnaud Cocaul. Pas sûr. « Malgré leurs bienfaits nutritionnels, ==leur consommation restera sans doute limitée== », estime ce nutritionniste.
 
 **Question 26.** Quelle place occupent les algues en France ?
 
@@ -1057,7 +1057,7 @@ These sea vegetables sometimes have a poor reputation because they’re confused
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Suite au ==peu d’intérêt== porté à ==la formation professionnelle== à Montréal, cinq comités scolaires ont décidé de lancer un projet pour ==encourager les élèves à choisir cette voie plutôt que celle des études longues==. Ils ont ainsi créé un guide organisationnel et pédagogique régional, un outil qui servira aux enseignants à faire connaître aux élèves les différentes possibilités de carrière dans ==la formation en apprentissage==. « D’ici dix ans, 30 % des besoins de main-d’œuvre vont exiger des compétences professionnelles. Pas des diplômes universitaires ! », a rappelé Antonio Bernardelli, l’un des principaux créateurs du projet.
+Suite au peu d’intérêt porté à ==la formation professionnelle à Montréal==, cinq comités scolaires ont décidé de lancer un projet pour ==encourager les élèves à choisir cette voie plutôt que celle des études longues==. Ils ont ainsi créé un guide organisationnel et pédagogique régional, ==un outil qui servira aux enseignants à faire connaître aux élèves les différentes possibilités de carrière dans la formation en apprentissage==. « D’ici dix ans, 30 % des besoins de main-d’œuvre vont exiger des compétences professionnelles. Pas des diplômes universitaires ! », a rappelé Antonio Bernardelli, l’un des principaux créateurs du projet.
 
 **Question 25.** Quel est l’objectif de ce guide ?
 
@@ -1122,9 +1122,9 @@ In response to the lack of interest in vocational training in Montreal, five sch
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Dans le monde de l’éducation, la mode est au « ==ludique== »
+Dans le monde de l’éducation, la mode est au « ludique »
 
-Pas une description d’un nouveau matériel informatique sans l’utilisation de cet adjectif miraculeux. N’ayant rien de mieux à offrir, ==les publications== insistent sur le côté « ==ludique== » et neutre de leur matériel, sous-entendant ainsi que les difficultés des enfants sont liées ==uniquement== au ==côté poussiéreux== de la présentation d’exercices et à l’ennui qu’ils suscitent. ==En changeant l’apparence==, on suscitera l’intérêt et ==la réussite sera assurée==. La rééducation risque d’être perçue comme la modernisation de la pédagogie ==sans autre questionnement sur l’échec de la pédagogie traditionnelle==.
+Pas une description d’un nouveau matériel informatique sans l’utilisation de cet adjectif miraculeux. N’ayant rien de mieux à offrir, ==les publications insistent sur le côté « ludique » et neutre de leur matériel, sous-entendant ainsi que les difficultés des enfants sont liées uniquement au côté poussiéreux de la présentation d’exercices et à l’ennui qu’ils suscitent==. En changeant l’apparence, on suscitera l’intérêt et la réussite sera assurée. ==La rééducation risque d’être perçue comme la modernisation de la pédagogie sans autre questionnement sur l’échec de la pédagogie traditionnelle==.
 
 **Question 24.** Que reproche l’auteur du texte à la mode du ludique ?
 
@@ -1188,7 +1188,7 @@ No new piece of computer equipment is described without using this miraculous ad
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le smartphone participe à l’entretien d’un lien pathologique de plus en plus répandu, ==le désir de mainmise des parents== sur les adolescents. La crise d’adolescence confronte les parents au désir d’autonomie de l’adolescente et les oblige à faire le deuil de leur position de parent. Cela suppose qu’ils ==lâchent prise== et fassent confiance à leur enfant. Mais de plus en plus de parents souhaitent que leur ado ==reste à la maison==. Le smartphone, qui permet de rester en lien avec ses copains, ==arrange donc les parents==.
+Le smartphone participe à l’entretien d’un lien pathologique de plus en plus répandu, ==le désir de mainmise des parents sur les adolescents==. La crise d’adolescence confronte les parents au désir d’autonomie de l’adolescente et les oblige à faire le deuil de leur position de parent. Cela suppose qu’ils lâchent prise et fassent confiance à leur enfant. ==Mais de plus en plus de parents souhaitent que leur ado reste à la maison==. ==Le smartphone, qui permet de rester en lien avec ses copains, arrange donc les parents==.
 
 **Question 23.** Quel constat fait l’auteur à propos des smartphones ?
 
@@ -1253,7 +1253,7 @@ The smartphone helps sustain an increasingly widespread unhealthy bond: parents�
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La voie est libre pour la maire de Paris, mais pas sans embûches. Décidée à déployer 700 km de nouvelles pistes cyclables à Paris d’ici 2020, elle n’entend pas laisser le préfet de police lui mettre des bâtons dans les roues. Or, le préfet tire la sonnette d’alarme, car le projet municipal met en péril la capacité d’intervention de ses services en cas de crise majeure dans certains secteurs de la capitale. ==Sans nier== l’intérêt certain d’une piste cyclable, il estime que restreindre la circulation automobile à ==une seule file au lieu de deux== dans certaines rues aboutira à des phénomènes de ==congestion== inquiétants ==en cas d’urgence==.
+La voie est libre pour la maire de Paris, mais pas sans embûches. Décidée à déployer 700 km de nouvelles pistes cyclables à Paris d’ici 2020, elle n’entend pas laisser le préfet de police lui mettre des bâtons dans les roues. Or, ==le préfet tire la sonnette d’alarme, car le projet municipal met en péril la capacité d’intervention de ses services en cas de crise majeure== dans certains secteurs de la capitale. Sans nier l’intérêt certain d’une piste cyclable, il estime que ==restreindre la circulation automobile à une seule file au lieu de deux dans certaines rues aboutira à des phénomènes de congestion inquiétants en cas d’urgence==.
 
 **Question 22.** Que reproche le préfet de police au projet de la maire de Paris ?
 
@@ -1286,7 +1286,7 @@ The way is clear for the mayor of Paris, but not without obstacles. Determined t
 
 **C.** He acknowledges the value of cycling infrastructure and does not call for more of it.
 
-**D.** *Une seule file au lieu de deux* means traffic will have one lane instead of two. If that lane backs up, there’s no clear way through *en cas d’urgence*. **The prefect worries that emergency vehicles could get stuck.**
+**D.** The prefect fears that reducing two traffic lanes to one will cause *“congestion”*, or traffic jams. He links this to his services’ *“capacité d’intervention”* in a crisis: **emergency vehicles could be delayed when they need to get through.**
 
 </details>
 
@@ -1316,13 +1316,13 @@ The way is clear for the mayor of Paris, but not without obstacles. Determined t
 
 Madame Bertrand,
 
-Je vous écris ==suite à votre message électronique== du 13 avril dernier au sujet de l’offre d’emploi n° 23.
+Je vous écris suite à votre message électronique du 13 avril dernier au sujet de l’offre d’emploi n° 23.
 
-==Votre formation universitaire== et votre expérience nous semblent particulièrement intéressantes.
+Votre formation universitaire et votre expérience nous semblent particulièrement intéressantes.
 
-==M. Martin==, attaché culturel de l’ambassade de France, ==accepte de vous recevoir pour un entretien== au consulat de New York pour discuter avec vous des possibilités d’emploi.
+==M. Martin, attaché culturel de l’ambassade de France, accepte de vous recevoir pour un entretien== au consulat de New York pour discuter avec vous des possibilités d’emploi.
 
-Je suis à votre disposition pour ==envisager ensemble quelques dates==.
+Je suis à votre disposition pour envisager ensemble quelques dates.
 
 Laetitia Xavel
 ==Secrétariat du service culturel==
@@ -1400,11 +1400,11 @@ Cultural Affairs Office
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Ralentissement du traitement de l’information, baisse de l’attention et de notre ==mémorisation à court terme==…
+Ralentissement du traitement de l’information, ==baisse de l’attention et de notre mémorisation à court terme==…
 
-Avec l’âge, le vieillissement du cerveau semble inévitable. Pourtant, ==notre santé cognitive== dépend aussi de ==notre mode de vie==.
+Avec l’âge, le vieillissement du cerveau semble inévitable. Pourtant, ==notre santé cognitive dépend aussi de notre mode de vie==.
 
-Il est ainsi primordial, après la soixantaine, de conserver une vie active, physiquement par une pratique sportive régulière et aussi intellectuellement ==en sollicitant nos fonctions mentales== par ==un apprentissage permanent==. Pour cela, il est essentiel de garder une vie sociale riche d’interactions avec les autres et également de cultiver des activités, associatives ou sportives, par exemple.
+Il est ainsi primordial, après la soixantaine, de conserver une vie active, physiquement par une pratique sportive régulière et aussi intellectuellement ==en sollicitant nos fonctions mentales par un apprentissage permanent==. Pour cela, il est essentiel de garder une vie sociale riche d’interactions avec les autres et également de cultiver des activités, associatives ou sportives, par exemple.
 
 **Question 20.** Quel est l’objectif des conseils donnés dans cet article ?
 
@@ -1470,11 +1470,11 @@ That’s why it’s vital after sixty to stay active, physically by exercising r
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Dora Bruder, publié en 1997, est considéré comme l’un des meilleurs romans de Patrick Modiano. L’écrivain aime fouiller l’histoire de la capitale et fréquente de nombreuses bibliothèques. Un jour, ==il tombe sur une annonce== parue le 31 décembre 1941 ==dans Paris-soir== :
+==Dora Bruder, publié en 1997==, est considéré comme l’un des meilleurs romans de Patrick Modiano. L’écrivain aime fouiller l’histoire de la capitale et fréquente de nombreuses bibliothèques. Un jour, ==il tombe sur une annonce parue le 31 décembre 1941 dans Paris-soir== :
 
-« ==On recherche une jeune fille==, Dora Bruder, 15 ans, 1 m 55, visage ovale, yeux gris marron, manteau sport gris. Adresser toute indication à M. et Mme Bruder, 41, boulevard Ornano, Paris. »
+« ==On recherche une jeune fille, Dora Bruder==, 15 ans, 1 m 55, visage ovale, yeux gris marron, manteau sport gris. Adresser toute indication à M. et Mme Bruder, 41, boulevard Ornano, Paris. »
 
-==Modiano va alors== s’attacher à lever le mystère de cette disparition en entraînant le lecteur dans les rues du 18e arrondissement.
+==Modiano va alors s’attacher à lever le mystère de cette disparition en entraînant le lecteur dans les rues du 18e arrondissement==.
 
 **Question 19.** Que fait le journaliste dans cet extrait ?
 
@@ -1538,7 +1538,7 @@ Modiano then sets out to solve the mystery of her disappearance, taking the read
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Notre association peut aider ==les étudiants qui habitent seuls== et ==les personnes qui ne gagnent pas beaucoup d’argent à payer leur loyer==. Cette aide peut-aller jusqu’à 75 % de votre loyer et vous permet d’obtenir une réduction sur ==les frais d’électricité et de gaz==. ==Pour savoir si== vous pouvez recevoir cette aide, plusieurs solutions s’offrent à vous :
+==Notre association peut aider les étudiants qui habitent seuls et les personnes qui ne gagnent pas beaucoup d’argent à payer leur loyer==. Cette aide peut-aller jusqu’à 75 % de votre loyer et vous permet d’obtenir une réduction sur les frais d’électricité et de gaz. Pour savoir si vous pouvez recevoir cette aide, plusieurs solutions s’offrent à vous :
 
 1. Vous rencontrez un des conseillers de notre association qui ouvrira un dossier de demande avec vous.
 2. Vous remplissez le questionnaire allocation logement sur notre site internet.
@@ -1615,11 +1615,11 @@ Pièce jointe : Dossier d’inscription.pdf
 
 Mademoiselle Lenay,
 
-Suite à ==votre appel téléphonique== concernant le master en communication, je vous informe que les prochaines inscriptions auront lieu du 25 mai au 30 juin. Vous trouverez en pièce jointe le dossier d’inscription à nous retourner avec :
+Suite à votre appel téléphonique concernant le master en communication, je vous informe que les prochaines inscriptions auront lieu du 25 mai au 30 juin. Vous trouverez en pièce jointe le dossier d’inscription à nous retourner avec :
 – la photocopie de votre dernier diplôme ;
 – un CV et une lettre de motivation.
 
-N’oubliez pas d’indiquer ==une adresse électronique== : ==la réponse vous sera communiquée uniquement par courriel==. Consultez le site internet www.univ.fr ==pour toute autre information==.
+==N’oubliez pas d’indiquer une adresse électronique : la réponse vous sera communiquée uniquement par courriel==. Consultez le site internet www.univ.fr pour toute autre information.
 
 Cordialement,
 Philippe Tassi,
@@ -1702,7 +1702,7 @@ Head of the master’s program
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Historien de formation, gros consommateur de littérature et de bandes dessinées ==depuis l’adolescence==, j’ai traversé une drôle de crise vers l’âge de quarante ans. ==Durant plus de cinq ans==, je me suis mis à lire ==des livres de grammaire== de langues étrangères et ==j’ai cessé de lire autre chose==. Aujourd’hui la crise est un peu passée, mais ==je continue à consommer== beaucoup plus de grammaire de langues rares et lointaines ==que de romans==.
+Historien de formation, gros consommateur de littérature et de bandes dessinées depuis l’adolescence, j’ai traversé une drôle de crise vers l’âge de quarante ans. ==Durant plus de cinq ans, je me suis mis à lire des livres de grammaire de langues étrangères et j’ai cessé de lire autre chose==. Aujourd’hui la crise est un peu passée, mais ==je continue à consommer beaucoup plus de grammaire de langues rares et lointaines que de romans==.
 
 **Question 16.** Que nous apprend l’auteur de ce texte ?
 
@@ -1766,7 +1766,7 @@ I trained as a historian and have been an avid reader of literature and comics s
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les Français aiment lire, mais restent encore ==très attachés au papier==. C’est pourquoi, ==afin de faire connaître== les nouveaux supports de lecture, ==1 100 liseuses== sont disponibles dans les bibliothèques de Paris, et des tablettes sont aussi proposées ==en libre accès==. Elles sont réparties dans ==l’ensemble des bibliothèques de prêt== de la ville : de 2 à 50 selon la fréquentation de l’établissement.
+Les Français aiment lire, mais restent encore très attachés au papier. C’est pourquoi, afin de faire connaître les nouveaux supports de lecture, ==1 100 liseuses sont disponibles dans les bibliothèques de Paris, et des tablettes sont aussi proposées en libre accès==. ==Elles sont réparties dans l’ensemble des bibliothèques de prêt de la ville== : de 2 à 50 selon la fréquentation de l’établissement.
 
 **Question 15.** Qu’apprend-on dans ce texte ?
 
@@ -1830,9 +1830,9 @@ People in France love to read but are still very attached to print. So, to intro
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Pousser la porte de la Maison de l’adoption, c’est déjà franchir une étape. On se retrouve au milieu d’autres candidats à l’adoption. Et là, on comprend qu’au-delà de ==notre propre désir d’enfant==, ==l’intérêt de l’enfant prime==.
+Pousser la porte de la Maison de l’adoption, c’est déjà franchir une étape. On se retrouve au milieu d’autres candidats à l’adoption. Et là, on comprend qu’au-delà de notre propre désir d’enfant, ==l’intérêt de l’enfant prime==.
 
-« Moi, en tant que représentante de la protection de l’enfance, dit la directrice, ==je ne suis pas là pour== vous trouver un enfant coûte que coûte, ==mais pour trouver des parents à tous les enfants orphelins ou abandonnés==. »
+« Moi, en tant que représentante de la protection de l’enfance, dit la directrice, ==je ne suis pas là pour vous trouver un enfant coûte que coûte, mais pour trouver des parents à tous les enfants orphelins ou abandonnés==. »
 
 **Question 14.** Quel est l’objectif de cet établissement ?
 
@@ -1897,7 +1897,7 @@ Just walking through the door of the adoption centre is already a step forward. 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Je ne suis pas journaliste, mais quand on aime quelque chose, on veut le ==faire découvrir aux autres==. Mon émission consacrée au jazz et au blues existe depuis sept ans ! C’est avant tout une façon d’amener les gens sur son terrain, sur les choses qu’on aime et de leur faire comprendre ==pourquoi on les aime==, leur donner ==envie d’en savoir plus==. Et voilà, j’ai trouvé la radio comme vecteur et j’aime ça, mais je ne suis qu’un simple musicien-animateur.
+Je ne suis pas journaliste, mais ==quand on aime quelque chose, on veut le faire découvrir aux autres==. ==Mon émission consacrée au jazz et au blues== existe depuis sept ans ! C’est avant tout une façon d’==amener les gens sur son terrain, sur les choses qu’on aime et de leur faire comprendre pourquoi on les aime, leur donner envie d’en savoir plus==. Et voilà, ==j’ai trouvé la radio comme vecteur== et j’aime ça, mais je ne suis qu’un simple musicien-animateur.
 
 **Question 13.** Pour quelle raison cet homme fait-il de la radio ?
 
@@ -1957,7 +1957,7 @@ I’m not a journalist, but when you love something, you want to introduce other
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Selon les résultats d’un sondage, ==7 Français sur 10== déclarent acheter régulièrement des produits bio. Avec, par ordre de préférence, les fruits et légumes, le lait et les produits laitiers, les œufs, l’épicerie puis la viande. Pour ==les deux tiers== des personnes interrogées, ==la santé est l’argument prioritaire==, ==devant les considérations écologiques==.
+Selon les résultats d’un sondage, 7 Français sur 10 déclarent acheter régulièrement des produits bio. Avec, par ordre de préférence, les fruits et légumes, le lait et les produits laitiers, les œufs, l’épicerie puis la viande. ==Pour les deux tiers des personnes interrogées, la santé est l’argument prioritaire, devant les considérations écologiques==.
 
 Ce bond de la vente des produits bio doit beaucoup à l’intérêt des grandes surfaces pour ce marché qui rapporte, mais aussi au développement des enseignes spécialisées.
 
@@ -2030,11 +2030,11 @@ This enthusiasm among French consumers should reassure anyone who was worried ab
 <summary>Document et question</summary>
 
 ==Vous pratiquez un instrument de musique== ?
-Vous avez ==entre 17 et 25 ans== ?
-==Venez jouer ensemble== à la Maison de la jeunesse et de la culture !
+Vous avez entre 17 et 25 ans ?
+==Venez jouer ensemble à la Maison de la jeunesse et de la culture== !
 
-Rendez-vous ==tous les mercredis==, entre 15 h et 19 h.
-Encadrement par ==nos animateurs==.
+Rendez-vous tous les mercredis, entre 15 h et 19 h.
+Encadrement par nos animateurs.
 
 **Question 11.** Que peuvent faire les jeunes dans ce centre culturel ?
 
@@ -2103,9 +2103,9 @@ Our activity leaders will supervise the sessions.
 
 ==Lundi 20 juin==
 
-Mme Rico sera ==absente de son bureau== exceptionnellement ==aujourd’hui, lundi==.
+==Mme Rico sera absente de son bureau exceptionnellement aujourd’hui, lundi==.
 
-Pour avoir un rendez-vous, vous pourrez ==la contacter demain à partir de 14 heures==.
+Pour avoir un rendez-vous, ==vous pourrez la contacter demain à partir de 14 heures==.
 
 Merci de votre compréhension.
 
@@ -2177,7 +2177,7 @@ Thank you for your understanding.
 
 Que puis-je dire de ce documentaire, moi qui pleure depuis tant d’années sur ==le manque de saveur de ce que je mange== ? Je me rappelle ==du bon goût des pêches et des abricots== !
 
-Je comprends mieux la majorité des agriculteurs : ==ils ne mangeraient pas ce qu’ils vendent==, c’est fou ! J’ai apprécié d’avoir le point de vue des différentes personnes concernées : ==agriculteurs, consommateurs, enseignants, cuisiniers==.
+Je comprends mieux ==la majorité des agriculteurs : ils ne mangeraient pas ce qu’ils vendent==, c’est fou ! J’ai apprécié d’avoir le point de vue des différentes personnes concernées : agriculteurs, consommateurs, enseignants, cuisiniers.
 
 **Question 9.** Quel est le thème du documentaire ?
 
@@ -2242,13 +2242,13 @@ I understand most farmers better now. They wouldn’t eat what they sell. It’s
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Tarif exceptionnel== réservé aux lecteurs du Direct Montpellier
+Tarif exceptionnel réservé aux lecteurs du Direct Montpellier
 
-Week-end du goût !
+==Week-end du goût== !
 
-Offrez-vous ==une nuit== avec ==dîner== + ==petit-déjeuner== pour ==70 €==.
+==Offrez-vous une nuit avec dîner + petit-déjeuner pour 70 €==.
 
-Important : ==lors de votre réservation==, utilisez le code de promotion « DIRECT » pour bénéficier de cette offre.
+Important : lors de votre réservation, utilisez le code de promotion « DIRECT » pour bénéficier de cette offre.
 
 **Question 8.** Que propose cette publicité ?
 
@@ -2319,9 +2319,9 @@ Important: when you book, use the promotional code “DIRECT” to get this offe
 Jardin de la Fontaine
 Ouverture – Fermeture
 
-==Du 1er septembre au 31 mars== : 7 h 30 – ==18 h 30==
-==Du 1er avril au 30 juin== : 7 h 30 – ==20 h 30==
-Du 1er juillet au 31 août : 7 h 00 – ==22 h 30==
+==Du 1er septembre au 31 mars : 7 h 30 – 18 h 30==
+==Du 1er avril au 30 juin : 7 h 30 – 20 h 30==
+Du 1er juillet au 31 août : 7 h 00 – 22 h 30
 
 **Question 7.** Quand peut-on se promener dans le parc après 18 h 30 ?
 
@@ -2389,7 +2389,7 @@ July 1 to August 31: 7 a.m. – 10:30 p.m.
 
 Nouveau !
 
-Le Centre culturel met ==à la disposition de ses élèves== un ==service de petites annonces== pour trouver un travail temporaire (garde d’enfants, cours de langue…).
+==Le Centre culturel met à la disposition de ses élèves un service de petites annonces pour trouver un travail temporaire== (garde d’enfants, cours de langue…).
 
 **Question 6.** À qui ce service est-il utile ?
 
@@ -2452,7 +2452,7 @@ The cultural centre is making a classified ads service available to its students
 
 Salut Paul,
 
-Je t’écris ==du Canada==. J’ai rencontré ==un étudiant mexicain==. Je suis contente de parler ==ma langue== avec lui, car ==l’Espagne me manque beaucoup== ! En juin, nous suivons ensemble ==une formation en Italie==. Je t’appelle bientôt.
+Je t’écris du Canada. ==J’ai rencontré un étudiant mexicain==. ==Je suis contente de parler ma langue avec lui, car l’Espagne me manque beaucoup== ! En juin, nous suivons ensemble une formation en Italie. Je t’appelle bientôt.
 
 Bisous,
 
@@ -2589,7 +2589,7 @@ You can come and say hello to her at 3, rue des Bleuets in Laval, at the home of
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Nous informons notre aimable clientèle que nous sommes ==actuellement en vacances jusqu’au dimanche 1er septembre==. Nous aurons le plaisir de vous retrouver ==à partir du 2==. Le magasin ouvrira ==comme tous les lundis== à 11 h.
+Nous informons notre aimable clientèle que nous sommes ==actuellement en vacances jusqu’au dimanche 1er septembre==. ==Nous aurons le plaisir de vous retrouver à partir du 2==. Le magasin ouvrira comme tous les lundis à 11 h.
 
 Bonnes vacances à tous !
 
@@ -2655,14 +2655,14 @@ Have a wonderful holiday, everyone!
 <details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-ÉTUDIANTS INTERNATIONAUX : ==NE RESTEZ PAS SEULS== !
+==ÉTUDIANTS INTERNATIONAUX : NE RESTEZ PAS SEULS== !
 
 Inscrivez-vous dans l’association de l’Université pour :
 • ==Discuter avec des étudiants français== ;
-• Participer à des ==groupes de conversation== ;
-• Faire des activités ==ensemble== : sport, shopping, visites, sorties…
+• ==Participer à des groupes de conversation== ;
+• ==Faire des activités ensemble== : sport, shopping, visites, sorties…
 
-ET ==TOUT EST GRATUIT== !
+ET TOUT EST GRATUIT !
 
 **Question 2.** Que propose cette association ?
 
@@ -2731,7 +2731,7 @@ AND IT’S ALL FREE!
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==500 euros/mois== : ==location deux pièces==, ==cuisine==, vue sur mer.
+==500 euros/mois : location deux pièces, cuisine==, vue sur mer.
 
 **Question 1.** Que présente cette annonce ?
 

@@ -64,9 +64,9 @@ Try Q27, Q34 and Q35 together. What bothers the filmgoer, what disappoints the b
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le trois-mâts d’exploration La Boudeuse va ==reprendre le large== pour une nouvelle mission à caractère scientifique.
+Le trois-mâts d’exploration La Boudeuse va reprendre le large pour une nouvelle mission à caractère scientifique.
 
-Le voilier va ==mettre le cap== en septembre prochain sur ==l’Amérique du Sud et ses grands fleuves==. Il se consacrera « ==aux études scientifiques et humaines== concernant ==la biosphère==, le réchauffement climatique et le développement durable », selon la « lettre de mission » adressée à son commandant, signée du ministre d’État aux Transports et à l’Écologie.
+==Le voilier va mettre le cap en septembre prochain sur l’Amérique du Sud et ses grands fleuves==. ==Il se consacrera « aux études scientifiques et humaines concernant la biosphère, le réchauffement climatique et le développement durable »==, selon la « lettre de mission » adressée à son commandant, signée du ministre d’État aux Transports et à l’Écologie.
 
 Cette « lettre de mission » de la République assigne à l’équipage un audacieux programme concernant la protection de l’environnement.
 
@@ -137,7 +137,7 @@ This “mission letter” from the French Republic gives the crew an ambitious p
 
 PRIX BAS TOUTE L’ANNÉE
 
-Des voyages aux loisirs en passant par les voitures, ==plus question de rater la bonne affaire==. Voilà pourquoi ==les fins de série==, ==les promotions==, ==les soldes== ne se sont jamais aussi bien portés. On achète surtout des vêtements, ==jusqu’à 14 articles== pour un montant moyen de 186 euros, même si on doit ==dépenser moins le reste de l’année==. Le gouvernement l’a bien compris : il vient d’octroyer deux semaines supplémentaires de soldes, à la convenance des commerçants, en dehors des mois de juillet et janvier, afin de redonner un peu de tonus aux ventes.
+Des voyages aux loisirs en passant par les voitures, ==plus question de rater la bonne affaire==. Voilà pourquoi ==les fins de série, les promotions, les soldes ne se sont jamais aussi bien portés==. ==On achète surtout des vêtements, jusqu’à 14 articles pour un montant moyen de 186 euros, même si on doit dépenser moins le reste de l’année==. Le gouvernement l’a bien compris : il vient d’octroyer deux semaines supplémentaires de soldes, à la convenance des commerçants, en dehors des mois de juillet et janvier, afin de redonner un peu de tonus aux ventes.
 
 **Question 38.** Quel est le thème de cet article ?
 
@@ -202,7 +202,7 @@ From travel and leisure to cars, nobody wants to miss out on a bargain any more.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Une scolarisation précoce permet une meilleure adaptation à l’univers scolaire et peut donc être le gage d’une réussite scolaire ultérieure. « La scolarisation ==avant 3 ans==, écrit Agnès Florin (professeur de psychologie), trouve des justifications dans les résultats de plusieurs recherches, ==au moins pour== les enfants des milieux défavorisés et sur ==certains aspects== de leur développement cognitif et langagier. Par ailleurs, l’entrée précoce à l’école permet d’éviter l’apparition de troubles ou de perturbations et joue donc ==un rôle préventif==. On trouve en effet de nombreux exemples de jeunes enfants dont ==on a pu détecter== certains problèmes psychologiques ou physiologiques ==grâce à leur entrée à l’école==. »
+Une scolarisation précoce permet une meilleure adaptation à l’univers scolaire et peut donc être le gage d’une réussite scolaire ultérieure. « La scolarisation avant 3 ans, écrit Agnès Florin (professeur de psychologie), trouve des justifications dans les résultats de plusieurs recherches, au moins pour les enfants des milieux défavorisés et sur certains aspects de leur développement cognitif et langagier. Par ailleurs, l’entrée précoce à l’école permet d’éviter l’apparition de troubles ou de perturbations et joue donc un rôle préventif. On trouve en effet de nombreux exemples de jeunes enfants dont ==on a pu détecter certains problèmes psychologiques ou physiologiques grâce à leur entrée à l’école==. »
 
 **Question 37.** Selon l’auteur, que permet la scolarité précoce des enfants ?
 
@@ -267,7 +267,7 @@ Starting school early helps children adjust better to the school environment and
 
 Dans leur nouvelle collection, les éditions Nil invitent des auteurs à se livrer à un exercice épistolaire intime en écrivant une lettre pour dire l’indicible. Le modèle est celui que Kafka rédigea à l’intention de son père et qu’il préféra ranger dans un tiroir tant l’accusation portée était peu amène.
 
-Avec L’Autre fille, missive adressée à sa sœur aînée, morte avant sa naissance, Annie Ernaux inaugure brillamment le concept, fidèle à son écriture tranchante et analytique. Rejetant le terme d’autofiction, l’écrivaine se dit fascinée par la réalité, partant à la recherche d’une vérité sur ==une mort== que ses parents lui ont ==toujours cachée==. En demandant à des auteurs de ==se libérer d’un vieux tourment==, la collection souhaite réhabiliter un genre littéraire oublié.
+Avec L’Autre fille, ==missive adressée à sa sœur aînée, morte avant sa naissance==, Annie Ernaux inaugure brillamment le concept, fidèle à son écriture tranchante et analytique. Rejetant le terme d’autofiction, l’écrivaine se dit fascinée par la réalité, partant ==à la recherche d’une vérité sur une mort que ses parents lui ont toujours cachée==. ==En demandant à des auteurs de se libérer d’un vieux tourment==, la collection souhaite réhabiliter un genre littéraire oublié.
 
 **Question 36.** À quel résultat la participation à cette collection conduit-elle Annie Ernaux ?
 
@@ -330,7 +330,7 @@ With *The Other Daughter*, a letter to her older sister, who died before she was
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’ambition de cet auteur : ==changer l’art d’écrire==, rien de moins. Mais cela est dit sans emphase, d’un ton dubitatif, fataliste presque : « ==Changer l’art d’écrire==, chaque écrivain le fait à sa façon. Je voudrais le faire de façon absolue, radicale, ==en abolissant totalement les histoires, l’intrigue==, bien qu’il y ait toujours, en fait, des sortes de ==micro-narrations== dans mes livres. J’ai l’idée qu’il est encore trop tôt pour savoir ce que j’ai apporté ou pas. Cela dit, lorsque vous écrivez, vous êtes tellement occupé à essayer de résoudre les problèmes techniques qui se posent à chaque instant que vous n’avez pas le temps d’avoir beaucoup d’idées générales. »
+L’ambition de cet auteur : changer l’art d’écrire, rien de moins. Mais cela est dit sans emphase, d’un ton dubitatif, fataliste presque : « Changer l’art d’écrire, chaque écrivain le fait à sa façon. ==Je voudrais le faire de façon absolue, radicale, en abolissant totalement les histoires, l’intrigue, bien qu’il y ait toujours, en fait, des sortes de micro-narrations dans mes livres==. J’ai l’idée qu’il est encore trop tôt pour savoir ce que j’ai apporté ou pas. Cela dit, lorsque vous écrivez, vous êtes tellement occupé à essayer de résoudre les problèmes techniques qui se posent à chaque instant que vous n’avez pas le temps d’avoir beaucoup d’idées générales. »
 
 **Question 35.** De quelle manière cet auteur veut-il réaliser son ambition ?
 
@@ -363,7 +363,7 @@ This author’s ambition is nothing less than to change the art of writing. But 
 
 **C.** The author says technical problems leave little time even for *idées générales*. There’s no proposal for a set of universal ideas.
 
-**D.** This implies that technical difficulties are easy to overcome. The author describes being continually occupied with solving them.
+**D.** The author is *“occupé à essayer de résoudre les problèmes techniques”*: writing problems keep demanding attention. **He describes working through difficulties, not brushing them aside with ease**, as *“se jouant des difficultés”* would suggest.
 
 </details>
 
@@ -393,7 +393,7 @@ This author’s ambition is nothing less than to change the art of writing. But 
 
 « Le Fait du Roi »
 
-C’est l’histoire d’un homme qui prend l’identité d’un autre, mort, en se glissant dans sa peau, dans sa vie, dans sa maison… Rien ne sert de ==raconter l’intrigue== de ce roman tant elle est ==simple et sans surprise==. L’écriture de l’auteur reste ==cependant== toujours aussi ==piquante et agréable== à lire. Le héros principal, quant à lui, est dépeint avec ==une certaine profondeur==.
+C’est l’histoire d’un homme qui prend l’identité d’un autre, mort, en se glissant dans sa peau, dans sa vie, dans sa maison… ==Rien ne sert de raconter l’intrigue de ce roman tant elle est simple et sans surprise==. L’écriture de l’auteur reste cependant toujours aussi piquante et agréable à lire. Le héros principal, quant à lui, est dépeint avec une certaine profondeur.
 
 **Question 34.** Sur quel point porte la critique négative faite à ce livre ?
 
@@ -456,9 +456,9 @@ This is the story of a man who takes on the identity of another man, now dead, s
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-C’est un joli coup de peinture… ==avant fermeture== !
+C’est un joli coup de peinture… avant fermeture !
 
-Le vieil hôpital psychiatrique du Mans, construit en 1828 et classé aux Monuments historiques depuis 2004, a vu l’arrivée de drôles de troupes. Promis à la destruction et à la rénovation, le bâtiment a été ==investi par des artistes==. L’occasion était belle pour le collectif associatif « Espace provisoire » d’envahir les salles et de leur redonner une seconde vie. Plus de 1 000 m² ont été occupés par une soixantaine d’artistes : musiciens, sculpteurs, photographes…, tous prêts à ==accueillir des visiteurs==, des curieux. L’objectif, non avoué, est de prouver que ==la culture est à sa place partout==.
+==Le vieil hôpital psychiatrique du Mans==, construit en 1828 et classé aux Monuments historiques depuis 2004, a vu l’arrivée de drôles de troupes. Promis à la destruction et à la rénovation, ==le bâtiment a été investi par des artistes==. L’occasion était belle pour le collectif associatif « Espace provisoire » d’envahir les salles et de leur redonner une seconde vie. Plus de 1 000 m² ont été occupés par une soixantaine d’artistes : musiciens, sculpteurs, photographes…, ==tous prêts à accueillir des visiteurs, des curieux==. ==L’objectif, non avoué, est de prouver que la culture est à sa place partout==.
 
 **Question 33.** Que cherche à faire le collectif « Espace provisoire » ?
 
@@ -525,7 +525,7 @@ The old psychiatric hospital in Le Mans, built in 1828 and listed as a historic 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Christian Hacker, dessinateur né en 1967 à Strasbourg, est devenu « Butch » très tôt, et pas seulement parce que dans la cour de récréation il était ==le portrait craché== du caporal du même nom, l’un des héros de la célèbre bande dessinée « Les Tuniques Bleues »… C’est aussi grâce au dessin que « le petit Christian » ==se protégeait==. « ==Je me coupais du monde==, ça m’arrangeait bien, car je fuyais le sport, j’avais la terreur de ==devenir un souffre-douleur==. Le dessin m’a donné une stature ==au sein de la classe== et m’a aidé à survivre… » Doué, il puisse dans ses lectures d’enfant de quoi développer de don : « J’étais tellement emballé par les BD que je lisais que j’essayais de ==perpétuer le plaisir== en reproduisant les ambiances de Tartine, Picsou ou Lucky Luke ».
+Christian Hacker, dessinateur né en 1967 à Strasbourg, est devenu « Butch » très tôt, et pas seulement parce que dans la cour de récréation il était le portrait craché du caporal du même nom, l’un des héros de la célèbre bande dessinée « Les Tuniques Bleues »… ==C’est aussi grâce au dessin que « le petit Christian » se protégeait==. « ==Je me coupais du monde, ça m’arrangeait bien, car je fuyais le sport, j’avais la terreur de devenir un souffre-douleur==. ==Le dessin m’a donné une stature au sein de la classe et m’a aidé à survivre==… » Doué, il puisse dans ses lectures d’enfant de quoi développer de don : « J’étais tellement emballé par les BD que je lisais que j’essayais de perpétuer le plaisir en reproduisant les ambiances de Tartine, Picsou ou Lucky Luke ».
 
 **Question 32.** Comment s’explique l’engouement de Christian Hincker pour le dessin ?
 
@@ -588,7 +588,7 @@ Christian Hacker, a cartoonist born in Strasbourg in 1967, became “Butch” ve
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’opération « Voile à l’école » ==permet chaque année à des centaines d’enfants d’apprendre à faire du bateau== pendant l’école. Au départ, ==la voile fait peur==. ==Pour rassurer== les élèves débutants, les leçons sont très progressives. Les enseignants reçoivent des cahiers avec des explications et des informations techniques. Ils peuvent ainsi développer en classe un programme de prévention pour identifier et ==éviter les dangers==.
+==L’opération « Voile à l’école » permet chaque année à des centaines d’enfants d’apprendre à faire du bateau pendant l’école==. Au départ, ==la voile fait peur==. ==Pour rassurer les élèves débutants, les leçons sont très progressives==. Les enseignants reçoivent des cahiers avec des explications et des informations techniques. Ils peuvent ainsi développer en classe un programme de prévention pour identifier et éviter les dangers.
 
 **Question 31.** Quel est le but de l’opération « Voile à l’école » ?
 
@@ -651,9 +651,9 @@ Every year, the “Sailing at School” programme gives hundreds of children the
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Trouver un logement dans une ville étudiante est un parcours du combattant pour un grand nombre d’inscrits dans l’enseignement supérieur. La barrière est parfois infranchissable. Non seulement ==les loyers sont élevés==, mais ==la sélection des candidats== par les propriétaires est très dure, souvent basée sur ==le niveau de revenus des garants==.
+Trouver un logement dans une ville étudiante est un parcours du combattant pour un grand nombre d’inscrits dans l’enseignement supérieur. La barrière est parfois infranchissable. ==Non seulement les loyers sont élevés==, ==mais la sélection des candidats par les propriétaires est très dure, souvent basée sur le niveau de revenus des garants==.
 
-==Pour lever ce frein==, la caution locative étudiante (CLE) vient d’être généralisée à l’ensemble du territoire national après avoir été expérimentée dans quatre régions pendant un an. Avec ces dispositifs, c’est ==l’État qui se porte garant== du versement des loyers des étudiants ==en cas de non-paiement==.
+==Pour lever ce frein, la caution locative étudiante (CLE) vient d’être généralisée== à l’ensemble du territoire national après avoir été expérimentée dans quatre régions pendant un an. Avec ces dispositifs, ==c’est l’État qui se porte garant du versement des loyers des étudiants en cas de non-paiement==.
 
 **Question 30.** Quel est le principal obstacle à l’accès au logement des étudiants selon cette analyse ?
 
@@ -682,7 +682,7 @@ To remove this obstacle, the student rent guarantee scheme (CLE) has just been r
 
 **Answer: A**
 
-**A.** Landlords screen applicants by checking how much their guarantors earn. The state steps in to promise payment if the student can’t pay. **The best match is landlords’ concern that the rent might go unpaid.** *Méfiance* is inferred from those strict checks; the article also acknowledges high rents.
+**A.** Landlords check *le niveau de revenus des garants*, how much the people backing the application earn. The state steps in to guarantee rent *en cas de non-paiement*. **Those checks and that remedy point to landlords’ fear of not being paid.** That’s the mistrust meant by *méfiance*. The article also mentions high rents.
 
 **B.** The article describes applicants being screened very strictly. It gives no information about how many homes are available.
 
@@ -719,9 +719,9 @@ To remove this obstacle, the student rent guarantee scheme (CLE) has just been r
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-« ==Pendant des millénaires==, les chercheurs du monde entier ont ==jalousement gardé== leurs données. Essentiellement parce qu’ils pensaient que le contrôle de l’information donnait le pouvoir », déclare le conservateur en paléontologie au musée d’Histoire naturelle de Londres.
+« Pendant des millénaires, les chercheurs du monde entier ont jalousement gardé leurs données. Essentiellement parce qu’ils pensaient que le contrôle de l’information donnait le pouvoir », déclare le conservateur en paléontologie au musée d’Histoire naturelle de Londres.
 
-==Les mentalités ont changé== depuis quelques années à partir du moment où les savants ont pris conscience des bénéfices du ==travail collaboratif== et du ==partage de l’information==. Cependant ==vouloir échanger== entre chercheurs et parvenir à le faire correctement sont deux choses très différentes, c’est ce que constatent les invités d’une conférence internationale sur la biodiversité qui se tient dans la capitale britannique.
+==Les mentalités ont changé depuis quelques années à partir du moment où les savants ont pris conscience des bénéfices du travail collaboratif et du partage de l’information==. Cependant ==vouloir échanger entre chercheurs et parvenir à le faire correctement sont deux choses très différentes==, c’est ce que constatent les invités d’une conférence internationale sur la biodiversité qui se tient dans la capitale britannique.
 
 **Question 29.** Que souhaitent actuellement les chercheurs ?
 
@@ -786,7 +786,7 @@ Attitudes have changed in recent years, since scientists realized the benefits o
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’institution scolaire devra sans cesse être défendue, ne serait-ce que parce que la « société civile » n’aura de cesse de vouloir assujettir l’école à ses demandes particulières. Il faut sans cesse rappeler, par exemple, que ==les règles de l’école ne sont pas celles de la maison==. Car l’enfant n’y est plus seulement un enfant, il y est un élève. À l’école, on ne se préoccupe plus du confort et de l’affection pour l’enfant. On s’adresse à ==l’intelligence de l’élève==. Le rapport maître/élève n’est d’ailleurs pas un rapport affectif : ==on ne demande pas à un professeur d’être sympathique==. ==On lui demande d’être exigeant et juste==.
+L’institution scolaire devra sans cesse être défendue, ne serait-ce que parce que la « société civile » n’aura de cesse de vouloir assujettir l’école à ses demandes particulières. Il faut sans cesse rappeler, par exemple, que les règles de l’école ne sont pas celles de la maison. Car l’enfant n’y est plus seulement un enfant, il y est un élève. À l’école, on ne se préoccupe plus du confort et de l’affection pour l’enfant. On s’adresse à l’intelligence de l’élève. Le rapport maître/élève n’est d’ailleurs pas un rapport affectif : ==on ne demande pas à un professeur d’être sympathique==. ==On lui demande d’être exigeant et juste==.
 
 **Question 28.** Quelle est l’opinion de l’auteur ?
 
@@ -849,7 +849,7 @@ Schools will need to be defended continually, if only because “civil society�
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==D’abord== surpris par la naïveté du film, puis ==sceptique face aux clichés habituels== et gentillets de ce genre de longs métrages potaches, on se laisse ==progressivement== porter par la réalisation décalée du cinéaste et par l’interprétation savoureuse de la distribution. S’il manque parfois de rythme et s’il a un peu vieilli, ce film n’en demeure pas moins réussi dans sa capacité à savoir capter l’esprit bohème et bon enfant des échanges Erasmus ! Après, ça n’est bien sûr pas le chef-d’œuvre de l’année, mais il est tellement rare aujourd’hui de voir un film français proposer quelque chose d’assez original et drôle sans se départir d’une certaine simplicité et d’une réelle justesse, qu’on ne peut que saluer le travail du réalisateur et de sa sympathique équipe.
+D’abord surpris par la naïveté du film, puis ==sceptique face aux clichés habituels et gentillets de ce genre de longs métrages potaches==, on se laisse progressivement porter par la réalisation décalée du cinéaste et par l’interprétation savoureuse de la distribution. S’il manque parfois de rythme et s’il a un peu vieilli, ce film n’en demeure pas moins réussi dans sa capacité à savoir capter l’esprit bohème et bon enfant des échanges Erasmus ! Après, ça n’est bien sûr pas le chef-d’œuvre de l’année, mais il est tellement rare aujourd’hui de voir un film français proposer quelque chose d’assez original et drôle sans se départir d’une certaine simplicité et d’une réelle justesse, qu’on ne peut que saluer le travail du réalisateur et de sa sympathique équipe.
 
 **Question 27.** Quelle critique négative ce spectateur émet-il sur ce film ?
 
@@ -880,7 +880,7 @@ At first surprised by the film’s naïveté, then sceptical about the usual rat
 
 **B.** *Sceptique face aux clichés habituels* tells us what bothers the viewer at first. **The film uses the same predictable ideas as other comedies of its kind.** That’s what *les stéréotypes du genre* means. A film can still feel original in other respects.
 
-**C.** The adjective *savoureuse* conveys enjoyment of the performances, not disappointment.
+**C.** The reviewer enjoys *l’interprétation savoureuse*, the cast’s delightful performance. It’s the familiar clichés that initially put the viewer off, not the acting.
 
 **D.** Occasional slow pacing is mentioned, but the reviewer does not attribute it to a poorly constructed script.
 
@@ -912,11 +912,11 @@ At first surprised by the film’s naïveté, then sceptical about the usual rat
 
 Futur manager, soyez gentil !
 
-Depuis les scandales des traders, les grandes écoles ont été mises au banc des accusés : ce qu’elles transmettaient ==se limitait à du savoir technique==, directement exploitable par les entreprises. Myopie sociale et absence d’esprit critique menaçaient les futurs managers du monde économique.
+Depuis les scandales des traders, les grandes écoles ont été mises au banc des accusés : ==ce qu’elles transmettaient se limitait à du savoir technique==, directement exploitable par les entreprises. Myopie sociale et absence d’esprit critique menaçaient les futurs managers du monde économique.
 
-==L’éthique== est ==maintenant== à la mode dans toutes les grandes écoles de management. Il n’y est question que de « ==social business== » ou de « ==développement durable== ».
+==L’éthique est maintenant à la mode dans toutes les grandes écoles de management==. ==Il n’y est question que de « social business » ou de « développement durable »==.
 
-À côté des activités associatives traditionnelles, ==les actions humanitaires== ont fleuri et de plus en plus d’étudiants s’y investissent chaque année. Désormais, un étudiant doit avoir fait du soutien scolaire en banlieue ou monté du microcrédit en Afrique.
+À côté des activités associatives traditionnelles, ==les actions humanitaires ont fleuri et de plus en plus d’étudiants s’y investissent chaque année==. Désormais, un étudiant doit avoir fait du soutien scolaire en banlieue ou monté du microcrédit en Afrique.
 
 **Question 26.** D’après ce texte, quelle est la nouvelle orientation des grandes écoles ?
 
@@ -985,9 +985,9 @@ Alongside traditional student society activities, humanitarian projects have spr
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’éducation nationale française ==vient d’inscrire== aux programmes scolaires une initiation à la programmation informatique, appelée « code ». Le but n’est pas de faire de tous les enfants des informaticiens, mais il est clair que se limiter à être uniquement ==un utilisateur passif== constituera par la suite un handicap professionnel.
+L’éducation nationale française vient d’inscrire aux programmes scolaires une initiation à la programmation informatique, appelée « code ». Le but n’est pas de faire de tous les enfants des informaticiens, mais il est clair que se limiter à être uniquement un utilisateur passif constituera par la suite un handicap professionnel.
 
-==Le chantier est immense==, car il faut introduire cette nouvelle matière ==sans compter sur suffisamment de professeurs formés== pour cela. En effet, la vitesse à laquelle les technologies numériques ont changé a été bien supérieure à celle de l’évolution de ==la formation des équipes pédagogiques==.
+Le chantier est immense, car ==il faut introduire cette nouvelle matière sans compter sur suffisamment de professeurs formés pour cela==. En effet, ==la vitesse à laquelle les technologies numériques ont changé a été bien supérieure à celle de l’évolution de la formation des équipes pédagogiques==.
 
 **Question 25.** Qu’apprend-on au sujet de l’enseignement du code à l’école ?
 
@@ -1051,13 +1051,13 @@ The undertaking is enormous: schools have to introduce this new subject without 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Fixer des limites strictes à la pêche==, c’est l’action que va mener l’Australie ==afin de protéger== la vie aquatique.
+==Fixer des limites strictes à la pêche, c’est l’action que va mener l’Australie afin de protéger la vie aquatique==.
 
 « Il est temps que la planète franchisse une nouvelle étape dans la protection des océans », a déclaré le ministre australien de l’Environnement.
 
-==La création d’un réseau de parcs naturels== aura un impact sur le secteur de la pêche commerciale qui recevra 79,2 millions d’euros ==en contrepartie==.
+==La création d’un réseau de parcs naturels aura un impact sur le secteur de la pêche commerciale== qui recevra 79,2 millions d’euros en contrepartie.
 
-La fondation australienne pour la protection de l’environnement a qualifié cette annonce d’« historique », mais elle a souligné que plusieurs zones ==restaient menacées== par l’exploitation humaine des ressources naturelles.
+La fondation australienne pour la protection de l’environnement a qualifié cette annonce d’« historique », mais elle a souligné que plusieurs zones restaient menacées par l’exploitation humaine des ressources naturelles.
 
 **Question 24.** Que projette le gouvernement australien ?
 
@@ -1126,9 +1126,9 @@ The Australian environmental protection foundation called the announcement “hi
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La ville chinoise de Chongqing vient d’inaugurer des voies réservées ==aux « accros » du portable== sur les trottoirs. Les piétons sont en effet nombreux à ==ne prêter aucune attention== à leur entourage, ==au risque de== provoquer des accidents. Un parcours délimité par des lignes blanches peintes au sol invite ceux qui ne quittent pas des yeux leur écran à les emprunter.
+La ville chinoise de Chongqing vient d’inaugurer des voies réservées aux « accros » du portable sur les trottoirs. ==Les piétons sont en effet nombreux à ne prêter aucune attention à leur entourage, au risque de provoquer des accidents==. Un parcours délimité par des lignes blanches peintes au sol invite ceux qui ne quittent pas des yeux leur écran à les emprunter.
 
-L’idée de ce marquage ==n’est pas d’encourager== l’usage des portables, ==mais d’inciter chacun à réfléchir à la place== qu’il leur donne dans son quotidien et à ==faire attention aux autres==.
+==L’idée de ce marquage n’est pas d’encourager l’usage des portables, mais d’inciter chacun à réfléchir à la place qu’il leur donne dans son quotidien et à faire attention aux autres==.
 
 **Question 23.** Quel est l’objectif de cette initiative concernant les portables ?
 
@@ -1193,9 +1193,9 @@ The point of these markings isn’t to encourage mobile phone use. It’s to pro
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Avant de pouvoir entrer, il faut jurer par écrit== que l’on s’engage à ==participer à la lutte contre le réchauffement de la planète==.
+==Avant de pouvoir entrer, il faut jurer par écrit que l’on s’engage à participer à la lutte contre le réchauffement de la planète==.
 
-Bar Surya est devenue la première boîte de nuit écologique. Située à Londres, elle ne propose que des boissons biologiques et offre ==une entrée gratuite== aux clients qui peuvent prouver qu’ils sont venus à pied, à vélo, en bus ou en métro. En outre, un système d’énergie recyclable utilise ==les mouvements des pieds== des danseurs pour fournir une partie de l’électricité. L’objectif affiché est de ==sensibiliser les jeunes== au développement durable. Une bonne idée marketing qui devrait inspirer d’autres initiatives du même type…
+Bar Surya est devenue la première boîte de nuit écologique. Située à Londres, elle ne propose que des boissons biologiques et offre une entrée gratuite aux clients qui peuvent prouver qu’ils sont venus à pied, à vélo, en bus ou en métro. En outre, un système d’énergie recyclable utilise les mouvements des pieds des danseurs pour fournir une partie de l’électricité. ==L’objectif affiché est de sensibiliser les jeunes au développement durable==. Une bonne idée marketing qui devrait inspirer d’autres initiatives du même type…
 
 **Question 22.** Quelle est l’originalité de la discothèque dont il est question ?
 
@@ -1262,7 +1262,7 @@ Bar Surya has become the first eco-friendly nightclub. Located in London, it ser
 
 Le rire pour soulager les enfants à l’hôpital
 
-Les « docteurs rêves » apportent joie et mieux-être aux enfants hospitalisés. Pour que le petit malade puisse ==oublier un peu ses souffrances== et ==retrouver le sourire==, de gentils « docteurs » viennent à sa rencontre. Ils visitent les jeunes enfants, vêtus d’une blouse blanche, stéthoscope autour du cou, ==comme de vrais médecins==. On les appelle les « docteurs 6 rêves ». C’est en ==artistes professionnels== spécialement formés qu’ils interviennent dit dans les hôpitaux pédiatriques tout en travaillant en synergie avec l’équipe médicale. ==Les enfants s’échappent un instant==, grâce à eux, du monde hospitalier.
+Les « docteurs rêves » apportent joie et mieux-être aux enfants hospitalisés. ==Pour que le petit malade puisse oublier un peu ses souffrances et retrouver le sourire==, de gentils « docteurs » viennent à sa rencontre. Ils visitent les jeunes enfants, vêtus d’une blouse blanche, stéthoscope autour du cou, comme de vrais médecins. On les appelle les « docteurs 6 rêves ». C’est en ==artistes professionnels spécialement formés== qu’ils interviennent dit dans les hôpitaux pédiatriques tout en travaillant en synergie avec l’équipe médicale. ==Les enfants s’échappent un instant, grâce à eux, du monde hospitalier==.
 
 **Question 21.** Quelle est la fonction des « docteurs rêves » ?
 
@@ -1327,7 +1327,7 @@ The “dream doctors” bring joy and a sense of well-being to children in hospi
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Elle a 27 ans et a trouvé sa vocation : ==restauratrice de meubles==. Stéphanie reçoit, à ce titre, le prix du jeune artisan d’art : « ==La dotation va me permettre== d’==ouvrir mon atelier==. ==J’ai déjà trouvé le lieu==, dans un village entre Narbonne et Carcassonne. » Son compagnon y a créé une menuiserie. Stéphanie a déjà touché à tout, au fil de sa formation, dont un BTS en alternance, ==obtenu== dans son Auvergne natale. Nos vœux de réussite !
+Elle a 27 ans et a trouvé sa vocation : ==restauratrice de meubles==. Stéphanie reçoit, à ce titre, le prix du jeune artisan d’art : « ==La dotation va me permettre d’ouvrir mon atelier==. ==J’ai déjà trouvé le lieu==, dans un village entre Narbonne et Carcassonne. » Son compagnon y a créé une menuiserie. Stéphanie a déjà touché à tout, au fil de sa formation, dont un BTS en alternance, obtenu dans son Auvergne natale. Nos vœux de réussite !
 
 **Question 20.** Quel projet cette personne veut-elle réaliser ?
 
@@ -1393,7 +1393,7 @@ LA NÉO-RURALITÉ EST DEVENUE UN PHÉNOMÈNE DE SOCIÉTÉ.
 
 Cette dénomination date des années 70 : c’est « ==le retour à la terre== ».
 
-Alors que la désertification des campagnes se poursuit, ==un mouvement de population inverse== s’opère. Il concerne des personnes jeunes, sans enfant, portant les valeurs contestataires de mai 68. Issues de toutes les classes sociales, elles ==ne recherchent pas spécialement le confort==. Elles veulent ==avant tout vivre une expérience==, ce qui les différencie de la population locale et ne facilite pas ==leur intégration==.
+Alors que la désertification des campagnes se poursuit, un mouvement de population inverse s’opère. Il concerne des personnes jeunes, sans enfant, portant les valeurs contestataires de mai 68. Issues de toutes les classes sociales, ==elles ne recherchent pas spécialement le confort==. ==Elles veulent avant tout vivre une expérience==, ce qui les différencie de la population locale et ne facilite pas leur intégration.
 
 **Question 19.** Que veulent les néo-ruraux ?
 
@@ -1430,7 +1430,7 @@ As the countryside continues to empty out, some people are moving in the opposit
 
 **C.** *Leur intégration* concerns a difficulty they encounter after moving. Joining local organizations isn’t presented as a reason to move.
 
-**D.** *Avant tout* introduces their priority: *vivre une expérience*. **They want to try a different kind of life**, which is what *tenter une nouvelle aventure* means here.
+**D.** *Le retour à la terre* describes moving to the countryside. Comfort isn’t the main attraction. What they want *avant tout* is to *vivre une expérience*, to try life there for themselves. **That desire to try a different way of life is the “new adventure” in the answer.**
 
 </details>
 
@@ -1460,9 +1460,9 @@ As the countryside continues to empty out, some people are moving in the opposit
 
 MATCH SÈTE - TOURS
 Mercredi 12 novembre
-• Achat des billets aux ==points de vente habituels== : ==15 €==
+• ==Achat des billets aux points de vente habituels : 15 €==
 • Réduction pour les étudiants et les détenteurs de carte « Famille nombreuse ».
-• Vente aux guichets du stade, ==le soir même== : ==20 €==.
+• ==Vente aux guichets du stade, le soir même : 20 €==.
 
 **Question 18.** À quelle condition l’acheteur a-t-il un meilleur prix ?
 
@@ -1495,11 +1495,11 @@ Wednesday, November 12
 
 **A.** The regular outlets offer tickets for €15. Wait to buy at the stadium *le soir même* and you pay €20. **Buying ahead at the regular outlets saves €5** compared with waiting for the match-night sale. The timing is implied by that contrast.
 
-**B.** The notice covers one fixture only, with no multi-match package.
+**B.** Both prices are for the same Sète–Tours match on 12 November. The price changes with the point of sale, not with the number of matches you book.
 
-**C.** The family discount requires a specific card. Merely buying several tickets does not qualify.
+**C.** *Famille nombreuse* names a particular discount card. A group buying tickets together doesn’t automatically meet that condition.
 
-**D.** The card named is for large families, not membership of a sports club.
+**D.** The notice names a large-family card, not a sports club membership card. The fact that the event is a match doesn’t change who qualifies for the discount.
 
 </details>
 
@@ -1527,7 +1527,7 @@ Wednesday, November 12
 
 Job d’été, la première expérience
 
-Quand une entreprise fait appel ==pour la première fois== à un jeune, elle n’a pas d’attente vis-à-vis de ses compétences professionnelles, c’est donc sur ==son comportement== que vont se porter ses critères d’évaluation. Même saisonnier, il faut ==montrer qu’on a vraiment envie de décrocher un job==. Les jeunes ==sans expérience== ont tout intérêt à parler de leur passion et à ==démontrer leur motivation==. Pour un employeur, c’est ce qui reste souvent le critère le plus important.
+Quand une entreprise fait appel pour la première fois à un jeune, elle n’a pas d’attente vis-à-vis de ses compétences professionnelles, c’est donc sur son comportement que vont se porter ses critères d’évaluation. Même saisonnier, ==il faut montrer qu’on a vraiment envie de décrocher un job==. ==Les jeunes sans expérience ont tout intérêt à parler de leur passion et à démontrer leur motivation==. Pour un employeur, c’est ce qui reste souvent le critère le plus important.
 
 **Question 17.** Selon l’article, que faut-il faire pour trouver un job d’été ?
 
@@ -1591,7 +1591,7 @@ When a company takes on a young person for the first time, it doesn’t have exp
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Une collégienne de 13 ans a remporté un prix grâce à son idée d’entreprise. Soucieuse de l’environnement, la jeune fille a imaginé un service qui encourage la récupération de bouteilles en plastique. Son concept est simple : le consommateur ==échange des bouteilles== en plastique vides ==contre un objet recyclé==. Par exemple, avec une bouteille en plastique, il peut commander ==un stylo==, ==avec 47 bouteilles== il peut avoir un t-shirt et ==pour 65 bouteilles== il a la possibilité d’acheter une couverture.
+Une collégienne de 13 ans a remporté un prix grâce à son idée d’entreprise. Soucieuse de l’environnement, la jeune fille a imaginé un service qui encourage la récupération de bouteilles en plastique. Son concept est simple : ==le consommateur échange des bouteilles en plastique vides contre un objet recyclé==. Par exemple, ==avec une bouteille en plastique, il peut commander un stylo, avec 47 bouteilles il peut avoir un t-shirt et pour 65 bouteilles il a la possibilité d’acheter une couverture==.
 
 **Question 16.** Que propose la jeune fille pour les bouteilles en plastique vides ?
 
@@ -1655,7 +1655,7 @@ A 13-year-old middle school student has won an award for her business idea. Conc
 
 COMMENT APPRENDRE UNE LANGUE ÉTRANGÈRE
 
-Existe-t-il un âge critique au-delà duquel on ne peut plus jamais atteindre le niveau d’un locuteur natif ? Ce sujet fait l’objet de nombreux débats. ==Plus on est jeune==, ==plus on a d’appétit pour découvrir le monde==. L’apprentissage d’une langue, quelle qu’elle soit, ==est donc plus simple==. Mais il y a également ==une composante sociale==. On se comporte avec l’enfant d’une manière bien particulière, que l’on ne peut reproduire avec un adolescent ou un adulte.
+Existe-t-il un âge critique au-delà duquel on ne peut plus jamais atteindre le niveau d’un locuteur natif ? Ce sujet fait l’objet de nombreux débats. ==Plus on est jeune, plus on a d’appétit pour découvrir le monde==. ==L’apprentissage d’une langue, quelle qu’elle soit, est donc plus simple==. Mais il y a également une composante sociale. On se comporte avec l’enfant d’une manière bien particulière, que l’on ne peut reproduire avec un adolescent ou un adulte.
 
 **Question 15.** D’après cet extrait, qu’est-ce qui favorise chez les enfants l’apprentissage d’une langue étrangère ?
 
@@ -1719,9 +1719,9 @@ Is there a critical age beyond which you can never reach the level of a native s
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Les vacanciers français== ont trouvé cet été ==le bonheur chez eux==, avec une nette préférence pour ==les côtes ensoleillées==, ==tandis que les étrangers== européens ou non, qui n’avaient pas choisi la France l’an dernier, sont revenus.
+==Les vacanciers français ont trouvé cet été le bonheur chez eux==, avec une nette préférence pour les côtes ensoleillées, tandis que les étrangers européens ou non, qui n’avaient pas choisi la France l’an dernier, sont revenus.
 
-Globalement, la fréquentation touristique a légèrement progressé, selon des données statistiques recueillies. La montagne a connu une belle saison aussi : des taux de réservation dans les résidences de tourisme ==en hausse de 9 %== en Savoie et Haute-Savoie, dans les Alpes.
+Globalement, la fréquentation touristique a légèrement progressé, selon des données statistiques recueillies. La montagne a connu une belle saison aussi : des taux de réservation dans les résidences de tourisme en hausse de 9 % en Savoie et Haute-Savoie, dans les Alpes.
 
 **Question 14.** Où les Français ont-ils préféré passer leurs vacances d’été ?
 
@@ -1786,7 +1786,7 @@ Overall, tourist numbers rose slightly, according to the statistics collected. T
 
 Ne dites plus dépendance, dites autonomie
 
-==Les mots changent==, ==le problème demeure==. Ce problème est celui d’une population qui vit de plus en plus longtemps, grâce aux progrès de la médecine ==mais== dont les dernières années ==nécessitent très souvent une assistance à domicile== ou un hébergement ==en maison de retraite médicalisée==.
+Les mots changent, le problème demeure. Ce problème est celui d’==une population qui vit de plus en plus longtemps==, grâce aux progrès de la médecine ==mais dont les dernières années nécessitent très souvent une assistance à domicile ou un hébergement en maison de retraite médicalisée==.
 
 **Question 13.** Selon ce texte, quelle difficulté rencontrent les personnes âgées ?
 
@@ -1850,7 +1850,7 @@ The words change, but the problem remains. It’s the problem of a population th
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Un récent sondage a révélé que le tourisme ==intercontinental== des Européens commence à ==s’essouffler==. Désormais, on connaît bien nos voisins, ==on veut donc voir autre chose==. Les touristes n’ont pas l’impression de ==changer d’air== s’ils ne quittent pas l’Union. On assiste à ==un développement du tourisme de longue distance==, par exemple vers ==l’Afrique du Sud==.
+Un récent sondage a révélé que le tourisme intercontinental des Européens commence à s’essouffler. Désormais, ==on connaît bien nos voisins, on veut donc voir autre chose==. ==Les touristes n’ont pas l’impression de changer d’air s’ils ne quittent pas l’Union==. ==On assiste à un développement du tourisme de longue distance, par exemple vers l’Afrique du Sud==.
 
 **Question 12.** Selon les dernières études, les Européens…
 
@@ -1883,7 +1883,7 @@ A recent survey found that Europeans’ intercontinental travel is beginning to 
 
 **C.** *On connaît bien nos voisins* means the neighbouring countries are already familiar. That familiarity is the reason for looking elsewhere, not a discovery the travellers still hope to make.
 
-**D.** The final sentence explicitly says that *le tourisme de longue distance* is growing and gives South Africa as an example. **Europeans are venturing farther afield.** The opening claim that intercontinental travel is slowing conflicts with this. The explanation about leaving the Union and the concrete example both support D.
+**D.** *Un développement du tourisme de longue distance* means long-distance travel is growing. South Africa is the example, and the wish to leave the EU explains the appeal. **These clues point to Europeans travelling farther afield.** The opening sentence says intercontinental tourism is slowing, so the passage gives conflicting signals.
 
 </details>
 
@@ -1913,9 +1913,9 @@ A recent survey found that Europeans’ intercontinental travel is beginning to 
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Vous avez ==entre 16 et 25 ans== et vous souhaitez ==travailler rapidement== ?
+Vous avez entre 16 et 25 ans et vous souhaitez travailler rapidement ?
 
-Venez ==rencontrer des chefs d’entreprise== et connaître ==les formations existantes== au Salon de l’entreprise, du 3 au 9 avril prochain.
+==Venez rencontrer des chefs d’entreprise et connaître les formations existantes au Salon de l’entreprise==, du 3 au 9 avril prochain.
 
 **Question 11.** Qu’est-ce qu’on peut faire dans ce salon ?
 
@@ -1980,7 +1980,7 @@ Come and meet business owners and find out what training is available at the Bus
 
 Chers parents,
 
-Je profite d’==une étape en ville== pour vous envoyer un courriel. ==La randonnée se passe bien==, ==nous marchons beaucoup== avec les moniteurs. ==C’est fatigant==, mais ==la région est magnifique==.
+==Je profite d’une étape en ville pour vous envoyer un courriel==. ==La randonnée se passe bien, nous marchons beaucoup avec les moniteurs==. ==C’est fatigant, mais la région est magnifique==.
 
 Bisous, à bientôt.
 Karim
@@ -2021,7 +2021,7 @@ Karim
 
 **C.** *Prendre des nouvelles* means finding out how someone else is. Karim asks his parents no questions. He’s giving them news about himself.
 
-**D.** Karim tells his parents how the hike is going, how much walking they do and what he thinks of the scenery. **He’s describing his holiday to them.** The outing and his impressions are the clues, even though he doesn’t use the word *vacances*.
+**D.** Karim writes during *une étape*, a stop on his trip. *La randonnée se passe bien* introduces news of the hike, and he describes the walking and the scenery. **He’s telling his parents about his time away.** Those details suggest a holiday even though he doesn’t use the word *vacances*.
 
 </details>
 
@@ -2051,7 +2051,7 @@ Karim
 <summary>Document et question</summary>
 
 Bonjour Ahmed,
-Ce message pour te rappeler la réunion de lundi. ==Nous commanderons== des paniers-repas pour le midi car la séance peut durer longtemps : les dossiers à traiter sont nombreux. ==Peux-tu en informer les personnes des services concernés== ?
+Ce message pour te rappeler la réunion de lundi. Nous commanderons des paniers-repas pour le midi car la séance peut durer longtemps : les dossiers à traiter sont nombreux. ==Peux-tu en informer les personnes des services concernés== ?
 Merci d’avance. À lundi,
 Pierre
 
@@ -2116,7 +2116,7 @@ Pierre
 <details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-==GRAND JEU== JARDIMARCHÉ
+==GRAND JEU JARDIMARCHÉ==
 
 Vous pensez avoir le plus beau jardin ? ==Envoyez une photo== à grandjeu@jardimarche.com.
 
@@ -2148,7 +2148,7 @@ Think you have the most beautiful garden? Send a photo to grandjeu@jardimarche.c
 
 **Answer: C**
 
-**A.** Nothing is priced or offered at a discount. The €500 is the value of a prize.
+**A.** The €500 is what the three winners receive, **not a low price for plants**. Readers are asked to send a garden photo, not to buy anything.
 
 **B.** The email address tells people where to send a photograph, not where to place an order.
 
@@ -2182,7 +2182,7 @@ Think you have the most beautiful garden? Send a photo to grandjeu@jardimarche.c
 <summary>Document et question</summary>
 
 Cher Monsieur Damier,
-Nous avons le plaisir de vous annoncer que vous êtes ==l’heureux gagnant== de notre grand jeu de l’été. Vous pouvez dès maintenant ==venir chercher votre prix== dans votre magasin préféré où nos soldes d’automne ont déjà commencé !
+Nous avons le plaisir de vous annoncer que ==vous êtes l’heureux gagnant de notre grand jeu de l’été==. Vous pouvez dès maintenant ==venir chercher votre prix== dans votre magasin préféré où nos soldes d’automne ont déjà commencé !
 Bien cordialement
 
 **Question 7.** Que va recevoir Monsieur Damier ?
@@ -2244,7 +2244,7 @@ Kind regards
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le centre de Branféré a ouvert ses portes au printemps dernier dans un parc de Bretagne. Des ==classes du primaire== y sont invitées. ==Les élèves y apprennent==, pendant quelques jours, ==à connaître et respecter la nature==.
+Le centre de Branféré a ouvert ses portes au printemps dernier dans un parc de Bretagne. ==Des classes du primaire y sont invitées==. ==Les élèves y apprennent, pendant quelques jours, à connaître et respecter la nature==.
 
 **Question 6.** Qu’apprend-on sur le centre de Branféré ?
 
@@ -2271,7 +2271,7 @@ The Branféré centre opened last spring in a park in Brittany. Primary-school c
 
 **Answer: D**
 
-**A.** The notice invites primary-school classes but says nothing about accompanying parents.
+**A.** *Des classes du primaire* identifies school groups as the visitors. Inviting an entire class doesn’t mean the children’s parents are invited too.
 
 **B.** Last spring is when it first opened. That tells us nothing about seasonal opening restrictions.
 
@@ -2303,8 +2303,8 @@ The Branféré centre opened last spring in a park in Brittany. Primary-school c
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-À bord du Tip Top, le plus grand ==bateau== du bassin d’Arcachon, laissez-vous guider pour ==2 h 30== de promenade au gré des vents et des ==courants marins==.
-==Départ de la jetée== Thiers tous les jours en juillet et août, en fonction des horaires de la ==marée==.
+==À bord du Tip Top, le plus grand bateau du bassin d’Arcachon==, laissez-vous guider pour ==2 h 30 de promenade au gré des vents et des courants marins==.
+Départ de la jetée Thiers tous les jours en juillet et août, en fonction des horaires de la marée.
 Renseignez-vous la veille.
 Prix : 25 euros par personne. 28 passagers maximums par croisière.
 
@@ -2499,12 +2499,12 @@ I’ve arrived home. I’ll call you tomorrow so we can arrange to go and see th
 <details lang="fr" markdown="1" data-layout="ticket">
 <summary>Document et question</summary>
 
-==France 5==
+France 5
 
 19 h 55 SÉRIE DOCUMENTAIRE → Bonjour la Bretagne
 20 h 35 MAGAZINES → La grande libraire
 Présentation : François Bunel
-==21 h 35== DOCUMENTAIRES → ==Arman==, ==portrait d’un peintre et d’un sculpteur==
+==21 h 35 DOCUMENTAIRES → Arman, portrait d’un peintre et d’un sculpteur==
 23 h 55 SÉRIE DOCUMENTAIRE → J’irai dormir chez vous « Maroc »
 
 **Question 2.** À quelle heure est-ce qu’on peut voir une émission sur l’art ?

@@ -64,9 +64,9 @@ In Q39, underline the decision in one colour and the reason for it in another. W
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le conseil suédois de la mode a annoncé ==ne plus vouloir cautionner== les pratiques particulièrement polluantes de l’industrie textile et a donc décidé ==de ne plus organiser de semaine de la mode cette année dans sa forme traditionnelle==.
+==Le conseil suédois de la mode a annoncé ne plus vouloir cautionner les pratiques particulièrement polluantes de l’industrie textile== et ==a donc décidé de ne plus organiser de semaine de la mode cette année dans sa forme traditionnelle==.
 
-L’industrie suédoise de la mode étant en pleine expansion, il lui semble crucial d’==encourager le développement de marques== qui façonneront respectueusement le monde de demain. Il s’agit de cette façon de s’adapter aux nouvelles demandes, d’atteindre des ==objectifs écologiques== et d’instaurer de nouveaux modèles de développement durable au sein de cette industrie.
+L’industrie suédoise de la mode étant en pleine expansion, il lui semble crucial d’encourager le développement de marques qui façonneront respectueusement le monde de demain. Il s’agit de cette façon de s’adapter aux nouvelles demandes, d’atteindre des objectifs écologiques et d’instaurer de nouveaux modèles de développement durable au sein de cette industrie.
 
 **Question 39.** Qu’a décidé le conseil suédois de la mode ?
 
@@ -95,13 +95,13 @@ With Sweden’s fashion industry booming, the council feels it is crucial to enc
 
 **Answer: A**
 
-**A.** The question repeats the verb *a décidé*. Follow it in the passage: *de ne plus organiser de semaine de la mode cette année dans sa forme traditionnelle*. **The council is calling off this year’s traditional fashion week**, where new collections would normally be shown. That’s the sense in which this test uses A. It doesn’t say all collection presentations will stop forever.
+**A.** Follow *a donc décidé* to the actual decision: *ne plus organiser de semaine de la mode cette année dans sa forme traditionnelle*. **The usual fashion week presentations are off for this year.** The wording limits the decision to the traditional format, not every future showing of a collection.
 
 **B.** The industry is expanding. The council wants to change how it develops, but gives no target for making fewer garments.
 
 **C.** The text mentions *nouvelles demandes*, new demands. That tells us nothing about customers’ ages or a campaign aimed at them.
 
-**D.** Supporting responsible brands really is a goal. But the wording changes to *il lui semble crucial*, “it considers it essential.” That tells us what the council hopes to encourage, whereas *a donc décidé* introduces the specific change to this year’s event. That distinction is why this test favours A.
+**D.** Supporting responsible brands is a genuine goal. But *il lui semble crucial* means the council thinks that support is important. The question asks what it has **decided to do**, and the specific decision is about this year’s fashion week.
 
 </details>
 
@@ -131,7 +131,7 @@ With Sweden’s fashion industry booming, the council feels it is crucial to enc
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Des jours plus courts== et les variations de ==l’intensité du rayonnement solaire peuvent déclencher== un déséquilibre biochimique ==dans le cerveau== : le Trouble affectif saisonnier (TAS) est un rendez-vous peu agréable qui attend de nombreuses personnes dès le début de ==la saison froide==. Parmi les symptômes les plus fréquents, on retrouve la perte d’énergie et le manque d’initiative, la somnolence et l’insomnie, l’évitement des situations sociales et la diminution d’intérêt pour les passions habituelles. Pour le prévenir et essayer de le traiter, il existe des solutions pratiques et efficaces : vous pouvez tester la méditation, qui améliore la concentration, intensifier la consommation de fibres et de protéines, qui entretiennent une humeur égale, ou prendre des compléments et des vitamines, qui augmentent le taux de sérotonine.
+==Des jours plus courts et les variations de l’intensité du rayonnement solaire peuvent déclencher un déséquilibre biochimique dans le cerveau== : le Trouble affectif saisonnier (TAS) est un rendez-vous peu agréable qui attend de nombreuses personnes ==dès le début de la saison froide==. Parmi les symptômes les plus fréquents, on retrouve la perte d’énergie et le manque d’initiative, la somnolence et l’insomnie, l’évitement des situations sociales et la diminution d’intérêt pour les passions habituelles. Pour le prévenir et essayer de le traiter, il existe des solutions pratiques et efficaces : vous pouvez tester la méditation, qui améliore la concentration, intensifier la consommation de fibres et de protéines, qui entretiennent une humeur égale, ou prendre des compléments et des vitamines, qui augmentent le taux de sérotonine.
 
 **Question 38.** Quelle est la cause profonde du trouble affectif saisonnier ?
 
@@ -198,9 +198,9 @@ Shorter days and changes in the intensity of sunlight can trigger a biochemical 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’individualisme a souvent ==mauvaise presse== dans les discours actuels. On a tendance à lui imputer tous les maux de nos sociétés : égoïsme, compétition, exclusion, communautarisme, voire déliquescence morale… ==Erreur==, explique le sociologue François de Singly dans un petit essai percutant. On assimile l’individualisme à ces réactions adolescentes du type « j’ai bien le droit de faire ce que je veux », alors qu’il est ==tout le contraire==.
+L’individualisme a souvent mauvaise presse dans les discours actuels. On a tendance à lui imputer tous les maux de nos sociétés : égoïsme, compétition, exclusion, communautarisme, voire déliquescence morale… Erreur, explique le sociologue François de Singly dans un petit essai percutant. ==On assimile l’individualisme à ces réactions adolescentes== du type « j’ai bien le droit de faire ce que je veux », ==alors qu’il est tout le contraire==.
 
-==Fruit d’une pensée élaborée depuis la Renaissance==, l’individualisme est ==un projet de société== dans lequel chacun devrait trouver les meilleures conditions de ==son épanouissement==.
+==Fruit d’une pensée élaborée depuis la Renaissance==, l’individualisme est ==un projet de société dans lequel chacun devrait trouver les meilleures conditions de son épanouissement==.
 
 D’après scienceshumaines.com
 
@@ -271,9 +271,9 @@ Adapted from scienceshumaines.com
 
 Les Gaulois étaient un peuple celte qui vivait sur le territoire aujourd’hui appelé France. Que sait-on d’eux ?
 
-« C’étaient d’excellents forgerons qui savaient fabriquer des armes solides, explique Joseph Le Gall, archéologue. Mais ce n’était ==pas qu’un peuple de valeureux guerriers==, c’étaient des paysans qui pratiquaient l’élevage, cultivaient la terre : une activité humaine, ==pacifique par nature==. S’ils sont cultivateurs, les Gaulois sont aussi ==habiles commerçants==. Ils sont encore excellents artisans : les outils, poteries ou bijoux retrouvés lors de fouilles archéologiques révèlent un peuple qui aime les belles choses. »
+« C’étaient d’excellents forgerons qui savaient fabriquer des armes solides, explique Joseph Le Gall, archéologue. ==Mais ce n’était pas qu’un peuple de valeureux guerriers==, c’étaient ==des paysans qui pratiquaient l’élevage, cultivaient la terre== : une activité humaine, ==pacifique par nature==. S’ils sont cultivateurs, les Gaulois sont aussi ==habiles commerçants==. Ils sont encore ==excellents artisans== : les outils, poteries ou bijoux retrouvés lors de fouilles archéologiques révèlent un peuple qui aime les belles choses. »
 
-Qu’en est-il alors de cette ==réputation de bagarreurs== qu’on leur prête facilement ? « Il y a des conflits au temps des Gaulois, dit Joseph Le Gall, ==comme à toutes les époques==. »
+Qu’en est-il alors de cette ==réputation de bagarreurs== qu’on leur prête facilement ? « ==Il y a des conflits au temps des Gaulois==, dit Joseph Le Gall, ==comme à toutes les époques==. »
 
 **Question 36.** Que remet en cause cet article à propos des Gaulois ?
 
@@ -306,7 +306,7 @@ So what about the reputation for picking fights that people so readily give them
 
 **A.** The description *habiles commerçants* presents them as skilled traders. It gives no reason to doubt their ability to negotiate.
 
-**B.** The archaeologist concedes that the Gauls fought but says there were conflicts *comme à toutes les époques*. He also describes their peaceful work on the land. **He questions the stereotype that the Gauls were especially eager to fight**, not the existence of warfare.
+**B.** *Pas qu’un peuple de valeureux guerriers* means they were more than warriors: they farmed, traded and made things. Conflicts occurred *comme à toutes les époques*, as in any era. **The article challenges their reputation for being unusually warlike**, not the fact that they fought.
 
 **C.** The pottery and jewellery are evidence that the Gauls were *un peuple qui aime les belles choses*. Their appreciation of beauty is supported, not challenged.
 
@@ -342,9 +342,9 @@ So what about the reputation for picking fights that people so readily give them
 
 Côté BD
 
-Adaptée d’un polar de Pierre Siniac, la bande dessinée « Le secret de l’étrangleur » de Jacques Tardi est un succès : sa version ==en feuilleton==, cet été, sous la forme de ==cinq journaux==, tirés à 50 000 exemplaires chacun, avait intrigué ==les premiers lecteurs==, âgés de 15 à 35 ans.
+Adaptée d’un polar de Pierre Siniac, la bande dessinée « Le secret de l’étrangleur » de Jacques Tardi est un succès : sa version en feuilleton, cet été, sous la forme de cinq journaux, tirés à 50 000 exemplaires chacun, avait intrigué les premiers lecteurs, âgés de 15 à 35 ans.
 
-L’album, déjà vendu à 130 000 exemplaires, est remarquable par ==son originalité==. En effet, il faut ==découper les dernières pages== du livre pour en connaître la fin sachant que ==plusieurs dénouements sont possibles==.
+L’album, déjà vendu à 130 000 exemplaires, est remarquable par ==son originalité==. En effet, il faut ==découper les dernières pages du livre pour en connaître la fin== sachant que ==plusieurs dénouements sont possibles==.
 
 **Question 35.** Quelle est la particularité de cette BD ?
 
@@ -379,7 +379,7 @@ The collected volume, which has already sold 130,000 copies, stands out for its 
 
 **B.** The people aged 15 to 35 are the first readers. The article says the story came from Pierre Siniac’s novel, not from those readers’ lives.
 
-**C.** The reader has to do something to the last pages of the book to discover the ending. That’s quite different from having to wait for another publication.
+**C.** *Les dernières pages du livre* locates the solution in the copy the reader already has. Cutting the pages reveals it; the reader doesn’t have to wait for a sequel.
 
 **D.** The last words are *plusieurs dénouements sont possibles*. A *dénouement* is how the mystery is resolved. **The writer has come up with more than one possible ending.** That’s why the answer talks about *différents scénarios*, not just different ways of publishing the comic.
 
@@ -414,7 +414,7 @@ The collected volume, which has already sold 130,000 copies, stands out for its 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La fabrication d’un véhicule électrique consomme ==deux fois plus d’énergie== que celle d’un véhicule thermique à cause des métaux rares utilisés pour la batterie : ==pas très « vert== » pour un véhicule présenté comme propre. Selon Florence Lefebvre-Joud, experte scientifique dans le domaine, ==des marges d’amélioration== existent pour ces batteries même si le matériau miracle n’existe pas. Elle mentionne, entre autres, l’énorme diminution des quantités de métaux rares, comme le cobalt, dans ==certains alliages== et les méthodes performantes de ==recyclage de batteries==. Il faut encore que les modèles économiques de ces procédés se mettent en place.
+==La fabrication d’un véhicule électrique consomme deux fois plus d’énergie que celle d’un véhicule thermique== ==à cause des métaux rares utilisés pour la batterie== : ==pas très « vert » pour un véhicule présenté comme propre==. Selon Florence Lefebvre-Joud, experte scientifique dans le domaine, ==des marges d’amélioration existent== pour ces batteries même si le matériau miracle n’existe pas. Elle mentionne, entre autres, ==l’énorme diminution des quantités de métaux rares, comme le cobalt, dans certains alliages== et ==les méthodes performantes de recyclage de batteries==. Il faut encore que les modèles économiques de ces procédés se mettent en place.
 
 **Question 34.** Qu’explique cet article à propos des batteries de voiture électrique ?
 
@@ -441,7 +441,7 @@ Manufacturing an electric vehicle uses twice as much energy as making a vehicle 
 
 **Answer: A**
 
-**A.** The rare metals in the battery help explain why making an electric car uses *deux fois plus d’énergie*. Yet the expert also points to less cobalt in some alloys and *des méthodes performantes de recyclage*. **There’s an environmental drawback alongside real progress in reducing it.** That combination is what *mitigé* means here.
+**A.** The rare metals in the battery help explain why manufacturing the car uses *deux fois plus d’énergie*, twice as much energy as for a conventional car. Yet some alloys now use less cobalt, and batteries can be recycled efficiently. **The environmental picture is mixed:** there’s a real cost, but also progress in reducing it.
 
 **B.** The comparison measures energy used, not money spent. The closing reference to *modèles économiques* says the improved processes still need business models. It doesn’t give the cost of making a battery.
 
@@ -481,7 +481,7 @@ Manufacturing an electric vehicle uses twice as much energy as making a vehicle 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’incubateur d’entreprises, c’est un réseau, une équipe, un calendrier et un hébergement qui permettent de lancer son projet et de ==créer son entreprise==. Or dans ce secteur très inégalitaire, le constat est sans appel : il y a 50 % de femmes dans les conseils d’administration des grandes firmes. On retrouve… 5 % de femmes dans ==les incubateurs d’entreprises innovantes== ! Cherchez l’erreur… ==Avec Pionnières==, le taux est monté à 20 % dans la capitale. C’est pourquoi sa fondatrice revendique haut et fort la nécessité de faire bouger les lignes et briser le plafond de verre. Un des grands enjeux de ==l’accompagnement des femmes qui innovent== est de stimuler leur ambition pour qu’elles aillent ==au devant des financeurs==. Car le nerf de la guerre est là !
+L’incubateur d’entreprises, c’est un réseau, une équipe, un calendrier et un hébergement qui permettent de ==lancer son projet et de créer son entreprise==. Or dans ce secteur très inégalitaire, le constat est sans appel : il y a 50 % de femmes dans les conseils d’administration des grandes firmes. On retrouve… ==5 % de femmes dans les incubateurs d’entreprises innovantes== ! Cherchez l’erreur… ==Avec Pionnières, le taux est monté à 20 % dans la capitale==. C’est pourquoi sa fondatrice revendique haut et fort la nécessité de faire bouger les lignes et briser le plafond de verre. Un des grands enjeux de ==l’accompagnement des femmes qui innovent== est de ==stimuler leur ambition pour qu’elles aillent au devant des financeurs==. Car le nerf de la guerre est là !
 
 **Question 33.** Quel est le but de l’association Pionnières ?
 
@@ -550,7 +550,7 @@ A business incubator provides a network, a team, a timetable and premises to hel
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Mon souci a toujours été d’inciter mes étudiants à ne pas s’enfermer dans une seule vision du monde. Parce que finalement chacun vit dans sa ==prison==. C’est à la fin de mon livre : « Il faut parler deux langues au moins pour savoir qu’on en parle une, que c’est une langue que l’on parle ». J’ai toujours dit à mes étudiants que le monde ne se limitait pas à notre manière de vivre. Accepter de n’exister qu’avec une langue, qu’avec une culture, c’est ==se priver de liberté==. En choisissant d’étudier une autre langue, on se donne une chance inouïe : tout d’un coup, on voit apparaître ==cette prison== dans laquelle on vivait ==sans forcément s’en rendre compte==.
+Mon souci a toujours été d’inciter mes étudiants à ==ne pas s’enfermer dans une seule vision du monde==. Parce que finalement chacun vit dans sa prison. C’est à la fin de mon livre : « Il faut parler deux langues au moins pour savoir qu’on en parle une, que c’est une langue que l’on parle ». J’ai toujours dit à mes étudiants que le monde ne se limitait pas à notre manière de vivre. ==Accepter de n’exister qu’avec une langue, qu’avec une culture, c’est se priver de liberté==. ==En choisissant d’étudier une autre langue==, on se donne une chance inouïe : tout d’un coup, ==on voit apparaître cette prison dans laquelle on vivait sans forcément s’en rendre compte==.
 
 **Question 32.** Qu’explique cette personne sur l’apprentissage d’une langue étrangère ?
 
@@ -577,7 +577,7 @@ I have always wanted to encourage my students not to shut themselves inside a si
 
 **Answer: C**
 
-**A.** The speaker describes a change in perspective rather than an increase in the number of words known.
+**A.** Learning new words is a plausible benefit. But *une seule vision du monde* is a limit on how we see the world, not on how many words we know.
 
 **B.** The students discover another way of looking at the world by studying a language. The speaker doesn’t say that this makes them want to travel.
 
@@ -614,9 +614,9 @@ I have always wanted to encourage my students not to shut themselves inside a si
 
 La dématérialisation de toutes les démarches administratives de santé est présentée comme allant de soi et n’ayant d’autre inconvénient que de générer un nouveau « handicap » chez les personnes âgées ou socialement démunies.
 
-==Pour moi==, des ateliers au numérique sont utiles, ==mais il faudrait plutôt== que l’accueil du public continue d’être assuré par des agents ==aux guichets ou par téléphone==, afin que l’on obtienne des réponses à nos interrogations.
+Pour moi, ==des ateliers au numérique sont utiles==, ==mais il faudrait plutôt que l’accueil du public continue d’être assuré par des agents aux guichets ou par téléphone==, ==afin que l’on obtienne des réponses à nos interrogations==.
 
-Je remarque que ==le contact en chair et en os== facilite grandement ==la résolution des problèmes==. Il est de plus toujours plaisant de rencontrer ses semblables.
+Je remarque que ==le contact en chair et en os facilite grandement la résolution des problèmes==. Il est de plus toujours plaisant de rencontrer ses semblables.
 
 **Question 31.** Que constate l’auteur au sujet des démarches administratives dématérialisées ?
 
@@ -687,9 +687,9 @@ I’ve noticed that dealing with someone in person makes it much easier to solve
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Deux mondes s’affrontent : ceux de l’ancienne agriculture et de la nouvelle. Le productivisme soutenu par la chimie a fait progresser comme jamais ==les rendements agricoles==, nourri la planète et abaissé le prix des denrées. ==Mais il a fait son temps==. Les tenants du passé, dont on peut comprendre les motivations, tant les agriculteurs travaillent sous la pression éreintante de la compétitivité, soutiennent qu’il n’existe pas d’autre solution.
+Deux mondes s’affrontent : ceux de l’ancienne agriculture et de la nouvelle. Le productivisme soutenu par la chimie a fait progresser comme jamais les rendements agricoles, nourri la planète et abaissé le prix des denrées. ==Mais il a fait son temps==. Les tenants du passé, dont on peut comprendre les motivations, tant les agriculteurs travaillent sous la pression éreintante de la compétitivité, soutiennent qu’il n’existe pas d’autre solution.
 
-==Notre enquête montre le contraire== : ==l’alliance de la technologie et de l’écologie== pour remplacer des substances nocives par ==une panoplie de techniques inédites== offre ==une alternative originale==, crédible et soutenable à la dispersion incontrôlée de composants chimiques nuisibles à tous. C’est la voie de la sagesse autant que de la modernité.
+==Notre enquête montre le contraire== : ==l’alliance de la technologie et de l’écologie pour remplacer des substances nocives par une panoplie de techniques inédites== offre ==une alternative originale, crédible et soutenable== à la dispersion incontrôlée de composants chimiques nuisibles à tous. ==C’est la voie de la sagesse autant que de la modernité==.
 
 D’après Libération.fr
 
@@ -722,7 +722,7 @@ Adapted from Libération.fr
 
 **Answer: B**
 
-**A.** Lower food prices appear among the old system’s achievements. The journalist then says that system has had its day, rather than making cheap food the proposal.
+**A.** *Abaissé le prix* describes a past achievement. *Mais il a fait son temps* means the old system has had its day. The journalist’s proposal comes after that turn, not in the list of past benefits.
 
 **B.** The investigation endorses *l’alliance de la technologie et de l’écologie* and *une panoplie de techniques inédites*. **The proposed change is how food is produced: use new farming techniques instead of harmful chemicals.**
 
@@ -759,7 +759,7 @@ Adapted from Libération.fr
 
 Minoritaires au sein des filières scientifiques universitaires et dans les écoles d’ingénieurs, les filles sont de plus en plus nombreuses à suivre des études de médecine. Elles représentent désormais près de 70 % des inscrits en première année. Attirance pour le secteur sanitaire et social, plus grande motivation et maturité sont des raisons invoquées pour expliquer cette forte féminisation de la profession.
 
-Mais ==l’origine de l’élève en médecine a peu changé== : ==40 % de ces étudiants ont des parents cadres supérieurs ou exerçant une profession libérale== – ==contre 30 % à l’université==. Des chiffres stables qui en font une des formations ==les plus clivées socialement==, derrière les classes préparatoires aux grandes écoles.
+==Mais l’origine de l’élève en médecine a peu changé== : ==40 % de ces étudiants ont des parents cadres supérieurs ou exerçant une profession libérale== – ==contre 30 % à l’université==. ==Des chiffres stables qui en font une des formations les plus clivées socialement==, derrière les classes préparatoires aux grandes écoles.
 
 D’après lemonde.fr
 
@@ -794,7 +794,7 @@ Adapted from lemonde.fr
 
 **A.** The opening compares the proportion of women in different fields. It doesn’t compare the total number of applicants or which field is more popular.
 
-**B.** The comparison is about the students’ parents. Children of senior managers and self-employed professionals make up 40% of medical students, *contre 30 % à l’université*, compared with 30% of university students overall. **These families are more strongly represented in medicine than in higher education generally.**
+**B.** Children of senior managers and independent professionals account for 40% of medical students, *contre 30 % à l’université*, compared with 30% at university overall. **That group is overrepresented in medicine.** The 70% figure earlier concerns gender, not social background.
 
 **C.** There may be students from different backgrounds, but *les plus clivées socialement* stresses an enduring imbalance. Broad diversity isn’t the journalist’s conclusion.
 
@@ -826,7 +826,7 @@ Adapted from lemonde.fr
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La ville de Montreuil impose de nouvelles règles aux projets immobiliers du centre-ville pour promouvoir l’installation de commerces et d’ateliers d’artistes sur les axes centraux de la ville. Cette solution favorise ==la mixité des usages==. En effet, la construction de logements est plus rentable que celle de locaux commerciaux ou artistiques, ce qui incite les promoteurs à ne construire que ce type de biens. Refusant de créer une ==ville-dortoir== et décidée à préserver l’identité artistique de la ville, la municipalité entend ==soutenir l’installation== de ces activités ==en rez-de-chaussée==.
+La ville de Montreuil impose de nouvelles règles aux projets immobiliers du centre-ville ==pour promouvoir l’installation de commerces et d’ateliers d’artistes sur les axes centraux de la ville==. Cette solution favorise ==la mixité des usages==. En effet, la construction de logements est plus rentable que celle de locaux commerciaux ou artistiques, ce qui incite les promoteurs à ne construire que ce type de biens. ==Refusant de créer une ville-dortoir== et décidée à préserver l’identité artistique de la ville, la municipalité entend ==soutenir l’installation de ces activités en rez-de-chaussée==.
 
 **Question 28.** Quel est l’objectif de la politique urbaine de Montreuil ?
 
@@ -853,7 +853,7 @@ The city of Montreuil is imposing new rules on downtown real-estate projects to 
 
 **Answer: B**
 
-**A.** The mix concerns what buildings are used for, not the social backgrounds of their residents.
+**A.** The word after *mixité* is *usages*: homes, shops and studios have different uses. The plan doesn’t say which social groups should live in the buildings.
 
 **B.** If developers built only apartments, people would come home to sleep and go elsewhere to shop or work. Montreuil wants shops and artists’ studios on the ground floor too. **More kinds of activity in the town centre** is what the writer means by *la mixité des usages*.
 
@@ -885,9 +885,9 @@ The city of Montreuil is imposing new rules on downtown real-estate projects to 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Quand on choisit une voiture, ==on compare== les prix et les performances avant de faire son choix. Mais quand il s’agit d’une prothèse de hanche ou de sein, on prend ==ce que le spécialiste impose==. On ne se sent souvent ni le droit, ni le courage, ni la capacité de vérifier si le matériel proposé est le plus adapté ou si le médecin est sous influence des fabricants. Ce qui explique ==cette confiance totale== accordée au médecin.
+Quand on choisit une voiture, on compare les prix et les performances avant de faire son choix. Mais quand il s’agit d’une prothèse de hanche ou de sein, ==on prend ce que le spécialiste impose==. On ne se sent souvent ==ni le droit, ni le courage, ni la capacité de vérifier si le matériel proposé est le plus adapté ou si le médecin est sous influence des fabricants==. Ce qui explique ==cette confiance totale accordée au médecin==.
 
-Cet abandon du patient à son médecin ou à l’hôpital exige donc ==en retour une éthique et un professionnalisme sans faille== de l’univers médical qui doit notamment ==se protéger du marketing== très agressif des fabricants du matériel.
+Cet abandon du patient à son médecin ou à l’hôpital ==exige donc en retour une éthique et un professionnalisme sans faille== de l’univers médical qui doit notamment ==se protéger du marketing très agressif des fabricants== du matériel.
 
 D’après Le Soir
 
@@ -958,11 +958,11 @@ When patients put themselves in the hands of a doctor or hospital like this, the
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les musées deviennent des marques.
+==Les musées deviennent des marques==.
 
-Aujourd’hui, on va au musée pour ==boire un café== ou ==acheter un cadeau==. Cette mue vers ce que certains critiques d’art nomment « le musée hypermoderne » date de la fin des années 80.
+Aujourd’hui, ==on va au musée pour boire un café ou acheter un cadeau==. Cette mue vers ce que certains critiques d’art nomment « le musée hypermoderne » date de la fin des années 80.
 
-==Musées et galeries d’art== ont désormais […] à répondre aux ==attentes variées== d’==un public hétérogène== […].
+==Musées et galeries d’art== ont désormais […] à ==répondre aux attentes variées d’un public hétérogène== […].
 
 Pour Nick Prior, sociologue de la culture à l’université d’Édimbourg, « les conservateurs et directeurs de musée les plus innovants […] d’expériences artistiques. […] le développement massif de l’éducation supérieure et la globalisation du marché de l’art ».
 
@@ -1003,7 +1003,7 @@ According to Nick Prior, a sociologist of culture at the University of Edinburgh
 
 **C.** A museum shop sells things, but that tells you nothing about who runs it. You’d need evidence of an agreement with a private business to infer a partnership.
 
-**D.** Imagine two visitors. One comes to look at paintings, the other comes for a coffee and a gift. The museum now caters to both. **It offers more than exhibitions**, which is how it meets the *attentes variées*, or different expectations, of its visitors. *L’élargissement des champs d’activité* means exactly that: a wider range of things to do.
+**D.** Even with gaps in the extract, we have two concrete examples: people come to *boire un café* or *acheter un cadeau*. The museum is catering to different interests. **It’s expanding what it offers beyond exhibitions.**
 
 </details>
 
@@ -1040,7 +1040,7 @@ According to Nick Prior, a sociologist of culture at the University of Edinburgh
 
 La rétrospective Mali Twist montre comment, par sa diversité et son éclat, l’œuvre de Malick Sidibé s’inscrit dans le champ contemporain de la photographie. Tour à tour reporter et portraitiste, Malick Sidibé a construit, depuis l’ouverture de son studio à Bamako en 1962, un ensemble photographique en noir et blanc exceptionnel.
 
-Mali Twist révèle ==son regard attentif== et son talent pour ==mettre en lumière le meilleur de chacun==, ==sa singularité==. Malick Sidibé a fait de la photographie ==un art de l’échange==. S’il a eu pour règle d’or d’==embellir ses modèles==, il témoigne aussi de ==la joie de vivre== de la jeunesse bamakoise, peu après l’indépendance du Mali.
+Mali Twist révèle ==son regard attentif et son talent pour mettre en lumière le meilleur de chacun, sa singularité==. Malick Sidibé a fait de la photographie ==un art de l’échange==. S’il a eu ==pour règle d’or d’embellir ses modèles==, il témoigne aussi de la joie de vivre de la jeunesse bamakoise, peu après l’indépendance du Mali.
 
 Entre visages anonymes et corps en mouvement, poseurs élégants et flâneurs, Mali Twist offre plus de 250 photographies.
 
@@ -1077,7 +1077,7 @@ From anonymous faces and bodies in motion to elegantly posed figures and people 
 
 **B.** The description keeps bringing us back to real people: their faces, their movements, how they pose and how they enjoy themselves. The writer stresses an exchange with them rather than detached reflection.
 
-**C.** Sidibé pays close attention to each person and shows what makes them distinctive. To *mettre en valeur* someone is to **show them at their best**. Here *l’autre* is the person in front of the camera.
+**C.** *Le meilleur de chacun* is the best in each person. Sidibé’s aim is to bring out what makes each sitter distinctive, and his rule is to *embellir ses modèles*. **His photographs show the people in front of the camera at their best.**
 
 **D.** *Embellir* tells us how he wants people to look in the picture. It doesn’t tell us he altered the photograph afterwards. A flattering portrait is not evidence of retouching.
 
@@ -1114,7 +1114,7 @@ From anonymous faces and bodies in motion to elegantly posed figures and people 
 
 Le son aigu des petites voix résonne au rythme des couverts.
 
-Chaque midi, les enfants de l’école maternelle Rochechouart à Paris s’asseyent autour des tables du restaurant scolaire avec une nouvelle habitude : trier leurs déchets à l’issue du déjeuner. Pour instaurer ce nouveau geste, les enfants ont appris ce qu’étaient les biodéchets. Ils deviennent ainsi des ==ambassadeurs du tri==. ==Les parents== risquent désormais de ==se faire rappeler à l’ordre== s’ils ne trient pas leurs déchets à la maison. Plus on vieillit, plus il est difficile de changer ses habitudes, d’où l’intérêt de commencer dès le plus jeune âge.
+Chaque midi, les enfants de l’école maternelle Rochechouart à Paris s’asseyent autour des tables du restaurant scolaire avec une nouvelle habitude : ==trier leurs déchets à l’issue du déjeuner==. Pour instaurer ce nouveau geste, les enfants ont appris ce qu’étaient les biodéchets. ==Ils deviennent ainsi des ambassadeurs du tri==. ==Les parents risquent désormais de se faire rappeler à l’ordre s’ils ne trient pas leurs déchets à la maison==. Plus on vieillit, plus il est difficile de changer ses habitudes, d’où l’intérêt de commencer dès le plus jeune âge.
 
 **Question 24.** Que constate-t-on quand les enfants très jeunes apprennent à trier leurs déchets ?
 
@@ -1177,7 +1177,7 @@ Every lunchtime, the children at Rochechouart preschool in Paris sit down at the
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’échec est inhérent à l’aventure humaine. Ceux qui prétendent n’avoir jamais trébuché sont souvent des arrogants auxquels il manque une épreuve du réel et une certaine humanité. Or, avoir été confrontés à l’échec peut nous rendre ==plus combatifs ou plus sages==. Elle peut être une occasion de mieux entendre notre désir profond, de nous rendre disponibles pour ==de nouvelles voies==, plus libres de nous tromper et de progresser. Il y a une corrélation entre ==les échecs dont on a su tirer les leçons== et ==la réussite à long terme==, sociale et humaine. Lorsque l’on a connu des épreuves, ==on apprécie mieux son bonheur==.
+L’échec est inhérent à l’aventure humaine. Ceux qui prétendent n’avoir jamais trébuché sont souvent des arrogants auxquels il manque une épreuve du réel et une certaine humanité. Or, ==avoir été confrontés à l’échec peut nous rendre plus combatifs ou plus sages==. Elle peut être une occasion de mieux entendre notre désir profond, de ==nous rendre disponibles pour de nouvelles voies==, ==plus libres de nous tromper et de progresser==. Il y a ==une corrélation entre les échecs dont on a su tirer les leçons et la réussite à long terme==, sociale et humaine. Lorsque l’on a connu des épreuves, ==on apprécie mieux son bonheur==.
 
 **Question 23.** Comment l’échec est-il analysé par l’auteur ?
 
@@ -1244,7 +1244,7 @@ Failure is part of being human. People who claim never to have stumbled are ofte
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La majorité des enfants ==tissent des liens== avec des enfants qui ==leur ressemblent le plus==. Ces ressemblances sont celles qui distinguent et hiérarchisent le plus évidemment la cour de récréation. Être ==du même âge== et avoir ==les mêmes caractères physiques== apparaissent comme les deux principales conditions nécessaires à ==la formation des liens affectifs== enfantins. Sans l’une d’elles, pas d’amitié et a fortiori pas de meilleure amitié possible. Elles constituent les premières modalités à partir desquelles les enfants peuvent ensuite élire et sélectionner leurs copains ou « amis préférés » selon différents critères d’évaluation et de jugements.
+==La majorité des enfants tissent des liens avec des enfants qui leur ressemblent le plus==. Ces ressemblances sont celles qui distinguent et hiérarchisent le plus évidemment la cour de récréation. ==Être du même âge et avoir les mêmes caractères physiques== apparaissent comme ==les deux principales conditions nécessaires à la formation des liens affectifs enfantins==. ==Sans l’une d’elles, pas d’amitié== et a fortiori pas de meilleure amitié possible. Elles constituent les premières modalités à partir desquelles les enfants peuvent ensuite élire et sélectionner leurs copains ou « amis préférés » selon différents critères d’évaluation et de jugements.
 
 **Question 22.** Qu’explique ce texte sur les liens d’amitié entre enfants ?
 
@@ -1314,9 +1314,9 @@ Paris, le 13 mars
 
 Madame, Monsieur,
 
-Ce courrier fait suite à mon achat d’un téléphone le 5 mars dernier. ==Après réflexion==, ==je souhaiterais le rendre==, car j’ai finalement décidé d’acheter un appareil avec messagerie intégrée.
+Ce courrier fait suite à ==mon achat d’un téléphone le 5 mars dernier==. Après réflexion, ==je souhaiterais le rendre==, car j’ai finalement décidé d’acheter un appareil avec messagerie intégrée.
 
-==Ainsi==, je vous prie de bien vouloir ==me restituer la somme de 80 euros==, correspondant à la somme ==versée le 5 mars== par chèque.
+Ainsi, je vous prie de bien vouloir ==me restituer la somme de 80 euros, correspondant à la somme versée le 5 mars== par chèque.
 
 Dans l’attente de votre réponse, je vous transmets, Madame, Monsieur, mes meilleures salutations.
 
@@ -1358,7 +1358,7 @@ André Cellier
 
 **Answer: A**
 
-**A.** *Me restituer la somme de 80 euros* means “give me back the €80”. It’s exactly the sum he paid. **He wants the seller to refund the purchase price.**
+**A.** *Je souhaiterais le rendre* means he wants to return the phone. What does he want in return? *Me restituer la somme de 80 euros* asks for the exact amount he paid. **He wants a full refund.**
 
 **B.** He intends to buy another model, but he doesn’t ask the seller to replace this one with it. The thing he requests is money.
 
@@ -1393,9 +1393,9 @@ André Cellier
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-C’est une tendance qui a envahi Lyon ces derniers mois. ==Dorénavant==, les végétariens (voire végétaliens) peuvent sortir dans des restaurants et commander ==des plats originaux et goûteux==. ==Terminé== le remplacement des viandes par une poêlée de légumes sans âme.
+C’est une tendance qui a envahi Lyon ces derniers mois. ==Dorénavant, les végétariens (voire végétaliens) peuvent sortir dans des restaurants et commander des plats originaux et goûteux==. ==Terminé le remplacement des viandes par une poêlée de légumes sans âme==.
 
-« Maintenant, un végétarien peut vraiment manger à Lyon qui a longtemps été une ville viandante ! Il existe ==de véritables alternatives aux plats carnés== » assure Stéphanie Iguna, spécialiste des tendances en matière de nourriture à Lyon. Le point d’orgue de cette évolution réside probablement dans le succès du restaurant Culina Hortus, qui a ouvert il y a un peu plus d’un an. Ce restaurant gastronomique végétarien ==pourrait concourir== à l’obtention d’une étoile sans rougir. Un grand pas dans une ville qui ne jure historiquement que par ==la cochonnaille==.
+« Maintenant, un végétarien peut vraiment manger à Lyon qui a longtemps été une ville viandante ! ==Il existe de véritables alternatives aux plats carnés== » assure Stéphanie Iguna, spécialiste des tendances en matière de nourriture à Lyon. Le point d’orgue de cette évolution réside probablement dans le ==succès du restaurant Culina Hortus==, qui a ouvert il y a un peu plus d’un an. Ce ==restaurant gastronomique végétarien== pourrait concourir à l’obtention d’une étoile sans rougir. Un grand pas dans une ville qui ==ne jure historiquement que par la cochonnaille==.
 
 **Question 20.** Que constate l’auteur concernant la nouvelle tendance de la restauration lyonnaise ?
 
@@ -1460,7 +1460,7 @@ It’s a trend that’s swept through Lyon in recent months. Vegetarians and eve
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La ville de Clermont-Ferrand fait maintenant partie des « villes apprenantes » de l’UNESCO. Cette organisation apporte son aide aux projets pour une ==éducation de qualité tout au long de la vie==. Clermont-Ferrand devient ainsi la première cité française de cette association mondiale réunissant ==177 autres villes==, situées dans 41 pays, qui partagent leur expérience sur ce type d’apprentissage.
+La ville de Clermont-Ferrand fait maintenant partie des ==« villes apprenantes » de l’UNESCO==. Cette organisation ==apporte son aide aux projets pour une éducation de qualité tout au long de la vie==. Clermont-Ferrand devient ainsi la première cité française de cette association mondiale réunissant 177 autres villes, situées dans 41 pays, ==qui partagent leur expérience sur ce type d’apprentissage==.
 
 **Question 19.** Quel est le but des « villes apprenantes » ?
 
@@ -1493,7 +1493,7 @@ The city of Clermont-Ferrand is now part of UNESCO’s “Learning Cities.” Th
 
 **C.** The project concerns lifelong learning, with no objective of changing jobs or careers.
 
-**D.** Sharing educational experience does not require cities to adopt identical curricula.
+**D.** *Partagent leur expérience* means the cities tell each other what they’ve tried. Exchanging ideas doesn’t require every school to follow the same programme.
 
 </details>
 
@@ -1523,7 +1523,7 @@ Agence Immo Paris
 Tél. : 01 48 55 21 36
 
 Chers locataires,
-Comme chaque année, nous vous demandons de bien vouloir ==nous adresser votre nouvelle attestation== d’assurance responsabilité civile locataire pour l’année à venir. Ce document nous permettra de mettre à jour votre dossier. Si toutefois vous nous l’avez ==déjà adressée==, merci de ne pas tenir compte de ce courrier. Vous remerciant par avance, nous vous prions d’accepter nos sincères salutations.
+Comme chaque année, ==nous vous demandons de bien vouloir nous adresser votre nouvelle attestation d’assurance responsabilité civile locataire== pour l’année à venir. ==Ce document nous permettra de mettre à jour votre dossier==. ==Si toutefois vous nous l’avez déjà adressée, merci de ne pas tenir compte de ce courrier==. Vous remerciant par avance, nous vous prions d’accepter nos sincères salutations.
 
 Aline Vaquet
 
@@ -1559,7 +1559,7 @@ Aline Vaquet
 
 **Answer: B**
 
-**A.** *“Adresser”* here means to send a document. The agency is not notifying tenants of an address.
+**A.** In *nous adresser votre nouvelle attestation*, *adresser* is a verb meaning “send”. The agency wants tenants to send a certificate, not to tell them a new address.
 
 **B.** The agency asks for *votre nouvelle attestation*, the certificate showing the tenant is insured for the coming year. **That certificate is proof**, or *un justificatif*. The agency needs it to bring the tenant’s file up to date.
 
@@ -1594,9 +1594,9 @@ Aline Vaquet
 DU 4 AU 26 JUIN
 ==venez visiter==
 ==LE SALON DE L’AGRICULTURE== À STRASBOURG
-• ==Ateliers pour les adultes==, ==balades avec des animaux== pour les enfants.
-• ==Stands de nourriture== et boissons sur place.
-• ==Tarif spécial== pour les groupes et enfants de moins de 12 ans.
+• ==Ateliers pour les adultes, balades avec des animaux pour les enfants==.
+• ==Stands de nourriture et boissons== sur place.
+• Tarif spécial pour les groupes et enfants de moins de 12 ans.
 
 Informations sur salon-agriculture-strasbourg.fr
 
@@ -1638,7 +1638,7 @@ Information at salon-agriculture-strasbourg.fr
 
 **C.** Children can go on outings with animals. The poster doesn’t put those outings on a farm, and they’re just one part of the event.
 
-**D.** *Salon* here means a fair devoted to a particular field. **The workshops, stalls and animal activities all belong to one large agricultural exhibition.**
+**D.** *Venez visiter* invites people to attend, and *salon* means a fair here. **The agricultural exhibition is the whole event**; the workshops, animal activities and food stands are parts of it.
 
 </details>
 
@@ -1665,9 +1665,9 @@ Information at salon-agriculture-strasbourg.fr
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-La Ville de Paris lance un concours mondial de créations urbaines innovantes. Ouvert à tous, professionnel ou citoyen, du moment qu’un architecte est associé au projet, le concours a pour objectif d’imaginer le Paris de demain en innovant.
+La Ville de Paris ==lance un concours mondial de créations urbaines innovantes==. ==Ouvert à tous, professionnel ou citoyen, du moment qu’un architecte est associé au projet==, le concours a pour objectif d’==imaginer le Paris de demain== en innovant.
 
-« Faire autrement, explique l’adjoint en charge de l’urbanisme, c’est utiliser plus de matière grise pour consommer moins de matière première, sélectionner les bons matériaux, tendre vers le zéro déchet, produire localement, ==co-construire la ville avec les citoyens== en s’inspirant des ==idées des riverains==. »
+« Faire autrement, explique l’adjoint en charge de l’urbanisme, c’est utiliser plus de matière grise pour consommer moins de matière première, sélectionner les bons matériaux, tendre vers le zéro déchet, produire localement, ==co-construire la ville avec les citoyens en s’inspirant des idées des riverains==. »
 
 **Question 16.** Que propose la mairie de Paris au public ?
 
@@ -1698,7 +1698,7 @@ The City of Paris is launching a worldwide competition for innovative urban desi
 
 **A.** An architect has to be involved, but the contest is open to everyone. The city wants to draw on *les idées des riverains*, local residents’ ideas. **Residents and professionals will design projects together.** That’s what *co-construire la ville avec les citoyens* means.
 
-**B.** Participants are asked to design projects, not simply comment on new buildings.
+**B.** *Co-construire* asks people to help come up with a project. That’s more than giving an opinion on a building someone else has designed.
 
 **C.** Environmental goals guide the projects; the city is not inviting people to a debate.
 
@@ -1729,7 +1729,7 @@ The City of Paris is launching a worldwide competition for innovative urban desi
 
 LA TROISIÈME ÉDITION DU GRAND CULTURO AURA LIEU LE PREMIER DIMANCHE DE MAI.
 
-Le Grand Culturo c’est ==l’échange entre particuliers== de livres, de bandes dessinées, de disques, de DVD, de petits objets design, de jeux vidéo, d’affiches, de tableaux ou d’instruments de musique... ==Les échanges== se font ==sans intermédiaire== et ==sans argent==. Un rendez-vous culturel ouvert à tous et entièrement gratuit.
+Le Grand Culturo c’est ==l’échange entre particuliers== ==de livres, de bandes dessinées, de disques, de DVD==, de petits objets design, ==de jeux vidéo, d’affiches, de tableaux ou d’instruments de musique==... ==Les échanges se font sans intermédiaire et sans argent==. Un rendez-vous culturel ouvert à tous et entièrement gratuit.
 
 **Question 15.** Que peut-on faire à cet événement ?
 
@@ -1758,7 +1758,7 @@ The Grand Culturo is an exchange between individuals of books, comic books, reco
 
 **Answer: C**
 
-**A.** *“Sans argent”* excludes purchasing items, even at low prices.
+**A.** *Sans argent* means no money changes hands. Visitors get things by swapping, not by buying them at a discount.
 
 **B.** A wide variety of items is available for exchange, but rare collections are not advertised.
 
@@ -1790,7 +1790,7 @@ The Grand Culturo is an exchange between individuals of books, comic books, reco
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Attention : la bibliothèque sera ==fermée l’après-midi== pour un mois pendant les travaux. Les réservations de livres sont possibles en ligne sur labiblio.fr. Vous pouvez venir sur place ==seulement== pour chercher ou déposer vos livres ==entre 9 h et 12 h 30==. Les inscriptions ne seront pas possibles.
+Attention : ==la bibliothèque sera fermée l’après-midi pour un mois pendant les travaux==. Les réservations de livres sont possibles en ligne sur labiblio.fr. ==Vous pouvez venir sur place seulement pour chercher ou déposer vos livres entre 9 h et 12 h 30==. Les inscriptions ne seront pas possibles.
 La direction
 
 **Question 14.** Qu’est-ce qui est annoncé ?
@@ -1821,7 +1821,7 @@ Management
 
 **A.** The library will be *fermée l’après-midi*, closed in the afternoons. You can still return or collect books *entre 9 h et 12 h 30*. **The opening hours are changing temporarily**, not disappearing altogether.
 
-**B.** The notice gives no prices or change in fees.
+**B.** One month is the duration of the works, and 9 to 12:30 are the hours for visiting. None of the numbers refers to a price.
 
 **C.** The website is a way to reserve books, not a newly launched service.
 
@@ -1851,7 +1851,7 @@ Management
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Un projet surprenant : José, 13 ans, a gagné le Prix du Climat l’an dernier. Il a imaginé une banque écologique dans son pays. Si chaque mois, un enfant ==ramasse== une certaine quantité de ==déchets== (==plastique, carton==...), on lui donne une monnaie qu’il peut ==échanger contre== de l’==argent réel==.
+Un projet surprenant : José, 13 ans, a gagné le Prix du Climat l’an dernier. ==Il a imaginé une banque écologique== dans son pays. ==Si chaque mois, un enfant ramasse une certaine quantité de déchets== (==plastique, carton==...), ==on lui donne une monnaie qu’il peut échanger contre de l’argent réel==.
 
 **Question 13.** De quoi parle cet article ?
 
@@ -1882,7 +1882,7 @@ A surprising project: José, 13, won the Climate Prize last year. He came up wit
 
 **B.** Children collect *plastique, carton…* and earn a currency they can exchange for real money. **José has found a new way to encourage recycling:** reward children for collecting recyclable waste.
 
-**C.** The conditional *“si”* explains how to earn a reward, not a requirement that children work.
+**C.** *Si* introduces the condition for getting the reward: a child who collects enough waste can earn money. It doesn’t say children have to work.
 
 **D.** The article presents a practical solution without describing the harm caused by waste.
 
@@ -1910,9 +1910,9 @@ A surprising project: José, 13, won the Climate Prize last year. He came up wit
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Vous travaillez à la mairie de Rouen, vous êtes musicien et ==vous jouez d’un instrument depuis plusieurs années== ?
+Vous travaillez à la mairie de Rouen, ==vous êtes musicien== et ==vous jouez d’un instrument depuis plusieurs années== ?
 
-==Rejoignez l’orchestre== des ==agents de la ville== de Rouen ! ==Les répétitions== reprennent en septembre (à la fin des congés d’été) et ont lieu ==les jeudis== entre 12 h et 13 h 30 au conservatoire de la ville.
+==Rejoignez l’orchestre des agents de la ville de Rouen== ! ==Les répétitions reprennent en septembre== (à la fin des congés d’été) et ont lieu les jeudis entre 12 h et 13 h 30 au conservatoire de la ville.
 
 **Question 12.** Qu’est-ce qui est proposé aux agents de la mairie ?
 
@@ -1977,9 +1977,9 @@ Join the orchestra for City of Rouen employees! Rehearsals start up again in Sep
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous « Avenir jeunesse ». Comme tous les ans, ==son objectif== a été de ==favoriser la rencontre== entre ==les entreprises qui recrutent== et les élèves.
+La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous « Avenir jeunesse ». Comme tous les ans, ==son objectif a été de favoriser la rencontre entre les entreprises qui recrutent et les élèves==.
 
-==Ces derniers== ont pu se renseigner sur les différents secteurs d’activité et ==déposer leur candidature== pour ==les postes== qui les intéressent. Des ateliers conseil étaient animés par des professionnels.
+Ces derniers ont pu ==se renseigner sur les différents secteurs d’activité== et ==déposer leur candidature pour les postes qui les intéressent==. Des ateliers conseil étaient animés par des professionnels.
 
 **Question 11.** Quel était le but de l’événement « Avenir jeunesse » ?
 
@@ -2014,7 +2014,7 @@ The students were able to learn about different industries and apply for positio
 
 **C.** *Comme tous les ans* tells you the event happens every year. It doesn’t connect the event to the start of a university term.
 
-**D.** The workshops offer advice and students learn about industries. The things they can apply for are *des postes*, jobs, not courses.
+**D.** The workshops offer advice, but look at what follows *déposer leur candidature*: students apply for *les postes*, job openings, not for training courses.
 
 </details>
 
@@ -2048,7 +2048,7 @@ Nouveau Message
 
 Monsieur Belveau,
 
-==Vous quittez l’appartement que vous louez== dans notre résidence universitaire ==samedi prochain==. Pouvez-vous passer samedi après-midi à mon bureau pour ==rendre votre clé== et ==signer un document== ?
+==Vous quittez l’appartement que vous louez dans notre résidence universitaire samedi prochain==. Pouvez-vous passer samedi après-midi à mon bureau pour ==rendre votre clé et signer un document== ?
 
 Cordialement,
 Marc Drevet
@@ -2130,7 +2130,7 @@ De : René Duroc
 Objet : M. Lambera
 Message : Salut Louise !
 
-==J’ai bien reçu ton mot==. ==Pas de problème==, on pourra ==vérifier ensemble le dossier== de M. Lambera ==avant ton rendez-vous== avec le directeur. ==On en reparlera== à midi à la cantine.
+==J’ai bien reçu ton mot==. ==Pas de problème, on pourra vérifier ensemble le dossier de M. Lambera avant ton rendez-vous avec le directeur==. On en reparlera à midi à la cantine.
 
 Cordialement,
 
@@ -2172,7 +2172,7 @@ René Duroc.
 
 **Answer: A**
 
-**A.** *Pas de problème* sounds like agreement. The next sentence tells us what René has agreed to: *vérifier ensemble le dossier*. **He’ll help Louise check the file before she sees the director.**
+**A.** *Pas de problème* is René’s way of saying yes. *Ensemble* tells Louise she won’t have to go over the file alone. **He’s agreed to help her check it before her appointment.**
 
 **B.** René says he’s received Louise’s note and tells her what they can do. He doesn’t ask her for any information.
 
@@ -2208,14 +2208,14 @@ René Duroc.
 <summary>Document et question</summary>
 
 […] au lieu, à la date et à l’heure indiqués ci-dessous.
-Merci de ==vous munir de cette convocation== et d’==une pièce d’identité== qui vous seront demandées ==au début de l’épreuve==.
+Merci de vous munir de ==cette convocation et d’une pièce d’identité qui vous seront demandées au début de l’épreuve==.
 
 Lycée Balzac,
 5, boulevard Heurteloup,
 37 000 Tours.
 ==Certificat de langue française==
-Salle 301.
-Lundi 25 mai à 8 h 30.
+==Salle 301==.
+==Lundi 25 mai à 8 h 30==.
 ==Durée 1 h 30==.
 
 **Question 8.** Pourquoi madame Charnet est-elle convoquée ?
@@ -2251,7 +2251,7 @@ Duration: 1 hour 30 minutes
 
 **Answer: A**
 
-**A.** The notice and ID will be checked *au début de l’épreuve*, at the start of the test. The notice gives her a room, a start time and ninety minutes. **She is being called in as a candidate to sit the exam.**
+**A.** Even with the opening missing, *au début de l’épreuve* tells us a test is about to start. Her ID will be checked, and she’s given a room and a time limit. **She’s being called in to sit the exam.**
 
 **B.** *Certificat de langue française* names the qualification. A test that’s about to start is different from collecting a certificate already earned.
 
@@ -2287,7 +2287,7 @@ Duration: 1 hour 30 minutes
 
 Félicitations !
 C’est ==bientôt votre anniversaire== !
-Venez vite ==retirer votre surprise== dans notre boutique.
+==Venez vite retirer votre surprise dans notre boutique==.
 À très bientôt.
 Votre coiffeur Michel
 
@@ -2326,7 +2326,7 @@ Michel, your hairdresser
 
 **C.** Birthdays are often celebrated over a meal, but Michel says to come to his shop for a surprise, not to join him for dinner.
 
-**D.** The customer can *retirer* the surprise, meaning pick it up. Couple that with the birthday greeting and **Michel is promising a birthday gift**, even though he keeps its contents a secret.
+**D.** *Retirer votre surprise* means the customer can come and collect something. Why now? Their birthday is coming up. **Michel is promising a birthday present** without revealing what it is.
 
 </details>
 
@@ -2355,7 +2355,7 @@ Michel, your hairdresser
 <summary>Document et question</summary>
 
 Sophie,
-Viens me chercher ==au stade== à 16 h ==après mon match de foot==. J’ai fini mes devoirs, on peut aller au cinéma.
+==Viens me chercher au stade à 16 h après mon match de foot==. J’ai fini mes devoirs, on peut aller au cinéma.
 Marc
 
 **Question 6.** Que fait Marc jusqu’à 16 h ?
@@ -2389,7 +2389,7 @@ Marc
 
 **B.** *J’ai fini mes devoirs* puts his homework behind him. It’s the reason he’s free to go out later.
 
-**C.** Sophie is to collect him at four *après mon match de foot*. The match comes just before the pickup. **Playing football is the sport Marc is doing until then.**
+**C.** *Après mon match de foot* puts Marc’s football match just before the 4 p.m. pickup at the stadium. **He’s playing sport until then.** The cinema is a plan for later.
 
 **D.** *On peut aller au cinéma* is a suggestion for when they’re together. Marc isn’t already watching a film.
 
@@ -2420,7 +2420,7 @@ Marc
 
 Vous voulez ==apprendre le français== et vous amuser ?
 
-L’association « Le français en action » ==enseigne la langue de façon différente==. ==Vous jouerez au théâtre== comme de vrais acteurs et vous ferez très vite ==des progrès== !
+L’association « Le français en action » ==enseigne la langue de façon différente==. ==Vous jouerez au théâtre comme de vrais acteurs== et ==vous ferez très vite des progrès== !
 
 **Question 5.** Qu’est-ce que cette association propose ?
 
@@ -2487,7 +2487,7 @@ The association “Le français en action” teaches the language in a different
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Grenoble est la première ville d’Europe qui ==a interdit la publicité dans ses rues==. La mairie a deux projets ==pour la remplacer== : ==planter des arbres== ou laisser ==des lieux d’expression libre==, pour des informations culturelles par exemple.
+Grenoble est la première ville d’Europe qui ==a interdit la publicité dans ses rues==. ==La mairie a deux projets pour la remplacer== : ==planter des arbres ou laisser des lieux d’expression libre==, pour des informations culturelles par exemple.
 
 **Question 4.** Qu’est-ce que la mairie de Grenoble veut faire ?
 
@@ -2554,7 +2554,7 @@ Grenoble is the first city in Europe to ban advertising on its streets. The city
 
 Salut Julie,
 
-Un bonjour amical des belles plages de Corse où ==Anne et moi passons d’excellentes vacances== ! Nous pensons à ==toi qui travailles pendant que nous sommes au soleil== ! J’espère que tout va bien ==au bureau==.
+Un bonjour amical ==des belles plages de Corse== où ==Anne et moi passons d’excellentes vacances== ! Nous pensons à ==toi qui travailles pendant que nous sommes au soleil== ! J’espère que tout va bien au bureau.
 
 À bientôt.
 
@@ -2631,7 +2631,7 @@ Tom
 
 Salut tout le monde !
 
-==Mon téléphone est cassé== depuis ce matin. J’ai commandé ==un nouveau portable==, mais je dois ==attendre une semaine== avant de le recevoir ! Vous pouvez ==m’écrire ici en attendant== :-(
+==Mon téléphone est cassé depuis ce matin==. J’ai commandé un nouveau portable, ==mais je dois attendre une semaine avant de le recevoir== ! ==Vous pouvez m’écrire ici en attendant== :-(
 
 Naïla
 
@@ -2703,9 +2703,9 @@ Naïla
 
 Bonjour madame Medina,
 
-Sauf erreur, ==nous n’avons pas reçu le certificat médical== et ==la photocopie de votre carte d’identité== pour compléter votre dossier d’inscription au club de judo.
+Sauf erreur, ==nous n’avons pas reçu le certificat médical et la photocopie de votre carte d’identité== pour compléter votre dossier d’inscription au club de judo.
 
-==Merci de nous les envoyer== rapidement, par courrier ou par mail.
+==Merci de nous les envoyer rapidement, par courrier ou par mail==.
 
 La secrétaire
 
@@ -2740,13 +2740,13 @@ The secretary
 
 **Answer: C**
 
-**A.** This would require a phone call. The secretary specifies post or email as ways to send the missing items.
+**A.** *Par courrier ou par mail* gives two ways to send the papers: post or email. Neither calls for a phone conversation.
 
-**B.** This infers a new medical appointment from the missing certificate. The message requests the document, not a visit to a doctor.
+**B.** The club hasn’t received a medical certificate. That doesn’t mean Mrs Medina needs a new examination; she may already have the document.
 
 **C.** In *merci de nous les envoyer*, the word *les* refers to the medical certificate and the photocopy of her ID. **Ms Medina needs to send those two documents** to complete her registration, either by post or by email.
 
-**D.** This assumes a fee is outstanding. The incomplete registration file lacks paperwork, and the secretary asks for no payment.
+**D.** The missing items are a certificate and an ID copy. There’s no mention of outstanding fees for the judo lessons.
 
 </details>
 

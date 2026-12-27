@@ -66,9 +66,9 @@ In Q33 and Q38, separate the claim being reported from the reaction to it. Does 
 
 Et si la technologie réinventait l’accès au patrimoine et au tourisme ? Le tourisme augmente les risques de détérioration des sites et des monuments ainsi que la pollution, liée au transport aérien notamment.
 
-« Sans compter que ==les musées sont survisités==, ce qui nuit à l’expérience des visiteurs. Ces problèmes deviennent critiques », constate Fabien Barati, spécialiste en réalité virtuelle.
+« Sans compter que ==les musées sont survisités, ce qui nuit à l’expérience des visiteurs==. Ces problèmes deviennent critiques », constate Fabien Barati, spécialiste en réalité virtuelle.
 
-En transportant dans le temps et dans l’espace, le virtuel ouvre ==de nouveaux accès à l’histoire==, à la découverte. Musées et sites touristiques commencent à adopter ces technologies qui, ==outre qu’elles== contribuent à ==la protection du patrimoine==, ==séduisent le public==.
+==En transportant dans le temps et dans l’espace, le virtuel ouvre de nouveaux accès à l’histoire, à la découverte.== ==Musées et sites touristiques commencent à adopter ces technologies qui, outre qu’elles contribuent à la protection du patrimoine, séduisent le public.==
 
 **Question 39.** Selon cet article, quel est l’un des intérêts de la réalité virtuelle ?
 
@@ -99,13 +99,13 @@ By transporting us through time and space, virtual reality opens up new ways to 
 
 **Answer: B**
 
-**A.** The article says virtual reality transports people through time and space, meaning that it offers immersive access to history and discovery. It does not say that tours become shorter or that visitors save time. Historical time travel is not a statement about visit duration.
+**A.** Being transported through time means experiencing history virtually. **It doesn't mean spending less time on a visit**; no shorter tour is promised.
 
-**B.** The decisive clue is *séduisent le public*: the technologies appeal to people. Museums are adopting them to offer new ways of discovering history. **An experience that appeals to the public makes a museum more attractive, which is exactly the benefit described in B.** The sentence also mentions heritage protection, but the question asks for one benefit, not an exhaustive summary.
+**B.** Virtual experiences offer new ways to discover history and *séduisent le public*, appeal to visitors. **Making the museum experience appealing is improving its attractiveness.** The article names that benefit alongside heritage protection.
 
-**C.** Heritage protection is explicitly mentioned, so this option is related to the topic. However, the article does not identify fragile works of art or say that virtual reality makes those particular works accessible. That specific access benefit cannot be inferred merely from a general statement about protecting sites and monuments.
+**C.** The technology helps protect heritage, but **no fragile artwork is named or made newly accessible in the account**. Protecting sites in general doesn't establish that more specific benefit.
 
-**D.** The passage begins by warning that museums are *survisités*, and it makes no promise of extra on-site admissions. Virtual access need not involve entering a physical site. Public appeal is a qualitative benefit here, not evidence that the number of people entering the building will multiply.
+**D.** The article already calls museums *survisités*, overcrowded. **Appealing virtual access needn't mean more people entering the physical building**, and no rise in admissions is reported.
 
 </details>
 
@@ -139,7 +139,7 @@ By transporting us through time and space, virtual reality opens up new ways to 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les sons [v] et [f] produits avec la lèvre inférieure qui va vers les dents supérieures seraient apparus suite à l’invention de l’agriculture au néolithique. Une étude récente semble confirmer la théorie élaborée il y a 50 ans par le linguiste Charles Hockett selon laquelle ==les pratiques agricoles et l’alimentation influencent la manière dont on produit les sons==. Cette étude fait débat dans la communauté scientifique. En effet, en linguistique, ==on a coutume d’expliquer les évolutions langagières par des changements culturels et non biologiques==. En outre, cette recherche ==contredit l’hypothèse bien ancrée== selon laquelle ==la diversité phonétique du langage humain existe depuis l’apparition de notre espèce==.
+Les sons [v] et [f] produits avec la lèvre inférieure qui va vers les dents supérieures seraient apparus suite à l’invention de l’agriculture au néolithique. Une étude récente semble confirmer la théorie élaborée il y a 50 ans par le linguiste Charles Hockett selon laquelle ==les pratiques agricoles et l’alimentation influencent la manière dont on produit les sons==. Cette étude fait débat dans la communauté scientifique. En effet, en linguistique, ==on a coutume d’expliquer les évolutions langagières par des changements culturels et non biologiques==. En outre, ==cette recherche contredit l’hypothèse bien ancrée selon laquelle la diversité phonétique du langage humain existe depuis l’apparition de notre espèce==.
 D’après franceculture.fr
 
 **Question 38.** Pourquoi cette étude est-elle critiquée ?
@@ -168,13 +168,13 @@ The sounds [v] and [f], produced by bringing the lower lip toward the upper teet
 
 **Answer: B**
 
-**A.** This mistakes testing an earlier theory for plagiarism. The passage names Hockett and says the new study appears to confirm his theory.
+**A.** Hockett is named as the source of the earlier theory, which the new study appears to confirm. **Testing an acknowledged theory is not presented as stealing it.**
 
 **B.** Linguists usually explain changes in speech as *culturels et non biologiques*. If changes in diet made new sounds possible, biology played a part and those sounds weren’t always available. **The study challenges two established ideas at once.**
 
-**C.** This confuses a disputed hypothesis with an untestable one. The disagreement concerns the explanation of language change, not whether evidence can be gathered.
+**C.** The disagreement concerns whether biological changes helped produce new sounds. **The passage doesn't say that the hypothesis is impossible to test.**
 
-**D.** This blames unreliable tools, but the passage discusses theories of sound production without questioning the instruments used.
+**D.** No measuring instrument or research tool is criticized. **The dispute is about the explanation of language change**, not the reliability of equipment.
 
 </details>
 
@@ -202,9 +202,9 @@ The sounds [v] and [f], produced by bringing the lower lip toward the upper teet
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les plateformes Internet, presque en temps réel, ajustent ce qui est offert à nos attentes. Or, une attente, c’est quelque chose qui ne vient pas tout de suite. Là, il y a un court-circuit : ==avant même que== je puisse attendre quelque chose, une proposition vient à moi, en fonction de ce que des machines ont calculé de ce qui devrait être mon attente ! On tape ==quelques lettres== et le moteur de recherche nous dit déjà ce qu’on veut savoir.
+Les plateformes Internet, presque en temps réel, ajustent ce qui est offert à nos attentes. Or, une attente, c’est quelque chose qui ne vient pas tout de suite. Là, il y a un court-circuit : ==avant même que je puisse attendre quelque chose, une proposition vient à moi, en fonction de ce que des machines ont calculé de ce qui devrait être mon attente== ! ==On tape quelques lettres et le moteur de recherche nous dit déjà ce qu’on veut savoir==.
 
-L’un des dangers est de ==conditionner nos attentes== pour qu’elles soient alignées sur ==les intérêts commerciaux plutôt que== suscitées par ==notre curiosité==. La curiosité consiste justement à essayer de ==dépasser ses attentes==. Aller vers le bizarre, l’étonnant, le non-aligné.
+L’un des dangers est de ==conditionner nos attentes pour qu’elles soient alignées sur les intérêts commerciaux plutôt que suscitées par notre curiosité==. La curiosité consiste justement à essayer de dépasser ses attentes. Aller vers le bizarre, l’étonnant, le non-aligné.
 
 **Question 37.** Que dénonce la personne interviewée à propos des moteurs de recherche Internet ?
 
@@ -270,7 +270,7 @@ One danger is that our expectations may be shaped to suit commercial interests r
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-D’emblée, on est frappé par ==l’absence de décor==. Ni verdure, ni soleil, pas même une ligne d’horizon pour distinguer le sol du ciel. Que du blanc. Rien, donc, pour distraire de l’essentiel : le marmot Pocoyo, vêtu de bleu de la tête aux pieds, et ses amis aux couleurs tout aussi pétantes – une éléphante rose portant un cartable bleu, un canard jaune coiffé d’un chapeau vert… L’enjoué Pocoyo, qui a l’âge (2-3 ans) de son public, n’a de cesse de découvrir le monde qui l’entoure. Qu’un papillon virevolte autour de lui et, après avoir contemplé l’étrange créature, la petite bande lui court après, attend qu’il se pose pour s’en approcher à pas feutrés. ==Le scénario est sacrément mince==, il donne pourtant lieu à sept minutes attendrissantes. ==Le secret de Pocoyo== ? ==Une large palette d’expressions et de postures== d’autant plus subtiles que ==les personnages ne parlent pas== – seule une voix off commente, interpelle, félicite. Ajoutons que ==cette gestuelle très expressive== est finement valorisée par les musiques et les bruitages. Car si cette série britannico-espagnole cultive un minimalisme graphique, elle n’en est pas moins très soignée.
+D’emblée, on est frappé par l’absence de décor. Ni verdure, ni soleil, pas même une ligne d’horizon pour distinguer le sol du ciel. Que du blanc. Rien, donc, pour distraire de l’essentiel : le marmot Pocoyo, vêtu de bleu de la tête aux pieds, et ses amis aux couleurs tout aussi pétantes – une éléphante rose portant un cartable bleu, un canard jaune coiffé d’un chapeau vert… L’enjoué Pocoyo, qui a l’âge (2-3 ans) de son public, n’a de cesse de découvrir le monde qui l’entoure. Qu’un papillon virevolte autour de lui et, après avoir contemplé l’étrange créature, la petite bande lui court après, attend qu’il se pose pour s’en approcher à pas feutrés. Le scénario est sacrément mince, il donne pourtant lieu à sept minutes attendrissantes. ==Le secret de Pocoyo ?== ==Une large palette d’expressions et de postures d’autant plus subtiles que les personnages ne parlent pas== – ==seule une voix off commente, interpelle, félicite==. Ajoutons que ==cette gestuelle très expressive est finement valorisée par les musiques et les bruitages==. Car si cette série britannico-espagnole cultive un minimalisme graphique, elle n’en est pas moins très soignée.
 
 Marc Belpois, « Pocoyo, l’éveil du marmot », Télérama. [Crédit en petits caractères : lecture du nom et du titre incertaine.]
 
@@ -301,11 +301,11 @@ Marc Belpois, “Pocoyo, the Toddler’s Awakening”, Télérama. [The credit i
 
 **Answer: D**
 
-**A.** The critic explicitly says *les personnages ne parlent pas*. A voice-over comments on the action, but that is not dialogue between the characters. The expressiveness comes from their faces, poses and gestures rather than spoken exchanges.
+**A.** *Les personnages ne parlent pas* rules out dialogue between them. **Their faces and movements do the expressive work**; the voice-over is someone commenting on the action.
 
-**B.** The plot is indeed very simple, but *Le scénario est sacrément mince, il donne pourtant lieu à sept minutes attendrissantes* presents the touching result despite the thin storyline. This is a concession, not the critic’s explanation of success. The next sentence identifies the real strength.
+**B.** *Pourtant* means the episode is touching **despite the thin storyline**. The next question, *Le secret de Pocoyo ?*, points instead to the characters' expressions and postures.
 
-**C.** The white background and *minimalisme graphique* make this a plausible distractor: they are genuine features of the series. However, describing the visual style is not the same as naming the reason for success. The critic’s explicit explanation after *Le secret de Pocoyo ?* concerns the characters’ expressions and poses, not the lack of scenery.
+**C.** The bare white setting is a real feature and keeps attention on the characters. But **the stated “secret” is what those characters communicate through gesture**, not simply the absence of scenery.
 
 **D.** How do you know what a character feels if they never speak? The critic answers *Le secret de Pocoyo ?* with *une large palette d’expressions et de postures*. **The characters tell the story through small changes in their faces and the way they move.** Acting without words is *pantomime*, and those fine details make it *subtile*.
 
@@ -341,7 +341,7 @@ Marc Belpois, “Pocoyo, the Toddler’s Awakening”, Télérama. [The credit i
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La cuisine est, ==au même titre que== les fauteuils de l’époque Louis XVI, les robes d’Yves Saint-Laurent ou le cinéma de Truffaut, l’un des aspects les plus fameux et les plus respectés de la culture… et du ==nationalisme français==. Même si les chefs s’endorment parfois sur leurs lauriers, même si des Français et des Françaises ne savent pas cuire correctement un œuf, ==même s’ils préfèrent secrètement les sushis==, ils auront tendance à ==soutenir mordicus== la cuisine française. Réflexe qui concerne aussi bien l’adepte de la restauration 3 étoiles ou de la cuisine de « bistrot ». Qu’importe. La cuisine française est ==la fierté de l’Homo hexagonus==.
+==La cuisine est==, au même titre que les fauteuils de l’époque Louis XVI, les robes d’Yves Saint-Laurent ou le cinéma de Truffaut, ==l’un des aspects les plus fameux et les plus respectés de la culture… et du nationalisme français==. Même si les chefs s’endorment parfois sur leurs lauriers, même si des Français et des Françaises ne savent pas cuire correctement un œuf, ==même s’ils préfèrent secrètement les sushis, ils auront tendance à soutenir mordicus la cuisine française==. Réflexe qui concerne aussi bien l’adepte de la restauration 3 étoiles ou de la cuisine de « bistrot ». Qu’importe. ==La cuisine française est la fierté de l’Homo hexagonus==.
 
 **Question 35.** Que révèle le texte à propos de la cuisine française ?
 
@@ -368,13 +368,13 @@ Cuisine, on the same footing as Louis XVI-period armchairs, Yves Saint-Laurent d
 
 **Answer: A**
 
-**A.** The text explicitly connects cuisine with *nationalisme français* and ends by calling it *la fierté de l’Homo hexagonus*. The revealing example is that people defend it even when they privately prefer sushi. **Their loyalty makes cuisine a proudly defended national emblem, not simply a personal food preference.** That is the openly embraced nationalism described in A; the passage does not need to claim hostility towards other countries.
+**A.** People defend French cuisine *mordicus*, stubbornly, even if they privately prefer sushi. The writer calls it a source of national pride. **Their public loyalty is about French identity, not just what they enjoy eating.** That's the nationalism described by A.
 
-**B.** The opening says *au même titre que* and *l’un des aspects*: cuisine stands alongside furniture, fashion and cinema as one important cultural element. Calling it the foremost element would impose a hierarchy that the writer does not establish.
+**B.** *Au même titre que* puts cuisine alongside furniture, fashion and cinema. **The writer calls it one important cultural element, not the most important one.**
 
-**C.** The only comment about chefs is that they sometimes rest on their laurels. There is no comparison of their recipes or individual reinterpretations. The contrast between three-star dining and bistro food shows how widely the same attachment is shared, not how chefs reinvent cuisine.
+**C.** Three-star restaurants and bistros show that the same loyalty exists across different dining preferences. **They aren't examples of chefs reworking the cuisine in different ways.**
 
-**D.** Louis XVI furniture and Truffaut’s films are examples of respected French culture, not evidence that today’s cuisine reflects its historical moment. The passage describes people’s attachment to cuisine; it does not connect particular dishes or cooking styles with the characteristics of an era.
+**D.** The references to furniture and cinema establish cuisine as part of French culture. **They don't explain how dishes reflect a particular historical period**; the subject is national attachment to food.
 
 </details>
 
@@ -407,9 +407,9 @@ Cuisine, on the same footing as Louis XVI-period armchairs, Yves Saint-Laurent d
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La langue française n’a pas besoin de se défendre. Elle a surtout besoin de ==se détendre==. Aimons-la et laissons-la flâner, ==adopter des mots d’argot ou étrangers==. Laissons-la respirer et s’inspirer comme elle veut. Avec elle, essayons juste d’être… cool !
+==La langue française n’a pas besoin de se défendre. Elle a surtout besoin de se détendre.== Aimons-la et laissons-la flâner, ==adopter des mots d’argot ou étrangers==. Laissons-la respirer et s’inspirer comme elle veut. Avec elle, essayons juste d’être… cool !
 
-En utilisant ce mot, j’imagine déjà l’indignation de ceux qui considèrent l’anglais comme un adversaire. Pour nous, la langue anglaise est peut-être ==une rivale==, mais sûrement ==pas une ennemie==. Elle nous a emprunté nos « rendez-vous », notre « savoir-faire », « déshabillé », « bureau de change », « maître d’hôtel ». Il n’y a ==aucune contradiction== entre, d’une part, encourager la pratique de l’anglais et, d’autre part, adopter une stratégie volontariste en faveur de la francophonie.
+En utilisant ce mot, j’imagine déjà l’indignation de ceux qui considèrent l’anglais comme un adversaire. Pour nous, ==la langue anglaise est peut-être une rivale, mais sûrement pas une ennemie==. Elle nous a emprunté nos « rendez-vous », notre « savoir-faire », « déshabillé », « bureau de change », « maître d’hôtel ». ==Il n’y a aucune contradiction entre, d’une part, encourager la pratique de l’anglais et, d’autre part, adopter une stratégie volontariste en faveur de la francophonie.==
 
 **Question 34.** Selon ce journaliste, comment la langue française pourrait-elle évoluer ?
 
@@ -475,7 +475,7 @@ Using that word, I can already imagine the indignation of people who see English
 
 Chronique
 
-Une étude récente alerte sur les risques que la révolution digitale fait peser sur les emplois : quatre postes sur dix ==risqueraient== d’être robotisés d’ici vingt ans. Trois millions d’emplois ==pourraient== être détruits. ==Qu’en est-il en réalité== ? À n’en pas douter, la révolution numérique a déjà conduit à la suppression de nombreux emplois. ==Mais elle en a créé de nouveaux aussi==. Le paysage de l’emploi sera certainement impacté par une nouvelle génération de machines. ==Cependant==, la vérité est que ==personne ne peut anticiper== l’avenir technologique à l’horizon de dix ou vingt ans et ==encore moins mesurer== ses conséquences sur l’emploi.
+Une étude récente alerte sur les risques que la révolution digitale fait peser sur les emplois : ==quatre postes sur dix risqueraient d’être robotisés d’ici vingt ans==. ==Trois millions d’emplois pourraient être détruits.== Qu’en est-il en réalité ? À n’en pas douter, ==la révolution numérique a déjà conduit à la suppression de nombreux emplois==. ==Mais elle en a créé de nouveaux aussi.== Le paysage de l’emploi sera certainement impacté par une nouvelle génération de machines. ==Cependant, la vérité est que personne ne peut anticiper l’avenir technologique à l’horizon de dix ou vingt ans et encore moins mesurer ses conséquences sur l’emploi.==
 
 **Question 33.** Quelle est la position de l’auteur au sujet de cette étude ?
 
@@ -541,11 +541,11 @@ A recent study warns of the risks the digital revolution poses to jobs: four job
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Choqués par les cas des consommateurs piégés par l’obsolescence programmée, les fondateurs de la société Kippit lancent la fabrication d’appareils électroménagers ==technologiquement simples== pour qu’ils soient ==moins polluants et faciles à réparer==.
+Choqués par les cas des consommateurs piégés par l’obsolescence programmée, les fondateurs de la société Kippit lancent la fabrication d’appareils électroménagers ==technologiquement simples pour qu’ils soient moins polluants et faciles à réparer==.
 
-Les fondateurs ouvrent leur gamme avec un article simple : la bouilloire et veulent ensuite continuer avec le grille-pain multifonction et le lave-linge. Les articles Kippit sont conçus pour être ==complètement démontables==, les plans sont fournis avec de l’aide pour obtenir des pièces de rechange et réparer son appareil si besoin.
+Les fondateurs ouvrent leur gamme avec un article simple : la bouilloire et veulent ensuite continuer avec le grille-pain multifonction et le lave-linge. ==Les articles Kippit sont conçus pour être complètement démontables==, ==les plans sont fournis avec de l’aide pour obtenir des pièces de rechange et réparer son appareil si besoin==.
 
-Cette entreprise, en plus d’être celle de partisans de l’économie circulaire, a aussi ==une forte conscience sociale==, avec ==des conditions de travail et des salaires corrects== pour ceux qui sont impliqués dans la fabrication.
+Cette entreprise, en plus d’être celle de partisans de l’économie circulaire, a aussi ==une forte conscience sociale, avec des conditions de travail et des salaires corrects== pour ceux qui sont impliqués dans la fabrication.
 
 **Question 32.** Quels sont les engagements pris par l’entreprise Kippit ?
 
@@ -576,13 +576,13 @@ Besides being run by supporters of the circular economy, the company also has a 
 
 **Answer: A**
 
-**A.** The decisive clues cover two different responsibilities: *moins polluants et faciles à réparer* describes the environmental commitment, while *des conditions de travail et des salaires corrects* describes the treatment of workers. **Repairable, less-polluting products support sustainability; decent conditions and pay support ethical manufacturing.** A combines both commitments rather than explaining only one paragraph.
+**A.** *Moins polluants et faciles à réparer* means less pollution and products people can keep using. *Des conditions de travail et des salaires corrects* adds fair treatment of workers. **Kippit commits to both environmental responsibility and ethical manufacturing.**
 
-**B.** The appliances are deliberately *technologiquement simples*. A multifunction toaster is mentioned, but the reason for the design choices is lower pollution and easier repair, not a promise to lead technological progress. Making a new product does not by itself establish a cutting-edge innovation policy.
+**B.** The appliances are deliberately *technologiquement simples* so they are easier to repair. **Leading the race for advanced technology isn't the promise**; durability and repairability are.
 
-**C.** The company promises decent conditions for people involved in manufacturing. The passage does not identify them as unemployed recruits or describe any training or employment-integration programme. A social conscience is broader than this particular, unsupported commitment.
+**C.** The social commitment concerns the conditions and pay of manufacturing workers. **No recruitment or training scheme for unemployed people is described.**
 
-**D.** The range begins with familiar household products: a kettle, a toaster and a washing machine. Nothing describes them as unusual, and no price claim is made. Technological simplicity and repairability cannot be converted into a promise of low purchase prices.
+**D.** Kettles, toasters and washing machines are familiar products. **Neither unusual designs nor low prices are promised**; being simple to repair doesn't necessarily make an appliance cheap to buy.
 
 </details>
 
@@ -616,11 +616,11 @@ Besides being run by supporters of the circular economy, the company also has a 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’association Bois & Cie est pensée ==au départ== comme un atelier de partage de savoir-faire autour du bois. Pendant plus d’une décennie, des passionnés se réunissaient pour fabriquer meubles et autres objets ==en réutilisant des rebuts de bois==.
+L’association Bois & Cie est pensée au départ comme un atelier de partage de savoir-faire autour du bois. Pendant plus d’une décennie, des passionnés se réunissaient pour fabriquer meubles et autres objets en réutilisant des rebuts de bois.
 
-Il y a quelques années, l’association ==a pris un tournant== : créer ==des habitats démontables== en bois ==pour des publics précaires==. En effet, Bois & Cie accueille des salariés en contrat d’insertion et constate que les difficultés à s’insérer professionnellement et à trouver un toit sont liées.
+Il y a quelques années, ==l’association a pris un tournant : créer des habitats démontables en bois pour des publics précaires==. En effet, Bois & Cie accueille des salariés en contrat d’insertion et constate que les difficultés à s’insérer professionnellement et à trouver un toit sont liées.
 
-L’association décide alors de faire de la construction d’habitations ==son cœur d’activité== et lance le projet ==Toits & Cie==.
+==L’association décide alors de faire de la construction d’habitations son cœur d’activité== et lance le projet Toits & Cie.
 
 **Question 31.** Quelle décision cette association a-t-elle prise ?
 
@@ -686,9 +686,9 @@ The association then decided to make building homes its main activity and launch
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Parcourir les routes d’Europe l’été, beaucoup de touristes le font ==sans forcément connaître== les règles en vigueur dans chacun des pays. ==Ce qu’il faut savoir==, c’est qu’il existe des différences qui peuvent être notables ==selon les législations==.
+Parcourir les routes d’Europe l’été, beaucoup de touristes le font ==sans forcément connaître les règles en vigueur dans chacun des pays==. ==Ce qu’il faut savoir, c’est qu’il existe des différences qui peuvent être notables selon les législations==.
 
-==Alors que== la vitesse maximale sur autoroute est de 130 km/h en France, elle n’est que de 120 km/h en Belgique, en Espagne ou au Portugal. ==Quant au== taux d’alcoolémie toléré, ==il varie== de 0,8 g/l en Irlande à zéro en République tchèque.
+Alors que la vitesse maximale sur autoroute est de ==130 km/h en France==, ==elle n’est que de 120 km/h en Belgique, en Espagne ou au Portugal==. Quant au ==taux d’alcoolémie toléré, il varie de 0,8 g/l en Irlande à zéro en République tchèque==.
 
 **Question 30.** Que fait l’auteur de cet article ?
 
@@ -719,7 +719,7 @@ Whereas the motorway speed limit is 130 km/h in France, it’s only 120 km/h in 
 
 **A.** *Législations* makes this tempting. But the author doesn’t discuss the merits of any one law. He compares several countries’ rules to show why a traveller needs to check them.
 
-**B.** Some tourists drive abroad without knowing the local rules. *Ce qu’il faut savoir* introduces what they need to keep in mind: the same speed may be allowed on one side of a border but not on the other. **The advice is to check the rules in each country rather than assume they’re the same as at home.** It’s implied by the examples, not phrased as a direct command.
+**B.** *Ce qu’il faut savoir* means “what you need to know”. The speed limit in France doesn’t carry over to Belgium, and the legal alcohol limit also varies by country. **The examples warn travellers to check the local rules before driving.**
 
 **C.** The author points out a gap in some tourists’ knowledge, but he doesn’t complain about their behaviour or say the differences between countries are unfair.
 
@@ -756,8 +756,8 @@ Whereas the motorway speed limit is 130 km/h in France, it’s only 120 km/h in 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Soyez vous-mêmes, ou sinon, devenez-le ! La rentrée de septembre voit s’afficher dans les couloirs du métro parisien et les vitrines des libraires les couvertures de livres de ==développement personnel== et autres ==introductions à la méditation==, destinés à faire passer la pilule du retour au bureau des corps vacanciers.
-Le nouveau film de Cédric Klapisch participe à sa manière à ==cette vague de bien-être== sur fond de grisaille. Vous y verrez défiler votre vie monotone, heureusement suspendue à la promesse d’un grand bonheur croisé in extremis. La référence principale du film reste la psychanalyse. La sérénité est au bout du chemin, avec son secret : ==apprendre à s’aimer== pour aimer quelqu’un d’autre.
+Soyez vous-mêmes, ou sinon, devenez-le ! La rentrée de septembre voit s’afficher dans les couloirs du métro parisien et les vitrines des libraires les couvertures de ==livres de développement personnel et autres introductions à la méditation==, destinés à faire passer la pilule du retour au bureau des corps vacanciers.
+==Le nouveau film de Cédric Klapisch participe à sa manière à cette vague de bien-être== sur fond de grisaille. Vous y verrez défiler votre vie monotone, heureusement suspendue à la promesse d’un grand bonheur croisé in extremis. La référence principale du film reste la psychanalyse. La sérénité est au bout du chemin, avec son secret : ==apprendre à s’aimer pour aimer quelqu’un d’autre==.
 
 **Question 29.** Quelle tendance est dans l’air du temps ?
 
@@ -819,11 +819,11 @@ Cédric Klapisch’s new film contributes in its own way to this wave of well-be
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les distributeurs indépendants ==s’inquiètent== de voir les salles de cinéma offrir ==de plus en plus de séances== au spectacle vivant (opéras, ballets) ou au sport.
+==Les distributeurs indépendants s’inquiètent de voir les salles de cinéma offrir de plus en plus de séances au spectacle vivant (opéras, ballets) ou au sport.==
 
-Ces distributeurs sont le maillon le plus fragile du paysage cinématographique : ils prennent des risques sur la sortie des films et c’est ==à eux de financer== la majeure partie de ==la numérisation des salles==.
+Ces distributeurs sont le maillon le plus fragile du paysage cinématographique : ils prennent des risques sur la sortie des films et ==c’est à eux de financer la majeure partie de la numérisation des salles==.
 
-Ils voient donc ==d’un mauvais œil== que l’équipement numérique des grands complexes serve à passer ==autre chose que leurs films==, surtout quand les séances ont lieu ==le week-end==, à l’heure où, pour préserver la salle, le cinéma est interdit d’antenne à la télévision.
+==Ils voient donc d’un mauvais œil que l’équipement numérique des grands complexes serve à passer autre chose que leurs films, surtout quand les séances ont lieu le week-end==, à l’heure où, pour préserver la salle, le cinéma est interdit d’antenne à la télévision.
 
 **Question 28.** À quel problème sont confrontés les distributeurs indépendants ?
 
@@ -891,9 +891,9 @@ So they take a dim view of multiplexes using digital equipment to show things ot
 
 Lettre à G, un documentaire passionnant
 
-Les 4 jeunes réalisateurs de ce documentaire consacré au philosophe-journaliste André Gorz ont décidé de tourner ce film, après avoir découvert sa pensée presque par hasard. Ni pédagogique, ni austère, ==ni alarmiste==, c’est une œuvre qui ouvre l’horizon et arrive à point nommé pour nous rappeler que l’écologie politique peut être ==une renaissance==. Elle propose, en même temps qu’une découverte de cet auteur atypique, une lecture claire de son projet d’==émancipation sociale== à l’heure de l’urgence écologique.
+Les 4 jeunes réalisateurs de ce documentaire consacré au philosophe-journaliste André Gorz ont décidé de tourner ce film, après avoir découvert sa pensée presque par hasard. Ni pédagogique, ni austère, ni alarmiste, c’est une œuvre qui ouvre l’horizon et arrive à point nommé pour nous rappeler que l’écologie politique peut être une renaissance. Elle propose, en même temps qu’une découverte de cet auteur atypique, une lecture claire de ==son projet d’émancipation sociale à l’heure de l’urgence écologique==.
 
-Car ==même si== le contexte actuel est grave, la somme des connaissances psychologiques et scientifiques favorise, ==selon lui==, « ==des possibilités== d’émancipation, de développement et d’enrichissement de la vie ==qui n’ont jamais existé avant== ».
+Car ==même si le contexte actuel est grave, la somme des connaissances psychologiques et scientifiques favorise, selon lui, « des possibilités d’émancipation, de développement et d’enrichissement de la vie qui n’ont jamais existé avant »==.
 
 **Question 27.** Dans cet article, qu’apprend-on sur André Gorz ?
 
@@ -959,11 +959,11 @@ Even though the situation today is serious, in his view the sum of our psycholog
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Il veut ==réhabiliter== la charcuterie.
+==Il veut réhabiliter la charcuterie.==
 
-Le métier, bien sûr, mais aussi le produit. « ==On s’imagine== un gros bonhomme avec un tablier taché de sang travaillant dans le froid, ==ironise Ludovic==. ==C’est tout le contraire== ! On travaille avec des matières nobles, dans des labos modernes. ==On s’éclate== en cuisinant, on ne s’ennuie jamais. Quand elle est naturelle, la charcuterie est un excellent aliment, les nutritionnistes ==devraient== faire preuve de discernement. »
+Le métier, bien sûr, mais aussi le produit. « ==On s’imagine un gros bonhomme avec un tablier taché de sang travaillant dans le froid, ironise Ludovic.== ==C’est tout le contraire ! On travaille avec des matières nobles, dans des labos modernes.== ==On s’éclate en cuisinant, on ne s’ennuie jamais.== Quand elle est naturelle, la charcuterie est un excellent aliment, ==les nutritionnistes devraient faire preuve de discernement==. »
 
-Autre obsession de ce puriste : la frontière des métiers. « Comment peut-on se prétendre à la fois boucher, charcutier et traiteur ? C’est ==un non-sens== ! »
+Autre obsession de ce puriste : la frontière des métiers. « ==Comment peut-on se prétendre à la fois boucher, charcutier et traiteur ? C’est un non-sens !== »
 
 **Question 26.** Quel message cet homme veut-il transmettre ?
 
@@ -1029,11 +1029,11 @@ Another of this purist’s preoccupations is the distinction between trades. “
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La vision traditionnelle de l’entreprise implique d’avoir ==pour seule finalité== le profit.
+La vision traditionnelle de l’entreprise implique d’avoir ==pour seule finalité le profit==.
 
-Toutefois, le discours change. On parle désormais ==des trois P== : performance du profit, des personnes et de la planète, ce qui constitue certes un progrès et signifie que l’entreprise doit être responsable socialement et environnementalement pour faire du profit. ==Néanmoins==, la finalité reste toujours le profit.
+Toutefois, le discours change. On parle désormais des trois P : performance du profit, des personnes et de la planète, ce qui constitue certes un progrès et signifie que l’entreprise doit être responsable socialement et environnementalement pour faire du profit. ==Néanmoins, la finalité reste toujours le profit.==
 
-L’entreprise « humaniste » ==inverse ce discours== en s’appuyant sur un regroupement de personnes au service du bien commun. ==Les bénéfices== de l’entreprise qui demeurent nécessaires ==deviennent un moyen== et ==l’objectif, c’est le bien commun==.
+==L’entreprise « humaniste » inverse ce discours== en s’appuyant sur un regroupement de personnes au service du bien commun. ==Les bénéfices de l’entreprise qui demeurent nécessaires deviennent un moyen et l’objectif, c’est le bien commun.==
 
 Pour l’atteindre, l’entreprise humaniste est construite sur des relations de confiance interpersonnelles, sur des produits et un service de qualité ainsi que sur un impact environnemental faible, voire nul.
 
@@ -1108,7 +1108,7 @@ Localiser un boucher, trouver un hôtel, calculer son itinéraire, observer sa m
 
 Plus de 13 millions de Français consultent régulièrement des sites de localisation sur Internet. Sans oublier le succès phénoménal des photos-satellite mises en ligne.
 
-Ces services ==gratuits pour les internautes cachent un véritable business==. ==De grandes sociétés rémunèrent les sites== de localisation ==pour être bien placées== sur les cartes. C’est d’autant plus efficace que les utilisateurs ==ne perçoivent pas immédiatement== ces ==liens sponsorisés== comme une publicité, mais comme un service.
+==Ces services gratuits pour les internautes cachent un véritable business.== ==De grandes sociétés rémunèrent les sites de localisation pour être bien placées sur les cartes.== C’est d’autant plus efficace que ==les utilisateurs ne perçoivent pas immédiatement ces liens sponsorisés comme une publicité, mais comme un service==.
 
 **Question 24.** Qu’apprend-on sur les services de localisation sur Internet ?
 
@@ -1175,11 +1175,11 @@ These services are free for internet users, but there’s a real business behind
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’épisode meurtrier de canicule, qui a entraîné la mort d’un si grand nombre de personnes du troisième âge en Europe, a imposé un nouveau défi sanitaire. « ==Une seule solution==, la climatisation », a-t-on entendu à cette occasion.
+L’épisode meurtrier de canicule, qui a entraîné la mort d’un si grand nombre de personnes du troisième âge en Europe, a imposé un nouveau défi sanitaire. « Une seule solution, la climatisation », a-t-on entendu à cette occasion.
 
-La revue Durable, chantre du développement durable, ==s’insurge contre cette facilité==.
+La revue Durable, chantre du développement durable, s’insurge contre cette facilité.
 
-« Le but ==n’est pas de condamner== la climatisation par principe, notamment dans les hôpitaux et les foyers de personnes âgées, ==mais celle-ci crée des tensions sur le réseau électrique== ; donc, ==avant de l’installer==, il serait bon de considérer d’autres moyens efficaces tels que systèmes de circulation d’eau, appareillage sophistiqué de stores orientables jouant avec la brise et le rayonnement, etc. »
+« ==Le but n’est pas de condamner la climatisation par principe, notamment dans les hôpitaux et les foyers de personnes âgées, mais celle-ci crée des tensions sur le réseau électrique== ; ==donc, avant de l’installer, il serait bon de considérer d’autres moyens efficaces== tels que systèmes de circulation d’eau, appareillage sophistiqué de stores orientables jouant avec la brise et le rayonnement, etc. »
 
 **Question 23.** Que reproche la revue Durable à la climatisation ?
 
@@ -1245,11 +1245,11 @@ Durable, a magazine that champions sustainable development, objects to this easy
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : ==coiffés d’un casque spécial==, ==les participants doivent se remémorer une histoire personnelle== durant trente à soixante secondes.
+En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : coiffés d’un casque spécial, ==les participants doivent se remémorer une histoire personnelle durant trente à soixante secondes==.
 
-Des données ressortent alors sous forme d’algorithmes et ==sont analysées== par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur.
+Des données ressortent alors sous forme d’algorithmes et sont analysées par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur.
 
-Ainsi, des peintures virtuelles sont créées à partir ==des émotions de chacun==. Et comme chaque histoire est unique, chaque œuvre l’est aussi !
+Ainsi, des peintures virtuelles sont créées à partir des émotions de chacun. Et comme chaque histoire est unique, chaque œuvre l’est aussi !
 
 **Question 22.** Quel est le rôle des participants à cette expérience ?
 
@@ -1314,9 +1314,9 @@ In this way, virtual paintings are created from each person’s emotions. And si
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Mathieu Lagouanère et Élodie Calas, deux journalistes, ont fait un tour du monde avec une idée originale : ==provoquer des rencontres en faisant goûter== le roquefort, un fromage traditionnel fabriqué dans leur région.
+Mathieu Lagouanère et Élodie Calas, deux journalistes, ont fait un tour du monde avec une idée originale : ==provoquer des rencontres en faisant goûter le roquefort==, un fromage traditionnel fabriqué dans leur région.
 
-« Le roquefort était ==simplement un moyen== de ==faire connaissance avec les habitants==. Ses principales caractéristiques, les taches de moisissure et l’odeur, ==peuvent faire réagir== », explique Mathieu.
+« ==Le roquefort était simplement un moyen de faire connaissance avec les habitants.== ==Ses principales caractéristiques, les taches de moisissure et l’odeur, peuvent faire réagir== », explique Mathieu.
 
 La société Roquefort leur a fourni les fromages. Ils ont raconté leurs aventures dans un blog de voyage.
 
@@ -1384,11 +1384,11 @@ The Roquefort company supplied them with the cheese. They wrote about their adve
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Il y a quelque chose de rare dans « Normandie nue » : ce film est ==résolument léger, tout en ayant du fond==.
+Il y a quelque chose de rare dans « Normandie nue » : ==ce film est résolument léger, tout en ayant du fond==.
 
-À travers une histoire qui sert de fil conducteur ==cocasse et insolite== — celle d’un artiste américain qui veut photographier des paysans dévêtus —, « Normandie nue » aborde ==la crise des éleveurs== avec beaucoup d’humanité, notamment grâce au maire du village qui voit dans la venue du photographe l’occasion de faire valoir sa cause aux yeux de la planète.
+À travers ==une histoire qui sert de fil conducteur cocasse et insolite== — celle d’un artiste américain qui veut photographier des paysans dévêtus —, ==« Normandie nue » aborde la crise des éleveurs avec beaucoup d’humanité==, notamment grâce au maire du village qui voit dans la venue du photographe l’occasion de faire valoir sa cause aux yeux de la planète.
 
-Parfois un peu maladroite, cette comédie amuse ==en caricaturant gentiment== les médias, les artistes et les bobos parisiens en mal de verdure.
+Parfois un peu maladroite, ==cette comédie amuse en caricaturant gentiment== les médias, les artistes et les bobos parisiens en mal de verdure.
 
 **Question 20.** Quelle est l’opinion du journaliste sur le film « Normandie nue » ?
 
@@ -1454,9 +1454,9 @@ A little clumsy at times, this comedy gets laughs by gently poking fun at the me
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les recherches sur le cerveau et le numérique n’en sont qu’à leurs débuts. Si le cerveau ==reste génétiquement constant==, il ==s’adapte culturellement== aux innovations de l’époque. Ainsi, depuis que nous utilisons les objets connectés, ==notre rapport à la mémoire a changé==.
+Les recherches sur le cerveau et le numérique n’en sont qu’à leurs débuts. Si le cerveau reste génétiquement constant, ==il s’adapte culturellement aux innovations de l’époque==. Ainsi, ==depuis que nous utilisons les objets connectés, notre rapport à la mémoire a changé==.
 
-Quant à la concentration, trois facteurs perturbent son fonctionnement : le fait de tenter de faire ==plusieurs tâches à la fois==, celui d’être bombardé d’informations, et enfin celui d’être ==interrompu fréquemment== par des notifications. ==Par conséquent==, les apprentissages, l’assimilation des informations et la capacité d’enchaîner les tâches ==s’en trouvent ralentis==.
+==Quant à la concentration, trois facteurs perturbent son fonctionnement== : le fait de ==tenter de faire plusieurs tâches à la fois==, celui d’==être bombardé d’informations==, et enfin celui d’==être interrompu fréquemment par des notifications==. ==Par conséquent, les apprentissages, l’assimilation des informations et la capacité d’enchaîner les tâches s’en trouvent ralentis==.
 
 **Question 19.** Qu’explique ce texte au sujet des outils numériques ?
 
@@ -1485,7 +1485,7 @@ Three factors disrupt concentration: trying to do several tasks at once, being b
 
 **Answer: D**
 
-**A.** The stated effects include disrupted concentration and slower learning. That is not an improvement in working efficiency.
+**A.** Information overload, multitasking and interruptions disturb concentration. The resulting learning and task-switching are *ralentis*, **slowed down rather than made more efficient**.
 
 **B.** The writer discusses memory, attention and learning, not sleep cycles or other biological rhythms.
 
@@ -1524,9 +1524,9 @@ PÉDAGOGIE
 
 Twitter dès l’école primaire, pour donner le goût d’écrire, de lire et de l’orthographe. Un instituteur raconte :
 
-« J’utilise Twitter dans ma classe depuis un an. Les productions d’élèves sont de plus en plus intéressantes. Grâce à Twitter, je peux approfondir les notions ==de façon concrète==.
+« J’utilise Twitter dans ma classe depuis un an. Les productions d’élèves sont de plus en plus intéressantes. ==Grâce à Twitter, je peux approfondir les notions de façon concrète.==
 
-Les activités scolaires paraissent artificielles, hors contexte voire ==dénuées de sens==. Pourquoi essayer de maîtriser l’écriture ? Les enfants n’y songent même pas car leurs travaux sont ==cantonnés à des cahiers==, eux-mêmes enfermés dans des casiers ou des cartables. Ils n’ont pas l’occasion de ==partager leurs productions==, de les confronter, d’==argumenter leurs choix==. »
+==Les activités scolaires paraissent artificielles, hors contexte voire dénuées de sens.== Pourquoi essayer de maîtriser l’écriture ? ==Les enfants n’y songent même pas car leurs travaux sont cantonnés à des cahiers==, eux-mêmes enfermés dans des casiers ou des cartables. ==Ils n’ont pas l’occasion de partager leurs productions, de les confronter, d’argumenter leurs choix.== »
 
 **Question 18.** D’après cet article, qu’apporte l’utilisation de Twitter aux élèves ?
 
@@ -1637,7 +1637,7 @@ We need you!
 
 **Answer: B**
 
-**A.** Giving blood does help patients. But *pour les malades* tells you who benefits. The question asks what the reader can actually do, and the notice names a more specific action.
+**A.** Blood donations do help sick people, so this option is true in a broad sense. **B names the specific action requested: giving blood.** The distinction is between the purpose and the concrete offer, not between a true and a wholly unrelated statement.
 
 **B.** *Donner votre sang* specifies what the reader contributes. **Giving blood is making a donation**, so B names the concrete action the notice proposes; the donation need not be money.
 
@@ -1671,9 +1671,9 @@ We need you!
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La ville de Nantes a de quoi séduire ==grâce à son dynamisme culturel==. ==Son renouveau==, débuté il y a plus de deux décennies, est exceptionnel. Elle a retrouvé ==le goût du risque==, un grain de folie et un peu de naïveté.
+==La ville de Nantes a de quoi séduire grâce à son dynamisme culturel.== Son renouveau, débuté il y a plus de deux décennies, est exceptionnel. ==Elle a retrouvé le goût du risque, un grain de folie et un peu de naïveté.==
 
-Nantes, la bourgeoise cité des ducs de Bretagne, est ==une vraie boîte à idées==, ==toujours en quête de nouvelles manières== de conjuguer le « vivre ensemble ». Pas étonnant qu’elle connaisse une des plus fortes croissances des métropoles de France.
+Nantes, la bourgeoise cité des ducs de Bretagne, est ==une vraie boîte à idées, toujours en quête de nouvelles manières de conjuguer le « vivre ensemble »==. Pas étonnant qu’elle connaisse une des plus fortes croissances des métropoles de France.
 
 **Question 16.** Qu’est-ce qui attire les gens à Nantes ?
 
@@ -1738,7 +1738,7 @@ Nantes, the bourgeois city of the dukes of Brittany, is a real treasure trove of
 
 Et si on partait vivre à la campagne ?
 
-Beaucoup d’habitants de la ville ==rêvent d’une maison==, d’==un jardin potager==. Et justement, de plus en plus de régions et de villes s’organisent pour attirer ces candidats et leur famille au départ. Un salon est organisé sur cette question aujourd’hui à Paris. Selon un sondage, ==30 %== des habitants de l’agglomération parisienne ==seraient prêts à partir==. ==S’ils pouvaient pratiquer une activité professionnelle qui leur plaît==, ==ils partiraient sans hésiter==.
+Beaucoup d’habitants de la ville rêvent d’une maison, d’un jardin potager. Et justement, de plus en plus de régions et de villes s’organisent pour attirer ces candidats et leur famille au départ. Un salon est organisé sur cette question aujourd’hui à Paris. Selon un sondage, ==30 % des habitants de l’agglomération parisienne seraient prêts à partir==. ==S’ils pouvaient pratiquer une activité professionnelle qui leur plaît, ils partiraient sans hésiter.==
 
 D’après www.franceinfo.fr
 
@@ -1805,9 +1805,9 @@ Adapted from www.franceinfo.fr
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Lundi prochain, en France, ==les librairies== organisent une soirée du livre de jeunesse.
+Lundi prochain, en France, ==les librairies organisent une soirée du livre de jeunesse==.
 
-==Au programme==, des activités pour enfants et ==des dégustations de desserts==. On pourra aussi ==voir sur grand écran les princes et princesses== du cinéma.
+Au programme, des activités pour enfants et ==des dégustations de desserts==. On pourra aussi ==voir sur grand écran les princes et princesses du cinéma==.
 
 **Question 14.** Que pourra-t-on faire aux soirées du livre de jeunesse ?
 
@@ -1870,9 +1870,9 @@ The programme includes activities for children and dessert tastings. Visitors wi
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Vous mangez italien==, dansez le flamenco ou ==apprenez le suédois== ?
+Vous mangez italien, dansez le flamenco ou apprenez le suédois ?
 
-==Partagez vos images== qui montrent que ==l’Europe fait partie de votre vie==. ==Participez au concours== « Fenêtres sur l’Europe ». ==À gagner== : un séjour à Bruxelles ou un atelier cuisine.
+==Partagez vos images qui montrent que l’Europe fait partie de votre vie.== ==Participez au concours « Fenêtres sur l’Europe ».== ==À gagner : un séjour à Bruxelles ou un atelier cuisine.==
 
 D’après cotesdarmor.fr
 
@@ -1939,7 +1939,7 @@ Adapted from cotesdarmor.fr
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Nous cherchons ==des acteurs sportifs entre 18 et 45 ans==. Expérience comme ==chanteur et danseur== souhaitée. ==Le tournage== se fera ==à Limoges==. Si vous êtes intéressé(e), ==envoyez votre CV== à casting@art.com.
+==Nous cherchons des acteurs sportifs entre 18 et 45 ans.== ==Expérience comme chanteur et danseur souhaitée.== ==Le tournage se fera à Limoges.== Si vous êtes intéressé(e), envoyez votre CV à casting@art.com.
 
 **Question 12.** Quelle activité est proposée dans cette annonce ?
 
@@ -2000,11 +2000,11 @@ We’re looking for athletic actors aged eighteen to forty-five. Experience as a
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Fini les souvenirs de voyages trop flous. Pour s’entraîner, direction Lyon pour un week-end. Sur place, une jeune agence spécialisée vous propose ==un stage== pour ==découvrir la ville autrement==.
+Fini les souvenirs de voyages trop flous. Pour s’entraîner, direction Lyon pour un week-end. Sur place, une jeune agence spécialisée vous propose ==un stage pour découvrir la ville autrement==.
 
-L’objectif : sur une journée, ==travailler la photographie== et découvrir ==en même temps avec un guide== les monuments historiques de la ville.
+L’objectif : ==sur une journée, travailler la photographie et découvrir en même temps avec un guide les monuments historiques de la ville==.
 
-Vous profitez toute la journée des conseils d’un professionnel qui vous montre les endroits secrets de Lyon. Il vous explique comment utiliser ==la lumière naturelle==.
+Vous profitez toute la journée des conseils d’un professionnel qui vous montre les endroits secrets de Lyon. ==Il vous explique comment utiliser la lumière naturelle.==
 
 Inspiré de www.directmatin.fr
 
@@ -2076,9 +2076,9 @@ Based on www.directmatin.fr
 
 ==Lundi 20 juin==
 
-Mme Rico sera ==absente de son bureau== exceptionnellement ==aujourd’hui, lundi==.
+==Mme Rico sera absente de son bureau exceptionnellement aujourd’hui, lundi.==
 
-Pour avoir un rendez-vous, vous pourrez ==la contacter demain à partir de 14 heures==.
+Pour avoir un rendez-vous, ==vous pourrez la contacter demain à partir de 14 heures==.
 
 Merci de votre compréhension.
 
@@ -2148,7 +2148,7 @@ Thank you for your understanding.
 <details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-Nous célébrons ==nos 40 ans ce soir== : nous essaierons de ne pas mettre ==la musique trop fort==, ==sinon== n’hésitez pas et ==venez nous voir== ! ==Les invités partiront== vers 2 h du matin.
+==Nous célébrons nos 40 ans ce soir== : ==nous essaierons de ne pas mettre la musique trop fort, sinon n’hésitez pas et venez nous voir== ! ==Les invités partiront vers 2 h du matin.==
 
 Merci.
 
@@ -2218,7 +2218,7 @@ Anne and Patrick.
 <summary>Document et question</summary>
 
 Noël approche !
-Pour que ==vos colis== arrivent avant les fêtes, nous vous proposons de ==les transporter en mode express==.
+==Pour que vos colis arrivent avant les fêtes==, ==nous vous proposons de les transporter en mode express==.
 Renseignez-vous auprès de nos conseillers ou rendez-vous directement au guichet.
 
 **Question 8.** À quoi sert ce service ?
@@ -2247,13 +2247,13 @@ To make sure your parcels arrive before the holidays, we offer express delivery.
 
 **Answer: B**
 
-**A.** Christmas explains the deadline, but the service does not sell gifts.
+**A.** Christmas explains why customers need fast delivery. **The company offers to carry their parcels, not sell them gifts.**
 
 **B.** *Colis* and *paquets* are two words for parcels. The company offers to *les transporter*, to carry them to their destination. **That’s what you need when you want to send a parcel.**
 
 **C.** Transport is provided for the parcels. Customers are not offered trucks to rent.
 
-**D.** The counter provides information about shipping; it is not advertised as a ticket office.
+**D.** The counter is where customers can arrange express parcel transport. **A counter doesn't necessarily sell tickets**, and this notice mentions only shipping.
 
 </details>
 
@@ -2279,7 +2279,7 @@ To make sure your parcels arrive before the holidays, we offer express delivery.
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Anne, ==gérante== d’Amina, ==nouvelle boutique spécialisée dans la décoration==, ==vous attend== pour vous proposer de nombreux produits et livres spécialisés.
+==Anne, gérante d’Amina, nouvelle boutique spécialisée dans la décoration, vous attend== pour vous proposer de nombreux produits et livres spécialisés.
 
 **Question 7.** De quoi parle l’annonce ?
 
@@ -2340,9 +2340,9 @@ Anne, the manager of Amina, a new home décor shop, looks forward to showing you
 <details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-Examen de biologie
+==Examen de biologie==
 
-…… ==juin== à ==15 h 30== en ==salle 454==.
+==…… juin== ==à 15 h 30== ==en salle 454==.
 
 **Question 6.** Quelle information manque au sujet de cet examen ?
 
@@ -2406,9 +2406,9 @@ Biology exam
 
 Nouveau !
 
-==Samedi prochain==, ==ouverture== dans notre ville d’==une médiathèque== !
+Samedi prochain, ==ouverture dans notre ville d’une médiathèque== !
 
-Cet espace propose ==des livres et des jeux de société== pour toute la famille et pour tous les âges !
+==Cet espace propose des livres et des jeux de société pour toute la famille et pour tous les âges== !
 
 ==Inscription gratuite== sur le site Internet
 www.culturepourlafamille.com
@@ -2483,11 +2483,11 @@ www.culturepourlafamille.com
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Vous adorez voyager, mais vous n’aimez pas ==tout prévoir== ?
+Vous adorez voyager, mais vous n’aimez pas tout prévoir ?
 
 La Cabane organise vos vacances !
 
-Dites-nous ==quelle destination vous intéresse== et ==nous organiserons le voyage pour vous== : billets d’avion ou de train, hôtels, ==visites guidées==, etc.
+==Dites-nous quelle destination vous intéresse et nous organiserons le voyage pour vous : billets d’avion ou de train, hôtels, visites guidées==, etc.
 
 Pour plus d’informations, contactez-nous sur :
 www.lacabane.fr
@@ -2562,11 +2562,11 @@ www.lacabane.fr
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Depuis lundi==, ==le centre-ville== de Nancy a retrouvé la laverie automatique Linge.54, ==avec plus de machines à laver== pour le confort de ses usagers.
+Depuis lundi, ==le centre-ville de Nancy a retrouvé la laverie automatique Linge.54==, ==avec plus de machines à laver== pour le confort de ses usagers.
 
-Elle est ==toujours ouverte== du mardi au dimanche de 7 h à 21 h.
+Elle est toujours ouverte du mardi au dimanche de 7 h à 21 h.
 
-Le paiement se fait ==par carte==.
+Le paiement se fait par carte.
 
 **Question 3.** Que se passe-t-il à la laverie Linge.54 ?
 
@@ -2704,11 +2704,11 @@ Call Anne on 04 20 48 54 99.
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Comme chaque année==, ==votre entreprise== vous invite au dîner de fin d’année.
+Comme chaque année, ==votre entreprise vous invite au dîner de fin d’année==.
 
 ==Pour toute l’équipe==, c’est l’occasion de passer ensemble un moment agréable !
 
-Au programme : repas dans ==un restaurant== de la région avec une animation karaoké, ==dès 21 heures==.
+Au programme : ==repas dans un restaurant de la région avec une animation karaoké, dès 21 heures==.
 
 Venez nombreux !
 

@@ -64,7 +64,7 @@ Compare Q27, Q30, Q35 and Q37. In each case, finish two sentences: “The text a
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le contrôle, en toute matière, aboutit à pervertir l’action… Dès qu’une action est soumise à un contrôle, le but profond de celui qui agit ==n’est plus l’action==, mais ==la prévision du contrôle==, la mise en échec des moyens de contrôle. Le contrôle des études n’est qu’un cas particulier et une démonstration éclatante de cette observation très générale. Le diplôme donne à la société un fantôme de garantie, et aux diplômés des fantômes de droits. Le diplômé passe officiellement pour détenir un savoir : il garde toute sa vie ce brevet d’==une science momentanée==. C’est pour accéder au diplôme qu’on a vu se substituer à la lecture des auteurs, l’usage des résumés, des manuels, des recueils de questions et de ==réponses toutes faites== et autres abominations.
+Le contrôle, en toute matière, aboutit à pervertir l’action… Dès qu’une action est soumise à un contrôle, ==le but profond de celui qui agit n’est plus l’action, mais la prévision du contrôle==, la mise en échec des moyens de contrôle. Le contrôle des études n’est qu’un cas particulier et une démonstration éclatante de cette observation très générale. Le diplôme donne à la société un fantôme de garantie, et aux diplômés des fantômes de droits. Le diplômé passe officiellement pour détenir un savoir : il garde toute sa vie ce brevet d’une science momentanée. ==C’est pour accéder au diplôme qu’on a vu se substituer à la lecture des auteurs, l’usage des résumés, des manuels, des recueils de questions et de réponses toutes faites== et autres abominations.
 
 **Question 39.** Que soutient l’auteur de ce texte à propos du contrôle ?
 
@@ -131,11 +131,11 @@ In any field, monitoring ends up distorting the activity itself… As soon as an
 
 Travailler avec son mari ou son petit ami, sa sœur ou sa mère n’est pas une punition pour tout le monde ! Pour certains, c’est même la condition du bien-être professionnel.
 
-Si cette idée évoquait ==jadis== une petite entreprise conservatrice, transmise « ==de père en fils== », ==aujourd’hui==, travailler en famille relève de réalités très différentes. Critères retenus : confiance, valeurs et goûts communs ; ==et surtout==, besoin de ==réaliser ses projets plutôt que ceux des autres==.
+Si cette idée évoquait jadis une petite entreprise conservatrice, transmise « de père en fils », aujourd’hui, ==travailler en famille== relève de réalités très différentes. Critères retenus : confiance, valeurs et goûts communs ; ==et surtout, besoin de réaliser ses projets plutôt que ceux des autres==.
 
 Depuis toujours, la majorité des entreprises en France, toutes tailles confondues, sont familiales ; et de plus en plus de créations sont le fait de femmes. Ce sont d’ailleurs des entreprises où l’on vit mieux et qui durent plus longtemps que les autres.
 
-==Aujourd’hui==, la création d’une entreprise est plus souvent motivée par le désir d’==assurer un travail à ses enfants== ou d’échapper à des structures jugées déshumanisantes.
+Aujourd’hui, la création d’une entreprise est plus souvent motivée par ==le désir d’assurer un travail à ses enfants ou d’échapper à des structures jugées déshumanisantes==.
 
 **Question 38.** Que permet la structure d’entreprise présentée ?
 
@@ -206,7 +206,7 @@ Today people are more often motivated to start a business by the desire to provi
 
 Les technologies de l’information et de la communication (TIC) sont de plus en plus utilisées et adoptées de façon variable par les établissements d’enseignement supérieur à travers le monde. Les TIC apparaissent autant comme une prestation en présence sur le campus que comme un enseignement ouvert et à distance.
 
-Les actions de l’UNESCO se concentrent sur ==l’aide aux États membres afin de développer des politiques durables== dans le domaine des TIC dans l’enseignement supérieur. Les plans d’action et ==les investissements positifs== en matière de TIC sont clairement ==bénéfiques pour les institutions== d’enseignement supérieur (IES), meute si les TIC n’ont pas remplacé les modes d’apprentissage ou d’enseignement classiques telles que les salles de classe.
+==Les actions de l’UNESCO se concentrent sur l’aide aux États membres afin de développer des politiques durables dans le domaine des TIC dans l’enseignement supérieur==. ==Les plans d’action et les investissements positifs en matière de TIC sont clairement bénéfiques pour les institutions d’enseignement supérieur== (IES), meute si les TIC n’ont pas remplacé les modes d’apprentissage ou d’enseignement classiques telles que les salles de classe.
 
 **Question 37.** Pourquoi peut-on dire que l’UNESCO est active dans le domaine des TIC ?
 
@@ -235,7 +235,7 @@ UNESCO focuses on helping member states develop sustainable ICT policies for hig
 
 **Answer: A**
 
-**A.** **A is the recorded answer, but the passage never says UNESCO pays for these programmes.** UNESCO helps countries develop ICT policies. The next sentence says investments are beneficial without identifying an investor. Linking those two ideas explains why A might have been intended, but *aide* could also mean advice. None of the choices states the policy support precisely.
+**A.** UNESCO provides *l’aide aux États membres* to help countries develop policies. The next sentence says investments benefit universities. **Helping countries plan and paying for their programmes are different things.** A connects those two ideas, but the text never names UNESCO as the investor. None of the choices precisely describes the policy support stated here.
 
 **B.** *États membres* identifies the countries receiving help. It doesn’t tell us they meet to debate the issue or that UNESCO organizes such discussions.
 
@@ -271,9 +271,9 @@ UNESCO focuses on helping member states develop sustainable ICT policies for hig
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Sexistes, les jeux vidéo ? Peut-être que oui, peut-être que non. En tout cas, à parcourir les allées de la Paris Games Week, l’œil avisé aura lui-même ==bien du mal à trouver un personnage principal féminin== de jeu vidéo. Il y a bien la célébrissime Lara Croft du jeu vidéo Tomb Raider, aux attributs particulièrement imposants, conçus ==presque== sur mesure plaire à masculins.
+Sexistes, les jeux vidéo ? Peut-être que oui, peut-être que non. En tout cas, à parcourir les allées de la Paris Games Week, l’œil avisé aura lui-même ==bien du mal à trouver un personnage principal féminin de jeu vidéo==. ==Il y a bien la célébrissime Lara Croft du jeu vidéo Tomb Raider==, aux attributs particulièrement imposants, conçus presque sur mesure plaire à masculins.
 
-Pour le reste, circulez, il n’y a — ==presque== — rien d’autre à voir, si l’on balaye d’un coup de manette de jeu, au mieux, ==les princesses à sauver==, au pire les call-girls de mafioso. Pourtant, l’industrie du jeu vidéo a pris conscience ces dernières années du potentiel du marché des joueuses.
+==Pour le reste, circulez, il n’y a — presque — rien d’autre à voir==, si l’on balaye d’un coup de manette de jeu, au mieux, les princesses à sauver, au pire les call-girls de mafioso. Pourtant, l’industrie du jeu vidéo a pris conscience ces dernières années du potentiel du marché des joueuses.
 
 **Question 36.** Quel constat est dressé sur les jeux vidéo ?
 
@@ -336,11 +336,11 @@ Otherwise, move along, there is almost nothing else to see, if with a flick of t
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Des chercheurs ==mettent en doute== l’idée répandue que la langue que nous parlons influence notre façon de penser. Ils présentent une recherche sur l’ordre des mots dans la phrase : sujet, verbe, objet pour certaines langues ; ==sujet, objet, verbe== pour d’autres.
+Des chercheurs mettent en doute l’idée répandue que la langue que nous parlons influence notre façon de penser. Ils présentent une recherche sur l’ordre des mots dans la phrase : sujet, verbe, objet pour certaines langues ; sujet, objet, verbe pour d’autres.
 
-Leurs 40 sujets, locuteurs d’anglais, d’espagnol, de mandarin, de turc, ont décrit des séquences vidéo ==dans leur langue d’abord==, ==puis en utilisant des gestes==.
+Leurs 40 sujets, locuteurs d’anglais, d’espagnol, de mandarin, de turc, ont décrit des séquences vidéo ==dans leur langue d’abord, puis en utilisant des gestes==.
 
-Si ==les descriptions verbales différaient== dans l’ordre des mots selon les langues, les descriptions faites avec les mains reprenaient ==toutes le même ordre== (==sujet, objet, verbe==), suivant celui des langues des signes inventées par des locuteurs sourds.
+==Si les descriptions verbales différaient dans l’ordre des mots selon les langues, les descriptions faites avec les mains reprenaient toutes le même ordre (sujet, objet, verbe)==, suivant celui des langues des signes inventées par des locuteurs sourds.
 
 **Question 35.** Quel est le résultat de l’expérience présentée dans cet article ?
 
@@ -373,7 +373,7 @@ Although word order in the spoken descriptions varied by language, the descripti
 
 **A.** If every group gestures in the same order, that order can’t tell you which language an individual speaks. It’s the spoken descriptions that differ.
 
-**B.** The participants’ spoken word orders differ, yet their hands all give the subject, then the object, then the action. **The shared gesture pattern suggests a way of organizing the event that doesn’t depend on the speaker’s grammar.** *Il existerait* offers an interpretation, not proof about every human thought.
+**B.** Spoken word order varies by language, but the gestures *reprenaient toutes le même ordre*: subject, object, action. **The shared sequence suggests that people can organise an event in their minds independently of their language’s grammar.** *Il existerait* presents this as a possibility, not a proven rule for all thought.
 
 **C.** That would make each language correspond to a distinct thought pattern. The common sequence in the gestures is precisely what calls that assumption into question.
 
@@ -407,11 +407,11 @@ Although word order in the spoken descriptions varied by language, the descripti
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Monsieur et Madame Martin n’ont pas un emploi du temps également captivant. Quand Monsieur se rend au travail, Madame manie l’aspirateur. ==Quand il est au bureau==, elle achète des surgelés au supermarché. Quand il ==se cale devant la télé==, l’épouse modèle ==se colle aux fourneaux==.
+Monsieur et Madame Martin n’ont pas un emploi du temps également captivant. ==Quand Monsieur se rend au travail, Madame manie l’aspirateur==. Quand il est au bureau, elle achète des surgelés au supermarché. ==Quand il se cale devant la télé, l’épouse modèle se colle aux fourneaux==.
 
 Une illustration exhumée d’un manuel des années 1950 ? Non, les images d’un exercice pour une classe de CP afin de « comprendre la simultanéité » en étudiant les moments de la « journée d’une famille ».
 
-Quand Virginie Sassoon est tombée sur ce document ==ultra-stéréotypé== dans le classeur de sa fille, cette maman est ==tombée des nues==. « Cette fiche dévoile une forme de violence symbolique qui persiste dans notre société et qui relève, selon moi, de la responsabilité collective. »
+Quand Virginie Sassoon est tombée sur ==ce document ultra-stéréotypé== dans le classeur de sa fille, cette maman est tombée des nues. « Cette fiche dévoile une forme de violence symbolique qui persiste dans notre société et qui relève, selon moi, de la responsabilité collective. »
 
 **Question 34.** Pourquoi Virginie Sassoon est-elle choquée par les exercices proposés ?
 
@@ -480,7 +480,7 @@ When Virginie Sassoon came across this painfully stereotyped document in her dau
 « Le Fait du Roi »
 Un roman d’A. Thonon
 
-C’est l’histoire d’un homme qui prend l’identité d’un autre, mort, en se glissant dans sa peau, dans sa vie, dans sa maison… Rien ne sert de ==raconter l’intrigue== de ce roman tant elle est ==simple et sans surprise==. L’écriture de l’auteur reste ==cependant== toujours aussi ==piquante et agréable== à lire. Le héros principal, quant à lui, est dépeint avec ==une certaine profondeur==.
+C’est l’histoire d’un homme qui prend l’identité d’un autre, mort, en se glissant dans sa peau, dans sa vie, dans sa maison… ==Rien ne sert de raconter l’intrigue de ce roman tant elle est simple et sans surprise==. ==L’écriture de l’auteur reste cependant toujours aussi piquante et agréable à lire==. ==Le héros principal, quant à lui, est dépeint avec une certaine profondeur==.
 
 **Question 33.** Sur quel point porte la critique négative faite à ce livre ?
 
@@ -516,7 +516,7 @@ This is the story of a man who takes on the identity of another man, now dead, s
 
 **C.** After *cependant*, the prose is called *piquante et agréable à lire*. The writing is praised despite the weakness elsewhere.
 
-**D.** *L’intrigue* is described as *simple et sans surprise*. **The weakness is the predictable plot: the way the story’s events develop.** That is what *le déroulement des événements* means.
+**D.** The reviewer describes *l’intrigue*, the plot, as *simple et sans surprise*. The writing is enjoyable and the main character has depth. **It’s the predictable way the events unfold that disappoints the reviewer.**
 
 </details>
 
@@ -544,9 +544,9 @@ This is the story of a man who takes on the identity of another man, now dead, s
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Méthode originale, la psychologie narrative propose les clés d’un nouvel art de vivre pour renoncer définitivement aux comportements susceptibles de brider notre propension au bonheur ! Cette pratique, ==loin de vanter== le bienfait de vaines chimères, repose sur une prise de conscience : celle que le monde tel que je le pense n’est pas tel que je le vis. Le travestissement de la réalité est incessant. Il y a d’un côté ==la réalité des faits==, et de l’autre, ==ma représentation==, explique Yves Alexandre Thalmann.
+Méthode originale, la psychologie narrative propose les clés d’un nouvel art de vivre pour renoncer définitivement aux comportements susceptibles de brider notre propension au bonheur ! Cette pratique, loin de vanter le bienfait de vaines chimères, repose sur une prise de conscience : celle que le monde tel que je le pense n’est pas tel que je le vis. Le travestissement de la réalité est incessant. Il y a d’un côté la réalité des faits, et de l’autre, ma représentation, explique Yves Alexandre Thalmann.
 
-Avec notre cerveau, nous passons notre temps à organiser les liens de cause à effet de façon à ce que ça prenne une signification à nos yeux. Or, selon le psychologue, ==la manière dont nous appréhendons les choses== détermine ==davantage== notre qualité de vie que ==les événements eux-mêmes==. À ce titre, nos représentations mentales ont donc la capacité de nous procurer une vie plus agréable.
+Avec notre cerveau, nous passons notre temps à organiser les liens de cause à effet de façon à ce que ça prenne une signification à nos yeux. Or, selon le psychologue, ==la manière dont nous appréhendons les choses détermine davantage notre qualité de vie que les événements eux-mêmes==. À ce titre, ==nos représentations mentales ont donc la capacité de nous procurer une vie plus agréable==.
 
 **Question 32.** Comment la perception des événements permet-elle d’accéder au bonheur ?
 
@@ -611,9 +611,9 @@ Our brains are always arranging causes and effects so that things make sense to 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Solitude, conflit avec les parents, difficultés scolaires… Les adolescents peuvent ==se confier== sur des sites spécialisés, où leur parole sera prise en compte. Fil Santé Jeune a vu ses visites augmenter de 313 % ces dernières années.
+Solitude, conflit avec les parents, difficultés scolaires… Les adolescents peuvent se confier sur des sites spécialisés, où leur parole sera prise en compte. Fil Santé Jeune a vu ses visites augmenter de 313 % ces dernières années.
 
-==De l’autre côté de l’écran==, animateurs et psychologues ==s’efforcent de== maintenir le contact et de prolonger la discussion. L’entreprise est ==délicate puisque les regards et les gestes== ne peuvent être pris en compte par le professionnel. ==Le réconfort== naît aussi, et peut-être avant tout, des autres internautes qui vivent une situation similaire.
+==De l’autre côté de l’écran, animateurs et psychologues s’efforcent de maintenir le contact et de prolonger la discussion==. ==L’entreprise est délicate puisque les regards et les gestes ne peuvent être pris en compte par le professionnel==. Le réconfort naît aussi, et peut-être avant tout, des autres internautes qui vivent une situation similaire.
 
 **Question 31.** À quelle difficulté se heurtent les spécialistes ?
 
@@ -679,9 +679,9 @@ On the other side of the screen, facilitators and psychologists try to stay in t
 
 Ne pas assez dormir plusieurs nuits de suite perturbe, tout le monde s’en rend compte. Ce qui est moins visible, c’est comment cela affecte notre santé. (…)
 
-Des scientifiques ont montré que ==le manque de sommeil modifiait l’intensité de l’activité de plus de 700 gènes==, parmi eux ==ceux liés au stress et à la lutte contre les maladies==.
+Des scientifiques ont montré que ==le manque de sommeil modifiait l’intensité de l’activité de plus de 700 gènes==, parmi eux ceux liés au stress et à la lutte contre les maladies.
 
-Mais ==ils ne peuvent encore dire== si ces modifications des gènes sont une réponse de court terme et sans danger à un sommeil de mauvaise qualité, un signe d’adaptation du corps à la privation de sommeil, ou ==un danger potentiel pour la santé==.
+Mais ==ils ne peuvent encore dire si ces modifications des gènes sont une réponse de court terme et sans danger à un sommeil de mauvaise qualité, un signe d’adaptation du corps à la privation de sommeil, ou un danger potentiel pour la santé==.
 
 **Question 30.** Qu’est-ce que les scientifiques ont découvert concernant le manque de sommeil ?
 
@@ -749,11 +749,11 @@ But they can’t yet say whether these changes in gene activity are a harmless s
 <details lang="fr" markdown="1" data-layout="book">
 <summary>Document et question</summary>
 
-Les gens empilaient les objets dans les chariots de métal, ==avec frénésie==. Ils avaient des visages sérieux, contractés, et leurs paupières battaient de façon anormalement lente. Les femmes tendaient les mains vers les étals. On aurait dit que les gens ==ne savaient plus ce qu’ils faisaient==.
+Les gens empilaient les objets dans les chariots de métal, avec frénésie. Ils avaient des visages sérieux, contractés, et leurs paupières battaient de façon anormalement lente. Les femmes tendaient les mains vers les étals. ==On aurait dit que les gens ne savaient plus ce qu’ils faisaient==.
 
-Comment l’auraient-ils su ? ==Ce n’étaient pas eux== qui saisissaient la marchandise. C’est ==la marchandise qui se collait d’elle-même== à leurs mains ; elle entrait directement dans les caddies.
+Comment l’auraient-ils su ? ==Ce n’étaient pas eux qui saisissaient la marchandise==. ==C’est la marchandise qui se collait d’elle-même à leurs mains== ; elle entrait directement dans les caddies.
 
-La nourriture n’était plus que des formes, études couleurs. Les yeux dévoraient les couleurs rouge, blanche, verte, orange, ==les yeux avaient faim== de sphères et de pyramides, faim de plastiques lisses et de capsules de fer-blanc.
+La nourriture n’était plus que des formes, études couleurs. Les yeux dévoraient les couleurs rouge, blanche, verte, orange, les yeux avaient faim de sphères et de pyramides, faim de plastiques lisses et de capsules de fer-blanc.
 
 **Question 29.** Dans cet extrait, qu’apprend-on sur les acheteurs ?
 
@@ -821,7 +821,7 @@ Food was nothing but shapes and colours. Their eyes devoured the colours red, wh
 
 Les jeunes du lycée professionnel hôtelier Paul-Valéry ont des idées. Afin de pallier la faiblesse des moyens de l’Éducation nationale pour financer leurs voyages d’études, ils n’arrêtent pas de mobiliser les bonnes volontés à coups d’initiatives originales et qui font mouche.
 
-Après l’exemple donné par ==les terminales de restauration== qui proposent un repas « tout citron » pour un voyage d’études ==à Barcelone==, ==c’est au tour des élèves de 2nde== de battre le rappel. ==Ceux-ci== bénéficieront des retombées d’un vide grenier, organisé par le Lions club, ==pour boucler le budget== de leur voyage d’études ==en Corse== à la rentrée.
+Après l’exemple donné par les terminales de restauration qui proposent un repas « tout citron » pour un voyage d’études à Barcelone, ==c’est au tour des élèves de 2nde de battre le rappel==. ==Ceux-ci bénéficieront des retombées d’un vide grenier, organisé par le Lions club, pour boucler le budget de leur voyage d’études en Corse== à la rentrée.
 
 **Question 28.** Quel est l’objectif des élèves de 2nde ?
 
@@ -886,11 +886,11 @@ The final-year catering students set an example by offering an all-lemon meal to
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Une étude récente révèle que la concentration de déchets plastiques flottant à la surface du Pacifique nord a été ==multipliée par cent== en quarante ans.
+Une étude récente révèle que la concentration de déchets plastiques flottant à la surface du Pacifique nord a été multipliée par cent en quarante ans.
 
-Ce constat, émis par les pêcheurs en haute mer, est alarmant, car cette pollution a des conséquences écologiques. La gigantesque plaque de déchets flottant sur l’océan Pacifique, épaisse par endroits de plusieurs dizaines de mètres, constitue ==un milieu favorable== à la reproduction d’une espèce d’araignée d’eau. Cet insecte est en train de ==se multiplier== dans le Pacifique nord.
+Ce constat, émis par les pêcheurs en haute mer, est alarmant, car cette pollution a des conséquences écologiques. ==La gigantesque plaque de déchets flottant sur l’océan Pacifique, épaisse par endroits de plusieurs dizaines de mètres, constitue un milieu favorable à la reproduction d’une espèce d’araignée d’eau==. Cet insecte est en train de se multiplier dans le Pacifique nord.
 
-Si la densité des plastiques continue à augmenter, ==certaines espèces pourraient== continuer à ==se multiplier==, risquant de ==déséquilibrer l’écosystème== du Pacifique.
+==Si la densité des plastiques continue à augmenter, certaines espèces pourraient continuer à se multiplier, risquant de déséquilibrer l’écosystème du Pacifique==.
 
 **Question 27.** Quel danger représentent ces déchets ?
 
@@ -957,9 +957,9 @@ If the concentration of plastic keeps rising, certain species could continue to 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le droit à l’oubli sur internet est fondamental. Aujourd’hui, internet nous expose à des risques, en mettant à portée d’institutions ou d’entreprises des ==informations personnelles== que nous avons oubliées ou que nous souhaitons oublier. Or l’oubli, autant que la mémoire, est essentiel à l’humain pour être capable d’agir et de fonctionner dans le présent.
+Le droit à l’oubli sur internet est fondamental. Aujourd’hui, internet nous expose à des risques, en mettant à portée d’institutions ou d’entreprises des informations personnelles que nous avons oubliées ou que nous souhaitons oublier. Or l’oubli, autant que la mémoire, est essentiel à l’humain pour être capable d’agir et de fonctionner dans le présent.
 
-Un spécialiste de la question propose une solution. Si les gens ont envie de sauvegarder des informations les concernant, ils y attacheront ==une date d’expiration==. ==Les citoyens doivent choisir eux-mêmes== ce qui, de leurs ==informations personnelles==, ==sera retenu ou effacé==, cela ne doit pas résulter du choix de ==grosses sociétés ou de gouvernements==.
+Un spécialiste de la question propose une solution. Si les gens ont envie de sauvegarder des informations les concernant, ils y attacheront une date d’expiration. ==Les citoyens doivent choisir eux-mêmes ce qui, de leurs informations personnelles, sera retenu ou effacé, cela ne doit pas résulter du choix de grosses sociétés ou de gouvernements==.
 
 **Question 26.** Pourquoi le droit à l’oubli sur internet est-il important ?
 
@@ -1023,9 +1023,9 @@ An expert on the issue proposes a solution. If people want to save information a
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Ces dernières années, les nouvelles versions de films à succès se sont multipliées et ce mouvement ne semble pas près de s’arrêter, ==comme si== l’industrie cinématographique ==ne parvenait plus à inventer== de nouvelles histoires, de nouveaux concepts qui pourraient éveiller la curiosité d’un large public.
+Ces dernières années, les nouvelles versions de films à succès se sont multipliées et ce mouvement ne semble pas près de s’arrêter, comme si l’industrie cinématographique ne parvenait plus à inventer de nouvelles histoires, de nouveaux concepts qui pourraient éveiller la curiosité d’un large public.
 
-==Pourtant==, de nouvelles idées, de nouvelles sensibilités, il y en aura toujours, encore faut-il qu’elles trouvent ==un relais financier== pour voir le jour. Et l’industrie cinématographique ==hésite à investir== dans du « neuf », alors elle se tourne vers ==les valeurs sûres== des succès passés.
+==Pourtant, de nouvelles idées, de nouvelles sensibilités, il y en aura toujours==, encore faut-il qu’elles trouvent un relais financier pour voir le jour. Et ==l’industrie cinématographique hésite à investir dans du « neuf », alors elle se tourne vers les valeurs sûres des succès passés==.
 
 **Question 25.** Quelle constatation ce journaliste fait-il sur le cinéma contemporain ?
 
@@ -1089,9 +1089,9 @@ Yet there will always be new ideas and fresh perspectives. The catch is that the
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’insecte pourrait devenir ==une solution économique== à notre appétit de protéines. Vous attrapez trots grillons déshydratés et les enfournez dans votre bouche : vous voilà mangeur d’insectes. Vous contribuez à la préservation des ressources. En effet, il faut ==10 kg de céréales== pour produire ==1 kg de bœuf== ou ==9 kg d’insectes==.
+L’insecte pourrait devenir une solution économique à notre appétit de protéines. Vous attrapez trots grillons déshydratés et les enfournez dans votre bouche : vous voilà mangeur d’insectes. Vous contribuez à la préservation des ressources. En effet, ==il faut 10 kg de céréales pour produire 1 kg de bœuf ou 9 kg d’insectes==.
 
-==La demande mondiale de protéines va doubler== et les insectes, c’est riche en protéines. Depuis l’an dernier, la communauté européenne subventionne les projets de recherche dans ce secteur. Les grands groupes alimentaires s’intéressent au sujet, mais attendent que les citoyens soient ==psychologiquement prêts==.
+==La demande mondiale de protéines va doubler et les insectes, c’est riche en protéines==. Depuis l’an dernier, la communauté européenne subventionne les projets de recherche dans ce secteur. Les grands groupes alimentaires s’intéressent au sujet, mais attendent que les citoyens soient psychologiquement prêts.
 
 **Question 24.** Qu’apprend-on sur la production d’insectes ?
 
@@ -1156,7 +1156,7 @@ Worldwide demand for protein is going to double, and insects are rich in protein
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Elle ==devait être démolie== et un nouveau lieu de culte reconstruit à l’arrière de l’église actuelle, le long du boulevard. Le projet, qui prévoyait la restructuration complète de l’îlot avec la création de logements sociaux, ==ne verra finalement pas le jour==. La Ville et le diocèse ont pris la décision de ==conserver l’église== Sainte-Madeleine considérant avec certains experts que sa démolition aurait causé ==la perte regrettable== d’un élément important du ==patrimoine nantais==. ==Des travaux d’urgence== vont être réalisés avant le lancement d’==un véritable programme de restauration== et de mise en valeur du bâtiment.
+Elle devait être démolie et un nouveau lieu de culte reconstruit à l’arrière de l’église actuelle, le long du boulevard. Le projet, qui prévoyait la restructuration complète de l’îlot avec la création de logements sociaux, ==ne verra finalement pas le jour==. ==La Ville et le diocèse ont pris la décision de conserver l’église Sainte-Madeleine== considérant avec certains experts que sa démolition aurait causé la perte regrettable d’un élément important du patrimoine nantais. ==Des travaux d’urgence vont être réalisés avant le lancement d’un véritable programme de restauration et de mise en valeur du bâtiment==.
 
 **Question 23.** Selon cet article, quelle décision a été prise ?
 
@@ -1218,9 +1218,9 @@ It was to be demolished and a new place of worship built behind the present chur
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Non, Maupassant ==n’est pas qu’un écrivain pour cours de français==. Comme tout bon auteur culte, ses thématiques sont percutantes, grinçantes, ==toujours d’actualité==. Et tellement vraies dans le fond : hypocrisie de la bourgeoisie, monde paysan décrit sans artifice, rapports humains aliénés par le contexte social et culturel…
+Non, Maupassant n’est pas qu’un écrivain pour cours de français. Comme tout bon auteur culte, ses thématiques sont percutantes, grinçantes, toujours d’actualité. Et tellement vraies dans le fond : hypocrisie de la bourgeoisie, monde paysan décrit sans artifice, rapports humains aliénés par le contexte social et culturel…
 
-==Du pain bénit== pour les auteurs de « Chez Maupassant », ==une collection de huit téléfilms tirés des contes et nouvelles== du grand Guy.
+Du pain bénit pour les auteurs de ==« Chez Maupassant », une collection de huit téléfilms tirés des contes et nouvelles du grand Guy==.
 
 **Question 22.** Que présente l’auteur de l’article ?
 
@@ -1285,11 +1285,11 @@ A gift to the writers of *Chez Maupassant*, a collection of eight television fil
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Le jour viendra== où un fonds de pension ou un groupe alimentaire mondial investira dans l’entreprise d’un cuisinier reconnu pour orchestrer son développement international.
+Le jour viendra où un fonds de pension ou un groupe alimentaire mondial investira dans l’entreprise d’un cuisinier reconnu pour orchestrer son développement international.
 
 Bien sûr, on ne peut qu’avoir de la nostalgie pour les temps héroïques où une bande de copains inventait les codes de la nouvelle cuisine.
 
-==Aujourd’hui==, n’importe quel jeune cuisinier est prêt à ==payer très cher== pour le privilège d’un stage de six mois chez un « grand chef ». Il ==rentabilisera== vite cet investissement en s’autoproclamant « ==élève de==… », car ==les marques des grands chefs== ne cessent de prendre de la valeur.
+Aujourd’hui, ==n’importe quel jeune cuisinier est prêt à payer très cher pour le privilège d’un stage de six mois chez un « grand chef »==. ==Il rentabilisera vite cet investissement en s’autoproclamant « élève de… », car les marques des grands chefs ne cessent de prendre de la valeur==.
 
 **Question 21.** Qu’apprend-on sur les grands chefs ?
 
@@ -1357,7 +1357,7 @@ Today any young cook is willing to pay a great deal for the privilege of a six-m
 
 Job d’été, la première expérience
 
-Quand une entreprise fait appel ==pour la première fois== à un jeune, elle n’a pas d’attente vis-à-vis de ses compétences professionnelles, c’est donc sur ==son comportement== que vont se porter ses critères d’évaluation. Même saisonnier. Il faut ==montrer qu’on a vraiment envie de décrocher un job==. Les jeunes ==sans expérience== ont tout intérêt à parler de leur passion et à ==démontrer leur motivation==. Pour un employeur, c’est ce qui reste souvent le critère le plus important.
+Quand une entreprise fait appel pour la première fois à un jeune, elle n’a pas d’attente vis-à-vis de ses compétences professionnelles, c’est donc sur son comportement que vont se porter ses critères d’évaluation. Même saisonnier. ==Il faut montrer qu’on a vraiment envie de décrocher un job==. ==Les jeunes sans expérience ont tout intérêt à parler de leur passion et à démontrer leur motivation==. Pour un employeur, c’est ce qui reste souvent le critère le plus important.
 
 **Question 20.** Selon l’article, que faut-il faire pour trouver un job d’été ?
 
@@ -1421,9 +1421,9 @@ When a company takes on a young person for the first time, it has no particular 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’anglais est arrivé, au vingtième siècle, ==à la première place== du palmarès des langues internationales. Près de la moitié de l’humanité est concernée par cette langue, car elle est quasi obligatoire dans de nombreux secteurs d’activité.
+==L’anglais est arrivé, au vingtième siècle, à la première place du palmarès des langues internationales==. Près de la moitié de l’humanité est concernée par cette langue, car elle est quasi obligatoire dans de nombreux secteurs d’activité.
 
-==Pourtant==, cette situation a des limites et ==l’anglais devra faire face à la progression d’autres langues dans les années à venir==. Les raisons sont la montée en puissance économique et industrielle de grands pays émergents, le développement d’échanges régionaux et ceux entre pays voisins.
+==Pourtant, cette situation a des limites et l’anglais devra faire face à la progression d’autres langues dans les années à venir==. Les raisons sont la montée en puissance économique et industrielle de grands pays émergents, le développement d’échanges régionaux et ceux entre pays voisins.
 
 **Question 19.** Que dit-on de la langue anglaise dans cet article ?
 
@@ -1487,9 +1487,9 @@ Yet there are limits to this situation, and English will have to contend with th
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-On croyait leur métier en voie de disparition et pourtant le nombre de secrétaires ==a doublé en vingt ans==. Ceux qui avaient dit que l’informatique les remplacerait se sont trompés. Au contraire, elles n’ont jamais été aussi recherchées.
+On croyait leur métier en voie de disparition et pourtant le nombre de secrétaires a doublé en vingt ans. Ceux qui avaient dit que l’informatique les remplacerait se sont trompés. Au contraire, elles n’ont jamais été aussi recherchées.
 
-Leurs tâches classiques ont tendance à diminuer ==au profit de nouvelles responsabilités==. Elles sont de moins en moins rattachées à une seule personne, mais à une équipe. ==Toutefois==, ==malgré l’importance== qu’elles ont prise, elles souffrent toujours d’==un certain manque de reconnaissance==.
+Leurs tâches classiques ont tendance à diminuer au profit de nouvelles responsabilités. Elles sont de moins en moins rattachées à une seule personne, mais à une équipe. ==Toutefois, malgré l’importance qu’elles ont prise, elles souffrent toujours d’un certain manque de reconnaissance==.
 
 **Question 18.** Aujourd’hui, quel est l’inconvénient du métier de secrétaire ?
 
@@ -1553,7 +1553,7 @@ Their traditional tasks are tending to give way to new responsibilities. Increas
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Il y a beaucoup d’avantages, démontrés par les faits, à choisir la Suisse pour y effectuer ses études ou une partie de celles-ci. ==La qualité de vie==, ==celle des formations== dispensées ==même si== elles sont souvent chères, la situation géographique et l’ouverture internationale du pays… ==Du côté des défauts==, mentionnons le fait que toutes les filières et formations ne sont pas représentées, ce qui est le cas dans la plupart des petits pays.
+Il y a beaucoup d’avantages, démontrés par les faits, à choisir la Suisse pour y effectuer ses études ou une partie de celles-ci. ==La qualité de vie, celle des formations dispensées même si elles sont souvent chères==, la situation géographique et l’ouverture internationale du pays… Du côté des défauts, mentionnons le fait que toutes les filières et formations ne sont pas représentées, ce qui est le cas dans la plupart des petits pays.
 
 **Question 17.** Quel avantage présente l’enseignement supérieur dans ce pays ?
 
@@ -1613,9 +1613,9 @@ There are many proven advantages to choosing Switzerland for all or part of one�
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les gardes-chasse d’Orly ont lancé ==une campagne de capture== des lapins vivant sur l’aéroport, ==afin de les expatrier vers le sud de la France==, dont la faune et la flore ont été dévastées par les grands incendies de l’été dernier.
+==Les gardes-chasse d’Orly ont lancé une campagne de capture des lapins vivant sur l’aéroport, afin de les expatrier vers le sud de la France==, dont la faune et la flore ont été dévastées par les grands incendies de l’été dernier.
 
-Le lapin élevé au kérosène ==va donc se refaire une santé== auprès des romarins et des thyms ==de Provence==. On connaît des riverains qui aimeraient bien être des petits lapins !
+Le lapin élevé au kérosène va donc se refaire une santé auprès des romarins et des thyms de Provence. On connaît des riverains qui aimeraient bien être des petits lapins !
 
 **Question 16.** Qu’est-il arrivé aux lapins de l’aéroport d’Orly ?
 
@@ -1679,9 +1679,9 @@ So a rabbit brought up on jet fuel is going to regain its strength among the ros
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Olivier Pollet, co-fondateur d’Escursia, veut développer le tourisme scientifique. C’est un tourisme permettant de ==découvrir et d’apprendre== sur la nature, ==la faune et la flore==, ou cours de treks ou de randonnées guidées par des accompagnateurs scientifiques professionnels désirant faire ==partager leurs connaissances==.
+Olivier Pollet, co-fondateur d’Escursia, veut développer le tourisme scientifique. C’est un tourisme permettant de ==découvrir et d’apprendre sur la nature, la faune et la flore==, ou cours de treks ou de randonnées guidées par ==des accompagnateurs scientifiques professionnels désirant faire partager leurs connaissances==.
 
-Ces séjours sont ==ouverts à tous les publics== et pour y prendre part, il ne faut pas nécessairement disposer d’une excellente condition physique, il faut juste une pointe de curiosité et ==le sens de l’observation==.
+Ces séjours sont ouverts à tous les publics et pour y prendre part, il ne faut pas nécessairement disposer d’une excellente condition physique, il faut juste une pointe de curiosité et le sens de l’observation.
 
 **Question 15.** Quelle est la particularité du tourisme scientifique ?
 
@@ -1746,11 +1746,11 @@ These trips are open to everyone. You don’t necessarily have to be in excellen
 
 Cher Paul,
 
-Je suis désolée de t’avoir laissé sans nouvelle. ==Je pensais t’écrire de Fès==, mais notre séjour ne s’est pas déroulé comme nous l’espérions.
+Je suis désolée de t’avoir laissé sans nouvelle. ==Je pensais t’écrire de Fès, mais notre séjour ne s’est pas déroulé comme nous l’espérions==.
 
-Nous avons passé ==trois nuits supplémentaires à Tanger== à cause d’un problème technique sur une de nos lignes touristiques.
+==Nous avons passé trois nuits supplémentaires à Tanger== à cause d’un problème technique sur une de nos lignes touristiques.
 
-Nous avons aussi ==annulé le rendez-vous== prévu aujourd’hui avec notre client de Casablanca, car ==nous avons dû nous rendre à Marrakech== pour régler les frais occasionnés par cet incident. ==Nous rentrons demain== à Paris.
+==Nous avons aussi annulé le rendez-vous prévu aujourd’hui avec notre client de Casablanca==, car ==nous avons dû nous rendre à Marrakech pour régler les frais occasionnés par cet incident==. ==Nous rentrons demain à Paris==.
 
 Bises,
 Mathilde
@@ -1793,7 +1793,7 @@ Mathilde
 
 **B.** *Notre client de Casablanca* identifies where the client is from. Their appointment was cancelled, so it doesn’t put Mathilde there.
 
-**C.** *Je pensais t’écrire de Fès* describes a plan. *Nous avons dû nous rendre à Marrakech* tells you where they actually went. Since they won’t return home until tomorrow, **Marrakesh is the most likely location now**.
+**C.** *Je pensais t’écrire de Fès* was a plan, the extra nights in Tangier have passed, and the Casablanca meeting was cancelled. *Nous avons dû nous rendre à Marrakech* tells us where they actually went. **Marrakesh is the likely location now**, before tomorrow’s return to Paris.
 
 **D.** *Nous avons passé trois nuits supplémentaires* describes an earlier delay. It happened before the trip to settle the bill.
 
@@ -1826,7 +1826,7 @@ Mathilde
 
 Madame Guilbert,
 
-==L’imprimante== de mon bureau ==ne fonctionne pas==. Mes consultations commencent ==demain à 14 h==. ==Pourriez-vous commander rapidement du papier et de l’encre==, s’il vous plaît ?
+L’imprimante de mon bureau ne fonctionne pas. Mes consultations commencent demain à 14 h. ==Pourriez-vous commander rapidement du papier et de l’encre==, s’il vous plaît ?
 
 Merci
 Docteur Philippe
@@ -1895,9 +1895,9 @@ Dr Philippe
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-La librairie des Orgues, à Paris, a récolté ==9 000 euros== de ses clients ==afin de financer son déménagement==. Un résultat inespéré qui a permis à la librairie de ==s’agrandir==.
+La librairie des Orgues, à Paris, a récolté 9 000 euros de ses clients ==afin de financer son déménagement==. ==Un résultat inespéré qui a permis à la librairie de s’agrandir==.
 
-==Lors de l’inauguration==, la libraire a offert un verre à ses généreux donateurs. En fonction du montant de leur participation, ils ont reçu un livre de leur choix ou ont obtenu le statut de client d’or, signifié par une plaque à leur nom sur le mobilier de la librairie.
+Lors de l’inauguration, la libraire a offert un verre à ses généreux donateurs. En fonction du montant de leur participation, ils ont reçu un livre de leur choix ou ont obtenu le statut de client d’or, signifié par une plaque à leur nom sur le mobilier de la librairie.
 
 **Question 12.** Pourquoi la librairie a-t-elle récolté de l’argent ?
 
@@ -1964,9 +1964,9 @@ At the opening, the bookseller treated its generous donors to a drink. Depending
 
 Vous voulez ==faire connaître votre entreprise== ?
 
-Nous vous proposons ==de très bons prix== pour ==mettre une annonce== sur ==notre site Internet==.
+==Nous vous proposons de très bons prix pour mettre une annonce sur notre site Internet==.
 
-==Envoyez-nous votre texte==, nous vous contacterons pour vous informer sur nos prix.
+Envoyez-nous votre texte, nous vous contacterons pour vous informer sur nos prix.
 
 **Question 11.** Que propose cette annonce aux entreprises ?
 
@@ -2032,7 +2032,7 @@ Send us your text and we’ll get in touch to tell you about our rates.
 
 Semaine du 6 au 10 septembre :
 
-Le ==restaurant universitaire== vous propose des ==recettes régionales variées au tarif normal==.
+==Le restaurant universitaire vous propose des recettes régionales variées au tarif normal==.
 
 Rendez-vous de 11 h 15 à 13 h dans la salle du premier étage.
 
@@ -2104,7 +2104,7 @@ Enjoy your meal!
 
 Madame,
 
-Nous avons bien reçu votre ==demande de remboursement== pour un billet de train (voyage professionnel). ==Vous nous avez envoyé== le ticket de carte bancaire, ==mais nous avons aussi besoin== d’==une attestation de votre employeur==.
+Nous avons bien reçu votre demande de remboursement pour un billet de train (voyage professionnel). ==Vous nous avez envoyé le ticket de carte bancaire, mais nous avons aussi besoin d’une attestation de votre employeur==.
 
 Merci de nous l’adresser par courrier postal ou sous format électronique.
 
@@ -2178,9 +2178,9 @@ The Finance Department
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Un poste est libre== dans votre association ?
+==Un poste est libre dans votre association== ?
 
-Le site www.place-publique.fr vous propose de ==publier une annonce==. Envoyez-nous ==la description du poste==, ==le salaire== et ==vos coordonnées==. Votre annonce sera visible pendant un mois.
+==Le site www.place-publique.fr vous propose de publier une annonce==. Envoyez-nous la description du poste, le salaire et vos coordonnées. Votre annonce sera visible pendant un mois.
 
 **Question 8.** Que peuvent faire les associations sur ce site Internet ?
 
@@ -2244,7 +2244,7 @@ The website www.place-publique.fr offers to publish an advertisement for you. Se
 
 Chère Cathy,
 
-==Après six mois de travaux==, Pierre et moi avons ==quitté la maison de ses parents== et nous sommes ==enfin installés chez nous== ! ==Nous fêtons l’évènement== le dimanche 23 juin à partir de 19 h 30.
+Après six mois de travaux, ==Pierre et moi avons quitté la maison de ses parents et nous sommes enfin installés chez nous== ! ==Nous fêtons l’évènement== le dimanche 23 juin à partir de 19 h 30.
 
 J’espère que tu pourras venir !
 
@@ -2390,7 +2390,7 @@ Apt. 307
 
 Salut Paul,
 
-Je t’écris ==du Canada==. J’ai rencontré ==un étudiant mexicain==. Je suis contente de parler ==ma langue== avec lui, car ==l’Espagne me manque beaucoup== ! En juin, nous suivons ensemble ==une formation en Italie==. Je t’appelle bientôt.
+Je t’écris du Canada. ==J’ai rencontré un étudiant mexicain==. ==Je suis contente de parler ma langue avec lui, car l’Espagne me manque beaucoup== ! En juin, nous suivons ensemble une formation en Italie. Je t’appelle bientôt.
 
 Bisous,
 
@@ -2461,7 +2461,7 @@ Elsa
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Nous informons notre aimable clientèle que nous sommes ==actuellement en vacances jusqu’au dimanche 1er septembre==. Nous aurons le plaisir de vous retrouver ==à partir du 2==. Le magasin ouvrira ==comme tous les lundis== à 11 h.
+Nous informons notre aimable clientèle que nous sommes ==actuellement en vacances jusqu’au dimanche 1er septembre==. ==Nous aurons le plaisir de vous retrouver à partir du 2==. Le magasin ouvrira comme tous les lundis à 11 h.
 
 Bonnes vacances à tous !
 
@@ -2528,7 +2528,7 @@ Have a wonderful holiday, everyone!
 <summary>Document et question</summary>
 
 Alen, bonjour,
-C’est d’accord, RV ==avec les copines chez-moi== le 30 avril pour déjeuner.
+C’est d’accord, RV ==avec les copines chez-moi le 30 avril pour déjeuner==.
 ==Bisous==
 Yvette
 
@@ -2595,7 +2595,7 @@ Yvette
 
 Attention
 
-==Cette semaine==, l’accueil de l’université est ==fermé lundi toute la journée== et ==vendredi après-midi==.
+==Cette semaine, l’accueil de l’université est fermé lundi toute la journée et vendredi après-midi==.
 
 **Question 2.** À quoi sert cette affiche ?
 

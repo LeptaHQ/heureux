@@ -64,9 +64,9 @@ For Q33, Q34 and Q39, ask “Whose idea is this?” A belief held by society, a 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Si vous pensez== pouvoir comprendre un poème, pourvu que l’on vous laisse le temps d’y réfléchir, ou que l’on vous laisse ==en paix== pour vous y absorber, et ==si vous refusez== de voir les choses autrement, alors vous pourriez bien ==vous priver d’un texte== qui a peut-être été écrit expressément pour n’être lu ou réciter que dans des circonstances bien précises, qui elles-mêmes peuvent réclamer l’absence ==des conditions que vous vous efforcez d’imposer==.
+==Si vous pensez pouvoir comprendre un poème==, pourvu que l’on vous laisse le temps d’y réfléchir, ou que l’on vous laisse en paix pour vous y absorber, et ==si vous refusez de voir les choses autrement, alors vous pourriez bien vous priver d’un texte== qui a peut-être été écrit expressément pour n’être lu ou réciter que dans des circonstances bien précises, qui elles-mêmes peuvent réclamer l’absence ==des conditions que vous vous efforcez d’imposer==.
 
-Ce qu’on appelle « ==l’usage== », que vous l’ayez instituée ou adoptée par imitation, peut ainsi ==aller à l’encontre de== l’efficacité. Il ne suffit pas d’affirmer que « ses règles sont sacro-saintes » : elles ne le sont pas, ne peuvent pas l’être et personne n’apportera la preuve qu’elles le sont.
+==Ce qu’on appelle « l’usage », que vous l’ayez instituée ou adoptée par imitation, peut ainsi aller à l’encontre de l’efficacité==. Il ne suffit pas d’affirmer que « ses règles sont sacro-saintes » : elles ne le sont pas, ne peuvent pas l’être et personne n’apportera la preuve qu’elles le sont.
 
 **Question 39.** Quelles règles établies sont dénoncées dans ce texte ?
 
@@ -131,9 +131,9 @@ What we call “custom”, whether you established it yourself or picked it up b
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Utiliser la comédie, le mime ou la danse ==pour sensibiliser les riverains==, les responsables des établissements, ==les usagers de la nuit aux nuisances sonores==. Telle est la mission des Pierrots de la nuit. Ces nouvelles « brigades d’intervention artistique nocturnes » qui sensibilisent le public de nuit.
+==Utiliser la comédie, le mime ou la danse pour sensibiliser les riverains, les responsables des établissements, les usagers de la nuit aux nuisances sonores==. Telle est la mission des Pierrots de la nuit. Ces nouvelles « brigades d’intervention artistique nocturnes » qui sensibilisent le public de nuit.
 
-L’originalité de la méthode interpelle. Les noctambules s’interrogent : qui sont les Pierrots de la nuit ? Que font-ils et pourquoi ? ==L’art de rue== n’est pas ressenti comme une agression, en revanche, il force l’écoute et le respect. Le silence n’est pas une répression, mais ==une forme de partage==.
+L’originalité de la méthode interpelle. Les noctambules s’interrogent : qui sont les Pierrots de la nuit ? Que font-ils et pourquoi ? L’art de rue n’est pas ressenti comme une agression, en revanche, il force l’écoute et le respect. ==Le silence n’est pas une répression, mais une forme de partage==.
 
 **Question 38.** Quel est l’objectif poursuivi par les Pierrots de la nuit ?
 
@@ -197,9 +197,9 @@ Their unusual approach catches people’s attention. Night owls wonder: who are 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le Monde de l’éducation a atteint son ambition : devenir la référence nationale en matière d’enseignement. Un succès confirmé par une récente enquête qui nous crédite d’==un taux de satisfaction exceptionnellement élevé==.
+Le Monde de l’éducation a atteint son ambition : devenir la référence nationale en matière d’enseignement. Un succès confirmé par une récente enquête qui nous crédite d’un taux de satisfaction exceptionnellement élevé.
 
-==Mais== nos abonnés sont souvent des établissements scolaires… où Le Monde de l’éducation est le magazine français le plus « ==photocopié== » : environ ==4 000 exemplaires vendus== pour plus d’==un million cent mille lecteurs== ! ==Un écart vente-lectorat devenu insupportable==.
+Mais nos abonnés sont souvent des établissements scolaires… où Le Monde de l’éducation est ==le magazine français le plus « photocopié »== : ==environ 4 000 exemplaires vendus pour plus d’un million cent mille lecteurs== ! ==Un écart vente-lectorat devenu insupportable==.
 
 Depuis 1974, Le Monde de l’éducation a accompli de nombreuses transformations. Après 34 ans au service de l’éducation, votre magazine va vivre sa mue la plus importante. De mensuel payant vendu en kiosques ou par abonnement, il va devenir un supplément gratuit proposé avec le quotidien.
 
@@ -369,13 +369,13 @@ The four-day school week, which is highly controversial, is criticized in a parl
 
 **Answer: C**
 
-**A.** This treats fewer school days as proof that pupils spend too much time idle. The MP criticizes whose schedules were prioritized, not how children spend their free time.
+**A.** The comparison between 144 and 180 school days concerns **the distribution of school time**, not evidence that children spend their free time idly. The criticism explicitly targets the priority given to adults.
 
-**B.** This assumes a legal requirement. The figure of 180 days is an international average, not a law France is said to violate.
+**B.** The 180 days are *une moyenne* for developed countries, **not a legal minimum** that France is accused of breaking.
 
 **C.** *Privilégier* tells you who comes first: parents and teachers. *Au détriment de celui des enfants* says whose timetable suffers. **The four-day week suits the adults first, at the children’s expense.**
 
-**D.** This turns criticism of the timetable into a causal claim about school failure. The report cites no such effect on achievement.
+**D.** The timetable is called harmful for pupils, but the report quoted here gives **no finding that it causes school failure**. Its explicit complaint is whose needs come first.
 
 </details>
 
@@ -403,11 +403,11 @@ The four-day school week, which is highly controversial, is criticized in a parl
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Des chercheurs ==mettent en doute== l’idée répandue que la langue que nous parlons influence notre façon de penser. Ils présentent une recherche sur l’ordre des mots dans la phrase : sujet, verbe, objet pour certaines langues ; sujet, objet et verbe pour d’autres.
+Des chercheurs mettent en doute l’idée répandue que la langue que nous parlons influence notre façon de penser. Ils présentent une recherche sur l’ordre des mots dans la phrase : sujet, verbe, objet pour certaines langues ; sujet, objet et verbe pour d’autres.
 
-Leurs 40 sujets, locuteurs d’anglais, d’espagnol, de mandarin, de turc, ont décrit des séquences vidéo ==dans leur langue d’abord==, ==puis en utilisant des gestes==.
+Leurs 40 sujets, locuteurs d’anglais, d’espagnol, de mandarin, de turc, ont décrit des séquences vidéo ==dans leur langue d’abord, puis en utilisant des gestes==.
 
-Si ==les descriptions verbales diffèrent== dans l’ordre des mots selon la langue, les descriptions faites avec les mains reprenaient ==toutes le même ordre== (==sujet, objet, verbe==), suivant celui des langues des signes inventées par des locuteurs sourds.
+==Si les descriptions verbales diffèrent dans l’ordre des mots selon la langue, les descriptions faites avec les mains reprenaient toutes le même ordre (sujet, objet, verbe)==, suivant celui des langues des signes inventées par des locuteurs sourds.
 
 **Question 34.** Quel est le résultat de l’article présenté par ce texte ?
 
@@ -440,7 +440,7 @@ Although word order in the spoken descriptions varied by language, the descripti
 
 **A.** If every group gestures in the same order, that order can’t tell you which language an individual speaks. It’s the spoken descriptions that differ.
 
-**B.** The participants’ spoken word orders differ, yet their hands all give the subject, then the object, then the action. **The shared gesture pattern suggests a way of organizing the event that doesn’t depend on the speaker’s grammar.** *Il existerait* offers an interpretation, not proof about every human thought.
+**B.** Spoken word order varies by language, but the gestures *reprenaient toutes le même ordre*: subject, object, action. **The shared sequence suggests that people can organise an event in their minds independently of their language’s grammar.** *Il existerait* presents this as a possibility, not a proven rule for all thought.
 
 **C.** That would make each language structure correspond to a distinct thought pattern. The common sequence in the gestures is precisely what calls that assumption into question.
 
@@ -474,9 +474,9 @@ Although word order in the spoken descriptions varied by language, the descripti
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le terme « ==famille monoparentale== » évoque le plus souvent les mères qui élèvent seules leurs enfants, ==éludant la réalité des pères== confrontés à cette situation. Le développement de la garde alternée a conduit les pères à faire face à des situations auxquelles ils n’étaient pas forcément préparés.
+Le terme « famille monoparentale » évoque le plus souvent les mères qui élèvent seules leurs enfants, éludant la réalité des pères confrontés à cette situation. Le développement de la garde alternée a conduit les pères à faire face à des situations auxquelles ils n’étaient pas forcément préparés.
 
-De même que les femmes qui élèvent seules leurs enfants sont parfois démunies par l’absence du père, notamment pour exercer leur autorité, certains hommes ont du mal à trouver leur juste place. Ces hommes font encore l’objet d’==un regard particulier de la société==. ==Contrairement aux mères==, ils doivent très souvent ==justifier leur statut==. ==On considère encore== qu’un enfant, dans les premières années de sa vie, ne peut grandir correctement qu’en présence d’une figure maternelle.
+De même que les femmes qui élèvent seules leurs enfants sont parfois démunies par l’absence du père, notamment pour exercer leur autorité, certains hommes ont du mal à trouver leur juste place. ==Ces hommes font encore l’objet d’un regard particulier de la société==. ==Contrairement aux mères, ils doivent très souvent justifier leur statut==. ==On considère encore qu’un enfant, dans les premières années de sa vie, ne peut grandir correctement qu’en présence d’une figure maternelle==.
 
 **Question 33.** Quelle est l’idée abordée par le texte ?
 
@@ -543,7 +543,7 @@ Just as mothers bringing up children alone can sometimes feel at a loss without 
 
 La Commission européenne s’était penchée sur la demande d’adhésion à l’Union de l’Islande moins de deux semaines après la requête, preuve que le pays possédait des atouts indéniables.
 
-Jusqu’alors, l’Islande avait été ==peu disposée== à entrer dans l’Union. ==Toutefois==, suite à ==l’effondrement== de ses principaux établissements financiers et à la chute du cours de la couronne, la monnaie islandaise, le pays avait vu dans cette adhésion et dans l’adoption de l’euro ==un moyen de stabiliser son économie==. Pour le président de l’Union, cette volonté d’intégrer l’espace européen renforçait la crédibilité du projet communautaire de l’ancien continent. L’Islande avait fini par retirer sa demande suite à un changement de gouvernement et pour éviter des sujets épineux comme les quotas de pêche.
+Jusqu’alors, l’Islande avait été peu disposée à entrer dans l’Union. Toutefois, ==suite à l’effondrement de ses principaux établissements financiers et à la chute du cours de la couronne, la monnaie islandaise, le pays avait vu dans cette adhésion et dans l’adoption de l’euro un moyen de stabiliser son économie==. Pour le président de l’Union, cette volonté d’intégrer l’espace européen renforçait la crédibilité du projet communautaire de l’ancien continent. L’Islande avait fini par retirer sa demande suite à un changement de gouvernement et pour éviter des sujets épineux comme les quotas de pêche.
 
 **Question 32.** Selon cet article, pourquoi l’Islande avait-elle souhaité entrer dans l’Union européenne ?
 
@@ -606,9 +606,9 @@ Until then, Iceland had shown little inclination to join the Union. However, fol
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Solitude, conflits avec les parents, difficultés scolaires… Les adolescents peuvent ==se confier== sur des sites spécialisés, où leur parole sera prise en compte. Fil Santé Jeune a vu ses visites augmenter de 313 % ces dernières années.
+Solitude, conflits avec les parents, difficultés scolaires… Les adolescents peuvent se confier sur des sites spécialisés, où leur parole sera prise en compte. Fil Santé Jeune a vu ses visites augmenter de 313 % ces dernières années.
 
-==De l’autre côté de l’écran==, animateurs et psychologues ==s’efforcent de== maintenir le contact et de prolonger la discussion. L’entreprise est ==délicate puisque les regards et les gestes== ne peuvent être pris en compte par les professionnels. ==Le réconfort== naît aussi, et peut-être avant tout, des autres internautes qui vivent une situation similaire.
+De l’autre côté de l’écran, animateurs et psychologues s’efforcent de maintenir le contact et de prolonger la discussion. ==L’entreprise est délicate puisque les regards et les gestes ne peuvent être pris en compte par les professionnels==. Le réconfort naît aussi, et peut-être avant tout, des autres internautes qui vivent une situation similaire.
 
 **Question 31.** À quelle difficulté se heurtent les spécialistes ?
 
@@ -672,11 +672,11 @@ On the other side of the screen, facilitators and psychologists try to stay in t
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Dans une éducation qui prône l’épanouissement de l’enfant, l’obéissance a mauvaise presse. En partie parce qu’elle est ==confondue avec la soumission==. Mais ça n’en est pas une.
+Dans une éducation qui prône l’épanouissement de l’enfant, l’obéissance a mauvaise presse. En partie parce qu’elle est confondue avec la soumission. Mais ça n’en est pas une.
 
-C’est une construction culturelle qui demande aussi ==aux parents de se contrôler==. C’est de se contrôler. C’est de ce mouvement de retenu que naît l’obéissance intelligente qui fait appel à la ==participation active== de l’enfant et qui est basée sur ==le respect réciproque==.
+C’est une construction culturelle qui demande aussi aux parents de se contrôler. C’est de se contrôler. C’est de ce mouvement de retenu que naît ==l’obéissance intelligente qui fait appel à la participation active de l’enfant et qui est basée sur le respect réciproque==.
 
-Contrairement à celle obtenue par la contrainte et la menace, l’obéissance intelligente demande de ==réajuster== en permanence ses exigences ==en fonction de l’âge== de l’enfant, car le rôle des parents est d’accompagner leur enfant jusqu’au point où il va conquérir sa liberté. Or ce passage ne se fait jamais dans la soumission.
+Contrairement à celle obtenue par la contrainte et la menace, l’obéissance intelligente demande de réajuster en permanence ses exigences en fonction de l’âge de l’enfant, car le rôle des parents est d’accompagner leur enfant jusqu’au point où il va conquérir sa liberté. Or ce passage ne se fait jamais dans la soumission.
 
 **Question 30.** Qu’explique le texte au sujet de l’éducation des enfants ?
 
@@ -743,9 +743,9 @@ Unlike obedience secured by force and threats, thoughtful obedience requires par
 <details lang="fr" markdown="1" data-layout="book">
 <summary>Document et question</summary>
 
-Je photographiais ==parce qu’il le fallait==, mais avec toujours le sentiment que cela représentait une perte de temps, ==une perte d’attention==. ==Pourtant== j’ai beaucoup aimé et pas mal pratiqué la photographie ==dans mon adolescence==. Mon père était artiste peintre et bricolait beaucoup la photo.
+==Je photographiais parce qu’il le fallait, mais avec toujours le sentiment que cela représentait une perte de temps, une perte d’attention==. Pourtant j’ai beaucoup aimé et pas mal pratiqué la photographie dans mon adolescence. Mon père était artiste peintre et bricolait beaucoup la photo.
 
-Mais la photographie constitue ==un métier à part==, si je puis dire. Ce que j’ai fait est un travail de photographe au niveau zéro. J’ai publié un livre de photos (Saudades do Brazil que l’on peut traduire par Nostalgie du Brésil) parce qu’autour de moi, ==on a beaucoup insisté==. L’éditeur a choisi un peu moins de 200 clichés parmi tant d’autres.
+==Mais la photographie constitue un métier à part==, si je puis dire. Ce que j’ai fait est un travail de photographe au niveau zéro. J’ai publié un livre de photos (Saudades do Brazil que l’on peut traduire par Nostalgie du Brésil) parce qu’autour de moi, on a beaucoup insisté. L’éditeur a choisi un peu moins de 200 clichés parmi tant d’autres.
 
 **Question 29.** Quelle relation Claude Lévi-Strauss a-t-il avec la photographie ?
 
@@ -810,9 +810,9 @@ But photography is a profession in its own right, if I may put it that way. What
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Marilyn Monroe était une grande actrice, mais aussi une énigme. Ce qui est frappant, c’est que tout le monde l’aime. Il y a toujours, ==toutes générations confondues==, une tendresse, une compréhension, un attachement ==à son égard==. Son souvenir reste vif.
+Marilyn Monroe était une grande actrice, mais aussi une énigme. Ce qui est frappant, c’est que tout le monde l’aime. Il y a toujours, toutes générations confondues, une tendresse, une compréhension, un attachement à son égard. Son souvenir reste vif.
 
-Elle voulait que ce soit toujours mieux. Toujours plus intense. Elle était en quête de l’absolu, ce qui se traduisait ==à l’écran== par ==un don de soi total==. Elle ne comptait pas. Et Marilyn Monroe continue de hanter les consciences ==parce qu’elle a donné plus que d’autres==.
+Elle voulait que ce soit toujours mieux. Toujours plus intense. Elle était en quête de l’absolu, ce qui se traduisait à l’écran par ==un don de soi total==. ==Elle ne comptait pas==. Et ==Marilyn Monroe continue de hanter les consciences parce qu’elle a donné plus que d’autres==.
 
 **Question 28.** Selon l’auteur, qu’est-ce qui explique la passion du public pour l’actrice Marilyn Monroe ?
 
@@ -878,7 +878,7 @@ She always wanted it to be better. More intense, every time. She was striving fo
 
 En écrivant à la main, chacun trouve son moyen de tracer son rythme et choisit son moment et ses mots. Le monde de la communication par texto, lui, est celui d’une communication homogène.
 
-Avec la numérisation des échanges, on ne connaît plus ==l’attente d’une lettre== ou d’une carte postale. Rendez-vous avec un ami : un SMS pour prévenir qu’on arrive ==dans cinq minutes==, un autre ==dès qu’on est arrivé==, un autre ==si on est en retard==. Bienvenue dans ==un monde sans attente==, où ==tous les vides doivent être comblés==.
+==Avec la numérisation des échanges, on ne connaît plus l’attente d’une lettre ou d’une carte postale==. Rendez-vous avec un ami : ==un SMS pour prévenir qu’on arrive dans cinq minutes, un autre dès qu’on est arrivé, un autre si on est en retard==. ==Bienvenue dans un monde sans attente, où tous les vides doivent être comblés==.
 
 **Question 27.** Qu’apprend-on sur la communication numérique ?
 
@@ -909,7 +909,7 @@ Now that we communicate digitally, we no longer know what it’s like to wait fo
 
 **A.** *Homogène* suggests people communicate in similar ways. That doesn’t tell us they use fewer words or that their everyday vocabulary has become poorer.
 
-**B.** A letter used to leave a stretch of silence. Now even the five minutes before meeting a friend can prompt several updates. **What changes is how much waiting or silence we expect between messages.** That’s the idea behind *le rapport au temps*.
+**B.** People used to wait for a letter. Now they send one text to say they’re five minutes away and another as soon as they arrive. *Tous les vides doivent être comblés* means every gap has to be filled. **Digital messages change how much waiting or silence feels normal.**
 
 **C.** Look at what follows *on ne connaît plus*: it’s *l’attente*, the experience of waiting. The writer doesn’t say letters are no longer sent or the postal service has ended.
 
@@ -946,7 +946,7 @@ Now that we communicate digitally, we no longer know what it’s like to wait fo
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Suite au ==peu d’intérêt== porté à ==la formation professionnelle== à Montréal, cinq comités scolaires ont décidé de lancer un projet ==pour encourager les élèves== à choisir cette voie ==plutôt que== celle des études longues. Ils ont ainsi créé un guide organisationnel et pédagogique régional, ==un outil qui servira aux enseignants== à faire connaître aux élèves les différentes possibilités de carrière dans la formation ==en apprentissage==.
+==Suite au peu d’intérêt porté à la formation professionnelle à Montréal, cinq comités scolaires ont décidé de lancer un projet pour encourager les élèves à choisir cette voie plutôt que celle des études longues==. Ils ont ainsi créé un guide organisationnel et pédagogique régional, un outil qui servira aux enseignants à faire connaître aux élèves les différentes possibilités de carrière dans la formation en apprentissage.
 
 « D’ici dix ans, 30 % des besoins de main-d’œuvre vont exiger des compétences professionnelles. Pas des diplômes universitaires », a rappelé Antonio Bernard, l’un des principaux créateurs du projet.
 
@@ -1012,9 +1012,9 @@ In response to the lack of interest in vocational training in Montreal, five sch
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’éducation nationale française ==vient d’inscrire== aux programmes scolaires une initiation à la programmation informatique, appelée « code ». Le but n’est pas de faire de tous les enfants des informaticiens, mais il est clair que se limiter à être uniquement ==un utilisateur passif== constituera par la suite, un handicap professionnel.
+L’éducation nationale française vient d’inscrire aux programmes scolaires une initiation à la programmation informatique, appelée « code ». Le but n’est pas de faire de tous les enfants des informaticiens, mais il est clair que se limiter à être uniquement un utilisateur passif constituera par la suite, un handicap professionnel.
 
-==Le chantier est immense==, car il faut introduire cette nouvelle matière ==sans compter sur suffisamment de professeurs formés== pour cela. En effet, la vitesse laquelle les technologies numériques ont changé a été bien supérieure à celle de l’évolution de ==la formation des équipes pédagogiques==.
+Le chantier est immense, car ==il faut introduire cette nouvelle matière sans compter sur suffisamment de professeurs formés pour cela==. En effet, ==la vitesse laquelle les technologies numériques ont changé a été bien supérieure à celle de l’évolution de la formation des équipes pédagogiques==.
 
 **Question 25.** Qu’apprend-on sur l’enseignement du code à l’école ?
 
@@ -1080,9 +1080,9 @@ The undertaking is enormous: schools have to introduce this new subject without 
 
 La Maison de campagne :
 
-Ce restaurant offre à sa clientèle un bel espace articulé en trois salles : cuisine, salle à manger et salon, décorés dans ==un joli style provençal==. On choisit même sa bouteille de vin à la cave, comme à la maison !
+Ce restaurant offre à sa clientèle un bel espace articulé en trois salles : cuisine, salle à manger et salon, décorés dans un joli style provençal. On choisit même sa bouteille de vin à la cave, comme à la maison !
 
-==Malheureusement==, ==bien que== les plats proposés soient élaborés à partir ==de produits frais== sélectionnés au marché, la cuisine reste une cuisine ==vue et revue==, ==tellement prévisible== qu’il vaudra mieux choisir un restaurant en ville plutôt que se perdre dans cette compagne-là.
+==Malheureusement, bien que les plats proposés soient élaborés à partir de produits frais sélectionnés au marché, la cuisine reste une cuisine vue et revue, tellement prévisible== qu’il vaudra mieux choisir un restaurant en ville plutôt que se perdre dans cette compagne-là.
 
 **Question 24.** Sur quel point porte la critique négative faite à ce restaurant ?
 
@@ -1148,9 +1148,9 @@ Unfortunately, though the dishes are made from fresh ingredients selected at the
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Difficile d’affirmer qu’==on attendait beaucoup== de ce film. En effet, avec le réalisateur de la très moyenne Maison bleue aux commandes, Franck Christian et Articus dans les rôles principaux, cette comédie partait avec ==plusieurs handicaps== du côté du capital sympathie. Des handicaps qui allaient demander un bon paquet de qualités pour nous convaincre qu’Imperturbable n’était pas juste ==un énième bouche-trou== pour prime time télévisuel tel que l’on continue à en voir toutes les semaines.
+Difficile d’affirmer qu’on attendait beaucoup de ce film. En effet, avec le réalisateur de la très moyenne Maison bleue aux commandes, Franck Christian et Articus dans les rôles principaux, cette comédie partait avec plusieurs handicaps du côté du capital sympathie. Des handicaps qui allaient demander un bon paquet de qualités pour nous convaincre qu’Imperturbable n’était pas juste un énième bouche-trou pour prime time télévisuel tel que l’on continue à en voir toutes les semaines.
 
-==Résultat== : ô miracle, ==les qualités d’un bon film sont là== ! ==Et même plus encore== !
+==Résultat : ô miracle, les qualités d’un bon film sont là== ! ==Et même plus encore== !
 
 **Question 23.** Que pense cette personne de ce film ?
 
@@ -1214,7 +1214,7 @@ The verdict? Wonder of wonders, it has everything that makes a good film. And th
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Un jour, en réfléchissant aux raisons qui m’avaient éloigné d’une carrière universitaire pourtant bien partie afin de me consacrer à mon travail de médecin praticien, j’ai compris que mon choix tenait en partie au fait que l’==on rirait beaucoup plus au contact des êtres humains plongés dans la vie== qu’au contact des chercheurs. ==Comme un animal== qui migre vers le sud en hiver, j’avais suivi le soleil de cette vibration qui fabrique ==du bonheur, du lien==, de la santé.
+Un jour, en réfléchissant aux raisons qui m’avaient éloigné d’une carrière universitaire pourtant bien partie afin de me consacrer à mon travail de médecin praticien, j’ai compris que ==mon choix tenait en partie au fait que l’on rirait beaucoup plus au contact des êtres humains plongés dans la vie qu’au contact des chercheurs==. Comme un animal qui migre vers le sud en hiver, j’avais suivi le soleil de ==cette vibration qui fabrique du bonheur, du lien, de la santé==.
 
 Je ne l’ai jamais regretté.
 
@@ -1283,7 +1283,7 @@ LA NÉO-RURALITÉ EST DEVENUE UN PHÉNOMÈNE DE SOCIÉTÉ.
 
 Cette dénomination date des années 70 : c’est « ==le retour à la terre== ».
 
-Alors que la désertification des campagnes se poursuit, ==un mouvement de population inverse== s’opère. Il concerne des personnes jeunes, sans enfant, portant les valeurs contestataires de mai 68. Issues de toutes les classes sociales, elles ==ne recherchent pas spécialement le confort==. Elles veulent ==avant tout vivre une expérience==, ce qui les différencie de la population locale et ne facilite pas ==leur intégration==.
+Alors que la désertification des campagnes se poursuit, un mouvement de population inverse s’opère. Il concerne des personnes jeunes, sans enfant, portant les valeurs contestataires de mai 68. Issues de toutes les classes sociales, ==elles ne recherchent pas spécialement le confort==. ==Elles veulent avant tout vivre une expérience==, ce qui les différencie de la population locale et ne facilite pas leur intégration.
 
 **Question 21.** Que veulent les néo-ruraux ?
 
@@ -1320,7 +1320,7 @@ As the countryside continues to empty out, some people are moving in the opposit
 
 **C.** *Leur intégration* concerns a difficulty they encounter after moving. Joining local organizations isn’t presented as a reason to move.
 
-**D.** *Avant tout* introduces their priority: *vivre une expérience*. **They’re moving to try a different way of life.** Calling that a new adventure captures the appeal of the experience itself.
+**D.** *Le retour à la terre* describes moving to the countryside. Comfort isn’t the main attraction. What they want *avant tout* is to *vivre une expérience*, to try life there for themselves. **That desire to try a different way of life is the “new adventure” in the answer.**
 
 </details>
 
@@ -1348,11 +1348,11 @@ As the countryside continues to empty out, some people are moving in the opposit
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Ralentissement du traitement de l’information, baisse de l’attention et de notre ==mémorisation à court terme==…
+Ralentissement du traitement de l’information, ==baisse de l’attention et de notre mémorisation à court terme==…
 
-Avec l’âge, le vieillissement du cerveau semble inévitable. Pourtant ==notre mode de vie==…
+Avec l’âge, le vieillissement du cerveau semble inévitable. ==Pourtant notre mode de vie…==
 
-Il est ainsi primordial, après la soixantaine, de conserver une vie active, physiquement par une pratique sportive régulière et aussi intellectuellement ==en sollicitant nos fonctions mentales== par ==un apprentissage permanent==. Pour cela, il est essentiel de garder une vie sociale riche d’interactions avec les autres et également de cultiver les activités associatives ou sportives par exemple.
+Il est ainsi primordial, après la soixantaine, ==de conserver une vie active==, physiquement par une pratique sportive régulière et aussi intellectuellement ==en sollicitant nos fonctions mentales par un apprentissage permanent==. Pour cela, il est essentiel de garder une vie sociale riche d’interactions avec les autres et également de cultiver les activités associatives ou sportives par exemple.
 
 **Question 20.** Quel est l’objectif des conseils donnés dans ce texte ?
 
@@ -1389,7 +1389,7 @@ That’s why it’s vital after sixty to stay active, physically by exercising r
 
 **C.** *Garder une vie sociale riche* means maintaining contact with others, not necessarily making more friends. Contact is one way to stay mentally engaged.
 
-**D.** The opening names declining *mémorisation à court terme*. The advice then shows how habits can support cognitive health. **Preserving memory is the goal that links the problem to the advice.**
+**D.** The opening problem is declining *mémorisation à court terme*, short-term memory. Exercising the mind through *un apprentissage permanent* is offered as part of staying active. **The advice aims to preserve mental performance, including memory.** The sentence beginning *Pourtant* is incomplete; its missing words are not needed to make that link.
 
 </details>
 
@@ -1418,9 +1418,9 @@ That’s why it’s vital after sixty to stay active, physically by exercising r
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les repas servis dans les avions de ligne ont toujours été tristement ==réputés pour leur fadeur==. Mais il semblerait que ==les chefs n’y soient pour rien==. D’après une étude, les nuisances sonores importantes peuvent en effet ==réduire la sensibilité des palais== rendent la nourriture peu savoureuse.
+Les repas servis dans les avions de ligne ont toujours été tristement réputés pour leur fadeur. Mais il semblerait que les chefs n’y soient pour rien. D’après une étude, ==les nuisances sonores importantes peuvent en effet réduire la sensibilité des palais== rendent la nourriture peu savoureuse.
 
-==Le vrombissement== des réacteurs expliquerait le peu d’enthousiasme des passagers pour les plateaux servis à bord. Les chercheurs ont aussi découvert que ==des sons agréables== pouvaient faire mieux apprécier les mets.
+==Le vrombissement des réacteurs expliquerait le peu d’enthousiasme des passagers pour les plateaux servis à bord==. Les chercheurs ont aussi découvert que des sons agréables pouvaient faire mieux apprécier les mets.
 
 **Question 19.** Quelle est la conclusion de cette étude ?
 
@@ -1453,7 +1453,7 @@ The roar of the engines could explain passengers’ lack of enthusiasm for the m
 
 **B.** There’s no comparison of food quality at two altitudes. The change described is in the sensitivity of the passenger’s palate.
 
-**C.** The roar of the engines can *réduire la sensibilité des palais*. Pleasant sounds can have the opposite effect on enjoyment. **What passengers hear can change how they taste the same food.**
+**C.** *Réduire la sensibilité des palais* means making taste less sensitive. The study links this to loud noise, and the writer points to the engines. **Passengers may find the meal bland because noise affects their perception of flavour**, not because the food has deteriorated in flight.
 
 **D.** This repeats the meals’ reputation for blandness. The study goes further by explaining why a dish can seem bland even when there’s nothing wrong with the cooking.
 
@@ -1484,9 +1484,9 @@ The roar of the engines could explain passengers’ lack of enthusiasm for the m
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Notre association peut aider les étudiants qui ==habitent seuls== et les personnes qui ==ne gagnent pas beaucoup d’argent== à ==payer leur loyer==. Cette aide peut aller ==jusqu’à 75 %== de votre loyer et vous permet d’obtenir une réduction sur les frais d’électricité et de gaz. Pour savoir si vous pouvez recevoir cette aide, plusieurs solutions s’offrent à vous :
+==Notre association peut aider les étudiants qui habitent seuls et les personnes qui ne gagnent pas beaucoup d’argent à payer leur loyer==. Cette aide peut aller jusqu’à 75 % de votre loyer et vous permet d’obtenir une réduction sur les frais d’électricité et de gaz. Pour savoir si vous pouvez recevoir cette aide, plusieurs solutions s’offrent à vous :
 
-1. Vous rencontrez un des conseillers de notre association qui ouvrira ==un dossier de demande== avec vous.
+1. Vous rencontrez un des conseillers de notre association qui ouvrira un dossier de demande avec vous.
 2. Vous remplissez le questionnaire allocation logement sur notre site web.
 
 **Question 18.** À qui s’adresse ce message ?
@@ -1552,11 +1552,11 @@ Our association can help students who live alone and people who don’t earn muc
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Vous n’avez plus le courage d’==ouvrir un magazine==.
+Vous n’avez plus le courage d’ouvrir un magazine.
 
-Vous ne prenez plus le temps de lire, votre ==emploi du temps== est surchargé, vous passez du temps ==dans les transports==…
+Vous ne prenez plus le temps de lire, votre emploi du temps est surchargé, vous passez du temps dans les transports…
 
-Alors, retrouvez le plaisir de la lecture différemment. Socrate Édition transforme ==la presse écrite en presse audio== et garantit la qualité de la lecture ==grâce à des comédiens==. Vous suivez ainsi ==l’actualité== et vous continuez à vous informer.
+Alors, retrouvez le plaisir de la lecture différemment. ==Socrate Édition transforme la presse écrite en presse audio et garantit la qualité de la lecture grâce à des comédiens==. Vous suivez ainsi l’actualité et vous continuez à vous informer.
 
 Retrouvez nos offres sur notre site Internet.
 
@@ -1626,9 +1626,9 @@ Find our offers on our website.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Pour devenir ==l’unique propriétaire== de votre invention, vous devez ==déposer un dossier== auprès de l’Institut national de la propriété intellectuelle (INPI). Cela permettra de l’exploiter ==pendant 20 ans==. Cette démarche permet d’éviter qu’une invention qui répond à un problème technique donné soit ==commercialisée par d’autres==.
+==Pour devenir l’unique propriétaire de votre invention, vous devez déposer un dossier== auprès de l’Institut national de la propriété intellectuelle (INPI). Cela permettra de l’exploiter pendant 20 ans. Cette démarche permet d’==éviter qu’une invention qui répond à un problème technique donné soit commercialisée par d’autres==.
 
-Il faut toutefois ==vérifier== que celle-ci n’existe pas déjà sur le marché, avant d’effectuer cette démarche. L’INPI peut vous aider à le savoir (au 08 20 21 32 13 ou sur www.inpi.fr)
+==Il faut toutefois vérifier que celle-ci n’existe pas déjà sur le marché==, avant d’effectuer cette démarche. ==L’INPI peut vous aider à le savoir== (au 08 20 21 32 13 ou sur www.inpi.fr)
 
 **Question 16.** Dans quel domaine INPI propose-t-elle son aide ?
 
@@ -1692,7 +1692,7 @@ Before taking this step, however, you must check that the invention isn’t alre
 <summary>Document et question</summary>
 
 Madame,
-Je suis étudiant en français langue étrangère. Je suis passionné par la lecture et les arts. ==J’aimerais== faire ==un stage dans votre maison d’édition== afin de mieux connaître ce domaine professionnel. ==J’ai déjà== plusieurs expériences comme libraire dans mon pays d’origine, la Norvège. Je suis responsable, dynamique et motivé.
+Je suis étudiant en français langue étrangère. Je suis passionné par la lecture et les arts. ==J’aimerais faire un stage dans votre maison d’édition afin de mieux connaître ce domaine professionnel==. J’ai déjà plusieurs expériences comme libraire dans mon pays d’origine, la Norvège. Je suis responsable, dynamique et motivé.
 Dans l’attente d’une réponse de votre part, veuillez accepter l’expression de mes sincères salutations.
 Jörg Hans.
 
@@ -1756,11 +1756,11 @@ Jörg Hans.
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Notre entreprise vous propose une formule simple : rendez-vous sur notre site Internet où nous ==évaluons la valeur== de votre téléphone portable.
+Notre entreprise vous propose une formule simple : rendez-vous sur notre site Internet où nous évaluons la valeur de votre téléphone portable.
 
-Si l’estimation du prix de votre téléphone vous convient, ==vous nous l’envoyez== par la poste ; ==en échange==, vous recevez la somme correspondante.
+Si l’estimation du prix de votre téléphone vous convient, ==vous nous l’envoyez par la poste== ; ==en échange, vous recevez la somme correspondante==.
 
-50 000 téléphones ==ont ainsi été repris== au prix moyen de 58 euros. Ceux qui fonctionnent bien sont ==remis sur le marché==, en France et ailleurs. La preuve qu’==une deuxième vie== est possible.
+50 000 téléphones ont ainsi été repris au prix moyen de 58 euros. ==Ceux qui fonctionnent bien sont remis sur le marché==, en France et ailleurs. La preuve qu’une deuxième vie est possible.
 
 **Question 14.** Que fait cette entreprise avec les téléphones portables ?
 
@@ -1828,7 +1828,7 @@ We’ve taken back 50,000 phones this way at an average price of €58. Those in
 Connaître deux langues présente des avantages.
 La gymnastique mentale du passage d’une langue à une autre est aussi une gymnastique des émotions et du comportement : quand on change de langue, on change de culture.
 
-Quand le bilingue utilise une langue, ==la deuxième est aussi activée== dans le cerveau, comme pour une traduction. Cette activité mentale est ==bénéfique== pour le cerveau : elle ==aide à lutter contre certaines maladies==.
+Quand le bilingue utilise une langue, la deuxième est aussi activée dans le cerveau, comme pour une traduction. ==Cette activité mentale est bénéfique pour le cerveau : elle aide à lutter contre certaines maladies==.
 
 **Question 13.** Selon cet article, qu’apporte la pratique de deux langues ?
 
@@ -1894,8 +1894,8 @@ Un salon automobile est un lieu de rêve, mais pas le salon de cette année.
 
 Voici mon classement des ==modèles les plus laids== :
 
-1. La VZ10 : un aspirateur sur quatre roues.
-2. La Tala Aria : pas chère, mais ==pas belle== non plus.
+1. La VZ10 : ==un aspirateur sur quatre roues==.
+2. La Tala Aria : ==pas chère, mais pas belle non plus==.
 3. Le cabriolet Augustin : ==plus large que haute==.
 
 Vivement l’année prochaine !
@@ -1931,7 +1931,7 @@ I can’t wait for next year!
 
 **Answer: B**
 
-**A.** The writer gives no paint colours or colour preferences.
+**A.** The comparison to *un aspirateur sur quatre roues* gives you a picture of the car’s shape. None of the descriptions tells you what colour the paint is.
 
 **B.** The writer is ranking the *modèles les plus laids*, the ugliest models. One looks like a vacuum cleaner and another is wider than it is tall. What the writer dislikes is **the way the cars are shaped**.
 
@@ -1966,10 +1966,10 @@ I can’t wait for next year!
 
 ==Vous pratiquez un instrument de musique== ?
 Vous avez entre 17 et 25 ans ?
-Venez ==jouer ensemble== à la Maison de la Jeunesse et de la Culture !
+==Venez jouer ensemble== à la Maison de la Jeunesse et de la Culture !
 
-Rendez-vous ==tous les mercredis== entre 15 h et 19 h.
-==Encadrement== par nos animateurs.
+Rendez-vous tous les mercredis entre 15 h et 19 h.
+Encadrement par nos animateurs.
 
 **Question 11.** Que peuvent faire les jeunes dans ce centre culturel ?
 
@@ -2036,7 +2036,7 @@ Our activity leaders will supervise the sessions.
 
 Semaine du 6 au 10 septembre :
 
-Le ==restaurant universitaire== vous propose des ==recettes régionales variées au tarif normal==.
+==Le restaurant universitaire vous propose des recettes régionales variées au tarif normal==.
 
 Rendez-vous de 11 h 15 à 13 h dans la salle du premier étage.
 
@@ -2106,7 +2106,7 @@ Enjoy your meal!
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Vous venez d’arriver ==à Lyon== pour ==suivre des cours== à l’université, mais vous ne connaissez pas la ville ? Profitez des conseils de Clémence, lyonnaise, qui vous donne ==ses adresses pour dîner ou faire la fête le soir==.
+Vous venez d’arriver à Lyon pour suivre des cours à l’université, mais vous ne connaissez pas la ville ? Profitez des conseils de Clémence, lyonnaise, qui vous donne ==ses adresses pour dîner ou faire la fête le soir==.
 
 Lesconseilsdeclémence-lyon.fr
 
@@ -2175,11 +2175,11 @@ Lesconseilsdeclémence-lyon.fr
 
 Mardi 12 juin
 
-==VENEZ NOMBREUX== !
+VENEZ NOMBREUX !
 
-==Départ place des Nations==, devant le centre des congrès à 10 h.
+Départ place des Nations, devant le centre des congrès à 10 h.
 
-Arrivée prévue ==vers midi== devant la maison des entreprises, boulevard des Platanes.
+Arrivée prévue vers midi devant la maison des entreprises, boulevard des Platanes.
 
 **Question 8.** Qu’annonce cette affiche ?
 
@@ -2250,9 +2250,9 @@ Expected arrival: around noon outside the Maison des Entreprises on Boulevard de
 
 Monsieur et Madame Mroussi,
 
-Monsieur ==l’Ambassadeur de France== a le plaisir de ==vous inviter à dîner== qu’il donnera ==en sa résidence==, le jeudi 14 juillet à 20 heures, à l’occasion de ==la Fête nationale==.
+==Monsieur l’Ambassadeur de France a le plaisir de vous inviter à dîner qu’il donnera en sa résidence==, le jeudi 14 juillet à 20 heures, ==à l’occasion de la Fête nationale==.
 
-==Tenue de soirée exigée==.
+Tenue de soirée exigée.
 
 Réponse : sécrétariat-ambafrancea@gmail.com
 
@@ -2323,9 +2323,9 @@ RSVP: sécrétariat-ambafrancea@gmail.com
 <summary>Document et question</summary>
 
 Stéphane,
-Tu peux ==apporter le dessert== jeudi soir ? Claude ==s’occupe des entrées==, Dominique des boissons et moi ==du plat principal==.
+==Tu peux apporter le dessert jeudi soir== ? ==Claude s’occupe des entrées, Dominique des boissons et moi du plat principal==.
 
-En invités-surprises : d’autres copains de ==notre terminale S3==.
+En invités-surprises : ==d’autres copains de notre terminale S3==.
 C’est super de se retrouver tous, ==dix ans après le lycée==.
 Maryse.
 
@@ -2457,10 +2457,10 @@ Nadia.
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Vend== Renault grise ==50 000 km==.
+==Vend Renault grise== 50 000 km.
 Climatiseur automatique, airbag.
 4 vitres électriques, autoradio.
-==Bon état général==, ==2 100 euros==.
+Bon état général, ==2 100 euros==.
 ==Contactez Pierre== au 06 97 73 61 27.
 
 **Question 4.** Que cherche Pierre ?
@@ -2590,8 +2590,8 @@ The teacher.
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Vous êtes ==petit, blond, gros== ?
-Vous avez ==les cheveux longs== ?
+==Vous êtes petit, blond, gros== ?
+==Vous avez les cheveux longs== ?
 ==Vous voulez faire du cinéma== ?
 
 Contactez-nous au 05 45 87 86 68
@@ -2659,8 +2659,8 @@ Call us on 05 45 87 86 68.
 <summary>Document et question</summary>
 
 Taméo,
-==Le train== de ==ta collègue== allemande ==arrive à 15 heures==.
-Tu peux ==aller la chercher== ?
+==Le train de ta collègue allemande arrive à 15 heures==.
+==Tu peux aller la chercher== ?
 
 SMS 12:14
 

@@ -64,9 +64,9 @@ In Q37 and Q39, cover the choices and finish these sentences: “People often sa
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le conseil suédois de la mode a annoncé ==ne plus vouloir cautionner== les pratiques particulièrement polluantes de l’industrie textile et a donc décidé de ne plus organiser de semaine de la mode ==cette année dans sa forme traditionnelle==.
+Le conseil suédois de la mode a annoncé ne plus vouloir cautionner les pratiques particulièrement polluantes de l’industrie textile et a donc décidé de ==ne plus organiser de semaine de la mode cette année dans sa forme traditionnelle==.
 
-L’industrie suédoise de la mode étant en pleine expansion, il lui semble crucial d’==encourager le développement de marques== qui façonneront respectueusement le monde de demain. Il s’agit de cette façon de s’adapter aux nouvelles demandes, d’atteindre ==des objectifs écologiques== et d’instaurer de nouveaux modèles de développement durable au sein de cette industrie.
+L’industrie suédoise de la mode étant en pleine expansion, il lui semble crucial d’==encourager le développement de marques qui façonneront respectueusement le monde de demain==. Il s’agit de cette façon de s’adapter aux nouvelles demandes, d’==atteindre des objectifs écologiques et d’instaurer de nouveaux modèles de développement durable== au sein de cette industrie.
 
 **Question 39.** Qu’a décidé le conseil suédois de la mode ?
 
@@ -131,9 +131,9 @@ With Sweden’s fashion industry booming, the council feels it is crucial to enc
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le nombre de travailleurs indépendants progresse : il devient simple d’être ==à son compte==, avec pour unique outil un ordinateur. Mais le risque est de se retrouver ==coupé des autres==. Or, notre créativité et notre productivité sont ==dépendantes des rencontres== que nous faisons. Conserver ==un lien social== est indispensable à notre bien-être, donc à notre travail.
+Le nombre de travailleurs indépendants progresse : il devient simple d’être à son compte, avec pour unique outil un ordinateur. ==Mais le risque est de se retrouver coupé des autres.== Or, ==notre créativité et notre productivité sont dépendantes des rencontres que nous faisons.== ==Conserver un lien social est indispensable à notre bien-être, donc à notre travail.==
 
-==L’espace partagé de travail== se présente comme une solution : il favorise les moments de détente et les contacts professionnels. D’ailleurs, les travailleurs utilisant ces espaces s’associent souvent temporairement pour répondre à une mission. Ces aménagements pourraient donc devenir essentiels à de nombreux jeunes diplômés.
+==L’espace partagé de travail se présente comme une solution== : il favorise les moments de détente et les contacts professionnels. D’ailleurs, les travailleurs utilisant ces espaces s’associent souvent temporairement pour répondre à une mission. Ces aménagements pourraient donc devenir essentiels à de nombreux jeunes diplômés.
 
 **Question 38.** Sur quoi cet article insiste-t-il ?
 
@@ -164,7 +164,7 @@ A shared workspace offers a solution: it gives people opportunities to relax and
 
 **A.** There’s no employer recruiting or managing staff here. The starting point is *être à son compte*, working for yourself.
 
-**B.** Someone working alone can end up *coupé des autres*. Because creativity and productivity depend on *des rencontres*, sharing a space **prevents isolation from hurting both well-being and work**.
+**B.** *Coupé des autres* names the risk of working alone. The next sentences link social contact to well-being, creativity and productivity, so **avoiding isolation matters for both the person and their work**. Shared workspaces are offered as a way to maintain those contacts.
 
 **C.** They do sometimes work together. The example comes from people using the same shared space, not from colleagues collaborating at a distance.
 
@@ -198,9 +198,9 @@ A shared workspace offers a solution: it gives people opportunities to relax and
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’individualisme a souvent ==mauvaise presse== dans les discours actuels. On a tendance à lui imputer tous les maux de nos sociétés : égoïsme, compétition, exclusion, communautarisme, voire déliquescence morale… ==Erreur==, explique le sociologue François de Singly dans un petit essai percutant. On assimile l’individualisme à ces réactions adolescentes du type « j’ai bien le droit de faire ce que je veux », alors qu’il est ==tout le contraire==.
+L’individualisme a souvent mauvaise presse dans les discours actuels. On a tendance à lui imputer tous les maux de nos sociétés : égoïsme, compétition, exclusion, communautarisme, voire déliquescence morale… Erreur, explique le sociologue François de Singly dans un petit essai percutant. ==On assimile l’individualisme à ces réactions adolescentes du type « j’ai bien le droit de faire ce que je veux », alors qu’il est tout le contraire.==
 
-==Fruit d’une pensée élaborée depuis la Renaissance==, l’individualisme est ==un projet de société== dans lequel chacun devrait trouver les meilleures conditions de ==son épanouissement==.
+==Fruit d’une pensée élaborée depuis la Renaissance==, ==l’individualisme est un projet de société dans lequel chacun devrait trouver les meilleures conditions de son épanouissement==.
 
 D’après scienceshumaines.com
 
@@ -269,9 +269,9 @@ Adapted from scienceshumaines.com
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Instaurer un grand oral pour réformer le baccalauréat est un nouveau défi à relever pour le système éducatif français. L’oral a autant d’importance que l’écrit. Il a ses règles propres et ses ==méthodes d’apprentissage== : selon moi, une quinzaine d’heures suffit avec douze élèves pour arriver à parler debout devant les autres de façon argumentée.
+Instaurer un grand oral pour réformer le baccalauréat est un nouveau défi à relever pour le système éducatif français. L’oral a autant d’importance que l’écrit. Il a ses règles propres et ses méthodes d’apprentissage : selon moi, une quinzaine d’heures suffit avec douze élèves pour arriver à parler debout devant les autres de façon argumentée.
 
-==Bien loin d’être== un discriminant social, l’oral peut être une formidable opportunité de réussite ==pour tous les élèves==, ==à condition qu’il s’agisse== bien d’une épreuve orale et non d’un écrit transposé à l’oral. Contrairement aux idées reçues, je pense que l’oral ne demande quasiment pas de prérequis ni un quelconque ==talent de naissance== venu d’une fée — y compris sociale — qui se serait penchée sur le berceau.
+==Bien loin d’être un discriminant social, l’oral peut être une formidable opportunité de réussite pour tous les élèves, à condition qu’il s’agisse bien d’une épreuve orale et non d’un écrit transposé à l’oral.== Contrairement aux idées reçues, je pense que ==l’oral ne demande quasiment pas de prérequis ni un quelconque talent de naissance== venu d’une fée — y compris sociale — qui se serait penchée sur le berceau.
 
 **Question 36.** Selon l’auteur, quel est l’intérêt d’une épreuve orale au baccalauréat ?
 
@@ -300,7 +300,7 @@ Far from putting people at a disadvantage because of their social background, sp
 
 **Answer: A**
 
-**A.** The author sees a chance of success *pour tous les élèves*. Speaking has its own *méthodes d’apprentissage* and needn’t depend on family background or natural talent. **Pupils from different backgrounds can learn the skill and succeed.**
+**A.** *Bien loin d’être un discriminant social* rejects the idea that the oral exam must favour privileged pupils. The author sees **a chance for all pupils to succeed**, without special prior knowledge or an inborn gift. There is a condition: it must test speaking itself, *non d’un écrit transposé à l’oral*, rather than turn a written exercise into a spoken one.
 
 **B.** Making a case in public might help in a job. The argument here concerns who can succeed at school, with no reference to employers or careers.
 
@@ -337,11 +337,11 @@ Far from putting people at a disadvantage because of their social background, sp
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-On estime que grâce au développement des technologies, 55 % des salariés qui travaillent aujourd’hui devant un écran ==pourraient devenir== des télétravailleurs. Les avantages ? Une meilleure productivité individuelle car les télétravailleurs se focalisent avant tout sur les résultats. Autre intérêt : réduire les déplacements et diminuer le stress.
+On estime que grâce au développement des technologies, 55 % des salariés qui travaillent aujourd’hui devant un écran pourraient devenir des télétravailleurs. Les avantages ? Une meilleure productivité individuelle car les télétravailleurs se focalisent avant tout sur les résultats. Autre intérêt : réduire les déplacements et diminuer le stress.
 
-C’est le cas d’Emmanuel Denner, 40 ans, directeur d’une ligne de produits dans une grande entreprise. « Les jeudis et les vendredis, je suis à mon bureau… mais à la maison. J’économise 70 kilomètres de trajets par jour. Cette solution apporte confort et plaisir, et cela se ressent dans ==la qualité du travail== ».
+C’est le cas d’Emmanuel Denner, 40 ans, directeur d’une ligne de produits dans une grande entreprise. « Les jeudis et les vendredis, je suis à mon bureau… mais à la maison. J’économise 70 kilomètres de trajets par jour. Cette solution apporte confort et plaisir, et cela se ressent dans la qualité du travail ».
 
-==Mais le principal frein== au développement du télétravail se rencontre dans l’esprit du ==management traditionnel==. Le chef d’entreprise aime bien ==avoir l’œil sur ses salariés== et ceux-ci ont également besoin de se sentir intégrés à une équipe.
+==Mais le principal frein au développement du télétravail se rencontre dans l’esprit du management traditionnel.== ==Le chef d’entreprise aime bien avoir l’œil sur ses salariés== et ==ceux-ci ont également besoin de se sentir intégrés à une équipe==.
 
 **Question 35.** Selon ce texte, qu’est-ce qui empêche le développement du télétravail ?
 
@@ -408,9 +408,9 @@ But the main barrier to the spread of remote work lies in the mindset of traditi
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Souvent critiquée pour la qualité de son service, la société berlinoise des transports en commun ==a fait parler d’elle==, en proposant ==500 paires== de « ==chaussures-billets== » aux couleurs des banquettes du métro berlinois. Vendues 180 euros, ces baskets incluent un abonnement annuel métro – bus – tram (==hors trains de banlieue==), contre 761 euros pour un forfait classique.
+Souvent critiquée pour la qualité de son service, ==la société berlinoise des transports en commun a fait parler d’elle, en proposant 500 paires de « chaussures-billets »== ==aux couleurs des banquettes du métro berlinois==. Vendues 180 euros, ces baskets incluent un abonnement annuel métro – bus – tram (==hors trains de banlieue==), contre 761 euros pour un forfait classique.
 
-Les consommateurs séduits par ce concept commercial qui permet de voyager presque gratuitement sur une partie du réseau ont formé ==une longue file d’attente==. Certains ont même tenté de revendre en ligne leur paire « collector », à un tarif de base quintuplé.
+Les consommateurs séduits par ce concept commercial qui permet de voyager presque gratuitement sur une partie du réseau ont formé une longue file d’attente. ==Certains ont même tenté de revendre en ligne leur paire « collector »==, à un tarif de base quintuplé.
 
 D’après lexpress.fr
 
@@ -480,9 +480,9 @@ Adapted from lexpress.fr
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Une surenchère médiatique accable le tourisme : d’activité sympathique, il devient une cible à abattre. ==Pourtant==, depuis la généralisation des congés payés, le tourisme représente une expression positive de la société de consommation. Il a permis à des millions de personnes de visiter d’autres territoires.
+Une surenchère médiatique accable le tourisme : d’activité sympathique, il devient une cible à abattre. Pourtant, depuis la généralisation des congés payés, le tourisme représente une expression positive de la société de consommation. Il a permis à des millions de personnes de visiter d’autres territoires.
 
-Il n’y a pas de « surtourisme ». Il n’y a que des personnes qui ne savent pas gérer les équilibres de leurs territoires. ==La cause== ? ==L’appât du gain==. ==Tous les maillons== de la chaîne sont concernés : élus qui votent des plans de développement massifs, professionnels qui veulent ==leur part du gâteau== sans penser à la saturation, habitants qui profitent de la flambée immobilière pour vendre leur bien ==à prix d’or==.
+Il n’y a pas de « surtourisme ». Il n’y a que ==des personnes qui ne savent pas gérer les équilibres de leurs territoires.== ==La cause ? L’appât du gain.== Tous les maillons de la chaîne sont concernés : élus qui votent des plans de développement massifs, ==professionnels qui veulent leur part du gâteau sans penser à la saturation==, ==habitants qui profitent de la flambée immobilière pour vendre leur bien à prix d’or==.
 
 D’après lemonde.fr
 
@@ -551,9 +551,9 @@ Adapted from lemonde.fr
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les additifs et conservateurs, ces poudres de perlimpinpin, rendent appétissant un produit médiocre ==afin de mieux le vendre==. C’est le cas des colorants si la préparation est terne, des exhausteurs de goût de type glutamate si elle est fade, des agents de texture si elle est sans consistance, ou des arômes si elle est insipide ou a carrément mauvais goût.
+Les additifs et conservateurs, ces poudres de perlimpinpin, ==rendent appétissant un produit médiocre afin de mieux le vendre==. C’est le cas des colorants si la préparation est terne, des exhausteurs de goût de type glutamate si elle est fade, des agents de texture si elle est sans consistance, ou des arômes si elle est insipide ou a carrément mauvais goût.
 
-==On vous dit que== les conservateurs ou antioxydants (sorbates, nitrites, sulfites…) servent à vous protéger de possibles intoxications bactériennes, ==mais ils servent surtout== à ==prolonger les dates limites== de consommation, afin de laisser plus de temps aux industriels et aux supermarchés pour ==commercialiser== leur marchandise.
+==On vous dit que les conservateurs ou antioxydants (sorbates, nitrites, sulfites…) servent à vous protéger de possibles intoxications bactériennes==, ==mais ils servent surtout à prolonger les dates limites de consommation, afin de laisser plus de temps aux industriels et aux supermarchés pour commercialiser leur marchandise==.
 
 **Question 32.** Que critique cet article ?
 
@@ -619,9 +619,9 @@ You’re told that preservatives or antioxidants (sorbates, nitrites, sulphites 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Deux petites saisons== et puis s’en vont. Sur les plates-formes de streaming vidéo par abonnement, les séries ont beau être reines, elles n’en sont pas moins soumises à rude concurrence. Et leur durée de vie peut se révéler bien plus courte que sur les chaînes traditionnelles.
+==Deux petites saisons et puis s’en vont==. Sur les plates-formes de streaming vidéo par abonnement, les séries ont beau être reines, elles n’en sont pas moins soumises à rude concurrence. Et ==leur durée de vie peut se révéler bien plus courte que sur les chaînes traditionnelles==.
 
-Cette stratégie ==ne doit rien au hasard==. Dans leur objectif de conquête de ==nouveaux abonnés==, les plates-formes accordent en effet ==plus de vertus à la nouveauté qu’à la longévité==. ==Quitte à décevoir== certains fans qui payent un service de streaming spécialisé dont le baromètre de satisfaction devrait en théorie être plus important que celui de l’audimat.
+Cette stratégie ne doit rien au hasard. ==Dans leur objectif de conquête de nouveaux abonnés, les plates-formes accordent en effet plus de vertus à la nouveauté qu’à la longévité==. Quitte à décevoir certains fans qui payent un service de streaming spécialisé dont le baromètre de satisfaction devrait en théorie être plus important que celui de l’audimat.
 
 D’après lemonde.fr
 
@@ -658,7 +658,7 @@ Adapted from lemonde.fr
 
 **B.** The strategy is explained in terms of attracting subscribers. The writer gives no evidence that better service quality is the deciding factor.
 
-**C.** Platforms give *plus de vertus à la nouveauté qu’à la longévité*. To keep offering something new, they let series go after *deux petites saisons*. **Regularly replacing shows takes priority over keeping them running.**
+**C.** *Deux petites saisons et puis s’en vont* sums up the pattern: a show can disappear after just two seasons. To attract new subscribers, platforms value *la nouveauté* more than *la longévité*. **They prefer to replace shows regularly rather than keep the same series running.**
 
 **D.** *Devrait en théorie* means satisfaction ought to matter. *Quitte à décevoir* shows that the platforms are actually prepared to disappoint existing fans.
 
@@ -690,7 +690,7 @@ Adapted from lemonde.fr
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-J’ai beau être un styliste très reconnu, ==je ne dirai jamais que j’ai créé la robe parfaite== ! Je n’aime pas la perfection, ni les gens parfaits. ==Je hais que l’on me dise : « Oui, tout va très bien== ! », ==alors qu’il y a des==…
+J’ai beau être un styliste très reconnu, ==je ne dirai jamais que j’ai créé la robe parfaite== ! ==Je n’aime pas la perfection, ni les gens parfaits==. ==Je hais que l’on me dise : « Oui, tout va très bien ! »==, alors qu’il y a des…
 
 **Question 30.** Comment le styliste interprète le mot « non » ?
 
@@ -723,7 +723,7 @@ Well-known designer though I am, I’ll never say I’ve created the perfect dre
 
 **C.** He gives no example of a negative comment secretly expressing approval. The only quoted praise is an outright “yes.”
 
-**D.** The designer says *Je hais que l’on me dise : « Oui, tout va très bien ! »* because blanket praise gives him nothing to improve. A “no” could point him toward **something to change or do better**. That’s why D fits, but the excerpt ends at *alors qu’il y a des…* before he says how he reacts to a “no.”
+**D.** The designer hates hearing *Oui, tout va très bien !* because he never thinks a dress is perfect. **A “no” might prompt him to go back and improve the design.** That’s a plausible inference, but the excerpt breaks off before he explains what “no” means to him.
 
 </details>
 
@@ -752,9 +752,9 @@ Well-known designer though I am, I’ll never say I’ve created the perfect dre
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Au sein du groupe des 16 — un rassemblement regroupant syndicats enseignants et représentants de parents d’élèves — l’idée d’==une journée de grève n’a pas fait l’unanimité==. Même si la dernière mobilisation a été bonne, les enseignants regardent désormais à deux fois dans leur portefeuille, avant de ==sacrifier une journée de salaire==. « On a la crainte de ne ==pas être assez nombreux== », reconnaît le co-secrétaire général du Syndicat national des enseignements du second degré.
+Au sein du groupe des 16 — un rassemblement regroupant syndicats enseignants et représentants de parents d’élèves — l’idée d’==une journée de grève n’a pas fait l’unanimité==. Même si la dernière mobilisation a été bonne, les enseignants regardent désormais à deux fois dans leur portefeuille, avant de ==sacrifier une journée de salaire==. « ==On a la crainte de ne pas être assez nombreux== », reconnaît le co-secrétaire général du Syndicat national des enseignements du second degré.
 
-Résultat, ==une autre forme d’action est à l’étude== comme « Les jeudis de l’éducation » : un rendez-vous ==hebdomadaire== qui associerait familles et enseignants autour d’une réflexion sur le devenir de l’école.
+Résultat, ==une autre forme d’action est à l’étude== comme « Les jeudis de l’éducation » : ==un rendez-vous hebdomadaire qui associerait familles et enseignants== autour d’une réflexion sur le devenir de l’école.
 
 **Question 29.** Sur quoi les avis de ces acteurs de l’éducation diffèrent-ils ?
 
@@ -822,9 +822,9 @@ As a result, another form of action is under consideration, such as “Education
 
 DRAGONS CHINOIS À PARIS
 
-C’est avec enthousiasme que le départ des festivités pour célébrer ==le Nouvel An chinois== a été donné ==hier à 14 h 30== sur la place de l’Hôtel de Ville. Devant une foule joyeuse, éclairés par de petites lumières rouges, les dragons et les tigres ont commencé ==leur danse== rythmée par ==les tambours==.
+C’est avec enthousiasme que le départ des ==festivités pour célébrer le Nouvel An chinois== a été donné hier à 14 h 30 ==sur la place de l’Hôtel de Ville==. Devant une foule joyeuse, éclairés par de petites lumières rouges, ==les dragons et les tigres ont commencé leur danse rythmée par les tambours==.
 
-Si vous avez manqué ==ce défilé coloré==, vous pourrez toujours vous rattraper aujourd’hui car il y en a un autre de prévu à 11 h 30 ==au métro Belleville==.
+Si vous avez manqué ==ce défilé coloré==, vous pourrez toujours vous rattraper aujourd’hui car il y en a un autre de prévu à 11 h 30 au métro Belleville.
 
 D’après Le Parisien
 
@@ -896,9 +896,9 @@ Adapted from Le Parisien
 
 CACHE-CACHE GÉANT
 
-Un magasin de meubles, membre d’une chaîne bien connue, a dû faire intervenir la police dans ses rayons pour ==interrompre== une partie de cache-cache ==lancée via les réseaux sociaux== et intéressant plusieurs milliers de personnes.
+Un magasin de meubles, membre d’une chaîne bien connue, a dû ==faire intervenir la police dans ses rayons pour interrompre une partie de cache-cache lancée via les réseaux sociaux== et intéressant plusieurs milliers de personnes.
 
-Ironie de l’histoire, c’est pourtant ==la chaîne elle-même== qui ==avait lancé la mode== en proposant des jeux dans certains de ses magasins. 500 personnes y avaient alors participé. Un succès qui avait donné des idées et conduit à de nombreux autres événements du même genre un peu partout en Europe, ==sans l’autorisation de la firme==.
+Ironie de l’histoire, ==c’est pourtant la chaîne elle-même qui avait lancé la mode en proposant des jeux dans certains de ses magasins==. 500 personnes y avaient alors participé. Un succès qui avait donné des idées et conduit à ==de nombreux autres événements du même genre un peu partout en Europe, sans l’autorisation de la firme==.
 
 **Question 27.** De quoi est-il question dans cet article ?
 
@@ -967,7 +967,7 @@ Ironically, it was the chain itself that had started the craze by offering games
 
 Le rapport de l’Agence internationale de l’énergie se concentre sur les données de la dernière conférence climatique. Il contient une information intéressante : d’après l’agence, ==les réserves mondiales de gaz sont plus importantes que prévu==.
 
-Le marché mondial serait même sous la menace d’==un excédent massif==, en raison de ==l’essor de la production== américaine et d’==une chute de la demande== liée à la crise.
+Le marché mondial serait même sous la menace d’==un excédent massif, en raison de l’essor de la production américaine et d’une chute de la demande liée à la crise==.
 
 **Question 26.** Qu’a révélé le rapport de l’Agence internationale de l’énergie ?
 
@@ -1035,9 +1035,9 @@ The world market could even face a massive surplus because of the boom in US pro
 
 Une AMAP*, un magasin de producteurs ou une cueillette à la ferme : les circuits courts gagnent du terrain et ils s’étendent sur tout le territoire. Ils touchent désormais toutes les couches de la population, jeunes, retraités, urbains et ruraux.
 
-Les raisons de ce succès sont diverses. ==D’une part==, ==les consommateurs== sont en quête de qualité et de transparence quant à l’origine des produits. Ils sont aussi ==conscients des difficultés que connaissent les agriculteurs== et ont compris que, ==grâce à leurs achats==, ils pouvaient ==défendre l’économie locale==.
+Les raisons de ce succès sont diverses. D’une part, ==les consommateurs sont en quête de qualité et de transparence quant à l’origine des produits.== ==Ils sont aussi conscients des difficultés que connaissent les agriculteurs et ont compris que, grâce à leurs achats, ils pouvaient défendre l’économie locale.==
 
-==D’autre part==, les producteurs cherchent de nouveaux débouchés et un contact approfondi avec les clients. Il s’agit donc d’une tendance qui répond aux attentes des uns et des autres.
+D’autre part, les producteurs cherchent de nouveaux débouchés et un contact approfondi avec les clients. Il s’agit donc d’une tendance qui répond aux attentes des uns et des autres.
 
 *AMAP : association pour le maintien d’une agriculture paysanne
 
@@ -1112,9 +1112,9 @@ Adapted from Essentiel santé magazine
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Cherchant à ==promouvoir les acteurs nationaux== de l’ameublement, du design et de la décoration d’intérieur, le site .....fr présente à ses clients, sur la boutique en ligne, des produits variés : mobilier et outils pour le jardin, tables basses, papiers peints, linge de maison…, ==tous fabriqués en France==.
+==Cherchant à promouvoir les acteurs nationaux de l’ameublement, du design et de la décoration d’intérieur==, le site .....fr présente à ses clients, sur la boutique en ligne, des produits variés : mobilier et outils pour le jardin, tables basses, papiers peints, linge de maison…, ==tous fabriqués en France==.
 
-Mieux encore, la livraison se fait ==directement du fabricant au client==. Ce choix permet de diminuer l’impact environnemental en supprimant ==plusieurs intermédiaires== tout en accordant aux enseignes la possibilité de réaliser des marges plus intéressantes. Ce site « 100 % made in France » collabore aujourd’hui sur ==une centaine de marques==.
+Mieux encore, ==la livraison se fait directement du fabricant au client==. Ce choix permet de diminuer l’impact environnemental en supprimant plusieurs intermédiaires tout en accordant aux enseignes la possibilité de réaliser des marges plus intéressantes. Ce site « 100 % made in France » collabore aujourd’hui sur une centaine de marques.
 
 **Question 24.** Qu’apprend-on à propos de ce site ?
 
@@ -1179,9 +1179,9 @@ Better still, orders go straight from the manufacturer to the customer. By cutti
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La profession de marionnettiste a bien changé. « C’est un métier qui a beaucoup évolué et qui est devenu un art du théâtre ==à part entière== », explique Lucile Bodson, directrice de l’École supérieure des arts de la marionnette (ESNAM).
+La profession de marionnettiste a bien changé. « C’est un métier qui a beaucoup évolué et qui est devenu un art du théâtre à part entière », explique Lucile Bodson, directrice de l’École supérieure des arts de la marionnette (ESNAM).
 
-Et parce que la profession et la technique ont progressé, l’école propose ==un cursus pluridisciplinaire== original. « La formation inclut ==non seulement les arts plastiques== et la construction de marionnettes, ==le jeu dramatique== et la manipulation ==mais aussi== le travail sur la compréhension de ==la dramaturgie==, ==la réalisation de synopsis==, le rapport au corps et à l’espace ainsi que sur l’image », précise la directrice de l’ESNAM.
+Et parce que la profession et la technique ont progressé, ==l’école propose un cursus pluridisciplinaire original.== « La formation inclut ==non seulement les arts plastiques et la construction de marionnettes, le jeu dramatique et la manipulation== ==mais aussi le travail sur la compréhension de la dramaturgie, la réalisation de synopsis==, le rapport au corps et à l’espace ainsi que sur l’image », précise la directrice de l’ESNAM.
 
 **Question 23.** Quelle est la particularité de cette école ?
 
@@ -1247,9 +1247,9 @@ As the profession and its techniques have progressed, the school has developed a
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le smartphone participe à l’entretien d’un lien pathologique de plus en plus répandu, ==le désir de mainmise== des parents sur les adolescents. La crise d’adolescence confronte les parents ==au désir d’autonomie== de l’adolescent, et les oblige à faire le deuil de leur position de parent. Cela suppose qu’ils ==lâchent prise== et fassent confiance à leur enfant.
+==Le smartphone participe à l’entretien d’un lien pathologique de plus en plus répandu, le désir de mainmise des parents sur les adolescents.== La crise d’adolescence confronte les parents au désir d’autonomie de l’adolescent, et les oblige à faire le deuil de leur position de parent. Cela suppose qu’ils lâchent prise et fassent confiance à leur enfant.
 
-Mais de plus en plus de parents souhaitent que leur ado ==reste à la maison==. Le smartphone, qui permet de rester en lien ==avec ses copains==, ==arrange donc les parents==.
+==Mais de plus en plus de parents souhaitent que leur ado reste à la maison.== ==Le smartphone, qui permet de rester en lien avec ses copains, arrange donc les parents.==
 
 D’après lexpress.fr
 
@@ -1318,9 +1318,9 @@ Adapted from lexpress.fr
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les consommateurs du passé acceptaient de manger de la viande en se souvenant que derrière il y avait un animal. Aujourd’hui, on achète du poisson, mais on ne veut pas voir ==les yeux et les arêtes==. On veut ==un bifteck anonyme==. Si l’on nous dit que derrière le steak il y avait une génisse de 18 mois, ==ça nous coupe l’appétit==. Il s’agit de la consommation d’une viande qui n’a plus aucune référence à l’animal.
+Les consommateurs du passé acceptaient de manger de la viande en se souvenant que derrière il y avait un animal. Aujourd’hui, on achète du poisson, mais on ne veut pas voir les yeux et les arêtes. On veut un bifteck anonyme. Si l’on nous dit que derrière le steak il y avait une génisse de 18 mois, ça nous coupe l’appétit. Il s’agit de la consommation d’une viande qui n’a plus aucune référence à l’animal.
 
-En fait, ==on ne veut pas savoir== ce que l’on mange, ==bien qu’en même temps==, on veuille ==être sûr de ce que l’on mange==.
+En fait, ==on ne veut pas savoir ce que l’on mange, bien qu’en même temps, on veuille être sûr de ce que l’on mange==.
 
 **Question 21.** Quel est le paradoxe évoqué à propos des consommateurs ?
 
@@ -1385,9 +1385,9 @@ In fact, we don’t want to know what we’re eating, even though at the very sa
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-En Provence et sur la Côte d’Azur, les campagnes sont jalonnées d’oliviers, d’orangers et autres pruniers dont les fruits ==ne sont jamais ramassés==. À Grasse, l’association d’insertion Renouer a eu l’excellente idée de valoriser ces denrées pour s’autofinancer.
+En Provence et sur la Côte d’Azur, les campagnes sont jalonnées d’oliviers, d’orangers et autres pruniers dont les fruits ne sont jamais ramassés. À Grasse, l’association d’insertion Renouer a eu l’excellente idée de valoriser ces denrées pour s’autofinancer.
 
-Depuis 2012, la structure intervient dans ==les vergers de particuliers== via des cueillettes dites solidaires. « Nous répertorions des parcelles ==laissées en friche== et nous proposons ==aux propriétaires de ramasser les fruits à leur place== », précise Sophie Allain, bénévole qui coordonne l’opération.
+Depuis 2012, ==la structure intervient dans les vergers de particuliers via des cueillettes dites solidaires.== « Nous répertorions des parcelles laissées en friche et ==nous proposons aux propriétaires de ramasser les fruits à leur place== », précise Sophie Allain, bénévole qui coordonne l’opération.
 
 Tous les ans, l’action mobilise entre 10 et 15 employés en insertion ainsi que des citoyens séduits par la dimension à la fois sociale et écologique de l’initiative.
 
@@ -1457,9 +1457,9 @@ Every year it brings together between ten and fifteen employees on a work integr
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Il y a quelque chose de rare dans « Normandie nue » : ce film est ==résolument léger, tout en ayant du fond==. À travers une histoire qui sert de fil conducteur ==cocasse et insolite== — celle d’un artiste américain qui veut photographier des paysans dévêtus —, « Normandie nue » aborde ==la crise des éleveurs== avec beaucoup d’humanité, notamment grâce au maire du village qui voit dans la venue du photographe l’occasion de faire valoir sa cause aux yeux de la planète.
+Il y a quelque chose de rare dans « Normandie nue » : ==ce film est résolument léger, tout en ayant du fond.== À travers une histoire qui sert de fil conducteur cocasse et insolite — celle d’un artiste américain qui veut photographier des paysans dévêtus —, ==« Normandie nue » aborde la crise des éleveurs avec beaucoup d’humanité==, notamment grâce au maire du village qui voit dans la venue du photographe l’occasion de faire valoir sa cause aux yeux de la planète.
 
-Parfois un peu maladroite, ==cette comédie amuse== en caricaturant gentiment les médias, les artistes et les bobos parisiens en mal de verdure.
+Parfois un peu maladroite, ==cette comédie amuse en caricaturant gentiment== les médias, les artistes et les bobos parisiens en mal de verdure.
 
 **Question 19.** Quelle est l’opinion du journaliste sur « Normandie nue » ?
 
@@ -1533,7 +1533,7 @@ France 2
 
 Film de Marcel Pagnol (1937) d’après le roman de Jean Giono.
 
-==Un village abandonné== en Haute Provence ==reprend vie grâce à l’arrivée d’une femme== qui ==se lie d’amitié== avec ==l’un des derniers habitants== du lieu.
+==Un village abandonné en Haute Provence reprend vie grâce à l’arrivée d’une femme== ==qui se lie d’amitié avec l’un des derniers habitants du lieu==.
 
 **Question 18.** De quoi parle le film « Regain » de Marcel Pagnol ?
 
@@ -1603,9 +1603,9 @@ A deserted village in Haute Provence comes back to life thanks to the arrival of
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Pour bien profiter de vos vacances, ==oubliez vos courriels professionnels==. Mais comment éviter de lire ses messages sans se retrouver avec une boîte pleine à son retour ? Il est nécessaire de préparer en amont son départ en vacances : laisser sur votre boîte un message qui ==précise vos dates d’absence==. Cette solution toute simple ==réduira le nombre de messages== que vous recevrez chaque jour.
+==Pour bien profiter de vos vacances, oubliez vos courriels professionnels.== Mais comment éviter de lire ses messages sans se retrouver avec une boîte pleine à son retour ? Il est nécessaire de préparer en amont son départ en vacances : laisser sur votre boîte un message qui précise vos dates d’absence. Cette solution toute simple réduira le nombre de messages que vous recevrez chaque jour.
 
-Quant à l’angoisse de retrouver au bureau une boîte chargée de centaines de courriels, sachez que ==si vous rentrez reposé==, parcourir les mille qui vous attendent ==ne vous semblera pas un défi insurmontable==.
+Quant à l’angoisse de retrouver au bureau une boîte chargée de centaines de courriels, sachez que ==si vous rentrez reposé, parcourir les mille qui vous attendent ne vous semblera pas un défi insurmontable==.
 
 **Question 17.** Que met en avant cet article ?
 
@@ -1671,7 +1671,7 @@ As for the worry of finding hundreds of emails in your inbox back at work, remem
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-À partir d’expériences menées dans les années 1970 à New York, des municipalités ont décidé de mettre ==de plus en plus d’espaces urbains à la disposition des habitants==. Dans certaines villes, on délivre ==des permis de végétaliser== aux personnes désireuses de ==faire pousser== ce que bon leur semble dans leur quartier, avec pour seul impératif de s’engager à utiliser ==des espèces locales== et des plantes susceptibles d’==attirer les abeilles==, sans employer ni insecticides ni pesticides.
+À partir d’expériences menées dans les années 1970 à New York, ==des municipalités ont décidé de mettre de plus en plus d’espaces urbains à la disposition des habitants.== Dans certaines villes, ==on délivre des permis de végétaliser aux personnes désireuses de faire pousser ce que bon leur semble dans leur quartier==, ==avec pour seul impératif de s’engager à utiliser des espèces locales et des plantes susceptibles d’attirer les abeilles, sans employer ni insecticides ni pesticides==.
 
 Parmi les avantages, on peut citer par exemple l’engazonnement qui limite les nuisances sonores, la spéculation immobilière et le bétonnage excessif.
 
@@ -1741,9 +1741,9 @@ One example of the benefits is that grassing over land limits noise pollution, p
 
 BLOG DE L’ASSOCIATION DE TENNIS MONTRÉAL
 
-Vous aimez le tennis et vous voulez partager votre passion ? ==Votre histoire nous intéresse== ! ==Comment est-ce que vous avez commencé== ? ==Avec qui== est-ce que vous jouez ? Quels sont ==vos sentiments== quand vous gagnez ?
+Vous aimez le tennis et vous voulez partager votre passion ? ==Votre histoire nous intéresse !== ==Comment est-ce que vous avez commencé ?== Avec qui est-ce que vous jouez ? ==Quels sont vos sentiments quand vous gagnez ?==
 
-Envoyez-nous ==votre article== avant le 15 juin.
+==Envoyez-nous votre article== avant le 15 juin.
 
 **Question 15.** Que propose ce blog ?
 
@@ -1809,7 +1809,7 @@ Send us your article before June 15.
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Le week-end prochain==, l’école de musique ==ouvre ses portes== aux habitants de la ville et des environs. Venez ==rencontrer nos professeurs==. ==Essayez de jouer== de la guitare, de la trompette, du piano ou d’==un autre instrument== que vous aimez !
+Le week-end prochain, l’école de musique ouvre ses portes aux habitants de la ville et des environs. Venez rencontrer nos professeurs. ==Essayez de jouer de la guitare, de la trompette, du piano ou d’un autre instrument que vous aimez !==
 
 Informations au 02 97 86 87 88.
 
@@ -1879,7 +1879,7 @@ Vous toussez ?
 
 Suivez les conseils de votre pharmacien.
 
-La toux peut être aggravée par votre environnement : la pollution, le pollen, un air sec, des changements de température… ==Pour vous protéger== : ==gardez votre gorge au chaud quand il fait froid==, aérez votre chambre, mettez quelques feuilles de menthe ==dans vos paquets de mouchoirs== et évitez de faire du sport ==dans les endroits pollués== et où il y a de la fumée.
+La toux peut être aggravée par votre environnement : la pollution, le pollen, un air sec, des changements de température… Pour vous protéger : ==gardez votre gorge au chaud quand il fait froid==, aérez votre chambre, ==mettez quelques feuilles de menthe dans vos paquets de mouchoirs== et ==évitez de faire du sport dans les endroits pollués et où il y a de la fumée==.
 
 Et si vous toussez beaucoup, consultez votre médecin.
 
@@ -1952,9 +1952,9 @@ And if you cough a lot, see your doctor.
 
 CHERS CLIENTS,
 
-Votre supermarché vous accueille ==depuis 60 ANS==. Le propriétaire et son équipe vous invitent à ==une semaine de festivités==.
+==Votre supermarché vous accueille depuis 60 ANS.== Le propriétaire et son équipe vous invitent à ==une semaine de festivités==.
 
-==À partir du 10 août==, plus de 1 000 OFFRES EXCEPTIONNELLES et ==des réductions JUSQU’À 50 %== sur les articles vous attendent.
+À partir du 10 août, plus de 1 000 OFFRES EXCEPTIONNELLES et des réductions JUSQU’À 50 % sur les articles vous attendent.
 
 **Question 12.** Qu’est-ce qu’on fête ?
 
@@ -2020,9 +2020,9 @@ Starting August 10, more than 1,000 SPECIAL OFFERS and discounts of UP TO 50% on
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Vous souhaitez vivre une expérience qui sort de l’ordinaire ? ==Réservez une nuit== dans l’une de ==nos maisons dans les arbres== !
+Vous souhaitez vivre une expérience qui sort de l’ordinaire ? ==Réservez une nuit dans l’une de nos maisons dans les arbres !==
 
-==Intérieur confortable==, ==sensation d’aventure==, ==réveil aux bruits de la nature==, tout est prévu pour un séjour inoubliable !
+Intérieur confortable, sensation d’aventure, ==réveil aux bruits de la nature==, tout est prévu pour un séjour inoubliable !
 
 **Question 11.** Qu’est-ce que cette annonce propose ?
 
@@ -2088,9 +2088,9 @@ A comfortable interior, a sense of adventure, waking up to the sounds of nature:
 
 Vous mangez italien, dansez le flamenco ou apprenez le suédois ?
 
-==Partagez vos prises de vue== (==portraits, paysages==, etc.) qui montrent que l’Europe fait partie de votre vie. Participez au concours « ==Europe en images== ».
+==Partagez vos prises de vue (portraits, paysages, etc.) qui montrent que l’Europe fait partie de votre vie.== Participez au concours « Europe en images ».
 
-==À gagner== : un séjour à Bruxelles ou un atelier cuisine.
+==À gagner : un séjour à Bruxelles ou un atelier cuisine.==
 
 **Question 10.** Que propose ce concours ?
 
@@ -2160,7 +2160,7 @@ De : Jean.Roussel@epicesexotiques.com
 
 À : georges.Rouault@epicesexotiques.com
 
-Georges, ==je reste à Montélimar une semaine de plus== parce que ==les ventes sur les marchés sont très bonnes==. Est-ce que ==tu peux rencontrer== les gens des magasins Biotopia ==à ma place== ? ==Appelle-moi== si tu as besoin.
+Georges, ==je reste à Montélimar une semaine de plus parce que les ventes sur les marchés sont très bonnes.== Est-ce que ==tu peux rencontrer les gens des magasins Biotopia à ma place== ? ==Appelle-moi si tu as besoin==.
 
 Jean
 
@@ -2230,7 +2230,7 @@ Jean
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Votre bibliothèque== vous invite à ==venir écouter une sélection de CD à l’occasion du festival== de musique « Le printemps du Jazz » qui commence ==le mois prochain== dans tout le département.
+==Votre bibliothèque vous invite à venir écouter une sélection de CD à l’occasion du festival de musique « Le printemps du Jazz »== qui commence le mois prochain dans tout le département.
 
 **Question 8.** Que propose la bibliothèque ?
 
@@ -2292,11 +2292,11 @@ Your library invites you to come and listen to a selection of CDs to mark the �
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Dimanche 21 mai, venez faire connaissance avec ==les habitants du quartier== !
+Dimanche 21 mai, ==venez faire connaissance avec les habitants du quartier== !
 
-L’association « Immeubles en fête » vous donne rendez-vous ==vers midi==. ==Apportez un plat== et ==une boisson== et ==partageons-les ensemble== !
+L’association « Immeubles en fête » vous donne rendez-vous ==vers midi==. ==Apportez un plat et une boisson et partageons-les ensemble !==
 
-Animation : tennis de table ==à 15 h==, place de la Victoire.
+Animation : tennis de table à 15 h, place de la Victoire.
 
 **Question 7.** Qu’est-ce que l’association « Immeubles en fête » propose ?
 
@@ -2368,7 +2368,7 @@ Cadre exceptionnel
 
 ==Location de salles de 35 à 400 personnes==
 
-==Services personnalisés== pour ==mariages==, ==baptêmes et séminaires==.
+==Services personnalisés pour mariages, baptêmes et séminaires.==
 
 04 66 81 25 24 MOULIN DU LAC
 
@@ -2508,9 +2508,9 @@ Ariane.
 <details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-==Salut Alex==,
+Salut Alex,
 
-==Pourrais-tu m’emmener== à la fête de Lina ==demain soir== ? Ma voiture est ==en panne== et ==c’est moi qui ai son cadeau== d’anniversaire.
+==Pourrais-tu m’emmener à la fête de Lina demain soir== ? ==Ma voiture est en panne== et c’est moi qui ai son cadeau d’anniversaire.
 
 À demain
 
@@ -2583,9 +2583,9 @@ Elsa
 
 Madame, Monsieur,
 
-==Vous êtes convoqués== à l’école ==avec votre fils, Paul Lemaire==, ==inscrit en 6ᵉ B==, le jeudi 13 janvier à 10 h, bureau 8.
+Vous êtes convoqués à l’école ==avec votre fils, Paul Lemaire, inscrit en 6ᵉ B==, le jeudi 13 janvier à 10 h, bureau 8.
 
-Merci de vous présenter ==au secrétariat== du directeur adjoint.
+Merci de vous présenter au secrétariat du directeur adjoint.
 
 **Question 3.** Qui est Paul Lemaire ?
 
@@ -2653,7 +2653,7 @@ Please report to the deputy principal’s office.
 
 Cédric,
 
-Ta mère et moi ==rentrons tard== ce soir. Ton repas est dans le réfrigérateur, ==je t’ai fait== du poulet avec des légumes. ==Avant de te coucher==, ==n’oublie pas== de ==sortir le chien== et de ==lui donner à manger== !
+Ta mère et moi rentrons tard ce soir. ==Ton repas est dans le réfrigérateur, je t’ai fait du poulet avec des légumes.== ==Avant de te coucher, n’oublie pas de sortir le chien et de lui donner à manger !==
 
 Bonne soirée,
 
@@ -2725,9 +2725,9 @@ Dad
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Vous partez en vacances== et ==vous cherchez quelqu’un pour s’occuper de votre chien== ?
+==Vous partez en vacances et vous cherchez quelqu’un pour s’occuper de votre chien ?==
 
-==Je suis la personne idéale== ! ==Je suis étudiant== et j’habite dans ==une maison avec un jardin==. Je serai heureux de vous rencontrer pour en parler, prenez contact avec moi :
+==Je suis la personne idéale !== Je suis étudiant et j’habite dans une maison avec un jardin. Je serai heureux de vous rencontrer pour en parler, prenez contact avec moi :
 
 mikael.normand@lavilla.fr
 

@@ -66,9 +66,9 @@ Compare Q35, Q37 and Q39. What do people already know about Cézanne? What did t
 
 Pluie d’enfer
 
-Pièce de théâtre de K. Huff. Un face-à-face entre deux flics, deux hommes forts, durs mais terriblement humains, dont les destins vont basculer. Ce qui ==fait courir les foules==, ce sont les deux acteurs : O. Marchal et B. Wolkowitch.
+Pièce de théâtre de K. Huff. Un face-à-face entre deux flics, deux hommes forts, durs mais terriblement humains, dont les destins vont basculer. Ce qui fait courir les foules, ce sont les deux acteurs : O. Marchal et B. Wolkowitch.
 
-La pièce est ==habilement stylisée==, ne joue jamais les effets réalistes : plateau noir, pluie monotone en fond sonore qui s’inscrit dans l’atmosphère d’un monde [violent]. Sans doute ==cette tension== fait-elle la force de Pluie d’enfer et son intense pouvoir d’attraction. ==Cependant==, ==l’interprétation sur scène n’atteint jamais== la présence fascinante des deux personnages fictifs de l’œuvre dramatique.
+La pièce est habilement stylisée, ne joue jamais les effets réalistes : plateau noir, pluie monotone en fond sonore qui s’inscrit dans l’atmosphère d’un monde [violent]. Sans doute cette tension fait-elle la force de Pluie d’enfer et son intense pouvoir d’attraction. ==Cependant, l’interprétation sur scène n’atteint jamais la présence fascinante des deux personnages fictifs de l’œuvre dramatique==.
 
 **Question 39.** Pour ce journaliste, quel est le point négatif de cette pièce ?
 
@@ -136,7 +136,7 @@ The production is skilfully stylized and never goes for realistic effects: a bla
 
 C’est au milieu des populations françaises du Canada que s’est développée, au dix-neuvième siècle, la littérature québécoise. Une littérature porte nécessairement l’empreinte de l’esprit qui l’a faite : l’esprit canadien-français est évidemment à base de qualités françaises. Cependant, notre esprit a visiblement subi l’influence des conditions nouvelles de vie, historiques, géographiques et sociales.
 
-Bien que ==pendant deux siècles==, les besognes utilitaires aient absorbé ==toutes nos énergies aux dépens de la culture de l’esprit==, ==aujourd’hui== une conscience plus nette de nos déficiences, ==une ambition plus vive== d’accroître notre vie intellectuelle et artistique, un souci plus grand des pouvoirs publics de coopérer avec les initiatives privées ==ont déterminé des progrès==, promesses d’un meilleur avenir.
+Bien que ==pendant deux siècles, les besognes utilitaires aient absorbé toutes nos énergies aux dépens de la culture de l’esprit==, ==aujourd’hui une conscience plus nette de nos déficiences, une ambition plus vive d’accroître notre vie intellectuelle et artistique, un souci plus grand des pouvoirs publics de coopérer avec les initiatives privées ont déterminé des progrès==, promesses d’un meilleur avenir.
 
 **Question 38.** Selon ce spécialiste, qu’est-ce qui caractérise la littérature québécoise contemporaine ?
 
@@ -199,11 +199,11 @@ For two centuries, practical tasks took up all our energy at the expense of inte
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Quand j’ai ouvert ce blog il y a bientôt trois ans, ==je lisais partout== sur Internet que le journalisme professionnel était mort dès lors que chacun pouvait devenir journaliste, au sens de diffuseur d’informations.
+Quand j’ai ouvert ce blog il y a bientôt trois ans, je lisais partout sur Internet que le journalisme professionnel était mort dès lors que chacun pouvait devenir journaliste, au sens de diffuseur d’informations.
 
-Ce point de vue, ==à mon sens erroné==, tend à disparaître. Il disparaît à mesure que ==se dessine== sur Internet ==la différence== entre faits et opinions, ==entre travail professionnel et amateur==, entre capacité à ==aller chercher l’information== et simple possibilité technique de ==la diffuser==.
+==Ce point de vue, à mon sens erroné, tend à disparaître==. Il disparaît à mesure que ==se dessine sur Internet la différence entre faits et opinions, entre travail professionnel et amateur, entre capacité à aller chercher l’information et simple possibilité technique de la diffuser==.
 
-Tout le monde n’est pas devenu journaliste avec Internet, ==en revanche==, nous sommes de plus en plus nombreux à accéder au statut de membres actifs du système médiatique.
+Tout le monde n’est pas devenu journaliste avec Internet, en revanche, nous sommes de plus en plus nombreux à accéder au statut de membres actifs du système médiatique.
 
 **Question 37.** Quelle est l’opinion de cette personne sur l’évolution du métier de journaliste ?
 
@@ -271,11 +271,11 @@ The Internet hasn’t turned everyone into a journalist. On the other hand, more
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Suite à un accident chimique sur un site minier, les pouvoirs publics ont décidé d’obliger les sociétés minières à financer des programmes de recherche et à replanter les surfaces exploitées. Et de fait, les compagnies minières ==jouent très bien le jeu==.
+Suite à un accident chimique sur un site minier, les pouvoirs publics ont décidé d’obliger les sociétés minières à financer des programmes de recherche et à replanter les surfaces exploitées. Et de fait, les compagnies minières jouent très bien le jeu.
 
-Comme ==il serait bien naïf== de penser que leurs dirigeants soient tout à coup ==devenus philanthropes==, il faut chercher la raison de cet intérêt ailleurs. Il se trouve qu’un scientifique, Anthony Van der Hent, ==a prouvé== que des « super-plantes » avaient la faculté d’extraire du sol des métaux économiquement exploitables.
+Comme ==il serait bien naïf de penser que leurs dirigeants soient tout à coup devenus philanthropes==, il faut chercher la raison de cet intérêt ailleurs. Il se trouve qu’un scientifique, Anthony Van der Hent, a prouvé que ==des « super-plantes » avaient la faculté d’extraire du sol des métaux économiquement exploitables==.
 
-C’est donc la possibilité d’allier la régénération de sites industriels à des assurances ==de gains financiers supplémentaires qui motivent== tant les industriels.
+==C’est donc la possibilité d’allier la régénération de sites industriels à des assurances de gains financiers supplémentaires qui motivent tant les industriels==.
 
 **Question 36.** Sur quel point porte le scepticisme du journaliste ?
 
@@ -342,9 +342,9 @@ So what makes these companies so keen is the prospect of combining the restorati
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-On connaît Cézanne ==surtout pour ses paysages==, mais le Musée d’Orsay montre, pour la première fois, ==une partie méconnue== de l’œuvre de l’artisan. On y croisera ainsi ==le visage de son épouse==, seul motif autant étudié par le peintre que la montagne Sainte-Victoire.
+==On connaît Cézanne surtout pour ses paysages==, mais le Musée d’Orsay montre, pour la première fois, ==une partie méconnue de l’œuvre== de l’artisan. On y croisera ainsi ==le visage de son épouse, seul motif autant étudié par le peintre que la montagne Sainte-Victoire==.
 
-Au fil des versions, Hortense Fiquet devient l’objet d’une recherche plastique, de mise en scène et de ==géométrisation des formes==. Mais Cézanne peut aussi avoir ==le pinceau cruel==. Dès ses débuts, les figures de son père et de sa mère sont tourmentées. Lui-même ==se représente== à 27 ans, patibulaire, et le regard injecté de sang.
+Au fil des versions, Hortense Fiquet devient l’objet d’une recherche plastique, de mise en scène et de ==géométrisation des formes==. Mais ==Cézanne peut aussi avoir le pinceau cruel==. Dès ses débuts, ==les figures de son père et de sa mère sont tourmentées==. ==Lui-même se représente à 27 ans, patibulaire, et le regard injecté de sang==.
 
 À la fin de sa vie, Cézanne choisit des anonymes du monde rural. Ses tableaux ne sont alors qu’une autre forme de paysage.
 
@@ -379,7 +379,7 @@ Towards the end of his life, Cézanne chooses unnamed people from the countrysid
 
 **A.** The people named or described are the subjects of the paintings. The text shows how Cézanne portrayed them, not how other artists of his time influenced his work.
 
-**B.** Cézanne studies his wife’s face as intently as a mountain, experiments with geometric shapes and even paints himself with bloodshot eyes. **The exhibition shows his very particular way of painting people.** The faces supply the idea of *portraits* even though the passage never uses that word.
+**B.** Cézanne is known *surtout pour ses paysages*, mainly for landscapes. Here the subjects are faces. He studies his wife’s face as closely as a mountain, experiments with geometric shapes and even paints himself with bloodshot eyes. **The exhibition brings out his distinctive way of painting portraits.**
 
 **C.** Landscapes are what visitors already know him for. Even at the end, when the writer calls the paintings “another kind of landscape,” the subjects are still people from the countryside.
 
@@ -418,11 +418,11 @@ Towards the end of his life, Cézanne chooses unnamed people from the countrysid
 
 L’apprentissage en Europe
 
-==À l’heure actuelle==, l’utilisation des nouvelles technologies de l’information et de la communication (TIC) dans les salles de classe est rare. Les établissements travaillent encore selon ==un modèle ancien de l’éducation==.
+==À l’heure actuelle, l’utilisation des nouvelles technologies de l’information et de la communication (TIC) dans les salles de classe est rare==. ==Les établissements travaillent encore selon un modèle ancien de l’éducation==.
 
 Cela signifie que les établissements n’ont pas pu se détacher d’une structure trop rigide : ils fondent leurs ressources d’enseignement sur des manuels, ont peu recours aux connaissances mises à leur portée grâce à la mondialisation et travaillent au sein d’espaces d’apprentissage très spécifiques.
 
-Les établissements appliquent toujours une philosophie plus caractéristique du XIXe siècle (industriel) que du XXIe siècle (informationnel). L’enseignement se caractérise actuellement par ==des établissements du XIXe siècle== dans lesquels ==des enseignants du XXe siècle== travaillent auprès d’==étudiants du XXIe siècle==.
+Les établissements appliquent toujours une philosophie plus caractéristique du XIXe siècle (industriel) que du XXIe siècle (informationnel). ==L’enseignement se caractérise actuellement par des établissements du XIXe siècle dans lesquels des enseignants du XXe siècle travaillent auprès d’étudiants du XXIe siècle==.
 
 **Question 34.** Que présente l’auteur de l’article ?
 
@@ -495,11 +495,11 @@ Schools still follow a philosophy more typical of the industrial 19th century th
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-En France, entre 200 000 et 500 000 cas de troubles psychiques sont liés au monde du travail. L’apparition de nouvelles méthodes de travail, plus intenses et contraignantes, serait à l’origine de l’augmentation des cas de syndrome d’épuisement professionnel : c’est le mal du siècle et pourtant, ==il n’est pas encore reconnu==.
+En France, entre 200 000 et 500 000 cas de troubles psychiques sont liés au monde du travail. L’apparition de nouvelles méthodes de travail, plus intenses et contraignantes, serait à l’origine de l’augmentation des cas de ==syndrome d’épuisement professionnel : c’est le mal du siècle et pourtant, il n’est pas encore reconnu==.
 
-Les salariés, prisonniers de l’idéologie ambiante, ==s’imaginent== trop souvent, quand ils craquent, qu’==un collègue plus solide== qu’eux aurait été capable de résister. ==Mais cela s’avère faux== la plupart du temps.
+Les salariés, prisonniers de l’idéologie ambiante, s’imaginent trop souvent, quand ils craquent, qu’un collègue plus solide qu’eux aurait été capable de résister. Mais cela s’avère faux la plupart du temps.
 
-==Une reconnaissance de la maladie obligerait les entreprises== à réfléchir à leur fonctionnement et représenterait une réelle mesure d’utilité publique.
+==Une reconnaissance de la maladie obligerait les entreprises à réfléchir à leur fonctionnement et représenterait une réelle mesure d’utilité publique==.
 
 **Question 33.** Quel constat est dressé à propos de ce syndrome ?
 
@@ -568,7 +568,7 @@ Recognizing the illness would force companies to rethink how they operate and wo
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La Commission européenne s’était penchée sur la demande d’adhésion à l’Union de l’Islande moins de deux semaines après la requête, preuve que le pays possédait des atouts indéniables. Jusqu’alors, l’Islande avait été ==peu disposée== à entrer dans l’Union. ==Toutefois==, suite à ==l’effondrement== de ses principaux établissements financiers et à la chute du cours de la couronne, la monnaie islandaise, le pays avait vu dans cette adhésion et dans l’adoption de l’euro ==un moyen de stabiliser son économie==. Pour le président de l’Union, cette volonté d’intégrer l’espace européen renforçait la crédibilité du projet communautaire de l’ancien continent. L’Islande avait fini par retirer sa demande suite à un changement de gouvernement et pour éviter des sujets épineux comme les quotas de pêche.
+La Commission européenne s’était penchée sur la demande d’adhésion à l’Union de l’Islande moins de deux semaines après la requête, preuve que le pays possédait des atouts indéniables. Jusqu’alors, l’Islande avait été peu disposée à entrer dans l’Union. Toutefois, ==suite à l’effondrement de ses principaux établissements financiers et à la chute du cours de la couronne, la monnaie islandaise, le pays avait vu dans cette adhésion et dans l’adoption de l’euro un moyen de stabiliser son économie==. Pour le président de l’Union, cette volonté d’intégrer l’espace européen renforçait la crédibilité du projet communautaire de l’ancien continent. L’Islande avait fini par retirer sa demande suite à un changement de gouvernement et pour éviter des sujets épineux comme les quotas de pêche.
 
 **Question 32.** Selon cet article, pourquoi l’Islande avait-elle souhaité entrer dans l’Union Européenne ?
 
@@ -597,7 +597,7 @@ The European Commission had considered Iceland’s application to join the Union
 
 **A.** No grant or bailout is identified as the intended benefit of membership.
 
-**B.** Bank failures prompted the shift, but stricter bank supervision is not the proposed remedy.
+**B.** The banks’ collapse explains **why Iceland sought a change**, but the proposed way forward is EU membership and the euro. The article does not say that tighter control of banks was the aim of joining.
 
 **C.** The proposal involves switching to the euro, not strengthening the króna itself.
 
@@ -629,7 +629,7 @@ The European Commission had considered Iceland’s application to join the Union
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-« Il faut te le dire en quelle langue ? » Cette question, que des milliers de mères posent à leur enfant lorsqu’elles veulent se faire écouter, est en fait très sensée (comme tout ce que disent les mères). Des travaux scientifiques récents ont en effet démontré une réalité étonnante : nous réfléchissons et prenons des décisions différemment lorsque nous traitons l’information dans une autre langue que notre langue maternelle. Nous comprenons ==tout aussi bien== l’idée ou le problème, mais, lorsque nous utilisons une autre langue, le résultat est ==plus réfléchi, moins dicté par les émotions==, ==plus orienté vers l’utilité==.
+« Il faut te le dire en quelle langue ? » Cette question, que des milliers de mères posent à leur enfant lorsqu’elles veulent se faire écouter, est en fait très sensée (comme tout ce que disent les mères). Des travaux scientifiques récents ont en effet démontré une réalité étonnante : ==nous réfléchissons et prenons des décisions différemment== lorsque nous traitons l’information dans une autre langue que notre langue maternelle. ==Nous comprenons tout aussi bien l’idée ou le problème==, mais, ==lorsque nous utilisons une autre langue, le résultat est plus réfléchi, moins dicté par les émotions, plus orienté vers l’utilité==.
 
 **Question 31.** Que permet l’utilisation d’une langue autre que la langue maternelle ?
 
@@ -690,7 +690,7 @@ The European Commission had considered Iceland’s application to join the Union
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Chaque année, le 10 août, les cordons bleus de l’île de la Guadeloupe se retrouvent à Pointe-à-Pitre pour célébrer Saint Laurent, leur patron. Après une grande messe donnée à l’église de Saint-Pierre-et-Saint-Paul, une procession de cuisinières vêtues de leurs plus beaux madras sillonne la ville avant de ==convier la population== à ==un grand festin== composé des ==meilleurs plats créoles==. Située dans le village du Gosier, à proximité de Pointe-à-Pitre, l’Auberge de la Vieille Tour, construite autour d’un moulin à vent du XVIIe siècle, sera un lieu de séjour idéal pour assister à cette manifestation haute en couleur et pour goûter au vrai parfum des Antilles.
+Chaque année, le 10 août, les cordons bleus de l’île de la Guadeloupe se retrouvent à Pointe-à-Pitre pour célébrer Saint Laurent, leur patron. Après une grande messe donnée à l’église de Saint-Pierre-et-Saint-Paul, une procession de cuisinières vêtues de leurs plus beaux madras sillonne la ville avant de ==convier la population à un grand festin composé des meilleurs plats créoles==. Située dans le village du Gosier, à proximité de Pointe-à-Pitre, l’Auberge de la Vieille Tour, construite autour d’un moulin à vent du XVIIe siècle, sera un lieu de séjour idéal pour assister à cette manifestation haute en couleur et pour goûter au vrai parfum des Antilles.
 
 **Question 30.** La fête de Saint Laurent à Pointe-à-Pitre :
 
@@ -753,9 +753,9 @@ Every year on August 10, Guadeloupe’s expert cooks gather in Pointe-à-Pitre t
 
 L’émotion des aborigènes.
 
-Lorsque les aborigènes Ngarinyin, venus pour la première fois en Europe en 1997 pour une série d’expositions et de conférences sur l’histoire de l’Océanie, entrèrent à Lascaux, ils ==fondirent en larmes== en tombant en arrêt devant les dessins préhistoriques.
+Lorsque les aborigènes Ngarinyin, venus pour la première fois en Europe en 1997 pour une série d’expositions et de conférences sur l’histoire de l’Océanie, entrèrent à Lascaux, ==ils fondirent en larmes en tombant en arrêt devant les dessins préhistoriques==.
 
-==L’espace d’un instant==, ==ils avaient cru que leur territoire sacré, peint en Australie, les avait suivis== jusqu’en France… C’est l’une des anecdotes que raconte l’archéologue Jean-Pierre Mohen dans son livre Art et préhistoire.
+==L’espace d’un instant, ils avaient cru que leur territoire sacré, peint en Australie, les avait suivis jusqu’en France==… C’est l’une des anecdotes que raconte l’archéologue Jean-Pierre Mohen dans son livre Art et préhistoire.
 
 **Question 29.** Pourquoi les aborigènes ont-ils pleuré en voyant les peintures de Lascaux ?
 
@@ -819,9 +819,9 @@ For a moment, they had thought that their sacred land, as depicted in Australia,
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Un Français sur quatre renonce à se soigner ==faute de moyens==. Beaucoup d’hôpitaux diminuent leur personnel et facturent plus cher leurs services aux malades. Le prix des médicaments a doublé en 20 ans. ==Les inégalités face aux soins== s’aggravent.
+==Un Français sur quatre renonce à se soigner faute de moyens==. Beaucoup d’hôpitaux diminuent leur personnel et facturent plus cher leurs services aux malades. Le prix des médicaments a doublé en 20 ans. ==Les inégalités face aux soins s’aggravent==.
 
-==C’est pourquoi nous demandons au gouvernement== de mettre en place le remboursement à 100 % des dépenses médicales, de faciliter l’installation des jeunes médecins dans les zones qui en manquent, de développer la prévention des maladies et de multiplier les centres médicaux avec des ==consultations gratuites== ! La santé ne peut pas être un commerce.
+==C’est pourquoi nous demandons au gouvernement de mettre en place le remboursement à 100 % des dépenses médicales==, ==de faciliter l’installation des jeunes médecins dans les zones qui en manquent==, de développer la prévention des maladies et ==de multiplier les centres médicaux avec des consultations gratuites== ! ==La santé ne peut pas être un commerce==.
 
 **Question 28.** Qu’est-ce qui indigne l’auteur de cet article ?
 
@@ -852,7 +852,7 @@ That’s why we’re asking the government to reimburse medical expenses in full
 
 **A.** What has doubled is *le prix des médicaments*. The call for prevention doesn’t tell us that people are developing more illnesses.
 
-**B.** The writer is angry that people can’t afford care. *C’est pourquoi nous demandons au gouvernement…* introduces a list of measures, from full reimbursement to free visits. **B is the recorded answer because it comes closest to the call for government action.** The complaint is that current action is inadequate, not that no health policy exists at all.
+**B.** People are going without care because they cannot afford it. *“C’est pourquoi nous demandons au gouvernement”* links that injustice to demands for reimbursement, more doctors and free consultations. **The writer wants a stronger government response**, which makes B the closest choice. The passage does not establish that no health policy exists at all.
 
 **C.** The writer wants more places offering free appointments. That’s a question of access and cost, not a claim that existing buildings or equipment are poor.
 
@@ -886,7 +886,7 @@ That’s why we’re asking the government to reimburse medical expenses in full
 
 Dans une interview, le ministre de l’Écologie proposait ces quelques conseils, mis en pratique par lui-même au quotidien, afin de mieux contribuer au respect de l’environnement :
 
-« Ma famille et moi-même avons d’abord installé ==des économiseurs== sur ==tous les robinets de la maison==. ==D’autre part==, nous faisons très attention à ne consommer que des ==produits de saison== afin de réduire au maximum les ==emballages inutiles== que produisent les techniques de congélation et de mise en conserve des aliments. Bref, nous essayons d’appliquer tous ces petits gestes qui doivent devenir de vrais réflexes. »
+« ==Ma famille et moi-même avons d’abord installé des économiseurs sur tous les robinets de la maison==. D’autre part, nous faisons très attention à ne consommer que des produits de saison afin de réduire au maximum les emballages inutiles que produisent les techniques de congélation et de mise en conserve des aliments. Bref, nous essayons d’appliquer tous ces petits gestes qui doivent devenir de vrais réflexes. »
 
 **Question 27.** Quelle pratique, entre autres, le ministre de l’Écologie cherche-t-il à limiter ?
 
@@ -951,9 +951,9 @@ In an interview, the environment minister offered a few tips he follows himself 
 
 Fini le poulet-purée !
 
-Rictus inquiet du garçon de salle, regard accusateur des voisins de table… Oser se présenter au restaurant avec un enfant en bas âge déclenche bien souvent la fâcheuse impression d’être persona non grata. Heureusement les choses changent. ==La clientèle rajeunit== et l’univers de la gastronomie se renouvelle.
+Rictus inquiet du garçon de salle, regard accusateur des voisins de table… Oser se présenter au restaurant avec un enfant en bas âge déclenche bien souvent la fâcheuse impression d’être persona non grata. Heureusement les choses changent. La clientèle rajeunit et l’univers de la gastronomie se renouvelle.
 
-Les grands chefs, dérangés par l’idée d’une cuisine pour enfant, ont pris l’initiative de concocter un menu destiné aux gastronomes en culottes courtes. ==Comme si== ces derniers ne pouvaient apprécier autre chose que du blanc de volaille ou des carottes râpées ! Ils ont préféré adapter ==la taille des assiettes plutôt que== de simplifier leur contenu afin d’==éduquer les papilles== des bambins.
+Les grands chefs, dérangés par l’idée d’une cuisine pour enfant, ont pris l’initiative de concocter un menu destiné aux gastronomes en culottes courtes. Comme si ces derniers ne pouvaient apprécier autre chose que du blanc de volaille ou des carottes râpées ! ==Ils ont préféré adapter la taille des assiettes plutôt que de simplifier leur contenu afin d’éduquer les papilles des bambins==.
 
 **Question 26.** Que font les grands chefs pour les enfants ?
 
@@ -1020,9 +1020,9 @@ Top chefs, bothered by the very idea of separate cooking for children, have come
 
 Près du Nil, le futur musée égyptien.
 
-En 2002, l’Égypte lance un appel d’offres pour la construction du Grand Musée. Des architectes de renommée mondiale proposent leurs projets. C’est celui de Shih-Fu Peng, un jeune architecte inconnu, qui est choisi sur une idée simple : construire un énorme bâtiment face aux pyramides ==détruirait l’harmonie== du plateau de Gizeh, ==il faut donc== bâtir ==cinquante mètres en contrebas==.
+En 2002, l’Égypte lance un appel d’offres pour la construction du Grand Musée. Des architectes de renommée mondiale proposent leurs projets. C’est celui de Shih-Fu Peng, un jeune architecte inconnu, qui est choisi sur une idée simple : ==construire un énorme bâtiment face aux pyramides détruirait l’harmonie du plateau de Gizeh, il faut donc bâtir cinquante mètres en contrebas==.
 
-Ainsi ne verra-t-on jamais le musée au même niveau que les pyramides. En revanche, il sera toujours possible de voir celles-ci depuis des galeries et ses salles, dans ==un panorama inviolé==.
+Ainsi ne verra-t-on jamais le musée au même niveau que les pyramides. En revanche, ==il sera toujours possible de voir celles-ci depuis des galeries et ses salles, dans un panorama inviolé==.
 
 **Question 25.** Pourquoi Shih-Fu Peng a-t-il été choisi pour construire le musée ?
 
@@ -1086,7 +1086,7 @@ That way, the museum will never be seen at the same level as the pyramids. Visit
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Journée ==Portes Ouvertes== à Polytech Tours.
+==Journée Portes Ouvertes à Polytech Tours==.
 
 Venez rencontrer les étudiants, enseignants et associations de Polytech Tours.
 
@@ -1094,9 +1094,9 @@ Le samedi 12 février, de 9 h à 16 h
 Sans interruption
 
 → Espaces d’information présents sur les trois sites de l’école.
-→ Présentation des études et des ==métiers d’ingénieur== par les responsables des spécialités ==sur chaque site==.
+→ ==Présentation des études et des métiers d’ingénieur par les responsables des spécialités== sur chaque site.
 → Visites guidées des salles de travaux pratiques, des centres de documentation, des laboratoires de recherche et de langues.
-→ Démonstrations de ==projets réalisés dans nos cursus==.
+→ ==Démonstrations de projets réalisés dans nos cursus==.
 → Présentation des associations étudiantes.
 
 **Question 24.** Quel est l’objectif de cette journée ?
@@ -1170,9 +1170,9 @@ Saturday, February 12, from 9 a.m. to 4 p.m., with no break.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Savoir opter pour la bonne route n’est pas tout. L’ultime clé pour gagner la course de la Route du Rhum, c’est ==la connaissance de soi== et tout particulièrement de ==ses rythmes de sommeil==. C’est un des aspects les plus méconnus de la voile de compétition. Mais c’est sur ==la faculté de récupération== que peut se jouer un podium.
+Savoir opter pour la bonne route n’est pas tout. ==L’ultime clé pour gagner la course de la Route du Rhum, c’est la connaissance de soi et tout particulièrement de ses rythmes de sommeil==. C’est un des aspects les plus méconnus de la voile de compétition. Mais ==c’est sur la faculté de récupération que peut se jouer un podium==.
 
-Ainsi, Alain Gautier reconnaît avoir perdu la dernière Route du Rhum parce qu’il n’a pas su, ==dès les premiers jours== de la course, gérer correctement ses phases de repos. « ==À la fin==, j’ai manqué de lucidité et j’ai commis des erreurs », avoue-t-il après sa défaite.
+Ainsi, ==Alain Gautier reconnaît avoir perdu la dernière Route du Rhum parce qu’il n’a pas su, dès les premiers jours de la course, gérer correctement ses phases de repos==. « ==À la fin, j’ai manqué de lucidité et j’ai commis des erreurs== », avoue-t-il après sa défaite.
 
 **Question 23.** Quel conseil donne le journaliste pour remporter la course ?
 
@@ -1239,9 +1239,9 @@ Monsieur Lereux,
 
 J’ai l’honneur de vous informer que ==votre nom a été sélectionné== pour « Magasins en fête » !
 
-Dès à présent, rendez-vous dans votre magasin, ==un bulletin de participation== vous sera remis en caisse ==à partir de 25 euros d’achat== !
+Dès à présent, rendez-vous dans votre magasin, ==un bulletin de participation vous sera remis en caisse à partir de 25 euros d’achat== !
 
-C’est ==la dernière étape==, alors n’attendez plus, ==venez remplir ce bulletin== et gagnez un voyage de rêve, ou bien l’un de nos nombreux autres cadeaux !
+==C’est la dernière étape==, alors n’attendez plus, ==venez remplir ce bulletin et gagnez un voyage de rêve==, ou bien l’un de nos nombreux autres cadeaux !
 
 **Question 22.** Pourquoi Monsieur Lereux doit-il se rendre en magasin ?
 
@@ -1276,7 +1276,7 @@ This is the final stage, so don’t wait any longer. Come and fill in the form f
 
 **A.** The letter is promotional, but the €25 is a minimum purchase, not a price reduction. What it gets him is the right to enter the last round.
 
-**B.** His name has been selected, but he still has to fill in *un bulletin de participation*. The letter calls this *la dernière étape*. **He must go to the shop to enter the final round**, not to collect winnings.
+**B.** His name has been selected, but *“la dernière étape”* still requires him to fill in an entry form in the shop. He receives that form with a purchase of at least €25. **The visit is to enter the final stage of the competition**, not to collect a prize already won.
 
 **C.** The paper he receives at the till is an entry form. A trip is something he might win later, not a travel voucher he already has a right to.
 
@@ -1310,9 +1310,9 @@ This is the final stage, so don’t wait any longer. Come and fill in the form f
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Mathieu Lagouanère et Élodie Calas, deux journalistes, ont fait un tour du monde avec une idée originale : ==provoquer des rencontres en faisant goûter== le roquefort, un fromage traditionnel fabriqué dans leur région.
+Mathieu Lagouanère et Élodie Calas, deux journalistes, ont fait un tour du monde avec une idée originale : ==provoquer des rencontres en faisant goûter le roquefort==, un fromage traditionnel fabriqué dans leur région.
 
-« Le roquefort était ==simplement un moyen== de ==faire connaissance avec les habitants==. Ses principales caractéristiques, les taches de moisissure et l’odeur, ==peuvent faire réagir== », explique Mathieu.
+« ==Le roquefort était simplement un moyen de faire connaissance avec les habitants==. Ses principales caractéristiques, les taches de moisissure et l’odeur, peuvent faire réagir », explique Mathieu.
 
 La société Roquefort leur a fourni les fromages. Ils ont raconté leurs aventures dans un blog de voyage.
 
@@ -1380,9 +1380,9 @@ The Roquefort company supplied them with the cheese. They wrote about their adve
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Plus de peur que de mal== pour ce petit garçon, près de Lorient, qui, dimanche soir, mangeait une part de fromage.
+Plus de peur que de mal pour ce petit garçon, près de Lorient, qui, dimanche soir, mangeait une part de fromage.
 
-« Papa, le fromage, il est dur !!! » Dimanche, Youenn, 4 ans, mange une portion individuelle de fromage dans la maison familiale. Ses parents, occupés dans la pièce d’à côté, ==l’entendent tousser==. « ==Comme s’il voulait vomir== », raconte Yann, son père. ==En fait==, l’enfant est en train de ==recracher==… ==un bout de plastique== qui aurait pu l’étouffer.
+« Papa, le fromage, il est dur !!! » Dimanche, ==Youenn, 4 ans, mange une portion individuelle de fromage== dans la maison familiale. Ses parents, occupés dans la pièce d’à côté, l’entendent tousser. « Comme s’il voulait vomir », raconte Yann, son père. ==En fait, l’enfant est en train de recracher… un bout de plastique qui aurait pu l’étouffer==.
 
 **Question 20.** Qu’est-il arrivé à Youenn ?
 
@@ -1447,7 +1447,7 @@ A little boy near Lorient had more of a scare than an injury while eating a piec
 
 Le saviez-vous ?
 
-Une jambe cassée ? Une grosse fièvre ? Vous êtes ==dans l’incapacité de venir== à la bibliothèque universitaire. ==Si vous avez== une connexion internet efficace, vous pouvez ==choisir en ligne les ouvrages== qui vous intéressent et ==les recevoir chez vous== !
+Une jambe cassée ? Une grosse fièvre ? ==Vous êtes dans l’incapacité de venir à la bibliothèque universitaire==. ==Si vous avez une connexion internet efficace, vous pouvez choisir en ligne les ouvrages qui vous intéressent et les recevoir chez vous== !
 
 Conditions et modalités sur www.buparisdescartes.fr
 
@@ -1513,11 +1513,11 @@ For terms and details, visit www.buparisdescartes.fr
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La télévision, les jeux vidéo, les ordinateurs ont envahi les foyers. Alors, certains parents craignent le risque d’addiction pour leurs enfants. Quel est ==le quota d’heures== quotidien devant les écrans à ne pas dépasser ?
+La télévision, les jeux vidéo, les ordinateurs ont envahi les foyers. Alors, certains parents craignent le risque d’addiction pour leurs enfants. Quel est le quota d’heures quotidien devant les écrans à ne pas dépasser ?
 
-Pour les psychologues, ==le critère== à prendre en compte est celui de ==l’exclusivité==. Si les jeux vidéo et internet sont ==l’unique source== de relation et de distraction pour un adolescent, alors il faut s’inquiéter et agir.
+Pour les psychologues, le critère à prendre en compte est celui de l’exclusivité. ==Si les jeux vidéo et internet sont l’unique source de relation et de distraction pour un adolescent, alors il faut s’inquiéter et agir==.
 
-Réguler la consommation d’images, c’est le travail des parents qui doivent faire des écrans ==des objets d’échange familial et non un refuge individuel==.
+==Réguler la consommation d’images, c’est le travail des parents qui doivent faire des écrans des objets d’échange familial et non un refuge individuel==.
 
 **Question 18.** Que devraient faire les parents concernant les jeux vidéo et internet ?
 
@@ -1583,9 +1583,9 @@ It’s up to parents to manage screen use. They should make screens something th
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-En hiver et à l’extérieur, pour piloter n’importe quel appareil à écran tactile, il faut ==enlever ses gants==, au risque d’attraper des engelures par les temps de grand froid.
+En hiver et à l’extérieur, ==pour piloter n’importe quel appareil à écran tactile, il faut enlever ses gants==, au risque d’attraper des engelures par les temps de grand froid.
 
-Plus de risque de se geler les mains désormais avec ce modèle de gants en chevreau doublé de soie. ==Les perforations au niveau de l’index== permettent ==un meilleur contact== avec l’écran tactile. On pourra être à la pointe de la technologie et de la mode. Mais être à la page a un prix, la paire de gants est plus chère que l’appareil à écran tactile : ==370 euros==.
+Plus de risque de se geler les mains désormais avec ce modèle de gants en chevreau doublé de soie. ==Les perforations au niveau de l’index permettent un meilleur contact avec l’écran tactile==. On pourra être à la pointe de la technologie et de la mode. Mais être à la page a un prix, la paire de gants est plus chère que l’appareil à écran tactile : 370 euros.
 
 **Question 17.** Quelle est la particularité de ces gants ?
 
@@ -1648,9 +1648,9 @@ Now, with these silk-lined kidskin gloves, there’s no more risk of freezing yo
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Bien se vêtir==, ce n’est pas seulement succomber au dernier cri de la mode, c’est également prendre conscience que les conditions de production du textile sont une menace pour notre écosystème. Saviez-vous par exemple que ==le coton== est très gourmand en pesticides ?
+Bien se vêtir, ce n’est pas seulement succomber au dernier cri de la mode, c’est également prendre conscience que les conditions de production du textile sont une menace pour notre écosystème. Saviez-vous par exemple que le coton est très gourmand en pesticides ?
 
-==Chez Fibris==, vous ne trouverez que de la ==fibre naturelle==, ==sans adjonction de produits chimiques==, issue de cultures biologiques pour ==des habits== au confort incomparable.
+==Chez Fibris, vous ne trouverez que de la fibre naturelle, sans adjonction de produits chimiques, issue de cultures biologiques pour des habits== au confort incomparable.
 
 **Question 16.** Quel genre de produits vend la société Fibris ?
 
@@ -1713,9 +1713,9 @@ At Fibris you’ll find only natural fibres from organic crops, with no added ch
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Il faut savoir que toute personne qui n’a pas pratiqué d’activité physique pendant un certain temps doit accepter de ==repartir de zéro==. Même si ==la maîtrise du geste== peut revenir rapidement, le corps, lui, mettra plus de temps avant de pouvoir faire face aux efforts demandés… D’autant plus qu’entre-temps il aura vieilli.
+Il faut savoir que toute personne qui n’a pas pratiqué d’activité physique pendant un certain temps doit accepter de repartir de zéro. Même si la maîtrise du geste peut revenir rapidement, le corps, lui, mettra plus de temps avant de pouvoir faire face aux efforts demandés… D’autant plus qu’entre-temps il aura vieilli.
 
-Une période d’environ trois mois, avec ==des entraînements réguliers et progressifs==, est indispensable ==dans un premier temps==. ==Ensuite==, le « nouveau sportif » pourra se lancer des défis pour améliorer ses performances.
+==Une période d’environ trois mois, avec des entraînements réguliers et progressifs, est indispensable dans un premier temps==. ==Ensuite, le « nouveau sportif » pourra se lancer des défis== pour améliorer ses performances.
 
 **Question 15.** Quel conseil donne l’auteur au « nouveau sportif » ?
 
@@ -1777,7 +1777,7 @@ A period of about three months of regular training, with the effort increasing g
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Après les cartes de cinéma illimitées, la carte Scène+ ! Paris est la première ville à tester cette formule : ==des places à tarifs réduits== à utiliser quand on veut, dans ==quarante théâtres== environ, ==pour aller voir plus de 150 pièces==. On achète la carte, valable ==un mois ou un semestre== et on peut aller dans les petites scènes de théâtre parisiennes qui accueillent surtout ==des comédies populaires== plutôt que des pièces classiques.
+Après les cartes de cinéma illimitées, la carte Scène+ ! Paris est la première ville à tester cette formule : ==des places à tarifs réduits à utiliser quand on veut, dans quarante théâtres environ, pour aller voir plus de 150 pièces==. On achète la carte, valable un mois ou un semestre et on peut aller dans les petites scènes de théâtre parisiennes qui accueillent surtout des comédies populaires plutôt que des pièces classiques.
 
 **Question 14.** Que peut-on faire avec la carte Scène+ ?
 
@@ -1841,11 +1841,11 @@ After unlimited cinema passes, here comes the Scène+ card! Paris is the first c
 
 Monsieur,
 
-==Titulaire d’une licence== en informatique de l’université du Maroc, ==je souhaiterais poursuivre== un cursus à Paris XII dans le cadre d’==un master 1== d’informatique.
+==Titulaire d’une licence en informatique de l’université du Maroc, je souhaiterais poursuivre un cursus à Paris XII dans le cadre d’un master 1 d’informatique==.
 
 ==Intégrer votre université== devrait me permettre d’atteindre le niveau d’expertise que je souhaite acquérir dans un métier qui est pour moi une vraie passion.
 
-Vous trouverez, ci-joint, ==mon dossier de candidature== complet.
+Vous trouverez, ci-joint, ==mon dossier de candidature complet==.
 
 En espérant que ma candidature saura retenir votre attention, je vous prie de croire, Monsieur, à l’expression de ma salutation distinguée.
 
@@ -1925,9 +1925,9 @@ Sélim Néri
 
 Le « ski lent » privilégie le plaisir.
 
-Le plaisir du ski, ce n’est ==plus seulement la vitesse== et la performance. Certains skieurs cherchent avant tout à ==prendre leur temps==, à vivre ==une nouvelle expérience== : le ski lent répond à ces souhaits.
+==Le plaisir du ski, ce n’est plus seulement la vitesse et la performance==. ==Certains skieurs cherchent avant tout à prendre leur temps==, à vivre une nouvelle expérience : le ski lent répond à ces souhaits.
 
-Ainsi, des stations proposent des ==zones tranquilles==, où la vitesse est interdite. On descend ==sans se presser==, on soigne son style, ==sans nécessairement être débutant==. Une discipline qui séduit et qui demande peu d’entraînement.
+Ainsi, des stations proposent ==des zones tranquilles, où la vitesse est interdite==. ==On descend sans se presser==, on soigne son style, sans nécessairement être débutant. Une discipline qui séduit et qui demande peu d’entraînement.
 
 **Question 12.** Que propose-t-on aux skieurs dans ce texte ?
 
@@ -1994,7 +1994,7 @@ Some resorts now offer quiet areas where speeding is forbidden. You ski down wit
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Un voyage à prix raisonnable en ==train de nuit==, en ==couchettes 6 places==. De centre-ville à centre-ville, ==vous arrivez plus tôt==, vos fins de semaine durent plus longtemps. Boissons chaudes et gâteaux vous sont offerts ==au réveil==.
+==Un voyage à prix raisonnable en train de nuit, en couchettes 6 places==. De centre-ville à centre-ville, vous arrivez plus tôt, vos fins de semaine durent plus longtemps. Boissons chaudes et gâteaux vous sont offerts au réveil.
 
 **Question 11.** Le présent message propose…
 
@@ -2124,9 +2124,9 @@ The high school administration
 <details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-Objet : ==réunion de service==
+Objet : réunion de service
 
-Notre prochaine ==réunion de service== aura lieu mercredi 12 octobre à 13 h en salle 3. ==Nous discuterons== des nouveaux produits et ==de l’organisation de la fête== pour le ==départ à la retraite== de Mme Fournival.
+==Notre prochaine réunion de service aura lieu mercredi 12 octobre== à 13 h en salle 3. ==Nous discuterons== des nouveaux produits et ==de l’organisation de la fête pour le départ à la retraite de Mme Fournival==.
 
 E. Frachon.
 
@@ -2193,7 +2193,7 @@ E. Frachon
 
 La cuisine de Jean-Émile
 
-Jean-Émile Nodier, ==chef depuis 10 ans==, propose : ==DES COURS DE CUISINE À DOMICILE== pour ==une à quatre personnes==. ==Apprenez à cuisiner== des recettes de qualité.
+Jean-Émile Nodier, chef depuis 10 ans, propose : ==DES COURS DE CUISINE À DOMICILE== pour une à quatre personnes. ==Apprenez à cuisiner des recettes de qualité==.
 
 **Question 8.** Qu’est-ce que cette annonce propose ?
 
@@ -2255,9 +2255,9 @@ Jean-Émile Nodier, a chef for ten years, offers COOKING LESSONS IN YOUR HOME fo
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-L’association des Bretons ==vous offre== une « ==Soirée musicale irlandaise== », vendredi 10 novembre à 20 h 30.
+==L’association des Bretons vous offre une « Soirée musicale irlandaise »==, vendredi 10 novembre à 20 h 30.
 
-==À la fin du spectacle==, ==une vente de boissons== sera organisée et vous pourrez ==goûter== des spécialités d’Irlande.
+==À la fin du spectacle, une vente de boissons sera organisée== et vous pourrez goûter des spécialités d’Irlande.
 
 **Question 7.** Qu’est-ce que propose cette association ?
 
@@ -2286,7 +2286,7 @@ At the end of the show, drinks will be on sale and you’ll be able to sample Ir
 
 **Answer: A**
 
-**A.** The association *vous offre* a *soirée musicale*, and calls it a *spectacle*. **It’s inviting people to enjoy a musical performance.** *Vous offre* suggests it’s a treat, while the drinks are explicitly for sale. No ticket price is given.
+**A.** The association *“vous offre”* a musical evening: here that suggests **a concert offered free to the audience**. The notice separately says drinks will be sold afterwards. There is no explicit free-entry statement, so the price distinction rests on *“vous offre”*, not on an invented ticket price.
 
 **B.** An evening of music can include singing, but there are no contestants, judges or prizes.
 
@@ -2322,7 +2322,7 @@ At the end of the show, drinks will be on sale and you’ll be able to sample Ir
 
 Chers parents,
 
-La fête annuelle de notre école se déroulera cette année le samedi 12 juin. Pour que cette journée soit réussie, nous faisons une fois encore ==appel à votre participation==. Nous avons ==besoin d’adultes== pour ==animer les stands== et ==surveiller les jeux==. Faites-nous part de ==vos disponibilités==.
+La fête annuelle de notre école se déroulera cette année le samedi 12 juin. Pour que cette journée soit réussie, ==nous faisons une fois encore appel à votre participation==. ==Nous avons besoin d’adultes pour animer les stands et surveiller les jeux==. ==Faites-nous part de vos disponibilités==.
 
 La directrice
 
@@ -2662,7 +2662,7 @@ CLOSED: SATURDAY AND SUNDAY
 
 Heures d’ouverture du service consulaire :
 
-Le service consulaire est ==ouvert au public== les lundis, mercredis et jeudis de 8 h à 14 h et ==les mardis et vendredis de 14 h 30 à 18 h==.
+==Le service consulaire est ouvert au public== les lundis, mercredis et jeudis de 8 h à 14 h et ==les mardis et vendredis de 14 h 30 à 18 h==.
 
 **Question 1.** Quand le service est-il fermé au public ?
 
@@ -2693,7 +2693,7 @@ The consular service is open to the public on Mondays, Wednesdays and Thursdays 
 
 **A.** Monday is in the first group. A visitor arriving at 10 a.m. is well within the opening hours, which start at 8 a.m.
 
-**B.** Tuesday goes with Friday, and *14 h 30* means 2:30 in the afternoon. **The office doesn’t open at all on Tuesday morning.** The question asks when it’s *fermé*, the opposite of the notice’s *ouvert*.
+**B.** The notice lists when the office is *ouvert*, but the question asks when it’s *fermé*. On Tuesdays and Fridays the first visitors can come at *14 h 30*, or 2:30 p.m. **The office is therefore closed on Tuesday morning.**
 
 **C.** *Mercredis* sits between Monday and Thursday. The same 8 a.m. opening time applies to all three.
 

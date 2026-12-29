@@ -13,7 +13,7 @@ from urllib.parse import parse_qs, urlsplit
 from django.conf import settings
 from django.contrib.auth import get_user_model
 from django.core.cache import cache
-from django.core.exceptions import ValidationError
+from django.core.exceptions import PermissionDenied, ValidationError
 from django.core.paginator import Paginator
 from django.db import transaction
 from django.db.utils import IntegrityError
@@ -26,6 +26,7 @@ from django.utils import timezone
 from django.utils.http import url_has_allowed_host_and_scheme, urlencode
 from django.views.decorators.http import require_GET, require_POST, require_http_methods
 
+from study.accounts.access import accessible_annotations, accessible_tasks, is_simulation_route, route_allowed
 from study.catalogue import registry as catalogue
 from study.catalogue import loader as content_module
 from study.translations.service import DeepLResponseError, deepl_translate, post_json as _post_json
@@ -38,6 +39,7 @@ from study.expression.ee.formulations.progress import formulation_annotation_pro
 from ..models import (
     Annotation,
     AnnotationKind,
+    ComprehensionAttempt,
     Prompt,
     Task,
     WritingSujet,
@@ -103,6 +105,32 @@ def _comprehension_scope_prefix(mode):
     return f"{COMPREHENSION_PATH_PREFIX}{mode}/"
 
 
+def _check_source_access(request, source_path, task=None):
+    path = urlsplit(source_path).path
+    try:
+        match = resolve(path)
+    except Resolver404:
+        match = None
+    access = request.access
+    simulation = match and match.namespace == "study" and is_simulation_route(match, path)
+    if task and (simulation or access.restricted_practice) and task.slug not in access.task_slugs(
+        task.part.slug, simulation=simulation,
+    ):
+        raise PermissionDenied
+    if not match or match.namespace != "study":
+        return
+    if not route_allowed(match, path, access):
+        raise PermissionDenied
+    if path.startswith(COMPREHENSION_PATH_PREFIX) and "attempt_id" in match.kwargs:
+        mode = path.split("/")[2]
+        if (mode in access.modes) != (mode in access.simulation_modes):
+            if not ComprehensionAttempt.objects.filter(
+                user=request.user, test__mode=mode, test__slug=match.kwargs["test_slug"],
+                pk=match.kwargs["attempt_id"], is_simulation=mode in access.simulation_modes,
+            ).exists():
+                raise PermissionDenied
+
+
 def _scope_annotations(
     annotations,
     *,
@@ -147,7 +175,7 @@ def _annotation_counts(user):
     task_totals = {}
     folders = {"custom": 0, "ecrite": 0, "orale": 0, "general": 0}
     rows = (
-        Annotation.objects.filter(user=user)
+        accessible_annotations(user)
         .order_by()
         .values("task_id")
         .annotate(
@@ -626,7 +654,7 @@ def _notes_scope(
     comprehension=None,
     custom=False,
 ):
-    annotations = Annotation.objects.filter(user=request.user)
+    annotations = accessible_annotations(request.user)
     if aggregate:
         # « Toutes » is the only folder that mixes scopes, so it is the only
         # one that has to reach a task and a part to label each row.
@@ -671,6 +699,8 @@ def _notes_scope(
             kind=AnnotationKind.NOTE,
         )
         form = NewNoteForm(request.POST, instance=instance)
+        if request.access.restricted_practice:
+            form.fields["task"].queryset = accessible_tasks(request.access).filter(is_active=True)
         if form.is_valid():
             note = form.save()
             if _is_fetch(request):
@@ -830,14 +860,14 @@ def _notes_scope(
         # annotations; their ids come from the counts above, so this needs no
         # join back onto the annotations.
         for filter_task in Task.objects.select_related("part")
-        .filter(Q(is_active=True) | Q(pk__in=list(task_totals)))
+        .filter(Q(is_active=True, pk__in=accessible_tasks(request.access)) | Q(pk__in=list(task_totals)))
         .order_by("part__order", "order")
     ]
     form.fields["task"].choices = [
         ("", form.fields["task"].empty_label),
     ] + [
         (item["task"].pk, str(item["task"]))
-        for item in task_filters if item["task"].is_active
+        for item in task_filters if item["task"].is_active and request.access.can_practice(item["task"])
     ]
     tab_url_prefix = "?" + (urlencode(preserved) + "&" if preserved else "")
     status_base_params = {**sort_params, "tab": active_tab}
@@ -991,7 +1021,7 @@ def annotation_search(request):
     study_only = request.GET.get("study") == "1"
     task_id = (request.GET.get("task") or "").strip()
 
-    annotations = Annotation.objects.filter(user=request.user).select_related(
+    annotations = accessible_annotations(request.user).select_related(
         "task__part"
     )
     if query:
@@ -1038,7 +1068,7 @@ def annotation_search(request):
         )
     task_options = (
         Task.objects.filter(
-            pk__in=Annotation.objects.filter(user=request.user)
+            pk__in=accessible_annotations(request.user)
             .exclude(task_id=None)
             .order_by()
             .values("task_id")
@@ -1090,7 +1120,7 @@ def annotation_study(
         and not general_only
         and not custom_only
     )
-    annotations = Annotation.objects.filter(user=request.user)
+    annotations = accessible_annotations(request.user)
     if aggregate:
         # Only the all-notes deck mixes scopes, so it is the only one whose
         # cards need a task and a part to label themselves.
@@ -1164,6 +1194,7 @@ def annotation_study(
         {
             "part": task.part if task else None,
             "task": task,
+            "practice_allowed": task and request.access.can_practice(task),
             "items": items,
             "study_mode": study_mode,
             "scope_title": (
@@ -1476,9 +1507,12 @@ def annotations_for_source(request):
         source_path = _safe_source_path(request.GET.get("source_path"))
     except ValueError:
         return HttpResponseBadRequest("Invalid source path.")
+    _check_source_access(request, source_path)
     canonical_path, source_filter = _annotation_source_scope(source_path)
     unresolved = set()
-    if not canonical_path.startswith(COMPREHENSION_PATH_PREFIX):
+    subject = SUBJECT_SOURCE_PATH_RE.fullmatch(canonical_path.split("?", 1)[0])
+    ee3 = subject and (subject["part"], subject["task"]) == ("ecrite", "tache-3")
+    if not ee3 and not canonical_path.startswith(COMPREHENSION_PATH_PREFIX):
         from study.notes.anchors import recover_published_tache_two_highlights
         from study.expression.eo.annotations import preserve_public_response_annotations
         from study.expression.ee.annotations import preserve_writing_response_annotations
@@ -1492,9 +1526,8 @@ def annotations_for_source(request):
                 request.user, source_filter, ee2_sujet_id=ee2_sujet_id,
             ))
     highlights = list(
-        Annotation.objects.filter(
+        accessible_annotations(request.user).filter(
             source_filter,
-            user=request.user,
             kind=AnnotationKind.HIGHLIGHT,
             hidden_on_source=False,
         ).exclude(pk__in=unresolved).values(
@@ -1778,6 +1811,7 @@ def annotation_create(request):
     try:
         task = _annotation_task(request.POST.get("task_id"))
         source_path = _safe_source_path(request.POST.get("source_path"))
+        _check_source_access(request, source_path, task)
         source_path, source_filter = _annotation_source_scope(source_path)
         source_key = _annotation_source_key(request.POST.get("source_key"))
         overlap_ids = _annotation_overlap_ids(request.POST.get("overlap_ids"))
@@ -1996,7 +2030,7 @@ def _annotation_action_queryset(request):
     rebuilds a folder URL, and there one compact join beats lazily loading the
     task and its part one round trip at a time.
     """
-    annotations = Annotation.objects.filter(user=request.user)
+    annotations = accessible_annotations(request.user)
     if _is_fetch(request) or _annotation_next_url(request) is not None:
         return annotations
     return annotations.select_related("task__part")

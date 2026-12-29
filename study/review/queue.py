@@ -13,6 +13,7 @@ from typing import Iterable, Optional
 from django.db.models import Count, Q
 from django.utils import timezone
 
+from study.accounts.access import access_for, accessible_cards
 from study.models import (
     Card,
     CardState,
@@ -108,7 +109,7 @@ def scoped_cards(
     # phrase cannot be retired, and these cards never target a response.
     cards = Card.objects.filter(phrase__is_active=True) if scope.get("test") else Card.objects.current_content()
     qs = (
-        cards.filter(user=user)
+        accessible_cards(cards, user).filter(user=user)
         .select_related(
             "response__theme",
             "response__family",
@@ -252,6 +253,7 @@ def scoped_cards(
             phrase_id__in=Phrase.objects.filter(
                 source_questions__test__slug__in=test_slugs,
                 source_questions__test__is_active=True,
+                source_questions__test__mode__in=access_for(user).modes,
             )
         )
     if scope.get("prompt") and kind in {"vocab", "phrase"}:

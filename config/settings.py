@@ -155,6 +155,8 @@ INSTALLED_APPS = [
     "study",
 ]
 
+AUTHENTICATION_BACKENDS = ["study.accounts.access.AccountBackend"]
+
 MIDDLEWARE = [
     "study.middleware.HealthCheckMiddleware",
     "django.middleware.security.SecurityMiddleware",

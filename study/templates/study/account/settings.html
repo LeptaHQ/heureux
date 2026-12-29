@@ -26,11 +26,10 @@
     <h2 id="settings-account">Compte</h2>
     {% if nav_is_account_admin %}
       <div class="settings-row settings-row__head">
-        <a class="settings-action" href="{% url 'admin:auth_user_changelist' %}">
+        <a class="settings-action" href="{% url 'study:administration' %}">
           {% include "study/shared/partials/ui_icon.html" with name="users" only %}
-          Gérer les comptes
+          Admin · Comptes et accès
         </a>
-        <a class="settings-action" href="{% url 'admin:auth_user_add' %}">Créer un compte</a>
       </div>
     {% endif %}
     <details class="settings-row" id="settings-pin"{% if change_pin_form.errors %} open{% endif %}>

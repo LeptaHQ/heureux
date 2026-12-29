@@ -151,7 +151,7 @@
     var whitespaceLanguage = null;
     var node;
     while ((node = walker.nextNode())) {
-      if (node.parentElement.closest("button, input, textarea, select, script, style, [hidden]")) {
+      if (node.parentElement.closest("button, input, textarea, select, script, style, [hidden], [data-language-caption]")) {
         continue;
       }
       var selected = selectedNodeText(range, node);
@@ -181,7 +181,8 @@
       excluded = excluded.concat(Array.from(container.querySelectorAll("[data-annotation-exclude]")));
     }
     return excluded.some(function (element) {
-      if (element.closest("[hidden]")) return false;
+      // A drag across translated blocks can cross a pill without selecting its labels.
+      if (element.closest("[hidden], button[data-language-label]")) return false;
       if (language === "en" && element.matches(englishSelector) &&
           rootForNode(element, "en") === root) return false;
       var walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT);

@@ -17,6 +17,7 @@ from django.utils import timezone
 from django.utils.http import url_has_allowed_host_and_scheme
 from django.views.decorators.http import require_http_methods, require_POST
 
+from study.accounts.access import access_for, accessible_annotations, accessible_cards, accessible_phrases, accessible_tasks
 from study.catalogue import registry as catalogue
 from study.catalogue import loader as content_module
 from study.review import queue as queue_module
@@ -35,7 +36,6 @@ from ..forms import (
     TacheTwoQuestionFormSet,
 )
 from ..models import (
-    Annotation,
     Card,
     CardState,
     CardType,
@@ -102,7 +102,9 @@ from study.review.progress import (
     progress_summary,
     subject_progress_by_response,
     summarize_subject_progress,
+    with_written_progress,
     writing_sujet_progress_by_id,
+    written_subject_progress,
 )
 from study.db.querysets import (
     lean_phrase_rows,
@@ -442,7 +444,7 @@ def _theme_vocabulary_scope(task, theme=None):
 def part_detail(request, part_slug):
     part = get_object_or_404(
         ExamPart.objects.filter(is_active=True).prefetch_related(
-            Prefetch("tasks", queryset=Task.objects.filter(is_active=True))
+            Prefetch("tasks", queryset=accessible_tasks(request.access).filter(is_active=True))
         ),
         slug=part_slug,
     )
@@ -488,36 +490,27 @@ def _ee_tache_three_subject_context(user, task, *, deduplicate=False):
         for combinaison in month.combinaisons
     ]
     source_keys = [combinaison.content_key for _month, combinaison in source_rows]
+    prompts = _lean_prompt_rows(Prompt.objects.filter(
+        content_key__in=source_keys, theme__task=task, is_active=True, response__is_active=True,
+    )).select_related("theme").order_by()
+    prompts_by_key = {prompt.content_key: prompt for prompt in with_written_progress(prompts, user)}
+    if not prompts_by_key and not _has_ee_tache_three_content(task):
+        return None
     theme_data, theme_slug_by_key = _ee_subject_theme_data(3)
     theme_names = {
         content_module.ee_subject_theme_name(3, theme) for theme in theme_data
     }
     themes_by_name = {
-        theme.name: theme
-        for theme in Theme.objects.filter(
-            task=task,
-            is_active=True,
-            name__in=theme_names,
-        )
+        prompt.theme.name: prompt.theme
+        for prompt in prompts_by_key.values() if prompt.theme.is_active
     }
-    prompts = _lean_prompt_rows(Prompt.objects.filter(
-        content_key__in=source_keys, theme__task=task, is_active=True, response__is_active=True,
-    )).order_by()
-    prompts_by_key = {prompt.content_key: prompt for prompt in prompts}
     if (
         set(source_keys) - prompts_by_key.keys()
         or theme_names - themes_by_name.keys()
     ):
         raise RuntimeError("EE Tâche 3 content is not synchronized")
 
-    progress_by_response = subject_progress_by_response(
-        user,
-        {
-            prompt.response_id
-            for prompt in prompts_by_key.values()
-        },
-        summary_only=True,
-    )
+    progress_by_response = written_subject_progress(user, prompts_by_key.values())
     response_occurrence_counts = {}
     for prompt in prompts_by_key.values():
         response_occurrence_counts[prompt.response_id] = (
@@ -1131,6 +1124,8 @@ def _scope_filters(request, forced_task=None, forced_part_slug=None):
         user=request.user,
         card_type=CardType.SPINE,
     )
+    if request.access.restricted_practice:
+        active = active.filter(response__theme__task__in=accessible_tasks(request.access))
     # One grouped count for every part and task on the page: the filter strip
     # used to run a count per part plus one per task of the open part, each a
     # full scan of the learner's response cards.
@@ -1156,9 +1151,9 @@ def _scope_filters(request, forced_task=None, forced_part_slug=None):
     active_part_tasks = []
     for part in ExamPart.objects.filter(
         is_active=True,
-        slug__in={"eo", "ee"},
+        slug__in=request.access.parts,
     ).prefetch_related(
-        Prefetch("tasks", queryset=Task.objects.filter(is_active=True))
+        Prefetch("tasks", queryset=accessible_tasks(request.access).filter(is_active=True))
     ):
         filter_parts.append(
             {
@@ -1550,10 +1545,11 @@ def browse(request, part_slug=None, task_slug=None):
             progress=writing_context["subject_progress"],
             secondary_label="Versions" if writing_tache == 1 else "",
         )
-    if task_key == content_module.EE_TACHE_THREE_TASK and _has_ee_tache_three_content(task):
-        subject_context = _ee_tache_three_subject_context(
-            request.user, task, deduplicate=deduplicate,
-        )
+    subject_context = (
+        _ee_tache_three_subject_context(request.user, task, deduplicate=deduplicate)
+        if task_key == content_module.EE_TACHE_THREE_TASK else None
+    )
+    if subject_context is not None:
         groups = subject_context["subject_themes"]
         progress = subject_context["subject_summary"]["progress"]
         return _render_task_subjects(
@@ -3085,15 +3081,44 @@ def _ee3_model_preview(prompt):
     return effective_response(prompt.response, None, prompt=prompt, model_only=True)
 
 
+def _ee3_prompt_links(task, selected):
+    """One pass for the picker, equivalents and the first link in each nonempty theme."""
+    links = Prompt.objects.filter(
+        theme__task=task, is_active=True, theme__is_active=True, response__is_active=True,
+    ).alias(
+        theme_position=Window(RowNumber(), partition_by=[F("theme_id")], order_by=["number", "pk"]),
+    ).filter(
+        Q(theme_id=selected.theme_id) | Q(response_id=selected.response_id) | Q(theme_position=1)
+    ).select_related("theme__task__part").only(
+        "response_id", "content_key", "number", "text", "theme__slug", "theme__display_name",
+        "theme__task__slug", "theme__task__part__slug",
+    ).order_by("theme__order", "theme__name", "number", "pk")
+    current, equivalent, first = [], [], {}
+    for prompt in links:
+        if prompt.theme_id == selected.theme_id:
+            current.append(prompt)
+        if prompt.response_id == selected.response_id:
+            equivalent.append(prompt)
+        first.setdefault(prompt.theme.slug, prompt)
+    return current, equivalent, first
+
+
 def response_detail(request, part_slug, task_slug, prompt_id):
     task = _route_task(part_slug, task_slug, request=request)
+    is_ee3 = (part_slug, task_slug) == content_module.EE_TACHE_THREE_TASK
+    if is_ee3:
+        detail_prompts = with_written_progress(
+            Prompt.objects.select_related("response", "theme__task__part").defer(
+                "response__body", "response__body_html", "response__prompt", "response__semantic_rationale",
+            ),
+            request.user,
+        )
+    else:
+        detail_prompts = Prompt.objects.select_related(
+            "response__theme__task__part", "response__family", "theme__task__part", "family",
+        )
     selected_prompt = get_object_or_404(
-        Prompt.objects.select_related(
-            "response__theme__task__part",
-            "response__family",
-            "theme__task__part",
-            "family",
-        ),
+        detail_prompts,
         pk=prompt_id,
         is_active=True,
         response__is_active=True,
@@ -3112,24 +3137,26 @@ def response_detail(request, part_slug, task_slug, prompt_id):
     response_content = oral_context.get("response_content") or effective_response(
         response, request.user, prompt=selected_prompt,
     )
-    subject_progress = subject_progress_by_response(
-        request.user,
-        {response.pk},
-        summary_only=is_retired_vocabulary_task(
-            response.theme.task.part.slug, response.theme.task.slug,
-        ),
-    )[response.pk]
-    prompts = list(
-        _lean_prompt_rows(
-            response.prompts.filter(
-                is_active=True,
-                theme__is_active=True,
-            ).select_related(
-                "theme__task__part",
-                "family",
+    ee_response = is_ee3 and response.content_key.startswith(content_module.EE_TACHE_THREE_CONTENT_PREFIX)
+    if ee_response:
+        subject_progress = written_subject_progress(request.user, [selected_prompt])[response.pk]
+        theme_prompts, prompts, first_by_theme = _ee3_prompt_links(task, selected_prompt)
+    else:
+        subject_progress = subject_progress_by_response(
+            request.user,
+            {response.pk},
+            summary_only=is_retired_vocabulary_task(
+                response.theme.task.part.slug, response.theme.task.slug,
+            ),
+        )[response.pk]
+        prompts = list(
+            _lean_prompt_rows(
+                response.prompts.filter(
+                    is_active=True,
+                    theme__is_active=True,
+                ).select_related("theme__task__part", "family")
             )
         )
-    )
 
     is_eo3 = (part_slug, task_slug) == content_module.EO_TACHE_THREE_TASK
     taxonomy = catalogue.eo_tache_three_taxonomy() if is_eo3 else None
@@ -3165,7 +3192,12 @@ def response_detail(request, part_slug, task_slug, prompt_id):
             items.sort(key=lambda prompt: taxonomy.by_source[prompt.content_key].order)
         return items
 
-    navigation_items = navigation_for_scope(navigation_scope, classified=bool(display_category))
+    if ee_response:
+        navigation_items = _subject_navigation_items(
+            theme_prompts, key=navigation_key, deduplicate=deduplicate,
+        )
+    else:
+        navigation_items = navigation_for_scope(navigation_scope, classified=bool(display_category))
     prompt_position, prompt_total, previous_prompt, next_prompt = _subject_neighbors(
         navigation_items,
         selected_prompt,
@@ -3185,6 +3217,12 @@ def response_detail(request, part_slug, task_slug, prompt_id):
                         if category.theme.slug == slug
                     ],
                 }, classified=True)
+        elif ee_response:
+            themes = [(slug, item.theme.display_name) for slug, item in first_by_theme.items()]
+            current_theme_slug = selected_prompt.theme.slug
+
+            def theme_subjects(slug):
+                return [first_by_theme[slug]]
         else:
             themes = [
                 (theme.slug, theme.display_name)
@@ -3214,7 +3252,8 @@ def response_detail(request, part_slug, task_slug, prompt_id):
         for index, prompt in enumerate(navigation_items, start=1)
     ] if is_eo3 or part_slug == "ee" else []
 
-    related_phrases = (
+    retired_vocabulary = is_retired_vocabulary_task(task.part.slug, task.slug)
+    related_phrases = () if retired_vocabulary else (
         lean_phrase_rows(
             active_phrases().filter(
                 source_prompts__response=response,
@@ -3225,8 +3264,6 @@ def response_detail(request, part_slug, task_slug, prompt_id):
         .distinct()
         .select_related("category")
     )
-    if is_retired_vocabulary_task(task.part.slug, task.slug):
-        related_phrases = related_phrases.none()
     task_scope = {"part": task.part.slug, "task": task.slug}
     # The phrase lots only ever cover shared and response-level phrases of this
     # sujet, all of which appear in the related list, so an empty list means
@@ -3247,16 +3284,9 @@ def response_detail(request, part_slug, task_slug, prompt_id):
     )
     phrase_batch_progress = summarize_review_batches(phrase_batches)
     vocabulary_context = (
-        {} if is_retired_vocabulary_task(task.part.slug, task.slug)
+        {} if retired_vocabulary
         else _subject_vocabulary_context(
             response, task_scope, request.user, prompt=selected_prompt,
-        )
-    )
-    ee_response = (
-        (task.part.slug, task.slug)
-        == content_module.EE_TACHE_THREE_TASK
-        and response.content_key.startswith(
-            content_module.EE_TACHE_THREE_CONTENT_PREFIX
         )
     )
     ee_combination_label = ""
@@ -3271,7 +3301,7 @@ def response_detail(request, part_slug, task_slug, prompt_id):
     ee3_playlist_url = ""
     ee_annotation_key = ""
     ee_annotation_legacy_keys = ""
-    source_documents_html = response.body_html
+    source_documents_html = "" if ee_response else response.body_html
     subject_hints = None
     if (task.part.slug, task.slug) == content_module.EO_TACHE_THREE_TASK:
         subject_hints = catalogue.tache_three_subject_plan(response.semantic_group)
@@ -3308,7 +3338,7 @@ def response_detail(request, part_slug, task_slug, prompt_id):
             raise RuntimeError("EE Tâche 3 content is not synchronized")
         ee_source_month, source = source_row
         ee_combination_label = source.combinaison
-        if task.available and task.part.available and source.has_usable_documents:
+        if request.access.sim_ee and request.access.sim_ee3 and task.available and task.part.available and source.has_usable_documents:
             ee3_simulation_url = routing.subject_selection_url(
                 reverse("study:ee3_simulation", query={"sujet_id": selected_prompt.pk}), request,
             )
@@ -3354,7 +3384,8 @@ def response_detail(request, part_slug, task_slug, prompt_id):
             "response_content": response_content,
             "arguments": response_content.arguments,
             "subject_hints": subject_hints,
-            "eo3_simulation_available": is_eo3 and live_conversation.available_to(request.user, task),
+            "eo3_simulation_available": is_eo3 and request.access.sim_eo and request.access.sim_eo3
+            and live_conversation.available_to(request.user, task),
             "ee_response": ee_response,
             "ee3_simulation_url": ee3_simulation_url,
             "ee_combination_label": ee_combination_label,
@@ -4141,6 +4172,7 @@ def phrases(
                     is_active=True,
                     theme__is_active=True,
                     theme__task__is_active=True,
+                    theme__task__in=accessible_tasks(request.access),
                     phrases__is_active=True,
                     phrases__tier=PhraseTier.SHARED,
                     phrases__category=category,
@@ -4665,6 +4697,11 @@ def search(request, part_slug=None, task_slug=None):
             category__is_active=True,
         )
     )
+    if request.access.restricted_practice:
+        tasks = accessible_tasks(request.access)
+        prompt_scope = prompt_scope.filter(theme__task__in=tasks)
+        writing_sujet_scope = writing_sujet_scope.filter(task__in=tasks)
+        phrase_scope = phrase_scope.filter(pk__in=accessible_phrases(request.access))
     if task:
         prompt_scope = prompt_scope.filter(theme__task=task)
         writing_sujet_scope = writing_sujet_scope.filter(task=task)
@@ -4796,6 +4833,7 @@ def search(request, part_slug=None, task_slug=None):
         if not task and not subjects_only:
             comprehension_qs = (
                 ComprehensionQuestion.objects.filter(
+                    test__mode__in=request.access.modes,
                     test__is_active=True,
                     test__is_published=True,
                     is_active=True,
@@ -4862,7 +4900,7 @@ def search(request, part_slug=None, task_slug=None):
 
 
 def _stats_scope_cards(scope, user):
-    cards = Card.objects.current_content().filter(user=user)
+    cards = accessible_cards(Card.objects.current_content().filter(user=user), user)
     if not scope:
         return cards
 
@@ -4907,6 +4945,7 @@ def _learning_activity(scope, user, scoped_cards, logs_base, now):
     """
     part = scope.get("part")
     task = scope.get("task")
+    access = access_for(user)
     since_year = now - timezone.timedelta(days=365)
     all_formulations = Q()
     scoped_formulations = Q()
@@ -4916,11 +4955,15 @@ def _learning_activity(scope, user, scoped_cards, logs_base, now):
             | Q(question_key__startswith=LANGUAGE_CONTENT_KEY_PREFIXES[tache])
         )
         all_formulations |= task_formulations
-        if not part or (part == "ee" and task in (None, f"tache-{tache}")):
+        if f"tache-{tache}" in access.task_slugs("ee") and (
+            not part or (part == "ee" and task in (None, f"tache-{tache}"))
+        ):
             scoped_formulations |= task_formulations
 
     responses = PersonalResponse.objects.filter(user=user)
-    notes = Annotation.objects.filter(user=user)
+    notes = accessible_annotations(user)
+    if access.restricted_practice:
+        responses = responses.filter(response__theme__task__in=accessible_tasks(access))
     if task:
         responses = responses.filter(
             response__theme__task__slug=task,
@@ -4944,6 +4987,8 @@ def _learning_activity(scope, user, scoped_cards, logs_base, now):
     ]
     if not part or part == "ee":
         writing_scope = {"user": user}
+        if access.restricted_practice:
+            writing_scope["sujet__task__in"] = accessible_tasks(access)
         if part:
             writing_scope["sujet__task__part__slug"] = part
         if task:
@@ -4966,17 +5011,31 @@ def _learning_activity(scope, user, scoped_cards, logs_base, now):
             ),
         ])
         written = WrittenResponseCompletion.objects.filter(user=user, response__is_active=True)
+        if access.restricted_practice:
+            written = written.filter(response__theme__task__in=accessible_tasks(access))
         if task:
             written = written.filter(response__theme__task__slug=task)
         sources.append(("subjects", "Sujets terminés", written, "completed_at"))
     if not scope:
+        quizzes = ComprehensionAttempt.objects.filter(user=user, completed_at__isnull=False)
+        if len(access.modes) != 2 or len(access.simulation_modes) != 2:
+            quizzes = quizzes.filter(
+                Q(is_simulation=False, test__mode__in=access.modes)
+                | Q(is_simulation=True, test__mode__in=access.simulation_modes)
+            )
+        memories = MemoryQuestionProgress.objects.filter(user=user).exclude(all_formulations)
+        if access.restricted_practice:
+            for (area, slug), (_, namespace) in content_module.MEMOIRE_TASKS.items():
+                if slug not in access.task_slugs(area):
+                    if namespace:
+                        memories = memories.exclude(question_key__startswith=f"memory:{namespace}:")
+                    else:
+                        memories = memories.exclude(question_key__regex=r"^memory:[0-9]")
         sources.append(
             (
                 "comprehension",
                 "Quiz de compréhension",
-                ComprehensionAttempt.objects.filter(
-                    user=user, completed_at__isnull=False
-                ),
+                quizzes,
                 "completed_at",
             )
         )
@@ -4984,7 +5043,7 @@ def _learning_activity(scope, user, scoped_cards, logs_base, now):
             (
                 "memories",
                 "Mémoires apprises",
-                MemoryQuestionProgress.objects.filter(user=user).exclude(all_formulations),
+                memories,
                 "completed_at",
             )
         )
@@ -5066,7 +5125,7 @@ def stats(request, part_slug=None, task_slug=None):
     scoped_history_cards = _stats_scope_cards(scope, request.user)
     active_cards = scoped_history_cards.filter(suspended=False)
     logs_base = ReviewLog.objects.filter(user=request.user)
-    if scope:
+    if scope or request.access.restricted_practice:
         logs_base = logs_base.filter(
             card_id__in=scoped_history_cards.values("pk")
         )
@@ -5152,6 +5211,8 @@ def stats(request, part_slug=None, task_slug=None):
         is_active=True,
         task__isnull=False,
     )
+    if request.access.restricted_practice:
+        theme_qs = theme_qs.filter(task__in=accessible_tasks(request.access))
     if scope.get("task"):
         theme_qs = theme_qs.filter(
             task__slug=scope["task"],

@@ -5,7 +5,7 @@
     {% include "study/dashboard/dashboard.html" with base_template="fragment.html" offline_shell=True only %}
   </div>
   <div data-offline-route="{% url 'study:comprehension_hub' %}" hidden>
-    {% include "study/comprehension/comprehension_hub.html" with base_template="fragment.html" oral_available=True only %}
+    {% include "study/comprehension/comprehension_hub.html" with base_template="fragment.html" oral_available=True offline_shell=True only %}
   </div>
   {% for mode in comprehension %}
     <div data-offline-route="{{ mode.url }}" data-offline-directory="{{ mode.url }}" hidden>

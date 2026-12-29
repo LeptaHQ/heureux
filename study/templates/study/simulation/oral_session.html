@@ -102,7 +102,9 @@
   {% with label=gemini_live_available|yesno:"Nouvel essai,Retour à l’historique" %}
   <button type="button" class="icon-button" id="lv-retry" aria-label="{{ label }}" title="{{ label }}" hidden>{% include "study/shared/partials/ui_icon.html" with name="reset" only %}</button>
   {% endwith %}
-  {% subject_retry response_id=subject.response_id training=session_training_subject label=subject.title %}
+  {% if session_training_subject or subject_url %}
+    {% subject_retry response_id=subject.response_id training=session_training_subject label=subject.title %}
+  {% endif %}
 {% endblock %}
 {% block session_footer %}
     <noscript><p>Activez JavaScript pour commencer la séance.</p></noscript>

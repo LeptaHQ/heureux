@@ -72,8 +72,8 @@
       {% for arg in arguments %}
         <article class="arg arg--full">
           <h2 class="arg__idea">
-            {% if eo3_language %}<button type="button" class="arg__number" data-eo3-argument-toggle="{{ arg.annotation_id|default:forloop.counter }}" data-flashcard-control aria-pressed="false" disabled>{{ arg.order }}</button>{% else %}<span class="arg__number">{{ arg.order }}</span>{% endif %}
-            <span{% if eo3_language %} data-eo3-french="argument-{{ arg.annotation_id|default:forloop.counter }}-idea"{% endif %}{% if reviewed_eo3 or structured_eo3 or eo3_annotation_fields %} data-response-field="argument-{{ arg.annotation_id|default:forloop.counter }}-idea"{% endif %}>{{ arg.idea }}</span>{% eo3_gloss eo3_language "idea" arg.annotation_id|default:forloop.counter as english_idea %}{% if english_idea %}<span data-eo3-english="argument-{{ arg.annotation_id|default:forloop.counter }}-idea" data-annotation-exclude lang="{{ eo3_language.english_lang }}" hidden>{{ english_idea }}</span>{% endif %}
+            <span class="arg__number" data-language-caption>{{ arg.order }}</span>
+            <span{% if eo3_language %} data-eo3-french="argument-{{ arg.annotation_id|default:forloop.counter }}-idea"{% endif %}{% if reviewed_eo3 or structured_eo3 or eo3_annotation_fields %} data-response-field="argument-{{ arg.annotation_id|default:forloop.counter }}-idea"{% endif %}>{{ arg.idea }}</span>{% eo3_gloss eo3_language "idea" arg.annotation_id|default:forloop.counter as english_idea %}{% if english_idea %}<span data-eo3-english="argument-{{ arg.annotation_id|default:forloop.counter }}-idea" data-annotation-exclude lang="{{ eo3_language.english_lang }}" hidden>{{ english_idea }}</span>{% endif %}{% if eo3_language %}{% language_pill "argument" arg.annotation_id|default:forloop.counter arg.order %}{% endif %}
           </h2>
           <div class="arg__parts">
             {% if arg.developpement %}

@@ -49,6 +49,7 @@
       </span>
       <span class="home-destination__arrow" aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}</span>
     </a>
+    {% if access.modes or offline_shell %}
     <a class="home-destination home-destination--comprehension" data-home-destination="comprehension" href="{% url 'study:comprehension_hub' %}">
       <span class="home-destination__icon" aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name="book-open" only %}</span>
       <span class="home-destination__copy">
@@ -57,6 +58,8 @@
       </span>
       <span class="home-destination__arrow" aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}</span>
     </a>
+    {% endif %}
+    {% if access.parts or offline_shell %}
     <a class="home-destination home-destination--expression" data-home-destination="expression" href="{% url 'study:expression' %}">
       <span class="home-destination__icon" aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name="target" only %}</span>
       <span class="home-destination__copy">
@@ -65,6 +68,7 @@
       </span>
       <span class="home-destination__arrow" aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}</span>
     </a>
+    {% endif %}
     <a class="home-destination home-destination--notes" data-home-destination="notes" href="{% url 'study:notes_overview' %}">
       <span class="home-destination__icon" aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name="pen-line" only %}</span>
       <span class="home-destination__copy">
@@ -73,6 +77,7 @@
       </span>
       <span class="home-destination__arrow" aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}</span>
     </a>
+    {% if access.simulations or offline_shell %}
     <a class="home-destination home-destination--simulation" data-home-destination="simulation" href="{% url 'study:simulation' %}">
       <span class="home-destination__icon" aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name="play" only %}</span>
       <span class="home-destination__copy">
@@ -81,6 +86,7 @@
       </span>
       <span class="home-destination__arrow" aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}</span>
     </a>
+    {% endif %}
   </nav>
   <div class="home-landscape" aria-hidden="true" data-home-landscape>
     <svg viewBox="0 0 980 100" preserveAspectRatio="none">

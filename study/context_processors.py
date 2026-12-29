@@ -1,10 +1,11 @@
 """Template context shared across the authenticated application shell."""
 
 from django.conf import settings
+from django.urls import reverse
 
 from .accounts import github_copilot
 from .accounts.permissions import is_account_admin
-from .db.querysets import custom_comprehension_tests
+from .accounts.access import access_for
 from .models import ReviewSession
 from .views.github_copilot import notice as copilot_notice
 from .views.helpers import active_task_for_request
@@ -209,6 +210,20 @@ def _active_nav_area(request):
     return ""
 
 
+def _offline_paths(access):
+    paths = [
+        reverse("study:task_detail", args=[part, task])
+        for part in access.parts for task in access.task_slugs(part)
+    ]
+    if access.ce:
+        paths.append(reverse("study:comprehension_overview"))
+    if access.co:
+        paths.append(reverse("study:comprehension_oral_overview"))
+    if access.simulations:
+        paths.append(reverse("study:simulation"))
+    return " ".join(paths)
+
+
 def study_globals(request):
     """The handful of values every authenticated study page's shell needs.
 
@@ -225,13 +240,15 @@ def study_globals(request):
 
     task = _explicit_task(request)
     account_admin = is_account_admin(request.user)
+    access = getattr(request, "access", None) or access_for(request.user)
     return {
         "app_name": "Heureux",
         "annotation_task": task,
         "content_task": task,
         "active_nav_area": _active_nav_area(request),
         "nav_is_account_admin": account_admin,
-        "nav_custom_published": account_admin and custom_comprehension_tests().filter(is_published=True).exists(),
+        "access": access,
+        "offline_paths": _offline_paths(access) if access.restricted_practice or not access.simulations else None,
         "copilot_notice": copilot_notice(request),
         "nav_connect_github": (
             github_copilot.configuration() is not None and not github_copilot.active_link_id(request)

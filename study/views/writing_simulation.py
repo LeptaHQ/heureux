@@ -329,20 +329,21 @@ def subject_picker(request, spec):
             for pk, title, theme, label, slug in publications
         )
     setup_url = reverse(spec.route_names["setup"])
-    retries = subject_retry_ids(request, task, "response" if comparison else "writing-sujet")
+    practice = task.slug in request.access.task_slugs("ee")
+    retries = subject_retry_ids(request, task, "response" if comparison else "writing-sujet") if practice else None
     context = subject_picker_context(request, entries, attempts, retry_groups=retries)
     picker_rows(context, attempts, lambda entry: {
         "row_id": f"sujet-{entry.key}", "url": f"{setup_url}?sujet_id={entry.key}", "subject_id": entry.key,
         "response_id" if comparison else "progress_sujet_id": entry.group,
     })
     page_rows = context["page"].object_list
-    if comparison and page_rows:
+    if practice and comparison and page_rows:
         completed = set(WrittenResponseCompletion.objects.filter(
             user=request.user, response_id__in={row["response_id"] for row in page_rows},
         ).values_list("response_id", flat=True))
         for row in page_rows:
             row["explicitly_completed"] = row["response_id"] in completed
-    elif page_rows:
+    elif practice and page_rows:
         visible = subjects.only("prompt", "slug").in_bulk([row["subject_id"] for row in page_rows])
         for row in page_rows:
             if row["subject_id"] in visible:
@@ -362,8 +363,8 @@ def subject_picker(request, spec):
         "tone": "sim-tone--ee",
         "icon": "pen-line",
         "results_id": f"ee{spec.number}-topic-results",
-        "writing_progress": True,
-        "retry_markers": True,
+        "writing_progress": practice,
+        "retry_markers": practice,
         "show_practice_summary": True,
         "history_url": _saved_sessions_url(request, spec) if spec.number in (2, 3) and attempts else "",
     }
@@ -710,9 +711,10 @@ def _result_context(request, attempt, spec):
     providers, provider = _evaluation_options(attempt, spec, configured=configured)
     providers = tuple(copilot_runtime.MODELS) if copilot_connected else tuple(key for key in providers if key != "gemini")
     force_model_picker = len(providers) == 1 and provider not in providers
-    markers = _result_subject_markers(request, attempt, spec)
+    practice = attempt.task.slug in request.access.task_slugs("ee")
+    markers = _result_subject_markers(request, attempt, spec) if practice else None
     subject_url = ""
-    if attempt.sujet_id and (spec.number != 2 or markers):
+    if practice and attempt.sujet_id and (spec.number != 2 or markers):
         subject_url = reverse("study:writing_sujet_detail", args=["ee", attempt.task.slug, attempt.sujet_id])
     elif attempt.prompt_id and markers:
         subject_url = reverse("study:response_detail", args=["ee", attempt.task.slug, attempt.prompt_id])

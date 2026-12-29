@@ -3,6 +3,8 @@ from django.contrib.admin.actions import delete_selected
 from django.contrib.auth import get_user_model
 from django.contrib.auth.admin import UserAdmin
 from django.db import transaction
+from django.urls import reverse
+from django.utils.html import format_html
 
 from .accounts.permissions import is_account_admin
 from .accounts.services import delete_learner_accounts
@@ -43,10 +45,15 @@ class AccountAdmin(UserAdmin):
     add_form = LearnerCreationForm
     add_fieldsets = ((None, {"fields": ("username", "pin", "pin_confirm")}),)
     fieldsets = ((None, {"fields": ("username", "is_active")}),)
-    list_display = ("username", "is_active", "last_login", "date_joined")
+    list_display = ("username", "is_active", "access_link", "last_login", "date_joined")
     list_filter = ("is_active",)
     search_fields = ("username",)
     actions = ("delete_selected",)
+
+    @admin.display(description="Parcours")
+    def access_link(self, obj):
+        if not is_account_admin(obj):
+            return format_html('<a href="{}">Gérer les accès</a>', reverse("study:account_access", args=[obj.pk]))
 
     def get_readonly_fields(self, request, obj=None):
         return ("username",) if obj else ()

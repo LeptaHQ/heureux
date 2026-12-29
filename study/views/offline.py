@@ -129,9 +129,10 @@ def _test_entry(test):
 def library(request):
     catalogue = [
         _entry(task, slug, name)
-        for task in _tasks() for slug, name in _themes(task).items()
+        for task in _tasks() if task.slug in request.access.task_slugs(task.part.slug)
+        for slug, name in _themes(task).items()
     ]
-    catalogue.extend(_test_entry(test) for test in _tests(request.user))
+    catalogue.extend(_test_entry(test) for test in _tests(request.user).filter(mode__in=request.access.modes))
     return render(request, "study/offline/library.html", {"offline_catalogue": catalogue})
 
 
@@ -156,7 +157,7 @@ def _download(user, entry, items, tracks, **extra):
 @login_required
 @require_GET
 def comprehension_test(request, test_slug):
-    test = _prepare_comprehension_test(get_object_or_404(_tests(request.user), slug=test_slug))
+    test = _prepare_comprehension_test(get_object_or_404(_tests(request.user), slug=test_slug, mode__in=request.access.modes))
     entry = _test_entry(test)
     oral = test.mode == ComprehensionMode.ORALE
     questions = list(_test_questions(test))

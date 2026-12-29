@@ -15,7 +15,7 @@ In Q27, mark where the reviewer’s first impression gives way to a warmer one. 
 
 | Question | Look for | What to do with it |
 | --- | --- | --- |
-| 39 · Technology in the classroom | *élargir au maximum l’accès à la connaissance* | If more people can read the same book, has the number of books changed? What does the author say technology expands? |
+| 39 · Technology in the classroom | *élargir au maximum l’accès à la connaissance* | Think of a teacher preparing a lesson. What could wider access to knowledge put within reach? |
 | 38 · Where the word *banquise* comes from | *un bloc de glace*, *la famille de*, *la proximité*, *a prêté à confusion* | Which resemblance made the first explanation tempting? Follow the word back to its roots before deciding. |
 | 37 · Annie Ernaux’s letter | *une mort*, *toujours cachée*, *se libérer d’un vieux tourment* | What did the family keep from Ernaux? Separate what writing does for her from what the publisher hopes to achieve. |
 | 36 · A former pupil remembers school | *incapable d’apprendre l’alphabet*, *romancier*, *professeur de français* | If you knew only the child struggling with the alphabet, which two jobs would you never have predicted for him? |
@@ -59,10 +59,10 @@ In Q27, mark where the reviewer’s first impression gives way to a warmer one. 
 
 ## Test 5 · Q39 — Le numérique au service du professeur
 
-<details lang="fr" markdown="1" data-layout="article" data-evidence="unsupported">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les technologies de l’information et de la communication (TIC) ont révolutionné presque tous les aspects de la vie privée et professionnelle. Si les élèves ne sont pas capables de naviguer dans un environnement numérique complexe, ils ne pourront pas participer pleinement à la vie économique, sociale et culturelle du monde qui les entoure. Les systèmes d’éducation doivent fournir aux professionnels de l’éducation des environnements d’apprentissage. Ceux-ci permettront de développer les pédagogies du XXIe siècle et de doter les élèves des compétences dont ils auront besoin pour réussir dans le monde de demain. La technologie est le seul moyen d’élargir au maximum l’accès à la connaissance ; elle peut être utilisée au service des nouvelles pédagogies en plaçant les apprenants au cœur d’un apprentissage actif.
+Les technologies de l’information et de la communication (TIC) ont révolutionné presque tous les aspects de la vie privée et professionnelle. Si les élèves ne sont pas capables de naviguer dans un environnement numérique complexe, ils ne pourront pas participer pleinement à la vie économique, sociale et culturelle du monde qui les entoure. Les systèmes d’éducation doivent fournir aux professionnels de l’éducation des environnements d’apprentissage. Ceux-ci permettront de développer les pédagogies du XXIe siècle et de doter les élèves des compétences dont ils auront besoin pour réussir dans le monde de demain. La technologie est le seul moyen d’==élargir au maximum l’accès à la connaissance== ; elle peut être utilisée au service des nouvelles pédagogies en plaçant les apprenants au cœur d’un apprentissage actif.
 
 **Question 39.** Selon l'auteur, quel est l'intérêt pour le professeur d'utiliser les TIC ?
 
@@ -89,13 +89,13 @@ Information and communication technologies (ICT) have transformed almost every a
 
 **Answer: A**
 
-**A.** *Élargir au maximum l’accès à la connaissance* means making knowledge as widely accessible as possible. **Wider access and a wider range of resources are different things.** A single online book could reach a whole class. The author doesn’t say teachers will have more resources to choose from.
+**A.** *Élargir au maximum l’accès à la connaissance* means opening up access to knowledge as widely as possible. What does that mean for a teacher preparing a lesson? They could draw on a map, a video or an article instead of relying on one textbook. **Having a range of resources to draw on** is the benefit you can infer from wider access. The author doesn’t list those resources.
 
 **B.** *Apprentissage actif* describes pupils taking an active part in learning. No particular social network or way of motivating them is specified.
 
 **C.** *Nouvelles pédagogies* means new ways of teaching. The writer explains how technology can help pupils take part, not what went wrong with older methods.
 
-**D.** *Élargir l’accès* means making knowledge available to more people. A teacher might still spend just as much time preparing a lesson. The author doesn’t say teaching gets easier.
+**D.** *Élargir* means “to broaden,” not “to simplify.” A teacher who can consult several sources still has to choose the right ones and decide how to use them. The author never says teaching becomes easier.
 
 </details>
 

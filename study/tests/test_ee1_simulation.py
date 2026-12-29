@@ -16,6 +16,7 @@ from django.utils import timezone
 
 from study.catalogue.loader import _ee_word_count
 from study.models import (
+    AccountAccess,
     SubjectRetry,
     WritingSimulationAttempt,
     WritingSimulationAttemptStatus,
@@ -195,6 +196,22 @@ class EE1SimulationTests(TestCase):
             self.other_sujet.is_active = False
             self.other_sujet.save(update_fields=["is_active"])
             self.assertNotContains(self.client.get(other_url), 'aria-label="Progression du sujet"')
+
+    def test_simulation_only_keeps_history_without_practice_controls(self):
+        access = AccountAccess.objects.create(user=self.owner, ee1=False)
+        attempt = WritingSimulationAttempt.objects.create(
+            task=self.task, sujet=self.sujet, deadline_at=timezone.now(), user=self.owner,
+            snapshot={"prompt": self.sujet.prompt}, status=WritingSimulationAttemptStatus.SUBMITTED,
+        )
+        for url in (reverse("study:ee1_subject_picker"), self._attempt_url(attempt)):
+            page = self.client.get(url)
+            self.assertContains(page, self.sujet.prompt)
+            self.assertNotContains(page, self._retry_url(self.sujet))
+            self.assertNotContains(page, "data-writing-sujet-completion-form")
+            self.assertNotContains(page, "Étudier ce sujet")
+        access.sim_ee1 = False
+        access.save()
+        self.assertEqual(self.client.get(self._attempt_url(attempt)).status_code, 403)
 
     def test_subject_retry_is_private_and_independent_of_attempts(self):
         picker = reverse("study:ee1_subject_picker")

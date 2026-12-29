@@ -109,7 +109,8 @@ def picker(request):
         for key in EO2TopicStatus.objects.filter(user=request.user, done=True).values_list("subject_key", flat=True)
         if key in publications
     }
-    retries = subject_retry_ids(request, task, "response")
+    practice = task.slug in request.access.task_slugs("eo")
+    retries = subject_retry_ids(request, task, "response") if practice else set()
     if task.pk in subject_retry_ids(request, task, "training"):
         retries = retries | {PHOTO_TOKEN}
     attempts = {
@@ -143,7 +144,7 @@ def picker(request):
             "heading_id": "eo2-title",
             "tone": "sim-tone--eo",
             "topic_markers": True,
-            "retry_markers": True,
+            "retry_markers": practice,
             "results_id": "eo2-topic-results",
             "show_status_summary": True,
         },

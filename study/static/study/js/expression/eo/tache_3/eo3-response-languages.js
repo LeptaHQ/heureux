@@ -8,6 +8,10 @@
   try { if (localStorage.getItem(storageKey) === "en") preferred = "en"; }
   catch (error) { console.warn("La préférence de langue EO3 est indisponible."); }
 
+  function controlLabel(button) {
+    return button.dataset.languageLabel || button.textContent.trim();
+  }
+
   function show(row, language) {
     var english = language === "en" && Boolean(row.english);
     var selection = window.getSelection();
@@ -42,8 +46,8 @@
         button.disabled = busy || !available;
         button.setAttribute("aria-pressed", english ? "true" : (count ? "mixed" : "false"));
         button.title = available
-          ? "Afficher " + button.textContent + (english ? " en français" : " en anglais")
-          : button.textContent + " : traduction indisponible pour cette version";
+          ? "Afficher " + controlLabel(button) + (english ? " en français" : " en anglais")
+          : controlLabel(button) + " : traduction indisponible pour cette version";
         button.setAttribute("aria-label", button.title);
       });
     }
@@ -142,7 +146,7 @@
         button.disabled = !row || !row.english;
         button.setAttribute("aria-pressed", english ? "true" : "false");
         var label = button.disabled ? "Traduction non préparée : " : "Afficher ";
-        label += button.textContent.trim() + (button.disabled ? "" : (english ? " en français" : " en anglais"));
+        label += controlLabel(button) + (button.disabled ? "" : (english ? " en français" : " en anglais"));
         button.setAttribute("aria-label", label);
         button.title = label;
       });
@@ -151,7 +155,7 @@
         var count = members.filter(function (row) { return row.language === "en"; }).length;
         button.disabled = !members.length || members.some(function (row) { return !row.english; });
         button.setAttribute("aria-pressed", count && count === members.length ? "true" : (count ? "mixed" : "false"));
-        var number = button.textContent.trim().replace(/\.$/, "");
+        var number = controlLabel(button).replace(/\.$/, "");
         var label = button.disabled ? "Traduction non préparée pour l'argument " : "Afficher l'argument ";
         label += number + (button.disabled ? "" : (count === members.length ? " en français" : " en anglais"));
         button.setAttribute("aria-label", label);

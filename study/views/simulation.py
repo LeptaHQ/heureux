@@ -140,8 +140,11 @@ def subject_picker_context(request, subjects, attempts, *, done_groups=None, ret
     }
 
 
-def comprehension_picker_context(request, tests):
-    selection = _picker_selection(request, COMPREHENSION_STATUSES)
+def comprehension_picker_context(request, tests, *, practice_allowed):
+    statuses = COMPREHENSION_STATUSES
+    if not practice_allowed:
+        statuses = {key: label for key, label in statuses.items() if key != "retry"}
+    selection = _picker_selection(request, statuses)
     status, order = selection["status"], selection["order"]
     needle = _fold(selection["query"])
     filtered = []
@@ -164,7 +167,7 @@ def comprehension_picker_context(request, tests):
             request, filtered, order, title=attrgetter("number"),
             latest=attrgetter("latest_simulation_at"), count=attrgetter("simulation_count"),
         ),
-        "total": len(tests), "retry_total": sum(test.marked_for_retry for test in tests),
+        "total": len(tests), "retry_total": sum(test.marked_for_retry for test in tests) if practice_allowed else None,
         "directory_selection": selection, "test_picker": True,
     }
 
@@ -249,7 +252,8 @@ def studio_navigation(request, picker_route, *, theme="", label="", themes=(), s
 
 @require_safe
 def hub(request):
-    return render(request, "study/simulation/hub.html", {"tracks": TRACKS})
+    tracks = {slug: TRACKS[slug] for slug in request.access.simulation_parts}
+    return render(request, "study/simulation/hub.html", {"tracks": tracks})
 
 
 @require_safe
@@ -257,6 +261,7 @@ def track(request, part_slug):
     tasks = {
         task.slug: task for task in Task.objects.select_related("part").filter(
             part__slug=part_slug, part__is_active=True, part__available=True,
+            slug__in=request.access.task_slugs(part_slug, simulation=True),
             is_active=True, available=True,
         )
     }

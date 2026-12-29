@@ -7,11 +7,13 @@ from time import perf_counter
 
 from django.db import connection
 from django.http import HttpResponseForbidden, JsonResponse
+from django.contrib.auth import BACKEND_SESSION_KEY
 from django.contrib.auth.views import redirect_to_login
 from django.conf import settings
 from django.urls import Resolver404, resolve, reverse
 from django.utils.cache import patch_cache_control
 
+from study.accounts.access import access_for, route_allowed
 from study.accounts.permissions import is_account_admin
 
 HEALTH_CHECK_PATH = "/healthz"
@@ -132,7 +134,16 @@ class AuthenticationRequiredMiddleware:
     def __init__(self, get_response):
         self.get_response = get_response
 
+    def process_view(self, request, view_func, view_args, view_kwargs):
+        if request.resolver_match.namespace == "study" and request.user.is_authenticated:
+            request.access = access_for(request.user)
+            if not route_allowed(request.resolver_match, request.path_info, request.access):
+                return HttpResponseForbidden("Ce parcours n’est pas activé pour votre compte.")
+
     def __call__(self, request):
+        # Existing sessions used the same authentication checks without the grants join.
+        if request.session.get(BACKEND_SESSION_KEY) == "django.contrib.auth.backends.ModelBackend":
+            request.session[BACKEND_SESSION_KEY] = settings.AUTHENTICATION_BACKENDS[0]
         is_public = request.path in self.public_paths or request.path.startswith(
             self.public_prefixes
         )

@@ -47,12 +47,14 @@
           </form>
         {% endif %}
       </section>
+      {% if test.mode in access.simulation_modes %}
       <section aria-label="Simulation">
         <a class="btn btn--sm co-simulation-button" href="{% url test.simulation_route %}?test={{ test.slug }}">
           {% include "study/shared/partials/ui_icon.html" with name="clock" only %}
           Simulation{% if test.active_simulation %} en cours{% endif %}
         </a>
       </section>
+      {% endif %}
       <div class="co-actions co-cover__status">
         {% comprehension_retry test %}
         {% include "study/comprehension/partials/comprehension_completion_form.html" %}

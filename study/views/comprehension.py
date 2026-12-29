@@ -42,6 +42,7 @@ from ..models import (
     PhraseTier,
     SubjectRetry,
 )
+from study.accounts.access import access_for, require_attempt_access
 from study.accounts.permissions import is_account_admin
 from study.accounts.services import acquire_study_data_lock
 from study.audio import listening
@@ -86,7 +87,6 @@ QUESTION_BOOKMARK_LABELS = {
 COMPREHENSION_ROUTE_NAMES = {
     ComprehensionMode.ECRITE: {
         "overview": "study:comprehension_overview",
-        "group": "study:comprehension_group",
         "test": "study:comprehension_test",
         "study": "study:comprehension_question_study",
         "review": "study:reading_quick_review",
@@ -105,7 +105,6 @@ COMPREHENSION_ROUTE_NAMES = {
     },
     ComprehensionMode.ORALE: {
         "overview": "study:comprehension_oral_overview",
-        "group": "study:comprehension_oral_group",
         "test": "study:comprehension_oral_test",
         "study": "study:comprehension_oral_question_study",
         "review": "study:listening_quick_review",
@@ -153,6 +152,7 @@ def _incorrect_answers(user):
     attempts = ComprehensionAttempt.objects.filter(
         Q(is_simulation=False) | Q(status=ComprehensionAttemptStatus.COMPLETED), user=user,
     )
+    attempts = _visible_sessions(attempts, user)
     return ComprehensionAnswer.objects.filter(
         attempt__in=attempts, is_correct=False, selected_choice__isnull=False,
     )
@@ -205,14 +205,7 @@ def _comprehension_study_marker(
 
 def _prepare_comprehension_test(test):
     routes = COMPREHENSION_ROUTE_NAMES[test.mode]
-    test.group_number = (
-        _comprehension_group_number(test.number)
-        if test.mode == ComprehensionMode.ECRITE and test.number < FIRST_CUSTOM_TEST else None
-    )
-    test.group_label = COMPREHENSION_GROUP_LABELS[test.mode]
-    test.group_label_lower = test.group_label.lower()
     test.overview_route = routes["overview"]
-    test.group_route = routes["group"]
     test.detail_route = routes["test"]
     test.study_route = routes["study"]
     test.review_route = routes["review"]
@@ -341,6 +334,13 @@ def _comprehension_card_rows(tests, attempts, *, detail, simulations_only):
     return tests
 
 
+def _visible_sessions(attempts, user):
+    access = access_for(user)
+    if access.sim_ce and access.sim_co:
+        return attempts
+    return attempts.filter(Q(is_simulation=False) | Q(test__mode__in=access.simulation_modes))
+
+
 def _comprehension_test_cards(
     user,
     *,
@@ -357,7 +357,7 @@ def _comprehension_test_cards(
     counts and its completion — instead of building every test's card so the
     caller can pick one out of the list.
     """
-    attempts = ComprehensionAttempt.objects.filter(user=user)
+    attempts = _visible_sessions(ComprehensionAttempt.objects.filter(user=user), user)
     # Joining both histories here multiplies each question by every learner's
     # attempts and completions before the counts are computed.
     tests = ComprehensionTest.objects.all()
@@ -849,7 +849,7 @@ def comprehension_simulation(request, mode):
         return render(request, "study/comprehension/co/simulation.html", {
             **context, "test": test, **_comprehension_history(request, test, simulation=True),
         })
-    context.update(comprehension_picker_context(request, available))
+    context.update(comprehension_picker_context(request, available, practice_allowed=mode in request.access.modes))
     template = (
         "study/comprehension/co/partials/simulation_results.html" if request.headers.get("X-Requested-With") == "fetch"
         else "study/comprehension/co/simulation.html"
@@ -877,9 +877,10 @@ def comprehension_session_delete(request, test_slug, mode):
         VISIBLE_RELATED_TEST,
         pk=attempt_id, user=request.user, test__slug=test_slug, test__mode=mode,
     )
+    require_attempt_access(request.user, mode, simulation=attempt.is_simulation)
     attempt.delete()
     if not attempt.test.is_active or not attempt.test.is_published:
-        return redirect(COMPREHENSION_ROUTE_NAMES[mode]["overview"])
+        return redirect(COMPREHENSION_ROUTE_NAMES[mode]["simulation" if attempt.is_simulation else "overview"])
     query = {}
     page = request.GET.get("seances", "")
     if page.isdecimal():
@@ -1461,6 +1462,7 @@ def comprehension_question_study(
     quick_review = request.GET.get("review") == "1"
     test = _prepare_comprehension_test(get_object_or_404(_published_tests(mode), slug=test_slug))
     sessions = test.attempts.filter(user=request.user, status=ComprehensionAttemptStatus.IN_PROGRESS)
+    sessions = _visible_sessions(sessions, request.user)
     sessions = sessions.filter(is_simulation=True).defer("content_snapshot") if quick_review else listening_attempt_page(sessions)
     practice = None
     for attempt in sessions:
@@ -1547,11 +1549,6 @@ def _comprehension_test_url(test):
     return reverse(test.detail_route, args=[test.slug])
 
 
-def _comprehension_overview_url(test):
-    _prepare_comprehension_test(test)
-    return reverse(test.overview_route)
-
-
 def _comprehension_results_url(attempt):
     _prepare_comprehension_test(attempt.test)
     return reverse(
@@ -1636,6 +1633,7 @@ def comprehension_start(
         not simulation and not resume and action not in {"continue", "restart", "errors"}
     ):
         return HttpResponseBadRequest("Action de test invalide.")
+    require_attempt_access(request.user, mode, simulation=simulation)
 
     with transaction.atomic():
         _lock_comprehension_user(request.user)
@@ -1650,6 +1648,8 @@ def comprehension_start(
         active = test.attempts.select_for_update().filter(
             user=request.user, status=ComprehensionAttemptStatus.IN_PROGRESS,
         )
+        if mode not in request.access.simulation_modes:
+            active = active.filter(is_simulation=False)
         # Lock practice before the exam, just as an answer does when it expires an old exam.
         active = listening_attempt_page(active) if action == "continue" else active.defer("content_snapshot")
         sessions = {row.is_simulation: row for row in active.order_by("is_simulation")}
@@ -1763,15 +1763,17 @@ def _comprehension_attempt(request, test_slug, attempt_id, mode, *, lock=False, 
         test__slug=test_slug,
         test__mode=mode,
     )
+    require_attempt_access(request.user, mode, simulation=attempt.is_simulation)
     _expire_simulation(attempt, mode)
     _prepare_comprehension_test(attempt.test)
     return attempt
 
 
 def _active_simulations(user):
-    return ComprehensionAttempt.objects.filter(
+    exams = ComprehensionAttempt.objects.filter(
         user=user, is_simulation=True, status=ComprehensionAttemptStatus.IN_PROGRESS,
     ).defer("content_snapshot")
+    return _visible_sessions(exams, user)
 
 
 def _active_comprehension_simulation(test, user):
@@ -1907,7 +1909,6 @@ def _comprehension_question_context(attempt, question_number, error=""):
     return {
         "attempt": attempt,
         "test": attempt.test,
-        "group_number": attempt.test.group_number,
         "question": display_question,
         "question_model": question_model,
         "choices": display_choices,
@@ -2061,7 +2062,7 @@ def comprehension_question(
     with transaction.atomic() if submit else nullcontext():
         attempt = _comprehension_attempt(request, test_slug, attempt_id, mode, lock=submit, page_number=number)
         if not attempt.test.is_active or not attempt.test.is_published:
-            return redirect(_comprehension_overview_url(attempt.test))
+            return redirect(attempt.test.simulation_route if attempt.is_simulation else attempt.test.overview_route)
         exam = _active_comprehension_simulation(attempt.test, request.user) if not attempt.is_simulation else None
         if exam:
             return redirect(_comprehension_question_url(exam, exam.current_question))
@@ -2071,7 +2072,7 @@ def comprehension_question(
             if attempt.is_simulation or not (correction or feedback):
                 return redirect(_comprehension_results_url(attempt))
         if attempt.status == ComprehensionAttemptStatus.ABANDONED:
-            return redirect(_comprehension_test_url(attempt.test))
+            return redirect(attempt.test.simulation_route if attempt.is_simulation else _comprehension_test_url(attempt.test))
         if attempt.is_simulation and mode == ComprehensionMode.ORALE and number != attempt.current_question:
             return redirect(_comprehension_question_url(attempt, attempt.current_question))
 
@@ -2127,7 +2128,7 @@ def comprehension_results(
             _comprehension_question_url(attempt, attempt.current_question)
         )
     if attempt.status != ComprehensionAttemptStatus.COMPLETED:
-        return redirect(_comprehension_test_url(attempt.test))
+        return redirect(attempt.test.simulation_route if attempt.is_simulation else _comprehension_test_url(attempt.test))
     _attach_comprehension_test_progress(
         attempt.test,
         explicitly_completed=ComprehensionTestCompletion.objects.filter(
@@ -2161,12 +2162,13 @@ def comprehension_results(
         ]
     review_items = []
     questions = [question for _, question, _ in reviewed]
-    recordings = listening.snapshot_players(questions, user=request.user) if mode == ComprehensionMode.ORALE else {}
+    practice_allowed = mode in request.access.modes
+    recordings = listening.snapshot_players(questions, user=request.user) if mode == ComprehensionMode.ORALE and practice_allowed else {}
     transcriptions = _reading_transcriptions(questions) if mode == ComprehensionMode.ECRITE else {}
     marked_ids = _comprehension_study_marked_ids(
         request.user,
         [pk for pk, _, _ in reviewed],
-    )
+    ) if practice_allowed else set()
     # Older practices may only have a subset of the original answers and questions.
     show_points = attempt.is_simulation or len(reviewed) == len(submitted_answers) == attempt.total_questions
     earned_points = total_points = 0
@@ -2220,8 +2222,8 @@ def comprehension_results(
             "attempt": attempt,
             "test": attempt.test,
             "listening": mode == ComprehensionMode.ORALE,
-            "group_number": attempt.test.group_number,
             "review_items": review_items,
+            "practice_allowed": practice_allowed,
             "earned_points": earned_points,
             "total_points": total_points,
             "percentage": practice_score["percentage"] if practice_score else attempt.percentage,

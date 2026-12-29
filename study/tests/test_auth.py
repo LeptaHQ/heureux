@@ -37,12 +37,14 @@ from study.forms import (
     UsernamePinForm,
 )
 from study.models import (
+    AccountAccess,
     AccountRecoveryCode,
     Annotation,
     AnnotationKind,
     Card,
     CardState,
     LoginThrottle,
+    PhraseTier,
     Rating,
     ReviewLog,
     ReviewSession,
@@ -99,8 +101,9 @@ class AdminAccountCreationTests(TestCase):
         url = reverse("admin:auth_user_add")
         dashboard = self.client.get(reverse("study:dashboard"))
         self.assertContains(dashboard, '<span class="chip chip--sm">Admin</span>', html=True)
-        self.assertContains(dashboard, f'href="{url}"')
-        self.assertContains(dashboard, f'href="{reverse("admin:auth_user_changelist")}"')
+        self.assertContains(dashboard, f'href="{reverse("study:administration")}"')
+        management = self.client.get(reverse("study:administration"))
+        self.assertContains(management, f'href="{reverse("admin:auth_user_changelist")}"')
         response = self.client.post(url, {
             "username": "  Alice.Smith  ",
             "pin": "482731",
@@ -246,6 +249,13 @@ class AdminAccountCreationTests(TestCase):
                 self.assertNotContains(dashboard, '<span class="chip chip--sm">Admin</span>', html=True)
                 self.assertNotContains(dashboard, f'href="{url}"')
                 self.assertNotContains(dashboard, f'href="{accounts}"')
+                access = reverse("study:account_access", args=[learner.pk])
+                manager = reverse("study:administration")
+                self.assertNotContains(dashboard, manager)
+                for path in (manager, access):
+                    self.assertEqual(client.get(path).status_code, 403)
+                    self.assertEqual(client.post(path, {"action": "save"}).status_code, 403)
+        self.assertFalse(AccountAccess.objects.exists())
         self.assertFalse(get_user_model().objects.filter(username="new-learner").exists())
 
         self.client.force_login(staff)
@@ -256,6 +266,145 @@ class AdminAccountCreationTests(TestCase):
             reverse("admin:auth_user_password_change", args=[self.admin.pk]),
             {"password1": "DifferentAdminPin123", "password2": "DifferentAdminPin123"},
         ).status_code, 403)
+
+
+@override_settings(PASSWORD_HASHERS=["django.contrib.auth.hashers.MD5PasswordHasher"])
+class AccountAccessTests(TestCase):
+    @classmethod
+    def setUpTestData(cls):
+        cls.admin = get_user_model().objects.create_superuser(username="corn")
+        cls.user = factories.make_user("learner")
+        cls.other = factories.make_user("second")
+        for part in ("ee", "eo"):
+            for number in (1, 2, 3):
+                factories.make_task(factories.make_part(part), f"tache-{number}")
+
+    def setUp(self):
+        self.client.force_login(self.user)
+        self.manager = Client()
+        self.manager.force_login(self.admin)
+        self.access = reverse("study:account_access", args=[self.user.pk])
+
+    def test_create_with_selected_grants_and_reject_invalid_pin(self):
+        url = reverse("study:administration")
+        data = {
+            "username": "NewLearner", "pin": "482731", "pin_confirm": "482732", "action": "save",
+            "ce": "on", "ee": "on", "ee2": "on", "sim_eo": "on", "sim_eo3": "on", "is_staff": "on",
+        }
+        invalid = self.manager.post(url, data)
+        self.assertIn("pin_confirm", invalid.context["creation"].errors)
+        self.assertFalse(AccountAccess.objects.exists())
+        data["pin_confirm"] = data["pin"]
+        response = self.manager.post(url, data)
+        learner = get_user_model().objects.get(username="newlearner")
+        self.assertRedirects(response, reverse("study:account_access", args=[learner.pk]))
+        self.assertFalse(learner.is_staff)
+        self.assertTrue(learner.check_password(data["pin"]))
+        self.assertEqual(learner.feature_access.modes, ["ecrite"])
+        self.assertEqual(learner.feature_access.task_slugs("ee"), ["tache-2"])
+        self.assertEqual(learner.feature_access.task_slugs("eo", simulation=True), ["tache-3"])
+        self.assertEqual(int(self.manager.session["_auth_user_id"]), self.admin.pk)
+
+    def test_changes_apply_to_existing_sessions_without_affecting_peers_or_admin(self):
+        session = self.client.session
+        session["_auth_user_backend"] = "django.contrib.auth.backends.ModelBackend"
+        session.save()
+        home = reverse("study:dashboard")
+        hubs = [reverse(f"study:{name}") for name in ("expression", "comprehension_hub", "simulation")]
+        initial = self.client.get(home)
+        for url in hubs:
+            self.assertContains(initial, f'href="{url}"')
+        self.assertFalse(AccountAccess.objects.exists())
+        self.assertEqual(self.manager.post(self.access, {}).status_code, 400)
+        self.assertEqual(self.manager.post(
+            reverse("study:account_access", args=[self.admin.pk]), {"action": "save"},
+        ).status_code, 404)
+        self.assertRedirects(self.manager.post(self.access, {"action": "save"}), self.access)
+        restricted = self.client.get(home)
+        other = Client()
+        other.force_login(self.other)
+        for url in hubs:
+            self.assertNotContains(restricted, f'href="{url}"')
+            self.assertEqual(self.client.get(url).status_code, 403)
+            self.assertEqual(other.get(url).status_code, 200)
+        self.assertEqual(self.client.get(reverse("study:stats")).context["total_activity"], 0)
+        self.assertEqual(self.client.get(reverse("study:search"), {"q": "test"}).context["result_count"], 0)
+        self.assertTrue(self.client.get(reverse("study:review_next")).json()["done"])
+        self.assertEqual(self.client.get(reverse("study:settings")).status_code, 200)
+        self.assertEqual(AccountAccess.objects.get().user, self.user)
+
+    def test_practice_and_simulation_tasks_have_separate_links_and_route_checks(self):
+        self.manager.post(self.access, {
+            "action": "save", "ee": "on", "ee1": "on", "eo3": "on", "co": "on",
+            "sim_ee": "on", "sim_ee3": "on", "sim_eo": "on", "sim_eo2": "on", "sim_ce": "on",
+        })
+        written = self.client.get(reverse("study:part_detail", args=["ee"]))
+        self.assertContains(written, reverse("study:task_detail", args=["ee", "tache-1"]))
+        self.assertNotContains(written, reverse("study:task_detail", args=["ee", "tache-3"]))
+        track = self.client.get(reverse("study:simulation_track", args=["ee"]))
+        self.assertContains(track, reverse("study:ee3_subject_picker"))
+        self.assertNotContains(track, reverse("study:ee1_subject_picker"))
+        self.assertNotContains(self.client.get(reverse("study:expression")), reverse("study:part_detail", args=["eo"]))
+        self.assertNotContains(self.client.get(reverse("study:simulation")), reverse("study:listening_simulation"))
+        for name, args in (
+            ("task_detail", ["ee", "tache-3"]), ("task_browse", ["eo", "tache-3"]),
+            ("ee3_audio_playlist", [1]), ("offline_theme", ["ee", "tache-2", "theme"]),
+            ("ee1_subject_picker", []), ("eo3_topic_picker", []), ("listening_simulation", []),
+        ):
+            with self.subTest(route=name):
+                self.assertEqual(self.client.get(reverse(f"study:{name}", args=args)).status_code, 403)
+        for name, args in (
+            ("ee1_simulation_start", []), ("eo_tache_three_live_token", []),
+            ("edit_response", ["ee", "tache-3", 1]), ("subject_completion", ["eo", "tache-3", 1]),
+        ):
+            with self.subTest(route=name):
+                self.assertEqual(self.client.post(reverse(f"study:{name}", args=args)).status_code, 403)
+
+    def test_saved_review_switches_to_an_allowed_task_after_access_changes(self):
+        part = factories.make_part("eo")
+        task = factories.make_task(part, "tache-3")
+        theme = factories.make_theme("session-3", task=task)
+        card = factories.make_spine_card(theme=theme, user=self.user)
+        self.client.get(reverse("study:task_review", args=["eo", "tache-2"]))
+        self.assertEqual(ReviewSession.load(self.user).scope["task"], "tache-2")
+        AccountAccess.objects.create(user=self.user, eo2=False)
+        reopened = self.client.get(reverse("study:review"))
+        self.assertEqual(reopened.context["scope"], {"kind": "spine"})
+        self.assertEqual(self.client.get(reverse("study:review_next")).json()["card_id"], card.pk)
+
+    def test_shared_vocabulary_only_links_back_to_allowed_tests(self):
+        reading = factories.make_comprehension_test(question_count=1)
+        listening = factories.make_comprehension_test(mode="orale", question_count=1)
+        phrase = factories.make_phrase(tier=PhraseTier.COMPREHENSION)
+        phrase.source_questions.add(reading.questions.get(), listening.questions.get())
+        factories.make_phrase_card(phrase=phrase, user=self.user, needs_revisit=True)
+        AccountAccess.objects.create(user=self.user, ce=False)
+        revisit = self.client.get(reverse("study:revisit_list"))
+        self.assertContains(revisit, reverse("study:comprehension_oral_test_vocabulary", args=[listening.slug]))
+        next_url = reverse("study:review_next")
+        self.assertTrue(self.client.get(next_url, {"kind": "vocab", "test": reading.slug}).json()["done"])
+        back = self.client.get(next_url, {"kind": "vocab"}).json()["back_html"]
+        self.assertIn(reverse("study:comprehension_oral_question_study", args=[listening.slug, 1]), back)
+        self.assertNotIn(reverse("study:comprehension_question_study", args=[reading.slug, 1]), back)
+
+    def test_disabled_task_is_absent_from_search_review_notes_and_downloads(self):
+        task = factories.make_task(factories.make_part("eo"), "tache-3")
+        theme = factories.make_theme("hidden", task=task)
+        card = factories.make_spine_card(theme=theme, user=self.user)
+        prompt = card.response.prompts.first()
+        Annotation.objects.create(user=self.user, task=task, kind=AnnotationKind.NOTE, body="Mon ancienne note")
+        AccountAccess.objects.create(user=self.user, eo3=False)
+        search = self.client.get(reverse("study:search"), {"q": prompt.text})
+        self.assertEqual(search.context["prompt_result_count"], 0)
+        self.assertTrue(self.client.get(reverse("study:review_next"), {"kind": "spine"}).json()["done"])
+        self.assertNotContains(self.client.get(reverse("study:notes_overview")), "Mon ancienne note")
+        stats = self.client.get(reverse("study:stats"))
+        self.assertEqual(stats.context["total_activity"], 0)
+        self.assertNotContains(stats, reverse("study:task_stats", args=["eo", "tache-3"]))
+        self.assertNotContains(self.client.get(reverse("study:offline_library")), "/hors-ligne/orale/tache-3/")
+        AccountAccess.objects.update(eo3=True)
+        self.assertContains(self.client.get(reverse("study:notes_overview")), "Mon ancienne note")
+        self.assertEqual(self.client.get(reverse("study:review_next")).json()["card_id"], card.pk)
 
 
 @override_settings(

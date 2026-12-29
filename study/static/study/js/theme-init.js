@@ -69,6 +69,11 @@
         localStorage.removeItem("heureux:offline:access");
         localStorage.setItem(key, page.dataset.readerAccount);
       }
+      if (page.hasAttribute("data-offline-paths")) {
+        localStorage.setItem("heureux:offline:paths", page.dataset.offlinePaths);
+      } else {
+        localStorage.removeItem("heureux:offline:paths");
+      }
     } catch (error) { /* Local storage is optional for online study. */ }
   });
 

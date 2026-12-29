@@ -30,6 +30,7 @@ from study.learning.practice import practice_event, start_attempt
 from study.learning.catalogue import load_learning_catalog
 from study.management.commands.import_content import Command
 from study.models import (
+    AccountAccess,
     Annotation,
     AnnotationKind,
     Card,
@@ -126,6 +127,38 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
 
     def tearDown(self):
         self.context.close()
+
+    def test_admin_task_switches_preserve_paused_choices_across_saves(self):
+        learner = factories.make_user("learner")
+        self.user.username = "corn"
+        self.user.is_staff = self.user.is_superuser = True
+        self.user.save()
+        self.page.goto(self.live_server_url + reverse("study:administration"))
+        self.page.get_by_role("searchbox", name="Rechercher un compte").fill("learn")
+        self.page.get_by_role("button", name="Rechercher", exact=True).click()
+        self.page.get_by_role("link", name="@learner").click()
+        for width in (320, 390, 1280):
+            self.page.set_viewport_size({"width": width, "height": 844})
+            self.assert_no_horizontal_overflow()
+            self.assertTrue(self.page.locator(".account-admin .t1-table-shell").evaluate(
+                "table => table.scrollWidth <= table.clientWidth",
+            ))
+        self.page.locator("#id_ee2").uncheck()
+        self.page.locator("#id_ee").uncheck()
+        expect(self.page.locator("#id_ee3")).to_have_attribute("inert", "")
+        self.page.locator("#id_sim_ee1").uncheck()
+        self.page.get_by_role("button", name="Enregistrer les accès").click()
+        expect(self.page.get_by_text("Accès enregistrés pour @learner.")).to_be_visible()
+        expect(self.page.get_by_role("searchbox", name="Rechercher un compte")).to_have_value("learn")
+        self.assertEqual(learner.feature_access.task_slugs("ee"), [])
+        self.assertEqual(learner.feature_access.task_slugs("ee", simulation=True), ["tache-2", "tache-3"])
+        self.page.locator("#id_ee").check()
+        expect(self.page.locator("#id_ee2")).not_to_be_checked()
+        expect(self.page.locator("#id_ee3")).to_be_checked()
+        self.page.get_by_role("button", name="Enregistrer les accès").click()
+        self.page.wait_for_load_state("networkidle")
+        learner.refresh_from_db()
+        self.assertEqual(learner.feature_access.task_slugs("ee"), ["tache-1", "tache-3"])
 
     def disable_service_worker(self):
         """Serve assets straight from the live server for this page.
@@ -467,6 +500,38 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         else:
             self.page.get_by_role("button", name="Ouvrir sans code sur cet appareil", exact=True).click()
         expect(self.page.locator("[data-offline-shelf]")).to_be_visible()
+
+    def test_offline_library_observes_changed_access_without_erasing_downloads(self):
+        task = factories.make_task(factories.make_part("ee"), "tache-2")
+        sujet = factories.make_writing_sujet(task, slug="avril-combinaison-4", order=1)
+        library = self.live_server_url + reverse("study:offline_library")
+        subject = self.live_server_url + reverse("study:writing_sujet_detail", args=["ee", task.slug, sujet.pk])
+        self.open_offline_library()
+        self.page.get_by_role("button", name="Télécharger Invitations").click()
+        pack = self.page.locator(".offline-entry .offline-open")
+        expect(pack).to_contain_text("Invitations", timeout=20000)
+        pack.click()
+        self.page.locator("[data-offline-contents] button").first.click()
+        expect(self.page.locator("[data-offline-counter]")).to_be_visible()
+
+        access = AccountAccess.objects.create(user=self.user, ee2=False, ce=False, co=False)
+        self.page.reload()
+        expect(self.page.locator("[data-offline-shelf]")).to_be_visible()
+        expect(pack).to_have_count(0)
+        expect(self.page.get_by_role("button", name="Reprendre")).to_have_count(0)
+        self.context.set_offline(True)
+        self.page.goto(subject)
+        expect(self.page.locator(".home-page")).to_be_visible()
+        expect(self.page.locator('[data-home-destination="comprehension"]')).to_be_hidden()
+        self.page.goto(library)
+        expect(self.page.locator("[data-offline-shelf]")).to_be_visible()
+        expect(pack).to_have_count(0)
+
+        self.context.set_offline(False)
+        access.ee2 = True
+        access.save()
+        self.page.reload()
+        expect(pack).to_contain_text("Invitations")
 
     def test_existing_offline_eo2_pack_loses_only_the_retired_page(self):
         task = self._import_eo_tache_two_content()
@@ -1012,6 +1077,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.get_by_role("button", name="Continuer").click()
         self.page.get_by_role("button", name="Ouvrir le menu").click()
         self.page.get_by_label("Compte et réglages").click()
+        self.page.get_by_role("link", name="Admin", exact=True).click()
         self.page.get_by_role("link", name="Gérer les comptes").click()
 
         table = self.page.locator("#result_list")
@@ -2407,7 +2473,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                     ],
                 )
                 response_card = self.page.locator(".section-card--ee-response")
-                expect(response_card.locator(".ee-response-card__head .spine-label")).to_have_text("Réponse modèle")
+                expect(response_card.locator(".ee-response-card__head .spine-label")).to_contain_text("Réponse modèle")
                 expect(response_card.locator(".ee-response-part")).to_have_count(2)
                 expect(response_card.locator("[data-outline-label]")).to_have_count(0)
                 opinion = response_card.locator(".section-card--ee-point-de-vue p")
@@ -2439,7 +2505,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         )
         self.assert_no_horizontal_overflow()
 
-    def test_ee3_education_headings_switch_one_part_or_the_whole_model(self):
+    def test_ee3_language_pills_switch_one_part_or_the_whole_model(self):
         self._import_ee_tache_three_content()
         prompt = Prompt.objects.get(content_key="ee-tache3:decembre:combinaison-10")
         self.page.goto(self.live_server_url + prompt_detail_url(prompt))
@@ -2449,6 +2515,9 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         whole = card.get_by_role("button", name=re.compile("Réponse modèle"))
         summary = card.get_by_role("button", name=re.compile("Partie 1"))
         opinion = card.get_by_role("button", name=re.compile("Partie 2"))
+        expect(summary.locator("span")).to_have_text(["FR", "AN"])
+        card.get_by_text("Partie 1 — Synthèse", exact=True).click()
+        expect(summary).to_have_attribute("aria-pressed", "false")
         expect(card.locator("[data-eo3-french]:visible")).to_have_count(3)
         summary.click()
         expect(card.locator("[data-eo3-english]:visible")).to_have_count(1)
@@ -6739,11 +6808,13 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         provider.assert_not_called()
         self.assertEqual(seen, requested)
 
-    def test_eo2_global_and_number_language_toggles_remember_only_the_global_choice(self):
+    def test_eo2_global_and_question_language_pills_remember_only_the_global_choice(self):
         prompt = self.open_eo2_language_fixture()
         root = self.page.locator("[data-eo2-language]")
         controls = root.locator("[data-eo2-language-controls]")
         numbers = root.locator("[data-eo2-question-toggle]")
+        expect(numbers.first.locator("span")).to_have_text(["FR", "AN"])
+        root.locator(".eo2-dialogue__number").first.click()
         expect(controls.get_by_role("button")).to_have_text(["AN", "FR"])
         expect(root.locator("[data-eo2-french]:visible")).to_have_count(8)
         expect(root.locator("[data-eo2-english]:visible")).to_have_count(0)
@@ -6852,6 +6923,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.assertIn(first, mark.quote)
         self.assertIn(second, mark.quote)
         self.assertNotIn("English test-only", mark.quote)
+        self.assertNotIn("FRAN", mark.quote)
 
     def test_eo2_language_controls_without_javascript_leave_french_readable(self):
         prompt = self.open_eo2_language_fixture()
@@ -7600,6 +7672,10 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(root.locator("[data-eo3-french]:visible")).to_have_count(15)
         expect(root.locator("[data-eo3-english]:visible")).to_have_count(0)
         number = root.locator('[data-eo3-argument-toggle="1"]')
+        expect(number.locator("span")).to_have_text(["FR", "AN"])
+        root.locator(".arg__number").first.click()
+        root.get_by_text("Introduction", exact=True).first.click()
+        expect(root.locator("[data-eo3-english]:visible")).to_have_count(0)
         number.click()
         expect(root.locator("[data-eo3-english]:visible")).to_have_count(4)
         expect(number).to_have_attribute("aria-pressed", "true")
@@ -7797,7 +7873,8 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.open_eo3_language_response("culture:p15")
         root = self.page.locator("[data-eo3-language]")
         third = root.locator('[data-eo3-argument-toggle="5"]')
-        expect(third).to_have_text("3")
+        expect(root.locator(".arg__number").nth(2)).to_have_text("3")
+        expect(third).to_have_attribute("aria-label", "Afficher l'argument 3 en anglais")
         third.click()
         expect(root.locator('[data-eo3-english^="argument-5-"]:visible')).to_have_count(4)
         root.locator('[data-eo3-section-toggle="argument-5-exemple"]').click()
@@ -16590,7 +16667,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 expect(links.locator(".home-destination__icon svg")).to_have_count(2)
                 expect(links.locator(".home-destination__arrow")).to_have_count(2)
                 icons = links.locator(".home-destination__icon")
-                expect(icons.last).to_have_css("color", icons.first.evaluate("icon => getComputedStyle(icon).color"))
+                expect(icons.last).not_to_have_css("color", icons.first.evaluate("icon => getComputedStyle(icon).color"))
 
         links.last.focus()
         self.page.keyboard.press("Enter")
@@ -16746,6 +16823,9 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         results.click()
         self.page.get_by_role("heading", name="Correction détaillée").wait_for()
         self.page.get_by_text("Tentative terminée").wait_for()
+        expect(self.page.get_by_role("link", name="Retour aux tests")).to_have_attribute(
+            "href", reverse("study:comprehension_overview"),
+        )
         results_checkbox = self.page.locator(
             "[data-comprehension-completion-form] button"
         )

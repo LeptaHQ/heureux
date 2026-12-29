@@ -43,7 +43,7 @@
       if (item.english) item.english.hidden = !english;
       item.button.disabled = !item.english;
       item.button.setAttribute("aria-pressed", english ? "true" : "false");
-      var number = item.button.textContent.trim();
+      var number = item.button.dataset.languageLabel || item.button.textContent.trim();
       var label = item.english
         ? "Afficher la question " + number + (english ? " en français" : " en anglais")
         : "Traduction anglaise non préparée pour la question " + number;

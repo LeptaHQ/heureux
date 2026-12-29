@@ -2761,34 +2761,30 @@ h2 { font-size: 1.3rem; letter-spacing: -0.01em; }
 [data-eo3-language] [data-eo3-english][hidden] { display: none !important; }
 p[data-eo3-french$="-developpement"],
 p[data-eo3-english$="-developpement"] { white-space: pre-line; }
-.eo3-section-toggle {
-  appearance: none; border: 0; padding: 0; border-radius: 0.25rem;
-  background: transparent; color: inherit; font: inherit;
-  letter-spacing: inherit; text-transform: inherit; text-align: inherit; cursor: pointer;
+.language-pill {
+  display: inline-flex; flex: none; vertical-align: middle; align-items: center;
+  margin-inline-start: 0.45rem; padding: 2px; border: 1px solid var(--border-strong);
+  border-radius: 99px; background: var(--surface); color: var(--text-soft);
+  cursor: pointer; font: inherit; font-size: 0.68rem; font-weight: 750;
+  line-height: 1; letter-spacing: 0; user-select: none;
 }
-.eo3-section-toggle:hover:not(:disabled) { color: var(--primary); }
-.eo3-section-toggle:disabled { cursor: default; }
-.eo3-section-toggle:focus-visible,
-button.arg__number[data-eo3-argument-toggle]:focus-visible {
-  outline: 2px solid var(--primary); outline-offset: 3px;
+.language-pill span {
+  min-width: 1.7rem; padding: 0.32rem 0.3rem; border-radius: 99px;
 }
-button.arg__number[data-eo3-argument-toggle] {
-  appearance: none; border: 0; padding: 0; font-family: inherit; cursor: pointer;
+.language-pill[aria-pressed="false"] span:first-child,
+.language-pill[aria-pressed="true"] span:last-child {
+  color: var(--solid-ink); background: var(--recall-ink);
 }
-button.arg__number[data-eo3-argument-toggle]:disabled { cursor: default; }
+.language-pill[aria-pressed="mixed"] span { background: var(--recall-soft); color: var(--recall-ink); }
+.language-pill:hover:enabled { border-color: var(--primary); }
+.language-pill:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
+.language-pill:disabled { opacity: 0.5; cursor: default; }
+.arg--full .arg__idea .language-pill { margin-inline-start: auto; }
 .answer-columns[data-eo3-language] .section-card__head { flex-wrap: wrap; gap: 0.5rem; }
 .answer-columns[data-eo3-language] .section-card__tools {
   flex-wrap: wrap; max-width: 100%; margin: 0;
 }
-button.eo2-dialogue__number {
-  border: 0; background: transparent; padding: 0.1rem 0;
-  min-height: 2rem; cursor: pointer; border-radius: 0.35rem;
-  font-family: inherit;
-}
-button.eo2-dialogue__number:hover,
-button.eo2-dialogue__number[aria-pressed="true"] { background: var(--surface-2); }
-button.eo2-dialogue__number:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
-button.eo2-dialogue__number:disabled { color: var(--text-soft); cursor: default; }
+.eo2-dialogue__turn .language-pill { grid-column: 3; grid-row: 1; margin: 0; }
 .eo2-dialogue__english { font-weight: 500; }
 @media (max-width: 480px) {
   .eo2-dialogue__turn {
@@ -8798,6 +8794,45 @@ summary.settings-row__head:hover strong { color: var(--primary); }
   margin: 0.15rem 0 1rem;
 }
 .settings-form > .btn { justify-self: start; }
+.lesson-paths a + a::before { content: " · "; color: var(--text-soft); }
+.account-admin .settings-group + .settings-group { margin-top: 2rem; }
+.account-admin .settings-nav { min-width: 0; max-height: 26rem; overflow-y: auto; }
+.account-admin .settings-nav :is(a, form) { min-width: 0; overflow-wrap: anywhere; }
+.account-admin .search-form { align-items: center; margin: 0.4rem 0; }
+.account-admin .settings-help { margin: 0; }
+.account-admin #acces { scroll-margin-top: 6rem; overflow-wrap: anywhere; }
+.account-admin .t1-table-shell { margin-top: 0.8rem; }
+.account-admin .access-matrix :is(th, td) { padding: 0.4rem 0.65rem; text-align: left; }
+.account-admin .access-matrix :is(td, th:not(:first-child)) { width: 7.5rem; text-align: center; }
+.account-admin .access-matrix thead th { padding-block: 0.8rem; text-transform: none; }
+.access-matrix tbody + tbody { border-top: 1px solid var(--border-strong); }
+.access-label { display: flex; align-items: center; gap: 0.55rem; }
+.access-label strong { color: var(--home-destination-accent); font-size: 0.85rem; }
+.access-label .home-destination__icon { width: 2rem; height: 2rem; flex: none; background: var(--home-destination-soft); }
+.access-task .access-label { padding-left: 2.55rem; color: var(--text-soft); font-size: 0.85rem; font-weight: 500; }
+.access-task th { border-top: 1px solid var(--border); }
+.access-matrix input[role="switch"] {
+  appearance: none; display: inline-grid; vertical-align: middle;
+  width: 2.6rem; height: 1.5rem; margin: 0.2rem 0; padding: 0.2rem;
+  background: var(--text-faint); border: 0; border-radius: 99px; cursor: pointer;
+}
+.access-matrix input[role="switch"]::before {
+  content: ""; width: 1.1rem; height: 1.1rem; border-radius: 50%;
+  background: var(--surface); transition: transform 0.15s ease;
+}
+.access-matrix input[role="switch"]:checked { background: var(--home-destination-accent); }
+.access-matrix input[role="switch"]:checked::before { transform: translateX(1.1rem); }
+.access-matrix input[role="switch"]:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
+.access-matrix input[role="switch"][inert] { opacity: 0.32; filter: grayscale(1); }
+@media (max-width: 719px) {
+  .account-admin .settings-nav { max-height: 11rem; }
+  .account-admin .settings-nav form { flex-basis: 100%; }
+  .account-admin .access-matrix :is(th, td) { padding-inline: 0.28rem; }
+  .account-admin .access-matrix :is(td, th:not(:first-child)) { width: 5rem; }
+  .access-label { gap: 0.35rem; flex-wrap: wrap; }
+  .access-label > span:last-child { width: 100%; font-size: 0.78rem; }
+  .access-task .access-label { padding-left: 1.15rem; gap: 0.1rem; }
+}
 @media (pointer: coarse) {
   .settings-action { min-height: 44px; }
 }
@@ -10689,7 +10724,6 @@ html:not([data-collection-view-mode="table"])
   --home-destination-soft: var(--tone-learning-soft);
 }
 .home-destination--comprehension,
-.home-destination--ce,
 .home-destination--co,
 .home-destination--tache-1 {
   --home-destination-accent: var(--tone-comprehension);
@@ -10710,6 +10744,7 @@ html:not([data-collection-view-mode="table"])
   --home-destination-accent: var(--tone-oral);
   --home-destination-soft: var(--tone-oral-soft);
 }
+.home-destination--ce,
 .home-destination--tache-3 {
   --home-destination-accent: var(--tone-stats);
   --home-destination-soft: var(--tone-stats-soft);

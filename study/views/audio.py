@@ -646,7 +646,7 @@ def french_audio(request, fingerprint):
     if not settings.FRENCH_AUDIO_ENABLED:
         raise Http404
     recording = get_object_or_404(
-        accessible_recordings(request.user.pk).exclude(audio=b""), pk=fingerprint, status="ready",
+        accessible_recordings(request.user.pk).exclude(audio=b""), pk=fingerprint, status="ready", target_group="",
     )
     response = audio_response(request, bytes(recording.audio), fingerprint)
     response["Cache-Control"] = "private, no-store"

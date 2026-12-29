@@ -6,7 +6,7 @@ from django import forms
 from django.contrib.auth import get_user_model
 
 from study.catalogue.loader import fit_ee_tache_three_answer
-from .models import Annotation, Task
+from .models import AccountAccess, Annotation, Task
 from study.expression.personalization import effective_response
 
 USERNAME_RE = re.compile(r"^[a-z0-9][a-z0-9._-]{2,29}$")
@@ -108,6 +108,40 @@ class LearnerCreationForm(UsernamePinForm, forms.ModelForm):
             user.save()
             self.save_m2m()
         return user
+
+
+class AccountAccessForm(forms.ModelForm):
+    areas = (
+        ("ce", "Compréhension écrite"),
+        ("co", "Compréhension orale"),
+        ("ee", "Expression écrite"),
+        ("eo", "Expression orale"),
+    )
+    titles = {
+        "ee1": "Message", "ee2": "Récit", "ee3": "Point de vue",
+        "eo1": "Entretien dirigé", "eo2": "Interaction", "eo3": "Point de vue",
+    }
+
+    class Meta:
+        model = AccountAccess
+        fields = (
+            "ce", "co", "ee", "eo", "ee1", "ee2", "ee3", "eo1", "eo2", "eo3",
+            "sim_ce", "sim_co", "sim_ee", "sim_eo", "sim_ee1", "sim_ee2", "sim_ee3", "sim_eo2", "sim_eo3",
+        )
+
+    def _row(self, code, label):
+        practice = self[code]
+        simulation = self[f"sim_{code}"] if f"sim_{code}" in self.fields else None
+        title = f"{code.upper()} · {label}"
+        for field, mode in ((practice, "Pratique"), (simulation, "Simulation")):
+            if field:
+                field.field.widget.attrs.update({"role": "switch", "aria-label": f"{mode} · {title}"})
+        return {"code": code.upper(), "label": label, "practice": practice, "simulation": simulation}
+
+    def groups(self):
+        for code, label in self.areas:
+            tasks = [f"{code}{n}" for n in AccountAccess.TASKS.get(code, ())]
+            yield [self._row(code, label), *(self._row(task, self.titles[task]) for task in tasks)]
 
 
 class PinConfirmationMixin:

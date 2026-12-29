@@ -135,7 +135,12 @@
           {% endif %}
           {% if lesson.cefr_level == 'C1-preparation' %}
             <p lang="en">Grammar practice does not establish four-skill readiness. Practise each skill separately:</p>
-            <p><a href="{% url 'study:comprehension_oral_overview' %}">Compréhension orale</a> · <a href="{% url 'study:comprehension_overview' %}">Compréhension écrite</a> · <a href="{% url 'study:part_detail' 'eo' %}">Expression orale</a> · <a href="{% url 'study:part_detail' 'ee' %}">Expression écrite</a></p>
+            <p class="lesson-paths">
+              {% if access.co %}<a href="{% url 'study:comprehension_oral_overview' %}">Compréhension orale</a>{% endif %}
+              {% if access.ce %}<a href="{% url 'study:comprehension_overview' %}">Compréhension écrite</a>{% endif %}
+              {% if "eo" in access.parts %}<a href="{% url 'study:part_detail' 'eo' %}">Expression orale</a>{% endif %}
+              {% if "ee" in access.parts %}<a href="{% url 'study:part_detail' 'ee' %}">Expression écrite</a>{% endif %}
+            </p>
           {% endif %}
         </details>
         {% endif %}

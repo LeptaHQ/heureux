@@ -1,6 +1,6 @@
 <div id="co-test-results" data-simulation-picker-results>
   {% if page.paginator.count %}
-    <p class="oral-sujet-result-count">{{ page.paginator.count }} test{{ page.paginator.count|pluralize }}{% if directory_selection.query or directory_selection.status %} sur {{ total }}{% else %} · {{ retry_total }} à refaire{% endif %}</p>
+    <p class="oral-sujet-result-count">{{ page.paginator.count }} test{{ page.paginator.count|pluralize }}{% if directory_selection.query or directory_selection.status %} sur {{ total }}{% elif retry_total != None %} · {{ retry_total }} à refaire{% endif %}</p>
     {% include "study/comprehension/co/partials/simulation_table.html" %}
     {% include "study/simulation/eo2_pager.html" %}
   {% else %}

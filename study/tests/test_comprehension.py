@@ -21,6 +21,7 @@ from study.catalogue import loader as content
 from study.catalogue import registry as catalogue
 from study.management.commands.import_content import Command
 from study.models import (
+    AccountAccess,
     Annotation,
     Card,
     CardState,
@@ -45,7 +46,7 @@ from study.models import (
     ReviewSession,
 )
 from study.views.account import ACCOUNT_EXPORT_VERSION
-from study.views.comprehension import _weighted_practice_score
+from study.views.comprehension import _build_comprehension_test_snapshot, _weighted_practice_score
 
 from . import factories
 
@@ -141,7 +142,7 @@ class ComprehensionContentTests(SimpleTestCase):
                 self.assertTrue(any(not marked and text.strip() for text, marked in evidence), question.content_key)
                 self.assertRegex(question.correct_explanation, r"\*\*[^*]+\*\*", question.content_key)
         self.assertEqual(unsupported, {
-            (5, 39), (6, 30), (9, 16), (9, 39), (18, 23), (21, 38), (22, 27),
+            (6, 30), (9, 16), (9, 39), (18, 23), (21, 38), (22, 27),
             (28, 38), (32, 28), (34, 37), (36, 24), (36, 26), (38, 38), (40, 28),
         })
         tests = [test for test in catalogue if test.mode == "orale"]
@@ -233,6 +234,7 @@ class ComprehensionContentTests(SimpleTestCase):
         for slug, number, expected in (
             ("ce-test-3", 18, "un minimum de contraintes pour un maximum de plaisir"),
             ("ce-test-3", 20, purpose),
+            ("ce-test-5", 39, "élargir au maximum l’accès à la connaissance"),
             ("ce-test-14", 21, purpose),
         ):
             with self.subTest(slug=slug, number=number):
@@ -1088,11 +1090,15 @@ class ListeningMigrationTests(TransactionTestCase):
             spec = listening.question_spec(question)
             FrenchNarration.objects.create(pk=spec.fingerprint, target_group=spec.group, text=spec.text, status="ready")
             EO3Narration.objects.create(pk=spec.fingerprint, group=spec.group, audio=question.test.slug.encode())
-        self.client.force_login(factories.make_user())
-        self.client.post(reverse("study:comprehension_oral_start", args=["co-test-40"]))
-        attempt = ComprehensionAttempt.objects.get()
+        # This historical schema predates the account grants joined at sign-in.
+        user = factories.make_user()
+        test = ComprehensionTest.objects.get(slug="co-test-40")
+        attempt = ComprehensionAttempt.objects.create(
+            user=user, test=test, total_questions=1, content_snapshot=_build_comprehension_test_snapshot(test),
+        )
 
         MigrationExecutor(connection).migrate(latest)
+        self.client.force_login(user)
         Command()._import_comprehension_tests([current[40], current[103]])
         attempt.refresh_from_db()
         self.assertEqual(attempt.test.slug, "co-test-103")
@@ -1352,11 +1358,12 @@ class ComprehensionImportTests(TestCase):
             self.assertNotContains(page, "Custom")
 
         self.client.force_login(admin)
-        self.assertContains(self.client.get(reading), "Publier les tests Custom")
+        admin_page = reverse("study:administration")
+        self.assertContains(self.client.get(admin_page), "Publier les tests Custom")
         self.assertEqual(self.client.get(switch).status_code, 405)
         self.assertEqual(self.client.post(switch, {"publish": "1"}).status_code, 302)
         command._import_comprehension_tests(tests)
-        self.assertContains(self.client.get(reading), "Masquer les tests Custom")
+        self.assertContains(self.client.get(admin_page), "Masquer les tests Custom")
         self.client.force_login(learner)
         for url, numbers in ((reading, [101, 102, 103, 104]), (listening_page, [101, 102, 103])):
             groups = self.client.get(url).context["groups"]
@@ -2955,6 +2962,60 @@ class ReadingSimulationTests(TestCase):
     def question_url(self, attempt, number):
         return reverse("study:comprehension_question", args=[self.test.slug, attempt.pk, number])
 
+    def test_exam_only_and_practice_only_enforce_the_saved_attempt_type(self):
+        access = AccountAccess.objects.create(user=self.user, ce=False, sim_ce=True)
+        detail = reverse("study:comprehension_test", args=[self.test.slug])
+        self.assertEqual(self.client.get(detail).status_code, 403)
+        self.assertEqual(self.client.get(reverse("study:offline_test", args=[self.test.slug])).status_code, 404)
+        self.assertEqual(self.client.post(self.start, {"action": "continue"}).status_code, 403)
+        exam_url = self.client.post(self.start, {"action": "simulation"}).url
+        exam = self.test.attempts.get()
+        self.assertEqual(self.client.get(exam_url).status_code, 200)
+        access.ce, access.sim_ce = True, False
+        access.save()
+        self.assertNotContains(self.client.get(detail), self.setup)
+        self.assertEqual(self.client.post(self.start, {"action": "simulation"}).status_code, 403)
+        self.assertEqual(self.client.get(exam_url).status_code, 403)
+        self.assertEqual(self.client.post(exam_url, {"action": "finish"}).status_code, 403)
+        report = reverse("study:comprehension_results", args=[self.test.slug, exam.pk])
+        self.assertEqual(self.client.get(report).status_code, 403)
+        delete = reverse("study:reading_session_delete", args=[self.test.slug])
+        self.assertEqual(self.client.post(delete, {"simulation": exam.pk}).status_code, 403)
+        practice_url = self.client.post(self.start).url
+        self.assertNotEqual(practice_url, exam_url)
+        self.assertEqual(self.client.get(practice_url).status_code, 200)
+        access.ce, access.sim_ce = False, True
+        access.save()
+        self.assertEqual(self.client.get(practice_url).status_code, 403)
+        self.assertEqual(self.client.post(exam_url, {"action": "finish"}).url, report)
+        self.assertNotContains(self.client.get(report), "Retour à l’entraînement")
+
+    def test_simulation_only_highlights_follow_the_attempt_not_the_shared_test_path(self):
+        practice = self.client.post(self.start).url
+        exam = self.client.post(self.start, {"action": "simulation"}).url
+        report = self.client.post(exam, {"action": "finish"}).url
+        access = AccountAccess.objects.create(user=self.user, ce=False)
+        save = reverse("study:annotation_create")
+        load = reverse("study:annotations_for_source")
+        folder = reverse("study:comprehension_notes", args=["ecrite"])
+        selection = {"kind": "highlight", "quote": "Examen", "start_offset": 0, "end_offset": 6}
+        self.assertEqual(self.client.post(save, {**selection, "source_path": practice}).status_code, 403)
+        self.assertEqual(self.client.post(save, {**selection, "source_path": report}).status_code, 201)
+        self.assertEqual(self.client.get(load, {"source_path": report}).json()["highlights"][0]["quote"], "Examen")
+        self.assertContains(self.client.get(folder, {"tab": "highlights"}), "Examen")
+        access.ce, access.sim_ce = True, False
+        access.save()
+        self.assertEqual(self.client.get(load, {"source_path": report}).status_code, 403)
+        self.assertNotContains(self.client.get(folder, {"tab": "highlights"}), "Examen")
+
+    def test_exam_only_archived_question_returns_to_simulations(self):
+        AccountAccess.objects.create(user=self.user, ce=False)
+        picker = reverse("study:reading_simulation")
+        self.assertNotContains(self.client.get(picker), "À refaire")
+        question = self.client.post(self.start, {"action": "simulation"}).url
+        ComprehensionTest.objects.filter(pk=self.test.pk).update(is_active=False)
+        self.assertRedirects(self.client.get(question), picker)
+
     def test_picker_and_history_keep_exam_separate_from_practice(self):
         oral = factories.make_comprehension_test(mode=ComprehensionMode.ORALE)
         draft = factories.make_comprehension_test(number=2, is_published=False)
@@ -3092,6 +3153,28 @@ class OralComprehensionFlowTests(TestCase):
 
     def question_url(self, attempt, number):
         return reverse("study:comprehension_oral_question", args=[self.test.slug, attempt.pk, number])
+
+    def test_listening_exam_only_keeps_result_highlights_but_not_practice_links(self):
+        access = AccountAccess.objects.create(user=self.user, co=False)
+        start = reverse("study:comprehension_oral_start", args=[self.test.slug])
+        question = self.client.post(start, {"action": "simulation"}).url
+        report = self.client.post(question, {"action": "finish"}).url
+        results = self.client.get(report)
+        self.assertContains(results, f'href="{reverse("study:listening_simulation")}"')
+        self.assertNotContains(results, reverse("study:comprehension_oral_test_vocabulary", args=[self.test.slug]))
+        self.assertNotContains(results, "Retour à l’entraînement")
+        saved = self.client.post(reverse("study:annotation_create"), {
+            "source_path": report, "kind": "highlight", "quote": "Écoute", "start_offset": 0, "end_offset": 6,
+        })
+        self.assertEqual(saved.status_code, 201)
+        load = reverse("study:annotations_for_source", query={"source_path": report})
+        folder = reverse("study:comprehension_notes", args=["orale"], query={"tab": "highlights"})
+        self.assertEqual(self.client.get(load).json()["highlights"][0]["quote"], "Écoute")
+        self.assertContains(self.client.get(folder), "Écoute")
+        access.co, access.sim_co = True, False
+        access.save()
+        self.assertEqual(self.client.get(report).status_code, 403)
+        self.assertNotContains(self.client.get(folder), "Écoute")
 
     def test_simulation_picker_filters_and_sorts_only_the_learners_exam_sessions(self):
         picker = reverse("study:listening_simulation")

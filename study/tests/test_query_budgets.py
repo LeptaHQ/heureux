@@ -45,8 +45,9 @@ from study.models import (
     ReviewLog,
     Task,
     Theme,
+    WrittenResponseCompletion,
 )
-from study.navigation.routing import FORMULATION_ROUTE_NAMES
+from study.navigation.routing import FORMULATION_ROUTE_NAMES, prompt_detail_url
 from study.review.progress import (
     card_unit_progress_from_rows,
     subject_progress_by_response,
@@ -311,7 +312,7 @@ class EePageBudgetTests(QueryBudgetTestCase):
             "t2-formulations-essentials": 6,
             "t2-formulations-theme": 6,
             "t3-overview": 11,
-            "t3-subjects": 10,
+            "t3-subjects": 6,
             "t3-formulations": 6,
             "t3-formulations-essentials": 6,
             "t3-formulations-theme": 6,
@@ -319,6 +320,50 @@ class EePageBudgetTests(QueryBudgetTestCase):
         for name, url in self._pages().items():
             with self.subTest(page=name):
                 self.assertLessEqual(self._query_count(url), budgets[name])
+
+    def test_ee3_directory_and_detail_share_alias_progress_without_reading_review_cards(self):
+        task = self.tasks[3]
+        prompts = Prompt.objects.filter(theme__task=task).select_related("theme__task__part")
+        alias = prompts.filter(is_canonical=False).first()
+        canonical = prompts.get(response_id=alias.response_id, is_canonical=True)
+        mark = Annotation.objects.create(
+            user=self.user, task=task, kind=AnnotationKind.HIGHLIGHT, quote="Un passage.",
+            source_path=prompt_detail_url(alias), source_key=f"response:{alias.content_key}:variant-0123456789abcdef",
+        )
+        completed = prompts.exclude(response_id=alias.response_id).first()
+        WrittenResponseCompletion.objects.create(user=self.user, response_id=completed.response_id)
+        expected = subject_progress_by_response(
+            self.user, {canonical.response_id, completed.response_id}, summary_only=True,
+        )
+        directory, queries = self._queries(reverse("study:task_browse", args=["ee", task.slug]))
+        self.assertLessEqual(len(queries), 7)
+        for pk, progress in expected.items():
+            self.assertEqual(directory.context["_progress_by_response"][pk], progress)
+        for prompt in (canonical, alias, completed):
+            with self.subTest(prompt=prompt.content_key):
+                page, queries = self._queries(prompt_detail_url(prompt))
+                self.assertEqual(page.context["subject_progress"], expected[prompt.response_id])
+                self.assertLessEqual(len(queries), 11)
+                self.assertFalse(any('"study_card"' in query["sql"] for query in queries))
+        with CaptureQueriesContext(connection) as queries:
+            restored = self.client.get(
+                reverse("study:annotations_for_source"), {"source_path": prompt_detail_url(canonical)},
+            )
+        self.assertEqual([row["id"] for row in restored.json()["highlights"]], [mark.pk])
+        self.assertLessEqual(len(queries), 5)
+
+    def test_ee3_theme_boundary_uses_first_active_link_without_extra_queries(self):
+        prompts = Prompt.objects.filter(theme__task=self.tasks[3]).select_related("theme__task__part")
+        first, second = prompts.filter(number=1).order_by("theme__order", "theme__name")[:2]
+        first.is_active = False
+        first.save(update_fields=["is_active"])
+        previous = prompts.filter(theme=first.theme, is_active=True).order_by("number").first()
+        page, queries = self._queries(prompt_detail_url(second) + "?deduplicate=0")
+        self.assertEqual(
+            page.context["theme_navigation"]["previous"]["url"],
+            prompt_detail_url(previous) + "?deduplicate=0",
+        )
+        self.assertLessEqual(len(queries), 10)
 
     def test_large_subject_directory_is_compressed_for_transfer(self):
         url = reverse(

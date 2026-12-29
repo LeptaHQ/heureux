@@ -25,9 +25,9 @@
 
   <div class="detail-grid">
     <div class="answer-columns">
-      {% if task.slug == "tache-1" %}
+      {% if access.sim_ee and access.sim_ee1 and task.slug == "tache-1" %}
         {% url 'study:ee1_simulation' as ee_simulation_url %}
-      {% elif task.slug == "tache-2" %}
+      {% elif access.sim_ee and access.sim_ee2 and task.slug == "tache-2" %}
         {% url 'study:ee2_simulation' as ee_simulation_url %}
       {% endif %}
       {% include "study/expression/ee/partials/ee_subject_consigne.html" with title_id="ee-writing-subject-title" subject_text=prompt subject_source_id="ee-writing-subject-content" simulation_url=ee_simulation_url simulation_subject_id=sujet.pk timed=cached_playlist_url only %}

@@ -4,7 +4,7 @@ from django.test import TestCase, override_settings
 from django.urls import reverse
 
 from study.catalogue.loader import tache_two_subject_content_key
-from study.models import EO2PracticeAttempt, EO2TopicStatus, LiveSimulation, Prompt, SubjectRetry
+from study.models import AccountAccess, EO2PracticeAttempt, EO2TopicStatus, LiveSimulation, Prompt, SubjectRetry
 from . import factories
 
 
@@ -48,6 +48,42 @@ class TopicPracticeTests(TestCase):
             for obsolete in ("simulateur guidé", "Au clavier", self.rehearsal):
                 self.assertNotContains(session, obsolete)
         self.assertFalse(EO2PracticeAttempt.objects.exists())
+
+    def test_simulation_only_hides_published_practice_markers_but_keeps_training(self):
+        access = AccountAccess.objects.create(user=self.user, eo2=False)
+        saved = LiveSimulation.objects.create(user=self.user, subject_key=self.prompt.content_key, rows=[])
+        report = f"{self.live}?simulation={saved.pk}"
+        training = reverse("study:subject_retry", args=["eo", "tache-2", "training", self.task.pk])
+        picker = self.client.get(self.picker)
+        self.assertContains(picker, training)
+        self.assertNotContains(picker, self.retry)
+        self.assertNotContains(self.client.get(report), self.retry)
+        self.assertEqual(self.client.post(self.retry, {"retry": "1"}).status_code, 403)
+        self.assertEqual(self.client.post(training, {"retry": "1"}).status_code, 302)
+        access.sim_eo2 = False
+        access.save()
+        self.assertEqual(self.client.get(report).status_code, 403)
+        self.assertEqual(self.client.post(training, {"retry": "0"}).status_code, 403)
+
+    def test_simulation_highlights_keep_their_folder_but_not_practice_links(self):
+        access = AccountAccess.objects.create(user=self.user, eo2=False)
+        save = reverse("study:annotation_create")
+        selection = {
+            "kind": "highlight", "quote": "Échange", "start_offset": 0, "end_offset": 7,
+            "source_path": self.live, "task_id": self.task.pk,
+        }
+        self.assertEqual(self.client.post(save, selection).status_code, 201)
+        folder = reverse("study:task_notes", args=["eo", "tache-2"])
+        deck = reverse("study:task_annotation_study", args=["eo", "tache-2"])
+        self.assertContains(self.client.get(reverse("study:notes_overview")), folder)
+        self.assertContains(self.client.get(folder, {"tab": "highlights"}), "Échange")
+        cards = self.client.get(deck, {"mode": "all", "tab": "highlights"})
+        self.assertContains(cards, "Échange")
+        self.assertNotContains(cards, reverse("study:task_browse", args=["eo", "tache-2"]))
+        access.eo2, access.sim_eo2 = True, False
+        access.save()
+        self.assertNotContains(self.client.get(folder, {"tab": "highlights"}), "Échange")
+        self.assertEqual(self.client.post(save, selection).status_code, 403)
 
     def test_equivalent_publications_share_markers_but_not_session_counts(self):
         alias = Prompt.objects.create(

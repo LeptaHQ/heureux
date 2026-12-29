@@ -9,14 +9,18 @@
   <span class="notes-scope-link__label">Générales</span>
   <span class="notes-scope-link__count" data-scope-count="general">{{ general_count }}</span>
 </a>
+{% if access.ce or access.sim_ce %}
 <a class="notes-scope-link {% if comprehension == 'ecrite' %}is-active{% endif %}" href="{% url 'study:comprehension_notes' 'ecrite' %}">
   <span class="notes-scope-link__label">CE · Écrite</span>
   <span class="notes-scope-link__count" data-scope-count="ecrite">{{ ce_count }}</span>
 </a>
+{% endif %}
+{% if access.co or access.sim_co %}
 <a class="notes-scope-link {% if comprehension == 'orale' %}is-active{% endif %}" href="{% url 'study:comprehension_notes' 'orale' %}">
   <span class="notes-scope-link__label">CO · Orale</span>
   <span class="notes-scope-link__count" data-scope-count="orale">{{ co_count }}</span>
 </a>
+{% endif %}
 {% for item in task_filters %}
   <a class="notes-scope-link {% if task.pk == item.task.pk %}is-active{% endif %}" href="{% url 'study:task_notes' item.task.part.slug item.task.slug %}">
     <span class="notes-scope-link__label">{{ item.task.part.short_name }} · {{ item.task.name }}</span>

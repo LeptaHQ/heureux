@@ -3,26 +3,30 @@
 from __future__ import annotations
 
 
+from django.contrib import messages
 from django.contrib.auth import (
+    get_user_model,
     login as auth_login,
     logout as auth_logout,
     update_session_auth_hash,
 )
 from django.core.exceptions import PermissionDenied
+from django.core.paginator import Paginator
 from django.db import transaction
 from django.db.models import F, Prefetch
 from django.db.models.functions import Coalesce
 from django.http import HttpResponseBadRequest, JsonResponse
-from django.shortcuts import redirect, render
+from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
 from django.utils import timezone
 from django.utils.http import url_has_allowed_host_and_scheme
 from django.views.decorators.cache import never_cache
 from django.views.decorators.debug import sensitive_post_parameters
-from django.views.decorators.http import require_GET, require_POST
+from django.views.decorators.http import require_GET, require_POST, require_http_methods
 
 from study.accounts import github_copilot
-from study.accounts.permissions import ACCOUNT_ADMIN_USERNAME
+from study.accounts.permissions import ACCOUNT_ADMIN_USERNAME, is_account_admin
+from study.db.querysets import custom_comprehension_tests
 from study.accounts.services import (
     authenticate_with_throttle,
     generate_recovery_codes,
@@ -30,14 +34,17 @@ from study.accounts.services import (
     reset_pin_with_recovery,
 )
 from ..forms import (
+    AccountAccessForm,
     ChangePinForm,
     CurrentPinForm,
     DeleteAccountForm,
+    LearnerCreationForm,
     RecoveryForm,
     ResetProgressForm,
     UsernamePinForm,
 )
 from ..models import (
+    AccountAccess,
     Annotation,
     Card,
     CardState,
@@ -77,6 +84,43 @@ from study.learning.practice import lock_course_user, public_snapshot
 from study.simulation.oral_jobs import lock_simulations
 
 ACCOUNT_EXPORT_VERSION = 21
+
+
+@never_cache
+@sensitive_post_parameters("pin", "pin_confirm")
+@require_http_methods(["GET", "POST"])
+def administration(request, learner_id=None):
+    if not is_account_admin(request.user):
+        raise PermissionDenied
+    learners = get_user_model().objects.exclude(pk=request.user.pk).order_by("username")
+    learner = get_object_or_404(learners.select_related("feature_access"), pk=learner_id) if learner_id is not None else None
+    data = request.POST if request.method == "POST" else None
+    creation = None if learner else LearnerCreationForm(data)
+    grants = AccountAccessForm(data, instance=getattr(learner, "feature_access", None))
+    if data is not None:
+        if data.get("action") != "save":
+            return HttpResponseBadRequest("Action non reconnue.")
+        if grants.is_valid() and (not creation or creation.is_valid()):
+            with transaction.atomic():
+                if creation:
+                    learner = creation.save()
+                AccountAccess.objects.update_or_create(user=learner, defaults=grants.cleaned_data)
+            messages.success(request, f"Accès enregistrés pour @{learner.username}.")
+            if learner_id is not None:
+                return redirect(request.get_full_path())
+            return redirect("study:account_access", learner_id=learner.pk)
+
+    query = request.GET.get("q", "").strip()
+    if query:
+        learners = learners.filter(username__icontains=query)
+    return render(request, "study/account/administration.html", {
+        "learner": learner,
+        "accounts": Paginator(learners, 15).get_page(request.GET.get("page")),
+        "query": query,
+        "creation": creation,
+        "grants": grants,
+        "custom_published": custom_comprehension_tests().filter(is_published=True).exists(),
+    })
 
 
 def _auth_redirect(request):
@@ -144,11 +188,7 @@ def recover_account(request):
                 "réessayez plus tard.",
             )
         else:
-            auth_login(
-                request,
-                user,
-                backend="django.contrib.auth.backends.ModelBackend",
-            )
+            auth_login(request, user)
             request.session["new_recovery_codes"] = recovery_codes
             request.session["post_recovery_redirect"] = _auth_redirect(request)
             return redirect("study:recovery_codes")

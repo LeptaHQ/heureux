@@ -3,7 +3,8 @@
 from django.db.models import Exists, OuterRef
 from django.shortcuts import render
 
-from ..models import ExamPart, Task
+from ..accounts.access import accessible_tasks
+from ..models import ExamPart
 
 
 def dashboard(request):
@@ -30,8 +31,8 @@ def expression_paths(parts):
 
 
 def expression_hub(request):
-    parts = ExamPart.objects.filter(is_active=True).annotate(
-        has_tasks=Exists(Task.objects.filter(part_id=OuterRef("pk"), is_active=True)),
+    parts = ExamPart.objects.filter(is_active=True, slug__in=request.access.parts).annotate(
+        has_tasks=Exists(accessible_tasks(request.access).filter(part_id=OuterRef("pk"), is_active=True)),
     )
     paths = expression_paths((part, part.has_tasks) for part in parts)
     return render(request, "study/expression/expression_hub.html", {"paths": paths})

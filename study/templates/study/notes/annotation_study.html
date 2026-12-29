@@ -3,7 +3,7 @@
 {% block title %}Flashcards · {% if task %}Notes · {{ task.short_label }}{% else %}{{ scope_title }} · Notes{% endif %} · Heureux{% endblock %}
 
 {% block content %}
-{% if task %}{% include "study/expression/partials/task_nav.html" %}{% endif %}
+{% if practice_allowed %}{% include "study/expression/partials/task_nav.html" %}{% endif %}
 <header class="page-head annotation-study-head">
   <a class="annotation-study-head__back" href="{{ back_url }}">
     {% include "study/shared/partials/ui_icon.html" with name="arrow-left" only %}

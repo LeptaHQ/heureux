@@ -86,7 +86,8 @@ def opinion_picker(request):
         PickerSubject(f"{EO3_KEY_PREFIX}{pk}", title, theme, label, label, group)
         for pk, title, theme, label, group in prompts.iterator()
     ))
-    retries = subject_retry_ids(request, task, "response")
+    practice = task.slug in request.access.task_slugs("eo")
+    retries = subject_retry_ids(request, task, "response") if practice else set()
     if task.pk in subject_retry_ids(request, task, "training"):
         retries = retries | {training.group}
     context = subject_picker_context(request, subjects, counts, retry_groups=retries)
@@ -107,7 +108,7 @@ def opinion_picker(request):
         "title": "Choisir un sujet", "heading_id": "eo3-title",
         "format": "4 min 30 · sans préparation",
         "tone": "sim-tone--eo", "icon": "microphone", "results_id": "eo3-topic-results",
-        "retry_markers": True,
+        "retry_markers": practice,
         "show_practice_summary": True,
     }
     return render_subject_picker(request, context)
@@ -312,7 +313,7 @@ def oral_live(request, task_slug, **publication):
         },
         "scenario_prompt": subject.prompt,
         "subject": subject,
-        "subject_url": subject_url,
+        "subject_url": subject_url if task.slug in request.access.task_slugs("eo") else "",
         "session_training_subject": not publication,
         "debrief_back_url": navigation["session_task_url"],
         "debrief_back_label": "Choisir un autre sujet",

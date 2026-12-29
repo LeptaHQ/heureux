@@ -1,0 +1,24 @@
+{% extends "study/shared/partials/table.html" %}
+{% block native_table_classes %} access-matrix{% endblock %}
+{% block native_table_caption %}Accès par parcours et par tâche{% endblock %}
+{% block native_table_head %}
+  <thead><tr><th scope="col">Parcours</th><th scope="col">Pratique</th><th scope="col">Simulation</th></tr></thead>
+{% endblock %}
+{% block native_table_body %}
+  {% for group in grants.groups %}
+    <tbody class="home-destination--{{ group.0.code|lower }}">
+      {% for row in group %}
+        <tr class="t1-table__row {% if forloop.first %}access-area{% else %}access-task{% endif %}">
+          <th scope="row">
+            <span class="access-label">
+              {% if forloop.first %}<span class="home-destination__icon">{% include "study/shared/partials/skill_icon.html" with skill_code=row.code|lower only %}</span>{% endif %}
+              <strong>{{ row.code }}</strong> <span>{{ row.label }}</span>
+            </span>
+          </th>
+          <td>{{ row.practice }}</td>
+          <td>{% if row.simulation %}{{ row.simulation }}{% else %}<span title="Sans simulation">—</span>{% endif %}</td>
+        </tr>
+      {% endfor %}
+    </tbody>
+  {% endfor %}
+{% endblock %}

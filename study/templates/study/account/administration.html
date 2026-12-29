@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Admin · Heureux{% endblock %}
+
+{% block content %}
+<div class="settings-page account-admin">
+  <header class="page-head settings-row__head">
+    <h1>Admin</h1>
+    <a class="btn btn--sm" href="{% url 'admin:auth_user_changelist' %}">
+      {% include "study/shared/partials/ui_icon.html" with name="users" only %} Gérer les comptes
+    </a>
+  </header>
+  <div class="settings-layout">
+    <nav class="settings-nav" aria-label="Comptes">
+      <a href="{% url 'study:administration' %}#acces"{% if not learner %} aria-current="page"{% endif %}>
+        {% include "study/shared/partials/ui_icon.html" with name="pen-line" only %} Créer un compte
+      </a>
+      <form method="get" role="search" class="search-form">
+        <input type="search" name="q" class="search-form__input" placeholder="Compte" aria-label="Rechercher un compte" value="{{ query }}">
+        <button class="icon-button" type="submit" aria-label="Rechercher" title="Rechercher">
+          {% include "study/shared/partials/ui_icon.html" with name="search" only %}
+        </button>
+      </form>
+      {% for account in accounts %}
+        <a href="{% url 'study:account_access' account.pk %}{% querystring %}#acces"{% if learner.pk == account.pk %} aria-current="page"{% endif %}>
+          @{{ account.username }}{% if not account.is_active %} <small>Inactif</small>{% endif %}
+        </a>
+      {% empty %}
+        <p class="muted">Aucun compte trouvé.</p>
+      {% endfor %}
+      {% if accounts.has_previous %}<a href="{% querystring page=accounts.previous_page_number %}">Précédents</a>{% endif %}
+      {% if accounts.has_next %}<a href="{% querystring page=accounts.next_page_number %}">Suivants</a>{% endif %}
+    </nav>
+    <div class="settings-content">
+      <section class="settings-group" id="acces" aria-labelledby="account-title">
+        <h2 id="account-title">{% if learner %}Accès · @{{ learner.username }}{% else %}Nouveau compte{% endif %}</h2>
+        {% if learner %}
+          <a class="settings-action" href="{% url 'admin:auth_user_change' learner.pk %}">
+            {% if learner.is_active %}Compte actif{% else %}Compte inactif{% endif %} · Modifier le statut
+          </a>
+        {% endif %}
+        <form method="post" action="{{ request.get_full_path }}#acces">
+          {% csrf_token %}
+          <input type="hidden" name="action" value="save">
+          {% if creation %}
+            <div class="settings-form">
+              {{ creation.non_field_errors }}
+              {% for field in creation %}
+                <div class="auth-field">
+                  {{ field.label_tag }}{{ field }}
+                  {% if field.name == "pin" %}<small id="{{ field.auto_id }}_helptext">{{ field.help_text }}</small>{% endif %}
+                  {{ field.errors }}
+                </div>
+              {% endfor %}
+            </div>
+          {% endif %}
+          {{ grants.errors }}
+          {% include "study/account/partials/access_table.html" %}
+          <div class="settings-row__head">
+            <p class="settings-help">Désactiver un parcours conserve les choix par tâche.</p>
+            <button type="submit" class="btn btn--primary">{% if creation %}Créer le compte{% else %}Enregistrer les accès{% endif %}</button>
+          </div>
+        </form>
+      </section>
+      <section class="settings-group" aria-labelledby="admin-tests">
+        <h2 id="admin-tests">Tests Custom</h2>
+        <form method="post" class="settings-row settings-row__head" action="{% url 'study:custom_tests_publication' %}">
+          {% csrf_token %}
+          <input type="hidden" name="next" value="{{ request.get_full_path }}">
+          <span>CE et CO · Tous les comptes</span>
+          <button type="submit" class="btn btn--sm" name="publish" value="{{ custom_published|yesno:'0,1' }}">
+            {% include "study/shared/partials/ui_icon.html" with name=custom_published|yesno:"eye-off,eye" only %}
+            {{ custom_published|yesno:"Masquer,Publier" }} les tests Custom
+          </button>
+        </form>
+      </section>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+  <script src="{% static 'study/js/account-access.js' %}?v=1"></script>
+{% endblock %}

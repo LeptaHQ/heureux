@@ -19,7 +19,7 @@
               <a aria-label="Pratiquer : {{ row.title }}" href="{% subject_link row.url %}">{{ row.title }}</a>
               <span class="t1-table__subject-date">{{ row.caption }}</span>
             </div>
-            {% if picker.retry_markers %}
+            {% if picker.retry_markers or row.training %}
               {% subject_retry response_id=row.response_id sujet_id=row.progress_sujet_id training=row.training label=row.title %}
             {% endif %}
           </div>

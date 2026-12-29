@@ -9,10 +9,12 @@
   const byUrl = new Map(available.map(entry => [entry.url, entry]));
   const accountKey = "heureux:offline:account";
   const accessKey = "heureux:offline:access";
+  const pathsKey = "heureux:offline:paths";
   const connection = window.HeureuxConnection;
   const libraryPath = root.dataset.offlineLibrary;
-  const expressionPath = document.querySelector('[data-nav-tone="expression"]').pathname;
-  const comprehensionPath = document.querySelector('[data-nav-tone="comprehension"]').pathname;
+  const expressionPath = root.dataset.offlineExpression;
+  const comprehensionPath = root.dataset.offlineComprehension;
+  const simulationPath = document.querySelector('[data-nav-tone="simulation"]')?.pathname;
   const routes = new Map();
   const directories = main.querySelectorAll("[data-offline-directory]");
   main.querySelectorAll("[data-offline-route]").forEach(panel => {
@@ -33,6 +35,7 @@
   const mediaLimit = 8 * 1024 * 1024;
   let activePanel;
   let account;
+  let allowedPaths;
   let store;
   let downloading;
   let refreshPending = false;
@@ -78,8 +81,19 @@
     }) + (mb ? " Mo" : " Ko");
   }
 
+  function allowed(path) {
+    if (!allowedPaths || !(path.startsWith(expressionPath) || path.startsWith(comprehensionPath) || path === simulationPath)) return true;
+    return allowedPaths.some(prefix => path.startsWith(prefix) || prefix.startsWith(path));
+  }
+
+  function visiblePacks() {
+    return Object.values(store?.index?.packs || {}).filter(pack =>
+      allowed(pack.testUrl || pack.url.replace(libraryPath, expressionPath))
+    );
+  }
+
   function packFor(state) {
-    return state?.id && store?.index && Object.values(store.index.packs).find(pack => pack.id === state.id);
+    return state?.id && visiblePacks().find(pack => pack.id === state.id);
   }
 
   function lastPage() {
@@ -110,7 +124,7 @@
   }
 
   function savedEntries() {
-    if (!catalogue) return Object.values(store.index.packs);
+    if (!catalogue) return visiblePacks();
     return available.filter(entry => store.index.packs[entry.url]);
   }
 
@@ -164,7 +178,7 @@
     const expanded = new Set(Array.from(tasks.querySelectorAll("details[open]"), el => el.dataset.task));
     const groups = new Map();
     const entries = new Map(byUrl);
-    saved.forEach(pack => { if (!entries.has(pack.url)) entries.set(pack.url, pack); });
+    visiblePacks().forEach(pack => { if (!entries.has(pack.url)) entries.set(pack.url, pack); });
     entries.forEach(function (entry) {
       if (!groups.has(entry.task)) groups.set(entry.task, []);
       groups.get(entry.task).push(entry);
@@ -481,7 +495,7 @@
     if (path === libraryPath) return null;
     if (path === "/offline/") return { route: "/" };
     const panel = routes.get(path);
-    const packs = Object.values(store?.index?.packs || {});
+    const packs = visiblePacks();
     if (panel) {
       const slug = url.searchParams.get("theme") || url.hash.replace(/^#theme-/, "");
       if (panel.dataset.offlineDirectory && slug && store?.index) {
@@ -518,7 +532,7 @@
     const themes = panel.querySelector("[data-offline-themes]");
     const template = panel.querySelector("template") || main.querySelector("[data-offline-destination]");
     themes.replaceChildren();
-    for (const pack of Object.values(store?.index?.packs || {})) {
+    for (const pack of visiblePacks()) {
       if (directoryFor(pack) !== panel) continue;
       const link = template.content.firstElementChild.cloneNode(true);
       link.href = destination(pack);
@@ -689,7 +703,7 @@
     if (store?.index) {
       // Older EO2 packs ended with a URL-less vocabulary page. Keep subject indices and bookmarks.
       const token = generation;
-      for (const pack of Object.values(store.index.packs)) {
+      for (const pack of visiblePacks()) {
         if (!pack.url.startsWith(libraryPath + "orale/tache-2/") || pack.paths.at(-1) !== "") continue;
         try {
           const pages = await store.pages(pack.id);
@@ -840,7 +854,7 @@
     if (event.persisted) location.reload();
   });
   window.addEventListener("storage", function (event) {
-    if (event.key === null || event.key === accountKey || event.key === "heureux:offline:cleared:" + account) {
+    if (event.key === null || event.key === accountKey || event.key === pathsKey || event.key === "heureux:offline:cleared:" + account) {
       release();
       location.reload();
     } else if (event.key === accessKey && !event.newValue && store) {
@@ -858,6 +872,16 @@
 
   async function start() {
     account = localStorage.getItem(accountKey);
+    // The shared shell is account-neutral. Use the last online grants without deleting saved work.
+    allowedPaths = localStorage.getItem(pathsKey)?.split(" ").filter(Boolean);
+    if (!catalogue && allowedPaths) {
+      for (const path of routes.keys()) {
+        if (!allowed(path)) routes.delete(path);
+      }
+      document.querySelectorAll("a[href]").forEach(link => {
+        if (!allowed(link.pathname)) link.remove();
+      });
+    }
     if (!account && !catalogue) return openLibrary();
     if (catalogue && account !== main.dataset.readerAccount) throw new Error("Le compte a changé.");
     if (!window.indexedDB || !window.crypto?.subtle || !crypto.randomUUID ||

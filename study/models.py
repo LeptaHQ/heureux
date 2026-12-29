@@ -1835,6 +1835,76 @@ class ReviewLog(models.Model):
         return f"{self.card_id} · {self.get_rating_display()}"
 
 
+class AccountAccess(models.Model):
+    """Independent practice and exam grants; accounts without a row have full access."""
+
+    TASKS = {"ee": (1, 2, 3), "eo": (1, 2, 3)}
+    SIMULATION_TASKS = {"ee": (1, 2, 3), "eo": (2, 3)}
+
+    user = models.OneToOneField(
+        django_settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name="feature_access",
+    )
+    ce = models.BooleanField(default=True)
+    co = models.BooleanField(default=True)
+    ee = models.BooleanField(default=True)
+    eo = models.BooleanField(default=True)
+    ee1 = models.BooleanField(default=True)
+    ee2 = models.BooleanField(default=True)
+    ee3 = models.BooleanField(default=True)
+    eo1 = models.BooleanField(default=True)
+    eo2 = models.BooleanField(default=True)
+    eo3 = models.BooleanField(default=True)
+    sim_ce = models.BooleanField(default=True)
+    sim_co = models.BooleanField(default=True)
+    sim_ee = models.BooleanField(default=True)
+    sim_eo = models.BooleanField(default=True)
+    sim_ee1 = models.BooleanField(default=True)
+    sim_ee2 = models.BooleanField(default=True)
+    sim_ee3 = models.BooleanField(default=True)
+    sim_eo2 = models.BooleanField(default=True)
+    sim_eo3 = models.BooleanField(default=True)
+
+    def task_slugs(self, part, *, simulation=False):
+        numbers = self.SIMULATION_TASKS if simulation else self.TASKS
+        key = f"sim_{part}" if simulation else part
+        if part not in numbers or not getattr(self, key):
+            return []
+        return [f"tache-{n}" for n in numbers[part] if getattr(self, f"{key}{n}")]
+
+    def can_practice(self, task):
+        return not self.restricted_practice or (task is not None and task.slug in self.task_slugs(task.part.slug))
+
+    @property
+    def restricted_practice(self):
+        return not self.ce or not self.co or any(
+            len(self.task_slugs(part)) != len(numbers) for part, numbers in self.TASKS.items()
+        )
+
+    @property
+    def parts(self):
+        return [part for part in self.TASKS if self.task_slugs(part)]
+
+    @property
+    def simulation_parts(self):
+        return [part for part in self.SIMULATION_TASKS if self.task_slugs(part, simulation=True)]
+
+    @property
+    def modes(self):
+        return [mode for mode, enabled in (
+            (ComprehensionMode.ECRITE, self.ce), (ComprehensionMode.ORALE, self.co),
+        ) if enabled]
+
+    @property
+    def simulation_modes(self):
+        return [mode for mode, enabled in (
+            (ComprehensionMode.ECRITE, self.sim_ce), (ComprehensionMode.ORALE, self.sim_co),
+        ) if enabled]
+
+    @property
+    def simulations(self):
+        return self.sim_ce or self.sim_co or bool(self.simulation_parts)
+
+
 class Settings(models.Model):
     """Legacy per-user study record retained for learner ownership migration."""
 

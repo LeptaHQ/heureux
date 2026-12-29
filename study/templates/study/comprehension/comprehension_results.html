@@ -30,14 +30,9 @@
         {% include "study/comprehension/partials/comprehension_progress_control.html" with test=test %}
       {% endif %}
       <div class="home-destinations">
-        {% if group_number and not attempt.is_simulation %}
-          {% url test.group_route group_number as group_url %}
-          {% include "study/shared/partials/destination_link.html" with url=group_url title="Retour au "|add:test.group_label_lower description="Choisir un autre test de ce groupe." icon="compass" tone="comprehension" only %}
-        {% else %}
-          {% if attempt.is_simulation %}{% url test.simulation_route as tests_url %}{% else %}{% url test.overview_route as tests_url %}{% endif %}
-          {% include "study/shared/partials/destination_link.html" with url=tests_url title="Retour aux tests" description=listening|yesno:"Choisir un autre test de compréhension orale.,Choisir un autre test de compréhension écrite." icon="compass" tone="comprehension" only %}
-        {% endif %}
-        {% if attempt.is_simulation %}
+        {% if attempt.is_simulation %}{% url test.simulation_route as tests_url %}{% else %}{% url test.overview_route as tests_url %}{% endif %}
+        {% include "study/shared/partials/destination_link.html" with url=tests_url title="Retour aux tests" description=listening|yesno:"Choisir un autre test de compréhension orale.,Choisir un autre test de compréhension écrite." icon="compass" tone="comprehension" only %}
+        {% if attempt.is_simulation and practice_allowed %}
           {% url test.detail_route test.slug as practice_url %}
           {% include "study/shared/partials/destination_link.html" with url=practice_url title="Retour à l’entraînement" description=listening|yesno:"Réécouter les questions à votre rythme.,Relire les documents à votre rythme." icon=listening|yesno:"headphones,book-open" tone="comprehension" only %}
         {% endif %}
@@ -62,6 +57,7 @@
             {% include "study/shared/partials/destination_link.html" with submit=True title="Refaire le test" description="Reprendre toutes les questions dans l’ordre." icon="reset" tone="simulation" only %}
           </form>
         {% endif %}
+        {% if practice_allowed %}
         {% if has_vocabulary %}
           {% if test.mode == 'orale' %}{% url 'study:comprehension_oral_test_vocabulary' test.slug as vocabulary_url %}{% else %}{% url 'study:comprehension_test_vocabulary' test.slug as vocabulary_url %}{% endif %}
           {% include "study/shared/partials/destination_link.html" with url=vocabulary_url title="Pratiquer le vocabulaire" description="Réviser les mots et expressions de ce test." icon="book-open" tone="learning" only %}
@@ -70,6 +66,7 @@
         {% include "study/shared/partials/destination_link.html" with url=study_url title="Questions "|add:test.bookmark_label description="Vos questions marquées, tous tests confondus." icon="bookmark" tone="notes" only %}
         {% url test.error_list_route as error_url %}
         {% include "study/shared/partials/destination_link.html" with url=error_url title="Mes erreurs" description="Les questions manquées au moins une fois, tous tests confondus." icon="target" tone="comprehension" only %}
+        {% endif %}
       </div>
     </div>
   </header>
@@ -124,7 +121,7 @@
           {% else %}
             {% include "study/comprehension/ce/card.html" with question=item.question review=True lazy=True only %}
           {% endif %}
-          {% include "study/comprehension/partials/comprehension_question_study_form.html" with csrf_token=csrf_token marker=item.study_marker next_url=request.get_full_path variant="quiz" only %}
+          {% if practice_allowed %}{% include "study/comprehension/partials/comprehension_question_study_form.html" with csrf_token=csrf_token marker=item.study_marker next_url=request.get_full_path variant="quiz" only %}{% endif %}
           {% include "study/comprehension/co/partials/correction.html" with question=item.question notebook=item.notebook answer=item.answer selected_letter=item.selected_letter choices=item.choices correct_choice=item.correct_choice %}
         </div>
       </details>

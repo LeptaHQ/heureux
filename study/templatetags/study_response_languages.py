@@ -10,13 +10,26 @@ register.simple_tag(language_presentation, name="ee3_language")
 
 
 @register.simple_tag
-def ee3_heading(language, field, label):
+def language_pill(kind, key, label):
+    toggle = {
+        "question": "data-eo2-question-toggle",
+        "argument": "data-eo3-argument-toggle",
+        "section": "data-eo3-section-toggle",
+    }[kind]
+    return format_html(
+        '<button type="button" class="language-pill" {}="{}" data-language-label="{}" '
+        'data-flashcard-control data-annotation-exclude aria-pressed="false" disabled>'
+        '<span class="recall-controls__option--french">FR</span>'
+        '<span class="recall-controls__option--english">AN</span></button>', toggle, key, label,
+    )
+
+
+@register.simple_tag
+def ee3_heading(language, field, label, identity=None):
     if not language:
         return label
-    return format_html(
-        '<button type="button" class="eo3-section-toggle" data-eo3-section-toggle="{}" '
-        'aria-pressed="false" disabled>{}</button>', field, label,
-    )
+    key = field if identity in (None, "") else f"argument-{identity}-{field}"
+    return format_html('<span data-language-caption>{}</span>{}', label, language_pill("section", key, label))
 
 
 @register.simple_tag

@@ -14,6 +14,7 @@ from django.urls import reverse
 from django.utils import timezone
 from django.views.decorators.http import require_GET, require_POST
 
+from study.accounts.access import access_for
 from study.catalogue.loader import QUESTION_BANK_TASK
 from study.review import queue as queue_module
 from study.review.presentation import (
@@ -125,6 +126,14 @@ def _review_card_payload(card, user, scope=None):
             user,
             {card.response_id},
         )[card.response_id]
+    else:
+        # A phrase can belong to several tasks or tests with different grants.
+        access = access_for(user)
+        if access.restricted_practice:
+            payload["sources"] = [source for source in payload["sources"] if access.can_practice(source.theme.task)]
+            payload["question_sources"] = [
+                source for source in payload["question_sources"] if source.test.mode in access.modes
+            ]
     return payload
 
 
@@ -228,6 +237,14 @@ def _resolved_review_scope(
         current = {key: value for key, value in saved.items() if key not in {"model", "personal"}}
         if is_written_review_scope(current) or is_retired_vocabulary_scope(current):
             return {"kind": "spine"}, True
+        if request.access.restricted_practice:
+            part, task = current.get("part"), current.get("task")
+            if part and (part not in request.access.parts or task and task not in request.access.task_slugs(part)):
+                return {"kind": "spine"}, True
+            if current.get("test") and not ComprehensionTest.objects.filter(
+                slug=current["test"], mode__in=request.access.modes,
+            ).exists():
+                return {"kind": "spine"}, True
         return current, current != saved
     return {"kind": "spine"}, True
 
@@ -930,6 +947,7 @@ def revisit_list(request, part_slug=None, task_slug=None):
             sources = [
                 prompt for prompt in phrase.source_prompts.all()
                 if prompt.is_active and prompt.theme.is_active
+                and request.access.can_practice(prompt.theme.task)
                 and not is_retired_vocabulary_task(
                     prompt.theme.task.part.slug, prompt.theme.task.slug,
                     theme_only=phrase.tier == PhraseTier.THEME,
@@ -945,7 +963,7 @@ def revisit_list(request, part_slug=None, task_slug=None):
             )
             if phrase.tier == PhraseTier.COMPREHENSION:
                 source_question = next(
-                    iter(phrase.source_questions.all()),
+                    (question for question in phrase.source_questions.all() if question.test.mode in request.access.modes),
                     None,
                 )
                 item_url = (
@@ -963,7 +981,7 @@ def revisit_list(request, part_slug=None, task_slug=None):
                 )
             elif phrase.vocabulary_theme_id:
                 theme = phrase.vocabulary_theme
-                if is_retired_vocabulary_task(
+                if not request.access.can_practice(theme.task) or is_retired_vocabulary_task(
                     theme.task.part.slug, theme.task.slug, theme_only=phrase.tier == PhraseTier.THEME,
                 ):
                     item_url = (

@@ -52,6 +52,7 @@ from study.models import (
     WrittenResponseCompletion,
     WrittenSubjectReset,
 )
+from study.catalogue.loader import EE_TACHE_THREE_CONTENT_PREFIX
 from study.catalogue.retirement import retired_task_filter, retired_vocabulary, written_response_ids
 
 
@@ -517,12 +518,14 @@ def hide_subject_highlights(user, response_id):
     return ids
 
 
-def _subject_highlight_rows(user, response_ids, *, _shapes=None, _grouped=False):
+def _subject_highlight_rows(user, response_ids, *, _shapes=None, _grouped=False, _ee3=False):
     """Fetch target-related candidates and their resolved response-key IDs."""
+    response_scope = Q(source_key__startswith=RESPONSE_SOURCE_PREFIX + EE_TACHE_THREE_CONTENT_PREFIX) if _ee3 else (
+        Q(source_key__startswith=RESPONSE_SOURCE_PREFIX) | Q(source_key__startswith="tache-two:")
+    )
     highlights = Annotation.objects.filter(
-        Q(source_key__startswith=RESPONSE_SOURCE_PREFIX)
+        response_scope
         | Q(source_key__startswith=PHRASE_SOURCE_PREFIX)
-        | Q(source_key__startswith="tache-two:")
         | Q(source_key="", source_path__contains="/sujets/"),
         user=user,
         kind=AnnotationKind.HIGHLIGHT,
@@ -760,6 +763,46 @@ def _subject_highlight_rows(user, response_ids, *, _shapes=None, _grouped=False)
     return rows, response_by_content_key, prompts
 
 
+def with_written_progress(prompts, user):
+    """Read each published EE3 response's own progress with its prompt."""
+    target = {"user": user, "response_id": OuterRef("response_id")}
+    return prompts.annotate(
+        written_completed=Exists(WrittenResponseCompletion.objects.filter(**target)),
+        written_reset_at=Subquery(WrittenSubjectReset.objects.filter(**target).values("reset_at")[:1]),
+    )
+
+
+def written_subject_progress(user, prompts):
+    """Written subjects have no review or vocabulary cards."""
+    progress = {}
+    for prompt in prompts:
+        if prompt.response_id not in progress:
+            progress[prompt.response_id] = _subject_activity(
+                completed=prompt.written_completed, reset_at=prompt.written_reset_at,
+            )
+    return _subject_progress_with_highlights(user, progress, ee3=True)
+
+
+def _subject_activity(*, completed=False, reset_at=None):
+    return {
+        "explicitly_completed": completed,
+        "has_highlight": False,
+        "response_practice_started": False,
+        "vocabulary_activity_started": False,
+        "vocabulary_total": 0,
+        "vocabulary_started": 0,
+        "vocabulary_completed": 0,
+        "vocabulary_mastered": 0,
+        "vocabulary_due": 0,
+        "status_reset_at": reset_at,
+        "_latest_highlight_at": None,
+        "_first_highlight_at": None,
+        "_practice_started_at": None,
+        "_restarted_at": None,
+        "_first_vocabulary_at": None,
+    }
+
+
 def subject_progress_by_response(
     user,
     response_ids,
@@ -786,26 +829,7 @@ def subject_progress_by_response(
             ).items()
         }
 
-    progress = {
-        response_id: {
-            "explicitly_completed": False,
-            "has_highlight": False,
-            "response_practice_started": False,
-            "vocabulary_activity_started": False,
-            "vocabulary_total": 0,
-            "vocabulary_started": 0,
-            "vocabulary_completed": 0,
-            "vocabulary_mastered": 0,
-            "vocabulary_due": 0,
-            "status_reset_at": None,
-            "_latest_highlight_at": None,
-            "_first_highlight_at": None,
-            "_practice_started_at": None,
-            "_restarted_at": None,
-            "_first_vocabulary_at": None,
-        }
-        for response_id in response_ids
-    }
+    progress = {response_id: _subject_activity() for response_id in response_ids}
     activity_fields = (
         "response_id", "response_practice_started_at", "subject_completed_at",
         "subject_status_reset_at", "subject_started_at", "state",
@@ -949,13 +973,20 @@ def subject_progress_by_response(
             values["vocabulary_due"] = row["due"]
             values["_first_vocabulary_at"] = row["first_started"]
 
+    return _subject_progress_with_highlights(user, progress)
+
+
+def _subject_progress_with_highlights(user, progress, *, ee3=False):
+    if not progress:
+        return {}
     reset_times = {
         response_id: values["status_reset_at"]
         for response_id, values in progress.items()
         if values["status_reset_at"] is not None
     }
+    # Min/max alone can't identify the first highlight after a reset.
     for response_id, (latest, earliest) in subject_highlight_times(
-        user, response_ids, after=reset_times,
+        user, set(progress), after=reset_times, grouped=ee3 and not reset_times, ee3=ee3,
     ).items():
         progress[response_id]["has_highlight"] = True
         progress[response_id]["_latest_highlight_at"] = latest
@@ -963,11 +994,12 @@ def subject_progress_by_response(
     return _finish_subject_progress(progress)
 
 
-def subject_highlight_times(user, response_ids, *, grouped=False, after=None):
+def subject_highlight_times(user, response_ids, *, grouped=False, after=None, ee3=False):
     """Resolved highlight activity, without calculating card/vocabulary state."""
-    highlight_rows, response_by_content_key, prompt_rows = _subject_highlight_rows(
-        user, response_ids, **({"_grouped": True} if grouped else {}),
-    )
+    options = {"_grouped": True} if grouped else {}
+    if ee3:
+        options["_ee3"] = True
+    highlight_rows, response_by_content_key, prompt_rows = _subject_highlight_rows(user, response_ids, **options)
     if not highlight_rows:
         # Nothing can match, so the three lookups that resolve highlights onto
         # responses have nothing to resolve.

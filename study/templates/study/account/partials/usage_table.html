@@ -8,7 +8,8 @@
       <th scope="col">Dernière connexion</th>
       <th scope="col">Dernière activité · {{ days }} j</th>
       <th scope="col">Jours actifs</th>
-      <th scope="col">Activités</th>
+      <th scope="col">Pages vues</th>
+      <th scope="col">Activités terminées</th>
     </tr>
   </thead>
 {% endblock %}
@@ -23,10 +24,11 @@
         <td><span>Connexion</span>{{ account.last_login|date:"j M Y · H:i"|default:"Jamais" }}</td>
         <td><span>Activité · {{ days }} j</span>{{ account.usage.latest|date:"j M · H:i"|default:"—" }}</td>
         <td><span>Jours actifs</span>{{ account.usage.days|length }}</td>
-        <td><span>Activités</span>{{ account.usage.total|floatformat:"0g" }}</td>
+        <td><span>Pages vues</span>{{ account.usage.views|floatformat:"0g" }}</td>
+        <td><span>Terminées</span>{{ account.usage.completed|floatformat:"0g" }}</td>
       </tr>
     {% empty %}
-      <tr><td colspan="5" class="muted">Aucun compte trouvé.</td></tr>
+      <tr><td colspan="6" class="muted">Aucun compte trouvé.</td></tr>
     {% endfor %}
   </tbody>
 {% endblock %}

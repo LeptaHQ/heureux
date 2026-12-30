@@ -129,6 +129,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.context.close()
 
     def test_admin_usage_tabs_filters_and_learner_charts_fit_on_mobile(self):
+        self.assertEqual(self.user.study_page_usage.get(area="general").views, 1)
         self.user.username = "corn"
         self.user.is_staff = self.user.is_superuser = True
         self.user.save()
@@ -185,6 +186,9 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             self.assertTrue(self.page.locator(".account-admin .t1-table-shell").evaluate(
                 "table => table.scrollWidth <= table.clientWidth",
             ))
+            widths = [self.page.locator(f"#id_{key}").bounding_box()["width"] for key in ("expression", "ee", "ee2")]
+            self.assertGreater(widths[0], widths[1])
+            self.assertGreater(widths[1], widths[2])
         self.page.locator("#id_ee2").uncheck()
         expect(self.page.get_by_role("button", name="Enregistrer les accès")).to_be_in_viewport()
         self.page.locator("#id_ee").uncheck()

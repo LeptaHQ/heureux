@@ -3,14 +3,14 @@
     <header class="stats-panel__head">
       <div>
         <span>{{ days }} derniers jours</span>
-        <h3>{% if learner %}Activités par jour{% else %}Apprenants actifs par jour{% endif %}</h3>
+        <h3>{% if learner %}Espaces utilisés par jour{% else %}Apprenants actifs par jour{% endif %}</h3>
       </div>
       <p><strong>{{ usage.today|floatformat:"0g" }}</strong><span>aujourd’hui</span></p>
     </header>
     <div class="stats-bars admin-daily" style="grid-template-columns: repeat({{ days }}, minmax(0, 1fr))">
-      {% if not usage.total %}<span class="muted">Aucune activité sur la période.</span>{% endif %}
+      {% if not usage.users %}<span class="muted">Aucune activité sur la période.</span>{% endif %}
       {% for date, count in usage.daily.items %}
-        <div class="stats-bars__col" role="img" aria-label="{{ date|date:'j F' }} : {{ count }} {% if learner %}activité{{ count|pluralize }}{% else %}apprenant{{ count|pluralize }}{% endif %}" title="{{ date|date:'j M' }} · {{ count }}">
+        <div class="stats-bars__col" role="img" aria-label="{{ date|date:'j F' }} : {{ count }} {% if learner %}espace{{ count|pluralize }}{% else %}apprenant{{ count|pluralize }}{% endif %}" title="{{ date|date:'j M' }} · {{ count }}">
           <span class="stats-bars__track">
             {% if count %}<span class="stats-bars__bar" style="height: {% widthratio count usage.peak 100 %}%">{% if days == 7 %}<span>{{ count }}</span>{% endif %}</span>{% endif %}
           </span>
@@ -23,16 +23,29 @@
   </section>
   <section class="stats-panel card">
     <header class="stats-panel__head">
-      <div><span>{{ days }} derniers jours</span><h3>Activités par espace</h3></div>
-      <p><strong>{{ usage.total|floatformat:"0g" }}</strong><span>au total</span></p>
+      <div><span>{{ days }} derniers jours</span><h3>Par espace</h3></div>
+      <p><strong>{{ usage.views|floatformat:"0g" }}</strong><span>page{{ usage.views|pluralize }} vue{{ usage.views|pluralize }}</span></p>
+      <p><strong>{{ usage.completed|floatformat:"0g" }}</strong><span>activité{{ usage.completed|pluralize }} terminée{{ usage.completed|pluralize }}</span></p>
     </header>
-    <dl class="admin-areas">
-      {% for key, label, count in usage.areas %}
-        <div class="home-destination--{{ key }}">
-          <dt>{{ label }}</dt>
-          <dd><span aria-hidden="true"><i style="width: {% widthratio count usage.top_area 100 %}%"></i></span>{{ count|floatformat:"0g" }}</dd>
-        </div>
-      {% endfor %}
-    </dl>
+    <table class="admin-areas">
+      <thead>
+        <tr>
+          <th scope="col">Espace</th>
+          <th scope="col">{% if learner %}Jours<span class="sr-only"> actifs</span>{% else %}Actifs{% endif %}</th>
+          <th scope="col">Vues</th>
+          <th scope="col">Terminées</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for area in usage.areas %}
+          <tr class="home-destination--{{ area.key }}">
+            <th scope="row">{{ area.label }}</th>
+            <td><span aria-hidden="true"><i style="width: {% widthratio area.active usage.top_area 100 %}%"></i></span>{{ area.active|floatformat:"0g" }}</td>
+            <td>{{ area.views|floatformat:"0g" }}</td>
+            <td>{% if area.key == "general" %}—{% else %}{{ area.completed|floatformat:"0g" }}{% endif %}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
   </section>
 </div>

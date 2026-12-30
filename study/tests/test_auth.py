@@ -43,6 +43,7 @@ from study.models import (
     AnnotationKind,
     Card,
     CardState,
+    ComprehensionAnswer,
     ComprehensionAttempt,
     ComprehensionAttemptStatus,
     CourseAttempt,
@@ -56,7 +57,9 @@ from study.models import (
     ReviewLog,
     ReviewSession,
     Settings,
+    StudyPageUsage,
     WrittenResponseCompletion,
+    WritingSimulationAttempt,
 )
 
 from . import factories
@@ -306,12 +309,14 @@ class AccountAccessTests(TestCase):
         factories.make_spine_card(user=None, subject_completed_at=now)
         factories.make_spine_card(user=self.user, subject_completed_at=now)
         for days in (6, 7):
+            completed = now - timedelta(days=days)
             LearningLessonProgress.objects.create(
-                user=self.user, lesson_id=str(days), completed_at=now - timedelta(days=days),
+                user=self.user, lesson_id=str(days), started_at=completed, completed_at=completed,
             )
 
         page = self.manager.get(url, {"days": 7, "group": "active"})
         self.assertNotContains(page, "Private note")
+        self.assertNotContains(page, "Comment l’activité est-elle comptée")
         self.assertEqual(list(page.context["accounts"]), [self.user, self.other])
         self.assertEqual(
             {key: value for key, _, value, _ in page.context["metrics"]},
@@ -320,17 +325,86 @@ class AccountAccessTests(TestCase):
         usage = page.context["usage"]
         self.assertEqual(usage["today"], 2)
         self.assertEqual(usage["daily"][today - timedelta(days=6)], 1)
-        self.assertEqual(usage["total"], 4)
-        self.assertEqual(usage["users"][self.user.pk].latest, now)
-        self.assertEqual(self.manager.get(url).context["usage"]["total"], 5)
+        self.assertEqual(usage["completed"], 2)
+        self.assertEqual(usage["users"][self.user.pk].latest, Annotation.objects.get(user=self.user).updated_at)
+        self.assertEqual(self.manager.get(url).context["usage"]["completed"], 3)
 
         profile = self.manager.get(self.access, {"days": 7})
         self.assertNotContains(profile, "Private note")
         self.assertEqual(profile.context["usage"]["today"], 2)
-        self.assertEqual(profile.context["usage"]["total"], 3)
+        self.assertEqual(profile.context["usage"]["completed"], 2)
         self.assertEqual(profile.context["learner"].usage.days, {today, today - timedelta(days=6)})
         self.assertEqual(list(self.manager.get(url, {"group": "quiet", "q": "login"}).context["accounts"]), [login_only])
         self.assertContains(self.manager.get(url, {"group": "never"}), "@never")
+
+    def test_partial_answers_and_drafts_show_recent_use_but_no_completed_work(self):
+        now = timezone.now()
+        earlier = now - timedelta(hours=3)
+        test = factories.make_comprehension_test()
+        attempt = factories.make_comprehension_attempt(user=self.user, test=test, answered_questions=2)
+        ComprehensionAttempt.objects.filter(pk=attempt.pk).update(started_at=now - timedelta(days=8))
+        ComprehensionAnswer.objects.filter(attempt=attempt).update(submitted_at=earlier)
+        WritingSimulationAttempt.objects.create(
+            user=self.other, started_at=earlier, last_saved_at=now, deadline_at=now + timedelta(minutes=10),
+            body="Private draft",
+        )
+        overview = self.manager.get(reverse("study:administration"), {"days": 7, "group": "active"})
+        self.assertNotContains(overview, "Private draft")
+        self.assertCountEqual(overview.context["accounts"], [self.user, self.other])
+        usage = overview.context["usage"]
+        self.assertEqual(usage["users"][self.user.pk].latest, earlier)
+        self.assertEqual(usage["users"][self.other.pk].latest, now)
+        self.assertEqual(usage["completed"], 0)
+        self.assertEqual(usage["views"], 0)
+        profile = self.manager.get(self.access, {"days": 7}).context["usage"]
+        self.assertEqual(profile["daily"][timezone.localdate(earlier)], 1)
+        self.assertEqual(sum(profile["daily"].values()), 1)
+        self.assertEqual([area["key"] for area in profile["areas"] if area["active"]], ["comprehension"])
+
+    def test_usage_counts_document_visits_once_per_page_and_excludes_background_requests(self):
+        document = {"HTTP_SEC_FETCH_DEST": "document"}
+        page = reverse("study:expression")
+        self.client.get(page, **document)
+        self.client.get(page, **document)
+        self.client.get(reverse("study:dashboard"), **document)
+        self.client.get(page, HTTP_SEC_FETCH_DEST="empty")
+        self.client.get(page, HTTP_X_REQUESTED_WITH="fetch", **document)
+        self.client.get(page, HTTP_SEC_PURPOSE="prefetch", **document)
+        self.manager.get(page, **document)
+        self.assertEqual(self.client.get(reverse("study:administration"), **document).status_code, 403)
+        self.assertEqual(StudyPageUsage.objects.count(), 2)
+        self.assertEqual(self.user.study_page_usage.get(area="expression").views, 2)
+        report = self.manager.get(reverse("study:administration")).context["usage"]
+        self.assertEqual(report["views"], 3)
+        self.assertEqual(report["today"], 1)
+        self.assertEqual(report["completed"], 0)
+        self.assertEqual(
+            {area["key"]: area["views"] for area in report["areas"] if area["views"]},
+            {"general": 1, "expression": 2},
+        )
+        self.assertEqual(report["users"][self.user.pk].latest, self.user.study_page_usage.get(area="general").last_seen_at)
+        profile = self.manager.get(self.access).context["usage"]
+        self.assertEqual(profile["today"], 2)
+        self.assertEqual(len(profile["users"][self.user.pk].days), 1)
+        export = self.client.get(reverse("study:export_account")).json()
+        self.assertEqual(sum(row["views"] for row in export["study_page_usage"]), 3)
+
+    def test_usage_groups_simulation_pages_even_when_they_share_practice_urls(self):
+        test = factories.make_comprehension_test()
+        attempt = factories.make_comprehension_attempt(user=self.user, test=test)
+        attempt.is_simulation = True
+        attempt.save(update_fields=["is_simulation"])
+        for url in (
+            reverse("study:eo_tache_two_live"),
+            reverse("study:comprehension_question", args=[test.slug, attempt.pk, 1]),
+        ):
+            with self.subTest(url=url):
+                self.assertEqual(self.client.get(url, HTTP_SEC_FETCH_DEST="document").status_code, 200)
+        report = self.manager.get(self.access).context["usage"]
+        self.assertEqual(
+            {area["key"]: area["views"] for area in report["areas"] if area["views"]},
+            {"simulation": 2},
+        )
 
     def test_usage_counts_completed_work_without_duplicate_transcripts_or_legacy_cards(self):
         now = timezone.now()
@@ -357,11 +431,11 @@ class AccountAccessTests(TestCase):
         page = self.manager.get(self.access)
         self.assertNotContains(page, "Private essay")
         self.assertEqual(
-            {key: count for key, _, count in page.context["usage"]["areas"] if count},
+            {area["key"]: area["completed"] for area in page.context["usage"]["areas"] if area["completed"]},
             {"learning": 2, "expression": 1, "comprehension": 1, "simulation": 3},
         )
         saved.delete()
-        self.assertEqual(self.manager.get(self.access).context["usage"]["total"], 7)
+        self.assertEqual(self.manager.get(self.access).context["usage"]["completed"], 7)
 
     def test_create_with_selected_grants_and_reject_invalid_pin(self):
         url = reverse("study:administration")
@@ -1355,6 +1429,8 @@ class UserProgressIsolationTests(TestCase):
         self.assertEqual(second_card.state, CardState.NEW)
 
     def test_reset_only_clears_logged_in_users_progress(self):
+        for user in (self.first, self.second):
+            StudyPageUsage.objects.create(user=user, day=timezone.localdate(), area="learning", last_seen_at=timezone.now())
         first_card = Card.objects.get(
             user=self.first,
             card_type="spine",
@@ -1396,6 +1472,8 @@ class UserProgressIsolationTests(TestCase):
         self.assertEqual(second_card.subject_completed_at, started_at)
         self.assertFalse(ReviewLog.objects.filter(user=self.first).exists())
         self.assertTrue(ReviewLog.objects.filter(user=self.second).exists())
+        self.assertFalse(self.first.study_page_usage.exists())
+        self.assertTrue(self.second.study_page_usage.exists())
 
     def test_user_cannot_grade_another_users_card(self):
         other_card = Card.objects.get(

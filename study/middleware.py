@@ -15,6 +15,7 @@ from django.utils.cache import patch_cache_control
 
 from study.accounts.access import access_for, route_allowed
 from study.accounts.permissions import is_account_admin
+from study.accounts.usage import record_page_view
 
 HEALTH_CHECK_PATH = "/healthz"
 
@@ -152,6 +153,7 @@ class AuthenticationRequiredMiddleware:
                 response = HttpResponseForbidden("Accès réservé à l’administrateur.")
             else:
                 response = self.get_response(request)
+                record_page_view(request, response)
             patch_cache_control(response, private=True, no_store=True)
             return response
         if is_public:

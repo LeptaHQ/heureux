@@ -84,7 +84,7 @@ from .review import (
 from study.learning.practice import lock_course_user, public_snapshot
 from study.simulation.oral_jobs import lock_simulations
 
-ACCOUNT_EXPORT_VERSION = 21
+ACCOUNT_EXPORT_VERSION = 22
 
 
 def _admin_overview(request, learners, days, query):
@@ -412,6 +412,7 @@ def reset_progress(request):
             subject_started_at=None,
         )
         ReviewLog.objects.filter(user=request.user).delete()
+        request.user.study_page_usage.all().delete()
         ComprehensionAttempt.objects.filter(user=request.user).delete()
         ComprehensionTestCompletion.objects.filter(user=request.user).delete()
         ComprehensionQuestionOverride.objects.filter(
@@ -701,6 +702,9 @@ def export_account(request):
             "updated_at": session.updated_at,
         },
         "cards": cards,
+        "study_page_usage": list(request.user.study_page_usage.order_by("day", "area").values(
+            "day", "area", "views", "last_seen_at",
+        )),
         "review_logs": review_logs,
         "annotations": annotations,
         "personal_responses": personal_responses,

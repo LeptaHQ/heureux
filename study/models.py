@@ -1835,6 +1835,23 @@ class ReviewLog(models.Model):
         return f"{self.card_id} · {self.get_rating_display()}"
 
 
+class StudyPageUsage(models.Model):
+    """Daily page counts by area, without URLs, searches or page content."""
+
+    user = models.ForeignKey(
+        django_settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name="study_page_usage",
+    )
+    day = models.DateField(db_index=True)
+    area = models.CharField(max_length=16)
+    views = models.PositiveIntegerField(default=1)
+    last_seen_at = models.DateTimeField()
+
+    class Meta:
+        constraints = [
+            models.UniqueConstraint(fields=["user", "day", "area"], name="unique_daily_study_area"),
+        ]
+
+
 class AccountAccess(models.Model):
     """Independent practice and exam grants; accounts without a row have full access."""
 

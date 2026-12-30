@@ -61,7 +61,7 @@
             </div>
             <details class="settings-row"{% if request.GET.days %} open{% endif %}>
               <summary class="settings-row__head">
-                <strong>{{ usage.total|floatformat:"0g" }} activité{{ usage.total|pluralize }} · {{ learner.usage.days|length }} jour{{ learner.usage.days|length|pluralize }} d’étude</strong>
+                <strong>{{ learner.usage.days|length }} jour{{ learner.usage.days|length|pluralize }} actif{{ learner.usage.days|length|pluralize }} · {{ usage.views|floatformat:"0g" }} page{{ usage.views|pluralize }} vue{{ usage.views|pluralize }} · {{ usage.completed|floatformat:"0g" }} activité{{ usage.completed|pluralize }} terminée{{ usage.completed|pluralize }}</strong>
               </summary>
               <p>Inscription · {{ learner.date_joined|date:"j M Y" }}{% if learner.usage.latest %} · Dernière activité de la période · {{ learner.usage.latest|date:"j M Y · H:i" }}{% endif %}</p>
               {% include "study/account/partials/usage_charts.html" %}

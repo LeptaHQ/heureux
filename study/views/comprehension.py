@@ -1764,6 +1764,7 @@ def _comprehension_attempt(request, test_slug, attempt_id, mode, *, lock=False, 
         test__mode=mode,
     )
     require_attempt_access(request.user, mode, simulation=attempt.is_simulation)
+    request.is_simulation = attempt.is_simulation
     _expire_simulation(attempt, mode)
     _prepare_comprehension_test(attempt.test)
     return attempt

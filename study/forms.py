@@ -111,11 +111,10 @@ class LearnerCreationForm(UsernamePinForm, forms.ModelForm):
 
 
 class AccountAccessForm(forms.ModelForm):
-    areas = (
-        ("ce", "Compréhension écrite"),
-        ("co", "Compréhension orale"),
-        ("ee", "Expression écrite"),
-        ("eo", "Expression orale"),
+    sections = (
+        ("learn", "Apprendre", "graduation-cap", ()),
+        ("comprehension", "Compréhension", "book-open", (("ce", "Écrite"), ("co", "Orale"))),
+        ("expression", "Expression", "target", (("ee", "Écrite"), ("eo", "Orale"))),
     )
     titles = {
         "ee1": "Message", "ee2": "Récit", "ee3": "Point de vue",
@@ -125,23 +124,37 @@ class AccountAccessForm(forms.ModelForm):
     class Meta:
         model = AccountAccess
         fields = (
+            "learn", "comprehension", "expression",
             "ce", "co", "ee", "eo", "ee1", "ee2", "ee3", "eo1", "eo2", "eo3",
+            "sim_comprehension", "sim_expression",
             "sim_ce", "sim_co", "sim_ee", "sim_eo", "sim_ee1", "sim_ee2", "sim_ee3", "sim_eo2", "sim_eo3",
         )
 
-    def _row(self, code, label):
+    def _row(self, code, label, level, *, parent=None, icon=None, tone=None):
         practice = self[code]
         simulation = self[f"sim_{code}"] if f"sim_{code}" in self.fields else None
-        title = f"{code.upper()} · {label}"
-        for field, mode in ((practice, "Pratique"), (simulation, "Simulation")):
+        title = f"{code.upper()} · {label}" if parent else label
+        for field, mode, prefix in ((practice, "Pratique", ""), (simulation, "Simulation", "sim_")):
             if field:
-                field.field.widget.attrs.update({"role": "switch", "aria-label": f"{mode} · {title}"})
-        return {"code": code.upper(), "label": label, "practice": practice, "simulation": simulation}
+                attrs = field.field.widget.attrs
+                attrs.update({"role": "switch", "aria-label": f"{mode} · {title}"})
+                if parent:
+                    attrs["data-parent"] = self[prefix + parent].auto_id
+        return {
+            "code": code.upper(), "label": label, "icon": icon, "level": level, "tone": tone or code,
+            "practice": practice, "simulation": simulation,
+        }
 
     def groups(self):
-        for code, label in self.areas:
-            tasks = [f"{code}{n}" for n in AccountAccess.TASKS.get(code, ())]
-            yield [self._row(code, label), *(self._row(task, self.titles[task]) for task in tasks)]
+        for section, label, icon, areas in self.sections:
+            tone = "learning" if section == "learn" else section
+            rows = [self._row(section, label, "section", icon=icon, tone=tone)]
+            for area, direction in areas:
+                rows.append(self._row(area, direction, "area", parent=section))
+                for number in AccountAccess.TASKS.get(area, ()):
+                    task = f"{area}{number}"
+                    rows.append(self._row(task, self.titles[task], "task", parent=area, tone=area))
+            yield rows
 
 
 class PinConfirmationMixin:

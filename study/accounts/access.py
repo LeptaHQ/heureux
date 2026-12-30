@@ -45,6 +45,8 @@ def is_simulation_route(match, path):
 
 def route_allowed(match, path, access):
     name = match.url_name
+    if path.startswith("/apprendre/"):
+        return access.learn
     if name == "expression":
         return bool(access.parts)
     if name == "comprehension_hub":
@@ -121,6 +123,8 @@ def accessible_cards(cards, user):
 def accessible_annotations(user):
     access = access_for(user)
     annotations = Annotation.objects.filter(user=user)
+    if not access.learn:
+        annotations = annotations.exclude(source_path__startswith=reverse("study:learn"))
     if access.restricted_practice:
         annotations = annotations.filter(
             Q(task=None) | Q(task__in=accessible_tasks(access))

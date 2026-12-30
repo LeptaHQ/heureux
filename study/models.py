@@ -1844,6 +1844,9 @@ class AccountAccess(models.Model):
     user = models.OneToOneField(
         django_settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name="feature_access",
     )
+    learn = models.BooleanField(default=True)
+    comprehension = models.BooleanField(default=True)
+    expression = models.BooleanField(default=True)
     ce = models.BooleanField(default=True)
     co = models.BooleanField(default=True)
     ee = models.BooleanField(default=True)
@@ -1854,6 +1857,8 @@ class AccountAccess(models.Model):
     eo1 = models.BooleanField(default=True)
     eo2 = models.BooleanField(default=True)
     eo3 = models.BooleanField(default=True)
+    sim_comprehension = models.BooleanField(default=True)
+    sim_expression = models.BooleanField(default=True)
     sim_ce = models.BooleanField(default=True)
     sim_co = models.BooleanField(default=True)
     sim_ee = models.BooleanField(default=True)
@@ -1865,6 +1870,8 @@ class AccountAccess(models.Model):
     sim_eo3 = models.BooleanField(default=True)
 
     def task_slugs(self, part, *, simulation=False):
+        if not (self.sim_expression if simulation else self.expression):
+            return []
         numbers = self.SIMULATION_TASKS if simulation else self.TASKS
         key = f"sim_{part}" if simulation else part
         if part not in numbers or not getattr(self, key):
@@ -1876,7 +1883,7 @@ class AccountAccess(models.Model):
 
     @property
     def restricted_practice(self):
-        return not self.ce or not self.co or any(
+        return len(self.modes) != len(ComprehensionMode.values) or any(
             len(self.task_slugs(part)) != len(numbers) for part, numbers in self.TASKS.items()
         )
 
@@ -1885,24 +1892,32 @@ class AccountAccess(models.Model):
         return [part for part in self.TASKS if self.task_slugs(part)]
 
     @property
+    def simulation_tasks(self):
+        return {part: self.task_slugs(part, simulation=True) for part in self.SIMULATION_TASKS}
+
+    @property
     def simulation_parts(self):
-        return [part for part in self.SIMULATION_TASKS if self.task_slugs(part, simulation=True)]
+        return [part for part, tasks in self.simulation_tasks.items() if tasks]
 
     @property
     def modes(self):
+        if not self.comprehension:
+            return []
         return [mode for mode, enabled in (
             (ComprehensionMode.ECRITE, self.ce), (ComprehensionMode.ORALE, self.co),
         ) if enabled]
 
     @property
     def simulation_modes(self):
+        if not self.sim_comprehension:
+            return []
         return [mode for mode, enabled in (
             (ComprehensionMode.ECRITE, self.sim_ce), (ComprehensionMode.ORALE, self.sim_co),
         ) if enabled]
 
     @property
     def simulations(self):
-        return self.sim_ce or self.sim_co or bool(self.simulation_parts)
+        return bool(self.simulation_modes or self.simulation_parts)
 
 
 class Settings(models.Model):

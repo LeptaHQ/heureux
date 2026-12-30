@@ -336,7 +336,7 @@ def _comprehension_card_rows(tests, attempts, *, detail, simulations_only):
 
 def _visible_sessions(attempts, user):
     access = access_for(user)
-    if access.sim_ce and access.sim_co:
+    if len(access.simulation_modes) == len(ComprehensionMode.values):
         return attempts
     return attempts.filter(Q(is_simulation=False) | Q(test__mode__in=access.simulation_modes))
 

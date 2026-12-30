@@ -3338,7 +3338,10 @@ def response_detail(request, part_slug, task_slug, prompt_id):
             raise RuntimeError("EE Tâche 3 content is not synchronized")
         ee_source_month, source = source_row
         ee_combination_label = source.combinaison
-        if request.access.sim_ee and request.access.sim_ee3 and task.available and task.part.available and source.has_usable_documents:
+        if (
+            task.slug in request.access.task_slugs("ee", simulation=True)
+            and task.available and task.part.available and source.has_usable_documents
+        ):
             ee3_simulation_url = routing.subject_selection_url(
                 reverse("study:ee3_simulation", query={"sujet_id": selected_prompt.pk}), request,
             )
@@ -3384,7 +3387,7 @@ def response_detail(request, part_slug, task_slug, prompt_id):
             "response_content": response_content,
             "arguments": response_content.arguments,
             "subject_hints": subject_hints,
-            "eo3_simulation_available": is_eo3 and request.access.sim_eo and request.access.sim_eo3
+            "eo3_simulation_available": is_eo3 and task.slug in request.access.task_slugs("eo", simulation=True)
             and live_conversation.available_to(request.user, task),
             "ee_response": ee_response,
             "ee3_simulation_url": ee3_simulation_url,
@@ -5047,17 +5050,12 @@ def _learning_activity(scope, user, scoped_cards, logs_base, now):
                 "completed_at",
             )
         )
-        sources.append(
-            (
-                "lessons",
-                "Leçons terminées",
-                LearningLessonProgress.objects.filter(
-                    user=user,
-                    completed_at__isnull=False,
-                ),
+        if access.learn:
+            sources.append((
+                "lessons", "Leçons terminées",
+                LearningLessonProgress.objects.filter(user=user, completed_at__isnull=False),
                 "completed_at",
-            )
-        )
+            ))
 
     if scoped_formulations:
         sources.append((

@@ -43,6 +43,7 @@ from study.models import (
     AnnotationKind,
     Card,
     CardState,
+    LearningLessonProgress,
     LoginThrottle,
     PhraseTier,
     Rating,
@@ -289,6 +290,7 @@ class AccountAccessTests(TestCase):
         url = reverse("study:administration")
         data = {
             "username": "NewLearner", "pin": "482731", "pin_confirm": "482732", "action": "save",
+            "comprehension": "on", "expression": "on", "sim_expression": "on",
             "ce": "on", "ee": "on", "ee2": "on", "sim_eo": "on", "sim_eo3": "on", "is_staff": "on",
         }
         invalid = self.manager.post(url, data)
@@ -300,6 +302,7 @@ class AccountAccessTests(TestCase):
         self.assertRedirects(response, reverse("study:account_access", args=[learner.pk]))
         self.assertFalse(learner.is_staff)
         self.assertTrue(learner.check_password(data["pin"]))
+        self.assertFalse(learner.feature_access.learn)
         self.assertEqual(learner.feature_access.modes, ["ecrite"])
         self.assertEqual(learner.feature_access.task_slugs("ee"), ["tache-2"])
         self.assertEqual(learner.feature_access.task_slugs("eo", simulation=True), ["tache-3"])
@@ -310,7 +313,7 @@ class AccountAccessTests(TestCase):
         session["_auth_user_backend"] = "django.contrib.auth.backends.ModelBackend"
         session.save()
         home = reverse("study:dashboard")
-        hubs = [reverse(f"study:{name}") for name in ("expression", "comprehension_hub", "simulation")]
+        hubs = [reverse(f"study:{name}") for name in ("learn", "expression", "comprehension_hub", "simulation")]
         initial = self.client.get(home)
         for url in hubs:
             self.assertContains(initial, f'href="{url}"')
@@ -333,8 +336,63 @@ class AccountAccessTests(TestCase):
         self.assertEqual(self.client.get(reverse("study:settings")).status_code, 200)
         self.assertEqual(AccountAccess.objects.get().user, self.user)
 
+    def test_pausing_learn_hides_lessons_notes_and_activity_without_erasing_them(self):
+        lesson = reverse("study:course_lesson", args=["a1-foundations"])
+        LearningLessonProgress.objects.create(user=self.user, lesson_id="a1-foundations", completed_at=timezone.now())
+        Annotation.objects.create(
+            user=self.user, kind=AnnotationKind.NOTE, source_path=lesson, body="Une note de cours",
+        )
+        access = AccountAccess.objects.create(user=self.user, learn=False)
+        home = self.client.get(reverse("study:dashboard"))
+        self.assertNotContains(home, reverse("study:learn"))
+        self.assertContains(home, reverse("study:expression"))
+        self.assertContains(home, reverse("study:comprehension_hub"))
+        self.assertEqual(self.client.get(lesson).status_code, 403)
+        self.assertEqual(self.client.get(reverse("study:learn_lesson", args=["grammar-articles-gender"])).status_code, 403)
+        for name in ("course_lesson_progress", "course_practice", "course_production_create"):
+            with self.subTest(route=name):
+                self.assertEqual(self.client.post(reverse(f"study:{name}", args=["a1-foundations"])).status_code, 403)
+        self.assertEqual(self.client.get(reverse("study:annotations_for_source"), {"source_path": lesson}).status_code, 403)
+        self.assertNotContains(self.client.get(reverse("study:notes_overview")), "Une note de cours")
+        self.assertEqual(self.client.get(reverse("study:stats")).context["total_activity"], 0)
+        access.learn = True
+        access.save()
+        self.assertContains(self.client.get(reverse("study:notes_overview")), "Une note de cours")
+        self.assertEqual(self.client.get(reverse("study:stats")).context["total_activity"], 2)
+
+    def test_section_switches_gate_checked_children_independently_for_each_column(self):
+        access = AccountAccess.objects.create(user=self.user, expression=False, sim_comprehension=False)
+        home = self.client.get(reverse("study:dashboard"))
+        self.assertNotContains(home, 'data-home-destination="expression"')
+        self.assertContains(home, 'data-home-destination="comprehension"')
+        simulation = self.client.get(reverse("study:simulation"))
+        for part in ("ee", "eo"):
+            self.assertContains(simulation, reverse("study:simulation_track", args=[part]))
+            self.assertEqual(self.client.get(reverse("study:task_detail", args=[part, "tache-2"])).status_code, 403)
+        for name in ("reading_simulation", "listening_simulation"):
+            url = reverse(f"study:{name}")
+            self.assertNotContains(simulation, url)
+            self.assertEqual(self.client.get(url).status_code, 403)
+
+        access.expression, access.comprehension = True, False
+        access.sim_expression, access.sim_comprehension = False, True
+        access.save()
+        simulation = self.client.get(reverse("study:simulation"))
+        self.assertContains(simulation, reverse("study:reading_simulation"))
+        self.assertContains(simulation, reverse("study:listening_simulation"))
+        self.assertNotContains(simulation, reverse("study:simulation_track", args=["ee"]))
+        for name in ("comprehension_overview", "comprehension_oral_overview", "ee3_subject_picker", "eo2_topic_picker"):
+            with self.subTest(route=name):
+                self.assertEqual(self.client.get(reverse(f"study:{name}")).status_code, 403)
+        self.assertContains(self.client.get(reverse("study:expression")), reverse("study:part_detail", args=["ee"]))
+        access.sim_comprehension = False
+        access.save()
+        self.assertEqual(self.client.get(reverse("study:simulation")).status_code, 403)
+        self.assertNotContains(self.client.get(reverse("study:notes_overview")), reverse("study:comprehension_notes", args=["ecrite"]))
+
     def test_practice_and_simulation_tasks_have_separate_links_and_route_checks(self):
         self.manager.post(self.access, {
+            "comprehension": "on", "expression": "on", "sim_comprehension": "on", "sim_expression": "on",
             "action": "save", "ee": "on", "ee1": "on", "eo3": "on", "co": "on",
             "sim_ee": "on", "sim_ee3": "on", "sim_eo": "on", "sim_eo2": "on", "sim_ce": "on",
         })

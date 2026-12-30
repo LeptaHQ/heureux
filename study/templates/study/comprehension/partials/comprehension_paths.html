@@ -1,9 +1,9 @@
-{% if access.ce or offline_shell %}
+{% if "ecrite" in access.modes or offline_shell %}
 {% url 'study:comprehension_overview' as ecrite_url %}
 {% include "study/shared/partials/destination_link.html" with url=ecrite_url title="Écrite" description="Lire des textes et repérer les informations clés." skill="ce" tone="ce" only %}
 {% endif %}
 
-{% if access.co or offline_shell %}
+{% if "orale" in access.modes or offline_shell %}
 {% if oral_available %}
   {% url 'study:comprehension_oral_overview' as orale_url %}
   {% include "study/shared/partials/destination_link.html" with url=orale_url title="Orale" description="Écouter des dialogues et en saisir l’essentiel." skill="co" tone="co" only %}

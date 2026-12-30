@@ -6,17 +6,21 @@
 {% endblock %}
 {% block native_table_body %}
   {% for group in grants.groups %}
-    <tbody class="home-destination--{{ group.0.code|lower }}">
+    <tbody>
       {% for row in group %}
-        <tr class="t1-table__row {% if forloop.first %}access-area{% else %}access-task{% endif %}">
+        <tr class="t1-table__row home-destination--{{ row.tone }} access-{{ row.level }}">
           <th scope="row">
             <span class="access-label">
-              {% if forloop.first %}<span class="home-destination__icon">{% include "study/shared/partials/skill_icon.html" with skill_code=row.code|lower only %}</span>{% endif %}
-              <strong>{{ row.code }}</strong> <span>{{ row.label }}</span>
+              {% if row.icon %}
+                <span class="home-destination__icon">{% include "study/shared/partials/ui_icon.html" with name=row.icon only %}</span>
+                <strong>{{ row.label }}</strong>
+              {% else %}
+                <strong>{{ row.code }}</strong> <span>{{ row.label }}</span>
+              {% endif %}
             </span>
           </th>
           <td>{{ row.practice }}</td>
-          <td>{% if row.simulation %}{{ row.simulation }}{% else %}<span title="Sans simulation">—</span>{% endif %}</td>
+          <td>{% if row.simulation %}{{ row.simulation }}{% else %}<span class="muted" title="Sans simulation">—</span>{% endif %}</td>
         </tr>
       {% endfor %}
     </tbody>

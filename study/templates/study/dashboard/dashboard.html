@@ -41,6 +41,7 @@
   <nav class="home-destinations" aria-label="Espaces d’étude">
     <span class="home-destinations__butterfly home-destinations__butterfly--one" aria-hidden="true">✦</span>
     <span class="home-destinations__butterfly home-destinations__butterfly--two" aria-hidden="true">✦</span>
+    {% if access.learn or offline_shell %}
     <a class="home-destination home-destination--learning" data-home-destination="learn" href="{% url 'study:learn' %}">
       <span class="home-destination__icon" aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name="graduation-cap" only %}</span>
       <span class="home-destination__copy">
@@ -49,6 +50,7 @@
       </span>
       <span class="home-destination__arrow" aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}</span>
     </a>
+    {% endif %}
     {% if access.modes or offline_shell %}
     <a class="home-destination home-destination--comprehension" data-home-destination="comprehension" href="{% url 'study:comprehension_hub' %}">
       <span class="home-destination__icon" aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name="book-open" only %}</span>

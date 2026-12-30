@@ -104,6 +104,7 @@
               <small aria-hidden="true">Vue d'ensemble</small>
             </span>
           </a>
+          {% if access.learn or offline_shell %}
           <a href="{% url 'study:learn' %}" class="nav__primary-link{% if active_nav_area == 'learn' %} is-active{% endif %}"{% if active_nav_area == 'learn' %} aria-current="page"{% endif %} data-nav-tone="learning">
             <span class="nav__item-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#nav-icon-learn"></use></svg></span>
             <span class="nav__item-copy">
@@ -111,6 +112,7 @@
               <small aria-hidden="true">Méthode et astuces</small>
             </span>
           </a>
+          {% endif %}
           {% if access.modes or offline_shell %}
           <a href="{% url 'study:comprehension_hub' %}" class="nav__primary-link{% if active_nav_area == 'comprehension' %} is-active{% endif %}"{% if active_nav_area == 'comprehension' %} aria-current="page"{% endif %} data-nav-tone="comprehension">
             <span class="nav__item-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#nav-icon-book"></use></svg></span>

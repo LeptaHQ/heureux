@@ -6,7 +6,7 @@ from django.urls import reverse
 from .accounts import github_copilot
 from .accounts.permissions import is_account_admin
 from .accounts.access import access_for
-from .models import ReviewSession
+from .models import ComprehensionMode, ReviewSession
 from .views.github_copilot import notice as copilot_notice
 from .views.helpers import active_task_for_request
 
@@ -215,9 +215,11 @@ def _offline_paths(access):
         reverse("study:task_detail", args=[part, task])
         for part in access.parts for task in access.task_slugs(part)
     ]
-    if access.ce:
+    if access.learn:
+        paths.append(reverse("study:learn"))
+    if ComprehensionMode.ECRITE in access.modes:
         paths.append(reverse("study:comprehension_overview"))
-    if access.co:
+    if ComprehensionMode.ORALE in access.modes:
         paths.append(reverse("study:comprehension_oral_overview"))
     if access.simulations:
         paths.append(reverse("study:simulation"))
@@ -248,7 +250,9 @@ def study_globals(request):
         "active_nav_area": _active_nav_area(request),
         "nav_is_account_admin": account_admin,
         "access": access,
-        "offline_paths": _offline_paths(access) if access.restricted_practice or not access.simulations else None,
+        "offline_paths": _offline_paths(access) if (
+            not access.learn or access.restricted_practice or not access.simulations
+        ) else None,
         "copilot_notice": copilot_notice(request),
         "nav_connect_github": (
             github_copilot.configuration() is not None and not github_copilot.active_link_id(request)

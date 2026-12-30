@@ -14,6 +14,7 @@
   const libraryPath = root.dataset.offlineLibrary;
   const expressionPath = root.dataset.offlineExpression;
   const comprehensionPath = root.dataset.offlineComprehension;
+  const learnPath = document.querySelector('[data-nav-tone="learning"]')?.pathname;
   const simulationPath = document.querySelector('[data-nav-tone="simulation"]')?.pathname;
   const routes = new Map();
   const directories = main.querySelectorAll("[data-offline-directory]");
@@ -82,7 +83,8 @@
   }
 
   function allowed(path) {
-    if (!allowedPaths || !(path.startsWith(expressionPath) || path.startsWith(comprehensionPath) || path === simulationPath)) return true;
+    if (!allowedPaths || !(path.startsWith(expressionPath) || path.startsWith(comprehensionPath) ||
+        path === learnPath || path === simulationPath)) return true;
     return allowedPaths.some(prefix => path.startsWith(prefix) || prefix.startsWith(path));
   }
 

@@ -30,31 +30,33 @@
       {% endif %}
     </div>
     {% if questions or test.active_simulation %}
-      <section class="co-practice" aria-label="Entraînement">
-        {% if test.active_simulation %}
-          <p>Terminez la simulation pour retrouver votre entraînement.</p>
-        {% else %}
-          <form method="post" action="{% url test.start_route test.slug %}">
-            {% csrf_token %}
-            {% if test.unfinished_id and test.unfinished_id != test.active_attempt.pk %}
-              <input type="hidden" name="action" value="resume">
-              <input type="hidden" name="attempt_id" value="{{ test.unfinished_id }}">
-            {% endif %}
-            <button class="btn btn--sm co-practice-button" type="submit">
-              {% include "study/shared/partials/ui_icon.html" with name=listening|yesno:"headphones,play" only %}
-              {{ test.unfinished_id|yesno:"Continuer,Nouvelle pratique" }}
-            </button>
-          </form>
+      <div class="co-cover__launch">
+        <section class="co-practice" aria-label="Entraînement">
+          {% if test.active_simulation %}
+            <p>Terminez la simulation pour retrouver votre entraînement.</p>
+          {% else %}
+            <form method="post" action="{% url test.start_route test.slug %}">
+              {% csrf_token %}
+              {% if test.unfinished_id and test.unfinished_id != test.active_attempt.pk %}
+                <input type="hidden" name="action" value="resume">
+                <input type="hidden" name="attempt_id" value="{{ test.unfinished_id }}">
+              {% endif %}
+              <button class="btn btn--sm co-practice-button" type="submit">
+                {% include "study/shared/partials/ui_icon.html" with name=listening|yesno:"headphones,play" only %}
+                {{ test.unfinished_id|yesno:"Continuer,Nouvelle pratique" }}
+              </button>
+            </form>
+          {% endif %}
+        </section>
+        {% if test.mode in access.simulation_modes %}
+          <section aria-label="Simulation">
+            <a class="btn btn--sm co-simulation-button" href="{% url test.simulation_route %}?test={{ test.slug }}">
+              {% include "study/shared/partials/ui_icon.html" with name="clock" only %}
+              Simulation{% if test.active_simulation %} en cours{% endif %}
+            </a>
+          </section>
         {% endif %}
-      </section>
-      {% if test.mode in access.simulation_modes %}
-      <section aria-label="Simulation">
-        <a class="btn btn--sm co-simulation-button" href="{% url test.simulation_route %}?test={{ test.slug }}">
-          {% include "study/shared/partials/ui_icon.html" with name="clock" only %}
-          Simulation{% if test.active_simulation %} en cours{% endif %}
-        </a>
-      </section>
-      {% endif %}
+      </div>
       <div class="co-actions co-cover__status">
         {% comprehension_retry test %}
         {% include "study/comprehension/partials/comprehension_completion_form.html" %}

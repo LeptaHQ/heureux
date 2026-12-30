@@ -1,0 +1,9 @@
+<form method="get" role="search" class="search-form account-search"{% if tab == "overview" %} action="#comptes"{% endif %}>
+  {% if tab == "accounts" %}<input type="hidden" name="tab" value="accounts">{% endif %}
+  {% if group and group != "all" %}<input type="hidden" name="group" value="{{ group }}">{% endif %}
+  {% if request.GET.days %}<input type="hidden" name="days" value="{{ days }}">{% endif %}
+  <input type="search" name="q" class="search-form__input" placeholder="Rechercher" aria-label="Rechercher un compte" value="{{ query }}">
+  <button class="icon-button" type="submit" aria-label="Rechercher" title="Rechercher">
+    {% include "study/shared/partials/ui_icon.html" with name="search" only %}
+  </button>
+</form>

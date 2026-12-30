@@ -13,7 +13,7 @@ from django.contrib.auth import (
 from django.core.exceptions import PermissionDenied
 from django.core.paginator import Paginator
 from django.db import transaction
-from django.db.models import F, Prefetch
+from django.db.models import Count, F, Prefetch, Q
 from django.db.models.functions import Coalesce
 from django.http import HttpResponseBadRequest, JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
@@ -26,6 +26,7 @@ from django.views.decorators.http import require_GET, require_POST, require_http
 
 from study.accounts import github_copilot
 from study.accounts.permissions import ACCOUNT_ADMIN_USERNAME, is_account_admin
+from study.accounts.usage import LearnerUsage, study_usage
 from study.db.querysets import custom_comprehension_tests
 from study.accounts.services import (
     authenticate_with_throttle,
@@ -86,6 +87,40 @@ from study.simulation.oral_jobs import lock_simulations
 ACCOUNT_EXPORT_VERSION = 21
 
 
+def _admin_overview(request, learners, days, query):
+    usage = study_usage(request.user.pk, days)
+    users = usage["users"]
+    counts = learners.aggregate(
+        total=Count("pk"), disabled=Count("pk", filter=Q(is_active=False)),
+        never=Count("pk", filter=Q(last_login__isnull=True)),
+    )
+    group = request.GET.get("group")
+    if group == "active":
+        learners = learners.filter(pk__in=users)
+    elif group == "quiet":
+        learners = learners.exclude(pk__in=users)
+    elif group == "never":
+        learners = learners.filter(last_login__isnull=True)
+    else:
+        group = "all"
+    if query:
+        learners = learners.filter(username__icontains=query)
+    learners = learners.order_by(F("last_login").desc(nulls_last=True), "username")
+    accounts = Paginator(learners, 15).get_page(request.GET.get("page"))
+    for account in accounts:
+        account.usage = users.get(account.pk, LearnerUsage())
+    return {
+        "accounts": accounts, "usage": usage, "group": group,
+        "metrics": (
+            ("all", "Comptes", counts["total"], "users"),
+            ("active", "Avec activité", len(users), "target"),
+            ("quiet", "Sans activité", counts["total"] - len(users), "clock"),
+            ("never", "Jamais connectés", counts["never"], "eye-off"),
+        ),
+        "disabled_count": counts["disabled"],
+    }
+
+
 @never_cache
 @sensitive_post_parameters("pin", "pin_confirm")
 @require_http_methods(["GET", "POST"])
@@ -93,6 +128,25 @@ def administration(request, learner_id=None):
     if not is_account_admin(request.user):
         raise PermissionDenied
     learners = get_user_model().objects.exclude(pk=request.user.pk).order_by("username")
+    query = request.GET.get("q", "").strip()
+    days = 7 if request.GET.get("days") == "7" else 30
+    tab = request.GET.get("tab")
+    if learner_id is not None or request.method == "POST":
+        tab = "accounts"
+    elif tab not in ("accounts", "tests"):
+        tab = "overview"
+    context = {"tab": tab, "days": days, "query": query}
+    template = "study/account/administration.html"
+    if tab == "overview":
+        context.update(_admin_overview(request, learners.only("username", "is_active", "last_login"), days, query))
+        return render(request, template, context)
+    if tab == "tests":
+        banks = list(custom_comprehension_tests().order_by("mode").values("mode").annotate(
+            total=Count("pk"), published=Count("pk", filter=Q(is_published=True)),
+        ))
+        context.update(banks=banks, custom_published=any(bank["published"] for bank in banks))
+        return render(request, template, context)
+
     learner = get_object_or_404(learners.select_related("feature_access"), pk=learner_id) if learner_id is not None else None
     data = request.POST if request.method == "POST" else None
     creation = None if learner else LearnerCreationForm(data)
@@ -110,16 +164,18 @@ def administration(request, learner_id=None):
                 return redirect(request.get_full_path())
             return redirect("study:account_access", learner_id=learner.pk)
 
-    query = request.GET.get("q", "").strip()
     if query:
         learners = learners.filter(username__icontains=query)
-    return render(request, "study/account/administration.html", {
+    if learner:
+        usage = study_usage(request.user.pk, days, learner_id=learner.pk)
+        learner.usage = usage["users"].get(learner.pk, LearnerUsage())
+        context["usage"] = usage
+    return render(request, template, {
+        **context,
         "learner": learner,
-        "accounts": Paginator(learners, 15).get_page(request.GET.get("page")),
-        "query": query,
+        "accounts": Paginator(learners.only("username", "is_active"), 15).get_page(request.GET.get("page")),
         "creation": creation,
         "grants": grants,
-        "custom_published": custom_comprehension_tests().filter(is_published=True).exists(),
     })
 
 

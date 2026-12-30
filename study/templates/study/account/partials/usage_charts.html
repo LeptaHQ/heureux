@@ -1,0 +1,38 @@
+<div class="stats-chart-grid admin-charts">
+  <section class="stats-panel card">
+    <header class="stats-panel__head">
+      <div>
+        <span>{{ days }} derniers jours</span>
+        <h3>{% if learner %}Activités par jour{% else %}Apprenants actifs par jour{% endif %}</h3>
+      </div>
+      <p><strong>{{ usage.today|floatformat:"0g" }}</strong><span>aujourd’hui</span></p>
+    </header>
+    <div class="stats-bars admin-daily" style="grid-template-columns: repeat({{ days }}, minmax(0, 1fr))">
+      {% if not usage.total %}<span class="muted">Aucune activité sur la période.</span>{% endif %}
+      {% for date, count in usage.daily.items %}
+        <div class="stats-bars__col" role="img" aria-label="{{ date|date:'j F' }} : {{ count }} {% if learner %}activité{{ count|pluralize }}{% else %}apprenant{{ count|pluralize }}{% endif %}" title="{{ date|date:'j M' }} · {{ count }}">
+          <span class="stats-bars__track">
+            {% if count %}<span class="stats-bars__bar" style="height: {% widthratio count usage.peak 100 %}%">{% if days == 7 %}<span>{{ count }}</span>{% endif %}</span>{% endif %}
+          </span>
+          <time class="stats-bars__label" datetime="{{ date|date:'Y-m-d' }}">
+            {% if forloop.first or forloop.last %}{{ date|date:"j M" }}{% elif days == 7 or forloop.counter|divisibleby:"7" and forloop.counter < 28 %}{{ date|date:"j" }}{% endif %}
+          </time>
+        </div>
+      {% endfor %}
+    </div>
+  </section>
+  <section class="stats-panel card">
+    <header class="stats-panel__head">
+      <div><span>{{ days }} derniers jours</span><h3>Activités par espace</h3></div>
+      <p><strong>{{ usage.total|floatformat:"0g" }}</strong><span>au total</span></p>
+    </header>
+    <dl class="admin-areas">
+      {% for key, label, count in usage.areas %}
+        <div class="home-destination--{{ key }}">
+          <dt>{{ label }}</dt>
+          <dd><span aria-hidden="true"><i style="width: {% widthratio count usage.top_area 100 %}%"></i></span>{{ count|floatformat:"0g" }}</dd>
+        </div>
+      {% endfor %}
+    </dl>
+  </section>
+</div>

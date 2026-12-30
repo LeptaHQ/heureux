@@ -10,19 +10,25 @@
       {% include "study/shared/partials/ui_icon.html" with name="users" only %} Gérer les comptes
     </a>
   </header>
+  {% url 'study:administration' as admin_url %}
+  <nav class="task-nav admin-tabs" aria-label="Administration">
+    <a href="{{ admin_url }}{% querystring tab=None %}"{% if tab == "overview" %} class="is-active" aria-current="page"{% endif %}>Vue d’ensemble</a>
+    <a href="{{ admin_url }}{% querystring tab='accounts' group=None page=None %}"{% if tab == "accounts" %} class="is-active" aria-current="page"{% endif %}>Comptes</a>
+    <a href="{{ admin_url }}{% querystring tab='tests' %}"{% if tab == "tests" %} class="is-active" aria-current="page"{% endif %}>Tests Custom</a>
+  </nav>
+  {% if tab == "overview" %}
+    {% include "study/account/partials/admin_overview.html" %}
+  {% elif tab == "tests" %}
+    {% include "study/account/partials/admin_tests.html" %}
+  {% else %}
   <div class="settings-layout">
     <nav class="account-picker" aria-label="Comptes">
       {% if learner %}
-        <a class="btn btn--sm account-create" href="{% url 'study:administration' %}#acces" aria-label="Créer un compte">
+        <a class="btn btn--sm account-create" href="{{ admin_url }}{% querystring tab='accounts' group=None page=None q=None %}#acces" aria-label="Créer un compte">
           {% include "study/shared/partials/ui_icon.html" with name="pen-line" only %} <span>Créer<span class="account-create__suffix"> un compte</span></span>
         </a>
       {% endif %}
-      <form method="get" role="search" class="search-form">
-        <input type="search" name="q" class="search-form__input" placeholder="Rechercher" aria-label="Rechercher un compte" value="{{ query }}">
-        <button class="icon-button" type="submit" aria-label="Rechercher" title="Rechercher">
-          {% include "study/shared/partials/ui_icon.html" with name="search" only %}
-        </button>
-      </form>
+      {% include "study/account/partials/account_search.html" %}
       <div class="account-list">
         {% if accounts.has_previous %}<a href="{% querystring page=accounts.previous_page_number %}">Précédents</a>{% endif %}
         {% for account in accounts %}
@@ -47,6 +53,22 @@
             </a>
           {% endif %}
         </header>
+        {% if learner %}
+          <div class="admin-learner-usage">
+            <div class="admin-section-head">
+              <span>Dernière connexion · <strong>{{ learner.last_login|date:"j M Y · H:i"|default:"Jamais" }}</strong></span>
+              {% include "study/account/partials/usage_period.html" %}
+            </div>
+            <details class="settings-row"{% if request.GET.days %} open{% endif %}>
+              <summary class="settings-row__head">
+                <strong>{{ usage.total|floatformat:"0g" }} activité{{ usage.total|pluralize }} · {{ learner.usage.days|length }} jour{{ learner.usage.days|length|pluralize }} d’étude</strong>
+              </summary>
+              <p>Inscription · {{ learner.date_joined|date:"j M Y" }}{% if learner.usage.latest %} · Dernière activité de la période · {{ learner.usage.latest|date:"j M Y · H:i" }}{% endif %}</p>
+              {% include "study/account/partials/usage_charts.html" %}
+            </details>
+          </div>
+          <h3 class="admin-access-title">Accès</h3>
+        {% endif %}
         <form method="post" action="{{ request.get_full_path }}#acces">
           {% csrf_token %}
           <input type="hidden" name="action" value="save">
@@ -73,25 +95,12 @@
           </div>
         </form>
       </section>
-      <section class="settings-group" aria-labelledby="admin-tests">
-        <form method="post" class="settings-row settings-row__head" action="{% url 'study:custom_tests_publication' %}">
-          {% csrf_token %}
-          <input type="hidden" name="next" value="{{ request.get_full_path }}">
-          <div class="settings-row__copy">
-            <h2 id="admin-tests">Tests Custom</h2>
-            <span>CE et CO · Tous les comptes</span>
-          </div>
-          <button type="submit" class="btn btn--sm" name="publish" value="{{ custom_published|yesno:'0,1' }}" aria-label="{{ custom_published|yesno:'Masquer,Publier' }} les tests Custom">
-            {% include "study/shared/partials/ui_icon.html" with name=custom_published|yesno:"eye-off,eye" only %}
-            {{ custom_published|yesno:"Masquer,Publier" }}
-          </button>
-        </form>
-      </section>
     </div>
   </div>
+  {% endif %}
 </div>
 {% endblock %}
 
 {% block scripts %}
-  <script src="{% static 'study/js/account-access.js' %}?v=2"></script>
+  {% if tab == "accounts" %}<script src="{% static 'study/js/account-access.js' %}?v=2"></script>{% endif %}
 {% endblock %}

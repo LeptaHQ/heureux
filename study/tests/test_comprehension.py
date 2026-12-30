@@ -1358,12 +1358,18 @@ class ComprehensionImportTests(TestCase):
             self.assertNotContains(page, "Custom")
 
         self.client.force_login(admin)
-        admin_page = reverse("study:administration")
-        self.assertContains(self.client.get(admin_page), "Publier les tests Custom")
+        admin_page = reverse("study:administration", query={"tab": "tests"})
+        hidden = self.client.get(admin_page)
+        self.assertContains(hidden, "Publier les tests Custom")
+        self.assertContains(hidden, "0 / 4 en ligne")
+        self.assertContains(hidden, "0 / 3 en ligne")
         self.assertEqual(self.client.get(switch).status_code, 405)
-        self.assertEqual(self.client.post(switch, {"publish": "1"}).status_code, 302)
+        self.assertRedirects(self.client.post(switch, {"publish": "1", "next": admin_page}), admin_page)
         command._import_comprehension_tests(tests)
-        self.assertContains(self.client.get(admin_page), "Masquer les tests Custom")
+        published = self.client.get(admin_page)
+        self.assertContains(published, "Masquer les tests Custom")
+        self.assertContains(published, "4 / 4 en ligne")
+        self.assertContains(published, "3 / 3 en ligne")
         self.client.force_login(learner)
         for url, numbers in ((reading, [101, 102, 103, 104]), (listening_page, [101, 102, 103])):
             groups = self.client.get(url).context["groups"]

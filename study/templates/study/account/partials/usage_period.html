@@ -1,0 +1,4 @@
+<nav class="notes-tabs admin-period" aria-label="Période d’activité">
+  <a href="{% querystring days=7 page=None %}{% if learner %}#acces{% endif %}" class="notes-tab{% if days == 7 %} is-active{% endif %}"{% if days == 7 %} aria-current="page"{% endif %}>7 jours</a>
+  <a href="{% querystring days=30 page=None %}{% if learner %}#acces{% endif %}" class="notes-tab{% if days == 30 %} is-active{% endif %}"{% if days == 30 %} aria-current="page"{% endif %}>30 jours</a>
+</nav>

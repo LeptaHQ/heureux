@@ -1,0 +1,48 @@
+<section class="admin-overview" aria-labelledby="admin-usage">
+  <header class="admin-section-head">
+    <h2 id="admin-usage">Activité</h2>
+    {% include "study/account/partials/usage_period.html" %}
+  </header>
+  <nav class="stats-kpis admin-metrics" aria-label="Filtrer les comptes">
+    {% for key, label, count, icon in metrics %}
+      <a class="stats-kpi" href="{% querystring group=key page=None q=None %}#comptes"{% if group == key %} aria-current="true"{% endif %}>
+        <span class="stats-kpi__icon">{% include "study/shared/partials/ui_icon.html" with name=icon only %}</span>
+        <span class="stats-kpi__copy">
+          <span class="stats-kpi__label">{{ label }}</span>
+          <strong>{{ count|floatformat:"0g" }}</strong>
+        </span>
+      </a>
+    {% endfor %}
+  </nav>
+  {% include "study/account/partials/usage_charts.html" %}
+  <details class="admin-counts">
+    <summary>Comment l’activité est-elle comptée ?</summary>
+    <p>Un apprenant est actif s’il a au moins une activité enregistrée sur la période. Une connexion seule ne compte pas. Le compte administrateur est exclu.</p>
+    <p>Les totaux incluent les leçons, exercices et tests terminés, les productions enregistrées, les sujets, mémoires et formulations validés, les simulations remises ou enregistrées, les révisions, les notes et les surlignages. Chaque réponse personnalisée compte une fois, à sa dernière modification.</p>
+  </details>
+</section>
+<section id="comptes" class="admin-directory" aria-labelledby="admin-directory-title">
+  <header class="admin-section-head">
+    <h2 id="admin-directory-title">{% for key, label, count, icon in metrics %}{% if group == key %}{{ label }}{% endif %}{% endfor %} · {{ accounts.paginator.count }}</h2>
+    {% include "study/account/partials/account_search.html" %}
+    <a class="btn btn--sm" href="{{ admin_url }}{% querystring tab='accounts' group=None page=None q=None %}#acces">
+      {% include "study/shared/partials/ui_icon.html" with name="pen-line" only %} Créer un compte
+    </a>
+  </header>
+  {% if group != "all" or query %}
+    <a class="settings-action" href="{% querystring group=None q=None page=None %}#comptes">
+      {% include "study/shared/partials/ui_icon.html" with name="reset" only %} Tous les comptes
+    </a>
+  {% endif %}
+  {% include "study/account/partials/usage_table.html" %}
+  <div class="admin-section-head">
+    {% if disabled_count %}<small class="muted">{{ disabled_count }} compte{{ disabled_count|pluralize }} désactivé{{ disabled_count|pluralize }} au total</small>{% endif %}
+    {% if accounts.has_other_pages %}
+      <nav class="collection-pagination" aria-label="Pagination des comptes">
+        {% if accounts.has_previous %}<a class="btn btn--sm" href="{% querystring page=accounts.previous_page_number %}#comptes" rel="prev">Précédent</a>{% endif %}
+        <span class="collection-pagination__summary">{{ accounts.number }} / {{ accounts.paginator.num_pages }}</span>
+        {% if accounts.has_next %}<a class="btn btn--sm" href="{% querystring page=accounts.next_page_number %}#comptes" rel="next">Suivant</a>{% endif %}
+      </nav>
+    {% endif %}
+  </div>
+</section>

@@ -1,0 +1,32 @@
+{% extends "study/shared/partials/table.html" %}
+{% block native_table_classes %} admin-usage-table{% endblock %}
+{% block native_table_caption %}Activité par compte sur les {{ days }} derniers jours{% endblock %}
+{% block native_table_head %}
+  <thead>
+    <tr>
+      <th scope="col">Compte</th>
+      <th scope="col">Dernière connexion</th>
+      <th scope="col">Dernière activité · {{ days }} j</th>
+      <th scope="col">Jours actifs</th>
+      <th scope="col">Activités</th>
+    </tr>
+  </thead>
+{% endblock %}
+{% block native_table_body %}
+  <tbody>
+    {% for account in accounts %}
+      <tr class="t1-table__row">
+        <th scope="row">
+          <a href="{% url 'study:account_access' account.pk %}{% querystring days=days %}#acces">@{{ account.username }}</a>
+          {% if not account.is_active %}<small class="muted">Inactif</small>{% endif %}
+        </th>
+        <td><span>Connexion</span>{{ account.last_login|date:"j M Y · H:i"|default:"Jamais" }}</td>
+        <td><span>Activité · {{ days }} j</span>{{ account.usage.latest|date:"j M · H:i"|default:"—" }}</td>
+        <td><span>Jours actifs</span>{{ account.usage.days|length }}</td>
+        <td><span>Activités</span>{{ account.usage.total|floatformat:"0g" }}</td>
+      </tr>
+    {% empty %}
+      <tr><td colspan="5" class="muted">Aucun compte trouvé.</td></tr>
+    {% endfor %}
+  </tbody>
+{% endblock %}

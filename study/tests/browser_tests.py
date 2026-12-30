@@ -128,6 +128,48 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
     def tearDown(self):
         self.context.close()
 
+    def test_admin_usage_tabs_filters_and_learner_charts_fit_on_mobile(self):
+        self.user.username = "corn"
+        self.user.is_staff = self.user.is_superuser = True
+        self.user.save()
+        learner = factories.make_user("alice")
+        LearningLessonProgress.objects.create(user=learner, lesson_id="verbs", completed_at=timezone.now())
+        for number in range(16):
+            factories.make_user(f"student-{number:02}")
+
+        self.page.goto(self.live_server_url + reverse("study:administration"))
+        tabs = self.page.get_by_role("navigation", name="Administration")
+        expect(tabs.locator("[aria-current]")).to_have_text("Vue d’ensemble")
+        chart = self.page.locator(".admin-daily")
+        expect(chart.locator(".stats-bars__col")).to_have_count(30)
+        for width in (1280, 768, 390, 320):
+            self.page.set_viewport_size({"width": width, "height": 844})
+            self.assert_no_horizontal_overflow()
+            self.assertTrue(chart.evaluate("el => el.scrollWidth <= el.clientWidth"))
+        self.page.get_by_role("link", name="7 jours", exact=True).click()
+        self.page.get_by_role("link", name="Sans activité").click()
+        self.page.get_by_role("searchbox", name="Rechercher un compte").fill("student")
+        self.page.get_by_role("button", name="Rechercher", exact=True).click()
+        self.page.locator(".admin-directory [rel=next]").click()
+        expect(self.page.locator("#admin-directory-title")).to_have_text("Sans activité · 16")
+        expect(self.page.locator(".admin-usage-table tbody a")).to_have_text("@student-15")
+        expect(chart.locator(".stats-bars__col")).to_have_count(7)
+        self.page.get_by_role("link", name="Avec activité").click()
+        self.page.get_by_role("link", name="@alice").click()
+        expect(tabs.locator("[aria-current]")).to_have_text("Comptes")
+        expect(chart).to_be_visible()
+        expect(chart.locator(".stats-bars__col")).to_have_count(7)
+        expect(self.page.locator(".admin-areas")).to_contain_text("Apprendre")
+        self.page.get_by_role("link", name="30 jours", exact=True).click()
+        expect(chart).to_be_visible()
+        expect(chart.locator(".stats-bars__col")).to_have_count(30)
+        self.assert_no_horizontal_overflow()
+        tabs.get_by_text("Tests Custom").click()
+        expect(self.page.get_by_text("Aucun test Custom disponible.")).to_be_visible()
+        tabs.get_by_text("Comptes").click()
+        expect(self.page.get_by_role("heading", name="Nouveau compte")).to_be_visible()
+        self.assert_no_horizontal_overflow()
+
     def test_admin_task_switches_preserve_paused_choices_across_saves(self):
         learner = factories.make_user("learner")
         self.user.username = "corn"
@@ -17316,10 +17358,9 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(cover.get_by_label("Recommencer l’entraînement")).to_have_count(0)
         expect(self.page.locator(".co-history-row")).to_contain_text("En cours · 2/39")
         self.assertLessEqual(cover.bounding_box()["height"], 110)
-        self.assertAlmostEqual(practice.bounding_box()["y"], simulation.bounding_box()["y"], delta=2)
-
         for width in (1280, 930, 768, 390, 320):
             self.page.set_viewport_size({"width": width, "height": 844})
+            self.assertAlmostEqual(practice.bounding_box()["y"], simulation.bounding_box()["y"], delta=2)
             header = cover.bounding_box()
             audio = cover.locator("[data-co-series]").bounding_box()
             bookmark = cover.get_by_role("button", name="À refaire").bounding_box()

@@ -43,13 +43,20 @@ from study.models import (
     AnnotationKind,
     Card,
     CardState,
+    ComprehensionAttempt,
+    ComprehensionAttemptStatus,
+    CourseAttempt,
+    CourseProduction,
+    EO2PracticeAttempt,
     LearningLessonProgress,
+    LiveSimulation,
     LoginThrottle,
     PhraseTier,
     Rating,
     ReviewLog,
     ReviewSession,
     Settings,
+    WrittenResponseCompletion,
 )
 
 from . import factories
@@ -285,6 +292,76 @@ class AccountAccessTests(TestCase):
         self.manager = Client()
         self.manager.force_login(self.admin)
         self.access = reverse("study:account_access", args=[self.user.pk])
+
+    def test_usage_distinguishes_daily_learners_from_activities_and_logins(self):
+        now = timezone.now()
+        today = timezone.localdate(now)
+        url = reverse("study:administration")
+        login_only = factories.make_user("login-only")
+        Client().force_login(login_only)
+        factories.make_user("never")
+        get_user_model().objects.filter(pk=self.other.pk).update(last_login=now - timedelta(days=40))
+        for owner in (self.user, self.other, self.admin):
+            Annotation.objects.create(user=owner, kind=AnnotationKind.NOTE, body="Private note", created_at=now)
+        factories.make_spine_card(user=None, subject_completed_at=now)
+        factories.make_spine_card(user=self.user, subject_completed_at=now)
+        for days in (6, 7):
+            LearningLessonProgress.objects.create(
+                user=self.user, lesson_id=str(days), completed_at=now - timedelta(days=days),
+            )
+
+        page = self.manager.get(url, {"days": 7, "group": "active"})
+        self.assertNotContains(page, "Private note")
+        self.assertEqual(list(page.context["accounts"]), [self.user, self.other])
+        self.assertEqual(
+            {key: value for key, _, value, _ in page.context["metrics"]},
+            {"all": 4, "active": 2, "quiet": 2, "never": 1},
+        )
+        usage = page.context["usage"]
+        self.assertEqual(usage["today"], 2)
+        self.assertEqual(usage["daily"][today - timedelta(days=6)], 1)
+        self.assertEqual(usage["total"], 4)
+        self.assertEqual(usage["users"][self.user.pk].latest, now)
+        self.assertEqual(self.manager.get(url).context["usage"]["total"], 5)
+
+        profile = self.manager.get(self.access, {"days": 7})
+        self.assertNotContains(profile, "Private note")
+        self.assertEqual(profile.context["usage"]["today"], 2)
+        self.assertEqual(profile.context["usage"]["total"], 3)
+        self.assertEqual(profile.context["learner"].usage.days, {today, today - timedelta(days=6)})
+        self.assertEqual(list(self.manager.get(url, {"group": "quiet", "q": "login"}).context["accounts"]), [login_only])
+        self.assertContains(self.manager.get(url, {"group": "never"}), "@never")
+
+    def test_usage_counts_completed_work_without_duplicate_transcripts_or_legacy_cards(self):
+        now = timezone.now()
+        LearningLessonProgress.objects.create(user=self.user, lesson_id="started")
+        for status in ("completed", "abandoned"):
+            CourseAttempt.objects.create(
+                user=self.user, mode="practice", lesson_id="exercise", snapshot={}, status=status, submitted_at=now,
+            )
+        CourseProduction.objects.create(user=self.user, lesson_id="essay", task_snapshot={}, body="Private essay")
+        written = factories.make_theme("written", task=factories.make_task(factories.make_part("ee")))
+        card = factories.make_spine_card(user=self.user, theme=written, subject_completed_at=now)
+        WrittenResponseCompletion.objects.create(user=self.user, response=card.response, completed_at=now)
+        test = factories.make_comprehension_test()
+        factories.make_comprehension_attempt(user=self.user, test=test, answered_questions=1)
+        for simulation in (False, True):
+            ComprehensionAttempt.objects.create(
+                user=self.user, test=test, status=ComprehensionAttemptStatus.COMPLETED,
+                completed_at=now, is_simulation=simulation,
+            )
+        saved = LiveSimulation.objects.create(user=self.user, rows=[])
+        EO2PracticeAttempt.objects.create(user=self.user, attempt=saved.pk, vocal=True, live_simulation=saved)
+        LiveSimulation.objects.create(user=self.user, rows=[])
+
+        page = self.manager.get(self.access)
+        self.assertNotContains(page, "Private essay")
+        self.assertEqual(
+            {key: count for key, _, count in page.context["usage"]["areas"] if count},
+            {"learning": 2, "expression": 1, "comprehension": 1, "simulation": 3},
+        )
+        saved.delete()
+        self.assertEqual(self.manager.get(self.access).context["usage"]["total"], 7)
 
     def test_create_with_selected_grants_and_reject_invalid_pin(self):
         url = reverse("study:administration")

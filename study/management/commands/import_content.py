@@ -18,6 +18,8 @@ from django.db.models import Max, Min, OuterRef, Q, Subquery
 from django.utils import timezone
 
 from study.catalogue import loader as content
+from study.catalogue import sujets_2026
+from study.catalogue.publication import sujets_2026_published
 from study.catalogue.retirement import active_phrases, written_response_ids
 from study.db.querysets import custom_comprehension_tests
 from study.expression.ee.prompts import display_writing_prompt
@@ -106,6 +108,7 @@ class Command(BaseCommand):
 
         self.stdout.write("Bundled content changed; parsing source files...")
         self.stdout.flush()
+        publish_2026 = sujets_2026_published()
         subject_months = content.load_tache_two_subject_months()
         load_tache_two_dialogues(months=subject_months)
         ee_tache_three_months = content.load_ee_tache_three_months()
@@ -117,7 +120,7 @@ class Command(BaseCommand):
         ]
         sections = content.load_sections()
         ee_tache_one_categories = content.load_ee_writing_categories(1)
-        ee_tache_two_categories = content.load_ee_writing_categories(2)
+        ee_tache_two_categories = sujets_2026.writing_categories(content.load_ee_writing_categories(2))
         question_banks = content.load_question_banks()
         family_map, families = content.parse_families()
         families = [
@@ -135,12 +138,14 @@ class Command(BaseCommand):
         tache_two_responses = content.parse_tache_two_responses(
             subject_months
         )
+        debates, debate_themes = sujets_2026.debates()
         ee_tache_three_responses = content.parse_ee_tache_three_responses(
-            ee_tache_three_months
+            (*ee_tache_three_months, debates), extra_themes=debate_themes,
         )
         responses = [
             *standard_responses,
             *tache_two_responses,
+            *sujets_2026.oral_responses(tache_two_responses),
             *ee_tache_three_responses,
         ]
         phrases = content.parse_phrases(standard_responses)
@@ -186,11 +191,12 @@ class Command(BaseCommand):
             ee_tache_two_categories,
             task_by_slug,
             task_key="ee/tache-2",
+            publish_2026=publish_2026,
         )
         theme_by_name = self._import_themes(themes, task_by_slug)
         family_by_name = self._import_families(families)
         response_by_key = self._import_responses(
-            responses, theme_by_name, family_by_name
+            responses, theme_by_name, family_by_name, publish_2026=publish_2026,
         )
         prompt_index = self._import_prompts(
             responses, response_by_key, theme_by_name, family_by_name
@@ -268,6 +274,7 @@ class Command(BaseCommand):
             (name, study_dir / name)
             for name in (
                 "accounts/services.py", "models.py", "expression/eo/history.py",
+                "catalogue/sujets_2026.py", "catalogue/publication.py",
                 "expression/ee/responses.py",
                 "expression/eo/tache_2/dialogues.py",
                 "expression/eo/tache_3/responses.py",
@@ -360,6 +367,7 @@ class Command(BaseCommand):
         task_by_slug,
         *,
         task_key="ee/tache-1",
+        publish_2026=False,
     ):
         """Update the canonical models independently of learners' own answers."""
         part_slug, task_slug = task_key.split("/", 1)
@@ -408,7 +416,7 @@ class Command(BaseCommand):
                         )
                         for version in sujet.versions[:1]
                     ],
-                    "is_active": True,
+                    "is_active": task_key != "ee/tache-2" or sujet.year != 2026 or publish_2026,
                 }
                 obj = existing_by_slug.get(sujet.slug)
                 if obj is None:
@@ -818,7 +826,7 @@ class Command(BaseCommand):
             batch_size=IMPORT_BATCH_SIZE,
         )
 
-    def _import_responses(self, responses, theme_by_name, family_by_name):
+    def _import_responses(self, responses, theme_by_name, family_by_name, *, publish_2026=False):
         mapping = {}
         claimed = set()
         incoming_keys = {data.content_key for data in responses}
@@ -904,7 +912,7 @@ class Command(BaseCommand):
                 "conclusion": data.conclusion,
                 "body": data.body,
                 "body_html": data.body_html,
-                "is_active": True,
+                "is_active": publish_2026 or not data.content_key.startswith(sujets_2026.PROMPT_PREFIXES),
                 "semantic_group": data.semantic_group,
                 "semantic_rationale": data.semantic_rationale,
                 "semantic_owner_id": None,
@@ -1054,7 +1062,7 @@ class Command(BaseCommand):
                 "family_id": family_by_name[prompt.family].pk,
                 "text": prompt.text,
                 "is_canonical": prompt.is_canonical,
-                "is_active": True,
+                "is_active": response.is_active,
                 "model_content": {} if response.pk in published_ee3_ids else prompt.model_content,
             }
             obj = existing_prompts.get(prompt.content_key)
@@ -1926,7 +1934,7 @@ class Command(BaseCommand):
                     response=response,
                 )
                 for response in responses
-                if response.pk not in existing_response_ids
+                if response.is_active and response.pk not in existing_response_ids
             ],
             ignore_conflicts=True,
             batch_size=IMPORT_BATCH_SIZE,

@@ -457,7 +457,7 @@ def _source_order_keys(paths):
     if any(match and match.url_name == "task_subject_detail" for match in resolved.values()):
         month_order = {
             month.slug: index
-            for index, month in enumerate(catalogue.tache_two_subject_months())
+            for index, month in enumerate(catalogue.tache_two_subject_months(include_2026=True))
         }
     keys = {}
     for path, match in resolved.items():

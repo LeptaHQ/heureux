@@ -52,17 +52,21 @@ def load_tache_two_dialogues(
         for month in months for batch in month.batches for subject in batch.subjects
     ]
     groups = content.load_oral_semantic_groups("eo/tache-2", keys, path=semantic_path)
-    groups_by_id = {group.id: group for group in groups}
     paths = sorted(directory.glob("*.json"))
     if not paths:
         raise ValueError("EO2 needs a reviewed dialogue corpus")
+    return parse_tache_two_dialogues(groups, (
+        (path, json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=content._unique_json_fields))
+        for path in paths
+    ))
+
+
+def parse_tache_two_dialogues(groups, sources) -> dict[str, TacheTwoDialogue]:
+    groups_by_id = {group.id: group for group in groups}
     by_group = {}
     notes_by_group = {}
     required_fields = {"group", "register", "note", "opening", "closing", "questions"}
-    for path in paths:
-        data = json.loads(
-            path.read_text(encoding="utf-8"), object_pairs_hook=content._unique_json_fields,
-        )
+    for path, data in sources:
         if (
             not isinstance(data, dict)
             or set(data) != {"version", "dialogues"}
@@ -172,7 +176,7 @@ def published_dialogue(prompt) -> TacheTwoDialogue | None:
         return None
     from study.catalogue import registry as catalogue
     try:
-        return catalogue.tache_two_dialogues()[prompt.content_key]
+        return catalogue.tache_two_dialogues(include_2026=True)[prompt.content_key]
     except KeyError as exc:
         raise ValueError(f"No reviewed EO2 dialogue for {prompt.content_key}") from exc
 

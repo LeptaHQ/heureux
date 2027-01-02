@@ -312,7 +312,7 @@ def expression_overview_summaries(
             published = catalogue.ee_subject_keys(3)
             if require_published and any(key not in by_content_key for key in published):
                 raise RuntimeError("EE Tâche 3 content is not synchronized")
-            keys = tuple(key for key in published if key in by_content_key) or None
+            keys = tuple(key for key in catalogue.ee_tache_three_sources_by_key() if key in by_content_key) or None
         weights[task.pk] = Counter(by_content_key[key] for key in keys) if keys is not None else Counter(
             {response: 1 for response in by_task[task.pk]},
         )

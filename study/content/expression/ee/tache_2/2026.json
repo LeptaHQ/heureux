@@ -1,0 +1,92 @@
+[
+  {
+    "id": "EE2-M01",
+    "theme": "sorties-evenements",
+    "prompt": "Un guide de votre ville invite ses lecteurs à publier une critique de leur dernier repas au restaurant. Présentez le lieu, donnez votre avis sur la cuisine et le service et précisez ce que vous avez particulièrement apprécié.",
+    "body": "# Une table au bord du canal\n\nVendredi soir, ma sœur et moi avons dîné au Petit Pont, un restaurant situé près du marché Atwater, à Montréal. Depuis notre table, sur la terrasse, on voyait passer les bateaux.\n\nJ’ai commandé la truite aux amandes. La peau était croustillante et la chair fondait dans la bouche. J’ai moins aimé les pommes de terre, un peu trop salées à mon goût.\n\nMais ce qui m’a surtout plu, c’est l’attention du serveur. Ma sœur hésitait entre deux soupes. Il lui a apporté une petite tasse de chacune pour qu’elle puisse les goûter avant de choisir. Même quand la terrasse s’est remplie, nous n’avons jamais eu à attendre longtemps.\n\nPour le poisson et la qualité de l’accueil, j’y retournerai avec plaisir !"
+  },
+  {
+    "id": "EE2-M02",
+    "theme": "voyages",
+    "prompt": "Vous rentrez d’un séjour au Canada organisé par une agence de voyages. Sur le site de l’agence, publiez un commentaire pour raconter votre séjour et donner votre avis sur son organisation.",
+    "body": "# Une semaine au Québec sans voiture\n\nJe rentre tout juste de mon premier voyage au Canada, un circuit de sept jours entre Montréal et Québec organisé par votre agence. Comme je ne conduis pas, je me demandais si je pourrais aussi découvrir la région en dehors des grandes villes.\n\nDès le deuxième jour, un minibus est venu nous chercher à l’hôtel pour une randonnée dans les Laurentides. Notre guide nous a appris à reconnaître les traces de castors au bord d’un lac. C’est mon meilleur souvenir du séjour !\n\nJ’ai apprécié de recevoir tous mes billets de train avant le départ et de pouvoir visiter Québec à mon rythme. Seul regret : nous sommes arrivés trop tard pour profiter du marché Jean-Talon à Montréal.\n\nJe recommande ce circuit aux voyageurs qui aiment alterner visites guidées et journées libres."
+  },
+  {
+    "id": "EE2-M03",
+    "theme": "sorties-evenements",
+    "prompt": "Vous attendiez avec impatience un festival auquel vous venez d’assister. Dans un article sur votre blog, racontez comment s’est passée votre visite et expliquez ce qui vous a déçu.",
+    "body": "# Un festival de jazz où l’on entendait mal les musiciens\n\nVous vous souvenez des deux pianistes dont je vous ai parlé le mois dernier ? Samedi, j’ai enfin pu les voir au festival de jazz de ma ville. Pour les entendre, c’était une autre histoire !\n\nJ’étais arrivé une heure en avance pour avoir une place près de la scène. Tout allait bien jusqu’au début du deuxième morceau. Sur la place voisine, un groupe de rock a commencé à jouer. À chaque solo de piano, on entendait surtout la batterie du groupe d’à côté.\n\nJ’ai changé de place deux fois, sans succès. Quelle déception de voir les doigts des musiciens courir sur les touches sans pouvoir suivre la mélodie !\n\nJ’espère que l’an prochain, les organisateurs décaleront les concerts des deux scènes."
+  },
+  {
+    "id": "EE2-M04",
+    "theme": "travail",
+    "prompt": "Une école cherche des personnes qui accepteraient de parler de leur profession aux élèves. Écrivez à l’équipe pédagogique pour proposer votre participation. Présentez vos principales tâches et expliquez ce qui vous intéresse dans votre métier.",
+    "body": "Objet : Rencontre avec vos élèves pour la journée des métiers\n\nMadame, Monsieur,\n\nJ’ai lu votre annonce à la bibliothèque municipale et je vous propose de venir présenter mon métier de conducteur de train à vos élèves.\n\nAvant chaque départ, je vérifie le fonctionnement des freins et je prends connaissance des travaux prévus sur la ligne. Pendant le trajet, je surveille les signaux et j’adapte la vitesse du train. Ce qui me plaît dans ce métier, c’est le travail en équipe. Même seul dans ma cabine, je reste en contact avec les agents qui organisent la circulation.\n\nJe pourrais apporter des photos de mon poste de conduite et inviter les élèves à reconnaître quelques signaux. Je suis libre vendredi prochain à partir de dix heures. Cet horaire vous conviendrait-il ?\n\nBien cordialement,\n\nMarc Roy"
+  },
+  {
+    "id": "EE2-M05",
+    "theme": "activites-participation",
+    "prompt": "Un site francophone prépare un dossier sur les loisirs dans le monde. Rédigez un article pour présenter des activités très appréciées dans votre pays et expliquer les raisons de leur succès.",
+    "body": "# Au Ghana, on se retrouve autour d’un ballon ou d’un jeu\n\nQue font les gens de mon pays pendant leur temps libre ? Au Ghana, le football occupe une grande place dans la vie des quartiers. À Accra, en fin de journée, il suffit parfois de poser deux paires de chaussures au sol pour délimiter les buts. Pas besoin de payer une inscription pour rejoindre les joueurs !\n\nUn autre loisir populaire est l’owaré, un jeu de stratégie qui consiste à répartir des graines dans les creux d’un plateau en bois. Chez mes grands-parents, les parties attirent souvent plus de spectateurs que de joueurs. Chacun donne son avis sur le prochain coup.\n\nÀ mon avis, le succès de ces activités tient surtout au plaisir de se retrouver entre voisins, quel que soit son âge."
+  },
+  {
+    "id": "EE2-M06",
+    "theme": "activites-participation",
+    "prompt": "Vous avez participé à un concours artistique. Sur le site de votre centre culturel, racontez le déroulement du concours, décrivez vos émotions et dites ce que cette expérience vous a apporté.",
+    "body": "# Mon premier portrait en public\n\nDimanche dernier, j’ai participé au concours de dessin du centre culturel. Nous avions une heure pour faire le portrait d’un habitant du quartier. Mon modèle était le boulanger que je vois tous les matins.\n\nAu début, j’étais tellement nerveux que j’ai cassé la mine de mon crayon. Le boulanger m’a alors demandé si je comptais aussi dessiner la farine sur son nez. Nous avons éclaté de rire et je me suis enfin détendu.\n\nJe n’ai pas gagné de prix, mais quelle fierté quand sa fille a reconnu son père parmi les trente portraits exposés !\n\nJ’ai compris qu’en discutant avec mon modèle, j’arrivais à saisir des expressions que je ne remarquais pas sur les photos. Depuis, je dessine plus souvent d’après nature."
+  },
+  {
+    "id": "EE2-M07",
+    "theme": "vie-quartier",
+    "prompt": "Votre quartier a organisé une journée de troc entre voisins. Pour le journal du quartier, racontez votre participation, précisez quels objets ou services vous avez échangés et donnez votre avis sur cette initiative.",
+    "body": "# Une guitare contre deux leçons de couture\n\nSamedi, pour la première journée de troc de notre quartier, j’ai apporté la petite guitare dont mon fils ne se servait plus. Sur une étiquette, chacun devait indiquer ce qu’il souhaitait recevoir en échange.\n\nComme je rêvais depuis longtemps d’apprendre à coudre, j’ai tenté ma chance. Avant midi, ma voisine du troisième a repéré la guitare. Sa fille cherchait justement un instrument pour débuter ! En échange, ma voisine m’a proposé deux cours de couture. Nous avons fixé les dates sur place. J’ai aussi échangé trois romans contre une lampe de bureau.\n\nJ’ai aimé repartir avec quelque chose d’utile sans dépenser un sou. Mais le plus beau, c’est que je connais enfin le prénom de cette voisine que je croisais depuis cinq ans dans l’escalier !"
+  },
+  {
+    "id": "EE2-M08",
+    "theme": "travail",
+    "prompt": "Sur votre blog, présentez un métier que vous aimez. Décrivez le travail, expliquez quelles qualités il demande et donnez des conseils aux personnes qui souhaitent l’exercer.",
+    "body": "# Pourquoi j’aime mon métier de libraire\n\nHier, un garçon est entré dans ma librairie en disant qu’il détestait lire. En discutant avec lui, j’ai appris qu’il adorait les volcans. Il est reparti avec une bande dessinée sur une éruption et m’a déjà demandé si elle avait une suite !\n\nVoilà ce que je préfère dans mon métier : trouver le livre qui donnera envie de lire. Il faut savoir écouter sans imposer ses goûts. Il faut aussi être organisé, car chaque jour, je passe des commandes, je vérifie les livraisons et je prépare les vitrines.\n\nCe métier vous attire ? Demandez à faire un stage dans une petite librairie, de préférence avant les fêtes. Vous découvrirez comment conseiller chaque client même quand la file s’allonge à la caisse."
+  },
+  {
+    "id": "EE2-M09",
+    "theme": "environnement",
+    "prompt": "Votre université a organisé une soirée consacrée à l’écologie. Dans un article pour le journal étudiant, racontez ce que vous avez fait pendant cette soirée et expliquez ce qui vous a le plus plu.",
+    "body": "# Un dîner avec les invendus du marché\n\nJeudi soir, à la résidence universitaire, les étudiants du club écologie nous ont accueillis devant une table couverte de légumes abîmés. Notre défi était de préparer un repas pour trente personnes avec les invendus du marché voisin.\n\nAvec deux étudiants en droit, j’ai fait une soupe de tomates. Pendant la cuisson, une maraîchère nous a expliqué pourquoi les commerçants avaient du mal à vendre certains légumes. J’ai été surpris de voir qu’une carotte pouvait être écartée simplement parce qu’elle avait deux pointes !\n\nCe que j’ai préféré, c’est la dégustation des desserts. Qui aurait cru que des bananes aussi noires donneraient un gâteau aussi moelleux ? Je suis reparti avec la recette et une bonne raison de ne plus jeter mes fruits trop mûrs."
+  },
+  {
+    "id": "EE2-M10",
+    "theme": "etudes-langues",
+    "prompt": "Vous venez de terminer votre première semaine à l’université. Écrivez à un ami pour lui raconter vos débuts et lui donner vos impressions sur l’établissement et sur les cours que vous avez suivis.",
+    "body": "Salut Karim,\n\nÇa y est, ma première semaine à l’Université de Sherbrooke est terminée ! Tu te souviens comme j’avais peur de me perdre sur le campus ? Lundi, une étudiante m’a accompagné jusqu’à ma salle et m’a montré un raccourci pour aller à la bibliothèque.\n\nJe trouve l’université très accueillante. J’aime surtout les petites salles où on peut travailler en groupe sans déranger les autres.\n\nCôté cours, j’ai adoré celui de géographie. Dès mardi, on est sortis mesurer la température dans différentes rues pour comprendre pourquoi certains quartiers sont plus chauds que d’autres. En revanche, le professeur de statistiques parle si vite que j’ai du mal à prendre des notes. Heureusement, une camarade m’a proposé de revoir le cours avec elle lundi.\n\nEt toi, comment se passe ta rentrée à Québec ?\n\nÀ bientôt,\n\nSam"
+  },
+  {
+    "id": "EE2-M11",
+    "theme": "activites-participation",
+    "prompt": "Au cours d’une promenade, vous avez découvert une activité et décidé sur le moment d’y participer. Sur votre blog, racontez cette expérience imprévue et dites quel effet elle a eu sur vous.",
+    "body": "# Je suis sorti chercher du pain, je suis rentré avec un poème\n\nHier matin, en me promenant près de la boulangerie, j’ai aperçu une dizaine de personnes assises en cercle sous les arbres. Au milieu, une dame faisait passer un chapeau rempli de bouts de papier.\n\nCurieux, je me suis approché. C’était un atelier de poésie en plein air ! Il restait une chaise libre et, sans réfléchir, je me suis assis. Il fallait tirer trois mots au hasard et les glisser dans un poème. Avec « valise », « chat » et « parapluie », j’ai inventé l’histoire d’un chat qui partait à Londres.\n\nMoi qui déteste parler en public, j’ai même lu mon texte à voix haute. En entendant les rires des autres, j’ai eu envie de leur raconter la suite !"
+  },
+  {
+    "id": "EE2-M12",
+    "theme": "numerique",
+    "prompt": "Vous avez vu une émission à la télévision qui pourrait intéresser vos amis. Envoyez-leur un message pour leur présenter cette émission et expliquer ce qui a retenu votre attention.",
+    "body": "Coucou les amis,\n\nHier soir, j’ai regardé à la télévision une émission qui m’a fait penser à nos balades du dimanche. Elle s’appelle « La ville à l’oreille ». Chaque semaine, une journaliste visite une ville avec quelqu’un qui y travaille la nuit.\n\nCette fois, elle a suivi un boulanger de Montréal depuis son départ à vélo, à trois heures du matin, jusqu’à l’ouverture de sa boutique. Ce qui m’a frappé, c’est qu’on entendait le quartier se réveiller. À plusieurs reprises, l’écran devenait noir et il fallait deviner ce qui se passait. J’ai pris le bruit de la première rame de métro pour celui d’un orage !\n\nL’émission repasse dimanche à vingt heures. Ça vous dit de la regarder chez moi après notre promenade ?\n\nÀ bientôt,\n\nAlex"
+  },
+  {
+    "id": "EE2-M13",
+    "theme": "sport-sante",
+    "prompt": "Vous cherchez une personne avec qui faire du sport régulièrement. Publiez une annonce sur le site de votre école. Présentez l’activité que vous proposez, le partenaire que vous recherchez et vos disponibilités.",
+    "body": "# Qui veut jouer au badminton après les cours ?\n\nBonjour à tous,\n\nJe m’appelle Léa et je suis en première année de comptabilité. J’ai découvert le badminton pendant la journée sportive de l’école. Depuis, j’aimerais bien jouer une ou deux fois par semaine, mais mes amis finissent leurs cours trop tard.\n\nJe cherche quelqu’un de mon niveau, plutôt débutant, qui aimerait apprendre à servir et à faire durer les échanges avant de compter les points. Si vous n’avez jamais joué, on pourra apprendre ensemble !\n\nJe suis libre le mardi et le jeudi de 17 h à 18 h et le samedi matin à partir de 10 h. Le gymnase de l’école prête des raquettes sur réservation.\n\nÉcrivez-moi par la messagerie de l’école en précisant le créneau qui vous convient.\n\nLéa"
+  },
+  {
+    "id": "EE2-M14",
+    "theme": "logement-ville",
+    "prompt": "Vous avez récemment changé de ville. Pour un site qui recueille des témoignages de nouveaux habitants, racontez votre déménagement et expliquez pourquoi vous avez choisi de vous installer dans cette ville.",
+    "body": "# De Toronto à Ottawa pour les mercredis en famille\n\nLe mois dernier, j’ai quitté Toronto pour m’installer à Ottawa. Après six heures de route et trois étages sans ascenseur, j’avais à peine la force de déplier mon matelas. Heureusement, ma sœur est arrivée avec une pizza et les enfants ont transformé mes cartons vides en château !\n\nC’est surtout pour me rapprocher d’eux que j’ai choisi Ottawa. Avant, je ne voyais mes neveux qu’aux grandes occasions. Maintenant, je vais les chercher à l’école chaque mercredi.\n\nJ’avais aussi envie de travailler davantage en français. J’ai trouvé un poste à l’accueil d’un hôtel du centre-ville où je passe constamment d’une langue à l’autre.\n\nIl me reste encore des cartons à ouvrir, mais je me sens déjà chez moi."
+  },
+  {
+    "id": "EE2-M15",
+    "theme": "sorties-evenements",
+    "prompt": "Un magazine francophone ouvre ses pages à ses lecteurs. Rédigez un article sur votre roman ou votre film coup de cœur. Présentez l’histoire et donnez envie aux lecteurs de découvrir cette œuvre.",
+    "body": "# Une enquête qui commence sur le palier\n\nImaginez que vous trouviez dans votre boîte aux lettres une photo de votre rue prise cinquante ans plus tôt. Au dos, une question : « Où est passé le jardin ? » C’est ainsi que commence « La Rue des lilas », le roman qui a occupé toutes mes soirées cette semaine.\n\nNora, seize ans, mène l’enquête dans son immeuble. D’un étage à l’autre, les souvenirs des voisins se contredisent. Qui croire ?\n\nJ’ai adoré découvrir la même fête de quartier racontée par trois personnes qui ne se parlent plus. Chaque récit m’a obligé à revoir mes premières impressions.\n\nSi vous aimez les mystères, ouvrez ce livre. Et surtout, regardez bien le plan du quartier au début du roman : chaque détail compte !"
+  }
+]

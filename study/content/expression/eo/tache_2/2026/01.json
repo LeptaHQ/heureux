@@ -1,0 +1,1666 @@
+[
+  {
+    "id": "EO2-M001",
+    "theme": "fetes",
+    "title": "La fête des voisins",
+    "prompt": "Je suis votre voisine et je vous ai invité à la fête que j’organise pour notre immeuble. Vous aimeriez venir avec votre famille. Vous me demandez des précisions pour préparer votre soirée.",
+    "dialogue": {
+      "register": "vous",
+      "note": "Use vous with the neighbour hosting your building party. You are already invited, not on the organizing committee. Check who else can come and what guests should provide before offering help.",
+      "opening": "Bonjour, votre invitation m’a fait plaisir ! J’aimerais bien venir en famille.",
+      "closing": "Merci, je vous confirmerai demain combien nous serons.",
+      "questions": [
+        {"topic": "Invités et rendez-vous", "question": "L’invitation s’étend-elle aux enfants ?", "answer": "Oui, plusieurs familles viendront avec leurs enfants.", "follow_up_to": null},
+        {"topic": "Invités et rendez-vous", "question": "Quel jour avez-vous retenu pour la fête ?", "answer": "Ce sera le dernier vendredi du mois.", "follow_up_to": null},
+        {"topic": "Invités et rendez-vous", "question": "À quelle heure est-ce qu’on se retrouve, et jusqu’à quand durera la soirée ?", "answer": "On commencera à dix-huit heures et on finira vers vingt-deux heures.", "follow_up_to": null},
+        {"topic": "Invités et rendez-vous", "question": "Où aura lieu la fête, dans la cour ou à l’intérieur ?", "answer": "On installera des tables dans la cour.", "follow_up_to": null},
+        {"topic": "Invités et rendez-vous", "question": "Et s’il pleut, où pourra-t-on s’abriter ?", "answer": "On a réservé la salle commune en cas de pluie.", "follow_up_to": 4, "condition": "If the party is outdoors and no rain plan is mentioned."},
+        {"topic": "Participation des familles", "question": "Qu’avez-vous prévu pour occuper les plus jeunes ?", "answer": "Il y aura des jeux de piste par équipes avec les parents.", "follow_up_to": null},
+        {"topic": "Participation des familles", "question": "Pour le repas, qu’est-ce que chaque famille doit apporter ?", "answer": "Un plat froid à partager suffit, les boissons sont offertes.", "follow_up_to": null},
+        {"topic": "Participation des familles", "question": "Comment souhaitez-vous qu’on confirme notre présence ?", "answer": "Un mot dans ma boîte aux lettres avant lundi avec le nombre de participants, ce serait parfait.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Présence des enfants", "english": "Whether children can attend"},
+      {"french": "Date de la fête", "english": "Party date"},
+      {"french": "Début et fin de la soirée", "english": "Start and finish times"},
+      {"french": "Lieu de la fête, dehors ou à l’intérieur", "english": "Party location, outdoors or indoors"},
+      {"french": "Solution de repli en cas de pluie", "english": "Backup plan for rain"},
+      {"french": "Activités pour les plus jeunes", "english": "Activities for younger children"},
+      {"french": "Contribution de chaque famille au repas", "english": "Each family’s contribution to the meal"},
+      {"french": "Modalités de confirmation", "english": "How to confirm attendance"}
+    ]
+  },
+  {
+    "id": "EO2-M002",
+    "theme": "sorties-spectacles",
+    "title": "Une journée à l’aquarium",
+    "prompt": "Je travaille à l’office de tourisme. Vous comptez visiter l’aquarium de la ville samedi avec votre fils. Vous m’interrogez sur l’organisation de la visite, les animations et les billets.",
+    "dialogue": {
+      "register": "vous",
+      "note": "As a visitor with a child, use vous at the tourist office. The aquarium and Saturday are fixed. Check access first, then choose activities suited to your child. Staff can explain published arrangements, not promise animal sightings.",
+      "opening": "Bonjour, j’aimerais profiter de samedi pour faire découvrir l’aquarium à mon fils de sept ans.",
+      "closing": "Merci pour ces conseils, je vais regarder les billets du matin.",
+      "questions": [
+        {"topic": "Accès à l’aquarium", "question": "L’aquarium sera-t-il ouvert aux visiteurs samedi matin ?", "answer": "Oui, de neuf heures à midi, puis de treize à dix-sept heures.", "follow_up_to": null},
+        {"topic": "Accès à l’aquarium", "question": "Comment s’y rendre depuis le centre sans voiture ?", "answer": "Une navette part du marché et s’arrête devant l’entrée.", "follow_up_to": null},
+        {"topic": "Accès à l’aquarium", "question": "Cette navette passe tous les combien le samedi ?", "answer": "Toutes les vingt minutes dans les deux sens.", "follow_up_to": 2, "condition": "If a shuttle is mentioned without a Saturday frequency."},
+        {"topic": "Parcours en famille", "question": "Combien de temps faut-il prévoir pour parcourir les salles avec un enfant ?", "answer": "Il faut environ une heure et demie en prenant son temps.", "follow_up_to": null},
+        {"topic": "Parcours en famille", "question": "Quelle animation du matin conviendrait à son âge ?", "answer": "L’atelier sur les étoiles de mer, à onze heures, accueille les enfants dès six ans.", "follow_up_to": null},
+        {"topic": "Parcours en famille", "question": "Est-ce qu’il faut lui réserver une place pour cet atelier ?", "answer": "Oui, le choix du créneau se fait au moment de l’achat des entrées.", "follow_up_to": 5, "condition": "If a suitable workshop comes up without booking details."},
+        {"topic": "Billets", "question": "Combien coûtent les entrées pour un adulte et un enfant de sept ans ?", "answer": "L’entrée coûte vingt dollars par adulte et dix par enfant, animation comprise.", "follow_up_to": null},
+        {"topic": "Billets", "question": "Où puis-je acheter nos billets à l’avance ?", "answer": "Vous pouvez passer par la billetterie en ligne de l’aquarium.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Ouverture le samedi matin", "english": "Saturday morning opening"},
+      {"french": "Trajet depuis le centre sans voiture", "english": "Getting there from downtown without a car"},
+      {"french": "Fréquence de la navette le samedi", "english": "Saturday shuttle frequency"},
+      {"french": "Durée du parcours avec un enfant", "english": "Time needed to tour the exhibits with a child"},
+      {"french": "Animation matinale adaptée à son âge", "english": "Age-appropriate morning activity"},
+      {"french": "Réservation d’une place à l’atelier", "english": "Booking a workshop spot"},
+      {"french": "Tarifs adulte et enfant de sept ans", "english": "Admission for an adult and a seven-year-old"},
+      {"french": "Achat anticipé des billets", "english": "Advance ticket purchase"}
+    ]
+  },
+  {
+    "id": "EO2-M003",
+    "theme": "fetes",
+    "title": "Les mariages d’un pays à l’autre",
+    "prompt": "Je suis ton ami et je viens de me marier au Canada. Pour un exposé, tu compares les mariages dans ton pays et au Canada. Tu m’interroges sur les traditions que nous avons suivies.",
+    "dialogue": {
+      "register": "tu",
+      "note": "Use tu with your newly married friend. Contrast your own examples with this Canadian wedding for a presentation. Explore meanings as well as events; one family cannot speak for the entire country.",
+      "opening": "Félicitations à vous deux ! J’aimerais comparer votre mariage avec ceux que je connais chez moi pour mon exposé.",
+      "closing": "Merci, ces exemples vont m’aider à montrer ce qui rapproche nos familles et ce qui les distingue.",
+      "questions": [
+        {"topic": "Avant la cérémonie", "question": "Chez moi, les parents participent beaucoup aux préparatifs ; chez vous, qui s’en est occupé ?", "answer": "On a tout organisé à deux, sauf les fleurs, choisies par nos mères.", "follow_up_to": null},
+        {"topic": "Avant la cérémonie", "question": "Comment avez-vous annoncé la date aux invités, de vive voix ou par écrit ?", "answer": "On leur a envoyé un faire-part illustré par ma sœur.", "follow_up_to": null},
+        {"topic": "Rites du mariage", "question": "Dans ma famille, on arrive ensemble ; comment s’est passée votre entrée ?", "answer": "Je suis entré avec mes parents, puis ma femme est arrivée avec sa grand-mère.", "follow_up_to": null},
+        {"topic": "Rites du mariage", "question": "La présence de sa grand-mère à ses côtés avait une signification particulière ?", "answer": "Oui, c’est elle qui l’a élevée, et ma femme tenait à lui rendre hommage.", "follow_up_to": 3, "condition": "If the grandmother accompanied the bride without an explanation."},
+        {"topic": "Rites du mariage", "question": "Quelle place avez-vous donnée aux traditions religieuses pendant la cérémonie ?", "answer": "C’était une cérémonie civile, sans rite religieux.", "follow_up_to": null},
+        {"topic": "Repas et réjouissances", "question": "Chez nous, les proches portent des toasts au repas ; qu’est-ce qui se fait dans ton entourage ?", "answer": "Chez mes amis aussi, les témoins racontent souvent une anecdote avant de lever leur verre.", "follow_up_to": null},
+        {"topic": "Repas et réjouissances", "question": "Est-ce qu’une danse particulière a marqué le début de la fête ?", "answer": "On a ouvert le bal sur une valse que mes parents adorent.", "follow_up_to": null},
+        {"topic": "Repas et réjouissances", "question": "Parmi vos choix, lesquels sortaient de l’ordinaire par rapport aux autres mariages que tu connais au Canada ?", "answer": "Au lieu de couper un gâteau, on a servi les tartes de nos deux familles.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Rôle des parents et du couple dans les préparatifs", "english": "Parents’ and couple’s roles in preparations"},
+      {"french": "Annonce de la date, orale ou écrite", "english": "Announcing the date orally or in writing"},
+      {"french": "Entrée des mariés et accompagnateurs", "english": "Wedding entrance and who accompanied the couple"},
+      {"french": "Sens du geste envers la grand-mère", "english": "Meaning of the gesture toward the grandmother"},
+      {"french": "Place des rites religieux", "english": "Role of religious rites"},
+      {"french": "Toasts des proches pendant le repas", "english": "Toasts by loved ones during the meal"},
+      {"french": "Danse d’ouverture de la fête", "english": "Opening dance at the reception"},
+      {"french": "Choix inhabituels par rapport aux autres mariages au Canada", "english": "Unusual choices compared with other Canadian weddings"}
+    ]
+  },
+  {
+    "id": "EO2-M004",
+    "theme": "sport",
+    "title": "D’une compétition à l’autre",
+    "prompt": "Je suis ton ami francophone. Je viens de participer à une compétition sportive et je compte en disputer une autre. Tu me demandes de te raconter ma performance et la façon dont je prépare la suite.",
+    "dialogue": {
+      "register": "tu",
+      "note": "Use tu with a friend who competed and plans to compete again. Learn the discipline before discussing results. Follow the athlete’s own difficulty into preparation for the next event, not advice on entering yourself.",
+      "opening": "Alors, cette compétition ! J’ai hâte que tu me racontes comment ça s’est passé.",
+      "closing": "Merci de m’avoir raconté tout ça, je penserai à toi le jour de la prochaine compétition !",
+      "questions": [
+        {"topic": "Retour sur l’épreuve", "question": "C’était quel genre d’épreuve exactement ?", "answer": "Une course à pied de dix kilomètres sur un parcours vallonné.", "follow_up_to": null},
+        {"topic": "Retour sur l’épreuve", "question": "Comment tu t’es senti au départ ?", "answer": "J’avais les jambes un peu lourdes, mais le public m’a donné de l’énergie.", "follow_up_to": null},
+        {"topic": "Retour sur l’épreuve", "question": "Quel a été le moment le plus difficile pour toi ?", "answer": "Dans la dernière montée, j’ai cru que j’allais devoir abandonner.", "follow_up_to": null},
+        {"topic": "Retour sur l’épreuve", "question": "Qu’est-ce qui t’a permis de tenir dans cette montée ?", "answer": "J’ai ralenti et j’ai suivi le rythme d’un autre coureur.", "follow_up_to": 3, "condition": "If a tough climb comes up without a coping strategy."},
+        {"topic": "Retour sur l’épreuve", "question": "Ton résultat correspondait à ce que tu espérais ?", "answer": "J’ai terminé en cinquante-deux minutes, deux minutes de mieux que prévu.", "follow_up_to": null},
+        {"topic": "Prochain défi", "question": "Il te reste combien de temps avant la prochaine compétition ?", "answer": "Encore six semaines pour me préparer.", "follow_up_to": null},
+        {"topic": "Prochain défi", "question": "Qu’est-ce que tu aimerais améliorer cette fois-ci ?", "answer": "Je voudrais garder une allure plus régulière, même en côte.", "follow_up_to": null},
+        {"topic": "Prochain défi", "question": "Pour travailler cette régularité, à quoi ressemble une semaine d’entraînement ?", "answer": "Je fais deux sorties à allure constante et une séance sur terrain vallonné.", "follow_up_to": 7, "condition": "If maintaining pace is the goal but training is unexplained."}
+      ]
+    },
+    "hints": [
+      {"french": "Discipline et format de l’épreuve", "english": "Sport and event format"},
+      {"french": "Sensations au départ", "english": "Feelings at the start"},
+      {"french": "Moment le plus difficile", "english": "Toughest moment"},
+      {"french": "Moyen de tenir dans la montée", "english": "How the athlete kept going uphill"},
+      {"french": "Résultat par rapport à l’objectif", "english": "Result compared with the target"},
+      {"french": "Temps de préparation restant", "english": "Time left to prepare"},
+      {"french": "Aspect de la performance à améliorer", "english": "Aspect of performance to improve"},
+      {"french": "Entraînement hebdomadaire pour stabiliser l’allure", "english": "Weekly training for a steadier pace"}
+    ]
+  },
+  {
+    "id": "EO2-M005",
+    "theme": "arrivee",
+    "title": "Les soirées après le travail au Canada",
+    "prompt": "Je suis votre collègue au Canada. Vous êtes ici pour quelques semaines de travail et vous aimeriez connaître les habitudes des Canadiens le soir. Vous me posez des questions sur la façon dont les gens passent leurs soirées.",
+    "dialogue": {
+      "register": "vous",
+      "note": "Use vous with a Canadian colleague you are getting to know on a work visit. Ask about evening routines in several social settings, not local addresses or fixed national customs. Compare weekdays with weekends before joining in.",
+      "opening": "J’ai encore un peu de mal à trouver mon rythme ici. J’aimerais savoir comment les gens passent leurs soirées après le travail.",
+      "closing": "Merci, je comprends mieux à quel moment proposer une sortie aux collègues.",
+      "questions": [
+        {"topic": "Rythme de semaine", "question": "Dans votre entourage, à quelle heure les gens rentrent-ils du travail en général ?", "answer": "La plupart sont chez eux vers dix-sept heures trente.", "follow_up_to": null},
+        {"topic": "Rythme de semaine", "question": "Et le repas du soir, on le prend plutôt tôt ou tard ?", "answer": "Chez nous, on soupe vers dix-huit heures, un peu plus tard chez nos voisins.", "follow_up_to": null},
+        {"topic": "Rythme de semaine", "question": "Comment vos proches se détendent-ils les soirs où ils restent chez eux ?", "answer": "Ils jouent aux cartes en famille ou regardent une série.", "follow_up_to": null},
+        {"topic": "Sorties entre collègues", "question": "Les collègues ont-ils l’habitude de se retrouver en dehors du bureau en semaine ?", "answer": "Oui, il y a souvent un cinq à sept le jeudi.", "follow_up_to": null},
+        {"topic": "Sorties entre collègues", "question": "Un cinq à sept, ça se passe comment dans votre équipe ?", "answer": "On se retrouve dans un café pour discuter autour d’un verre, chacun repart quand il veut.", "follow_up_to": 4, "condition": "If a cinq à sept comes up without a description."},
+        {"topic": "Sorties entre collègues", "question": "Quand on sort avec l’équipe, comment règle-t-on l’addition en général ?", "answer": "En général, chacun paie ses consommations.", "follow_up_to": null},
+        {"topic": "Soirées de fin de semaine", "question": "Qu’est-ce qui change le vendredi ou le samedi soir pour les familles que vous connaissez ?", "answer": "Elles sortent plus volontiers au spectacle ou invitent des amis à souper.", "follow_up_to": null},
+        {"topic": "Soirées de fin de semaine", "question": "Si je veux proposer une sortie le samedi soir, combien de temps à l’avance vaut-il mieux prévenir les gens ?", "answer": "Dans notre groupe, une semaine à l’avance, c’est bien.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Heure habituelle du retour du travail", "english": "Usual time of getting home from work"},
+      {"french": "Horaire du repas du soir", "english": "Evening mealtime"},
+      {"french": "Façons de se détendre chez soi", "english": "Ways to unwind at home"},
+      {"french": "Rencontres entre collègues en semaine", "english": "Weekday get-togethers with coworkers"},
+      {"french": "Déroulement d’un cinq à sept dans l’équipe", "english": "What an after-work social is like in the team"},
+      {"french": "Partage de l’addition entre collègues", "english": "Splitting the bill with coworkers"},
+      {"french": "Différences le vendredi ou le samedi soir", "english": "Differences on Friday or Saturday nights"},
+      {"french": "Délai pour proposer une sortie le samedi soir", "english": "Notice for suggesting a Saturday night outing"}
+    ]
+  },
+  {
+    "id": "EO2-M006",
+    "theme": "vie-quartier",
+    "title": "Une aide pour le ménage",
+    "prompt": "Je suis votre voisin. Vous savez que je fais parfois appel à quelqu’un pour m’aider à la maison. Vous cherchez une personne de confiance pour le ménage et vous me demandez conseil.",
+    "dialogue": {
+      "register": "vous",
+      "note": "Ask a neighbour who uses domestic help for a referral; use vous. Establish whether the work includes cleaning before asking about experience in their home. Confirm availability and current rates directly with the worker.",
+      "opening": "Bonjour, j’aurais besoin d’un coup de main pour le ménage. J’ai pensé à la personne qui vient chez vous.",
+      "closing": "Merci, je vais lui demander si elle peut passer chez moi et à quel tarif.",
+      "questions": [
+        {"topic": "Nature du service", "question": "Quels travaux lui confiez-vous, du ménage ou plutôt de petites réparations ?", "answer": "Elle vient surtout pour le ménage courant.", "follow_up_to": null},
+        {"topic": "Nature du service", "question": "Pour le ménage courant, quelles pièces nettoie-t-elle en priorité ?", "answer": "Elle commence par la cuisine et la salle de bains.", "follow_up_to": 1, "condition": "If routine cleaning is mentioned without priority areas."},
+        {"topic": "Nature du service", "question": "Qui fournit les produits et le matériel chez vous ?", "answer": "Elle apporte ses produits, mais elle utilise mon aspirateur et mes chiffons.", "follow_up_to": null},
+        {"topic": "Expérience du voisin", "question": "À quelle fréquence vient-elle vous aider ?", "answer": "Une fois toutes les deux semaines.", "follow_up_to": null},
+        {"topic": "Expérience du voisin", "question": "Combien de temps lui faut-il pour un appartement comme le vôtre ?", "answer": "Deux heures pour mes trois pièces.", "follow_up_to": null},
+        {"topic": "Expérience du voisin", "question": "Qu’est-ce qui vous plaît dans sa façon de travailler ?", "answer": "Elle est ponctuelle et elle prend soin des surfaces fragiles.", "follow_up_to": null},
+        {"topic": "Tarif et recommandation", "question": "Si ce n’est pas indiscret, combien payez-vous par visite ?", "answer": "La dernière fois, j’ai payé soixante dollars pour les deux heures.", "follow_up_to": null},
+        {"topic": "Tarif et recommandation", "question": "Pourriez-vous lui transmettre mon numéro pour qu’on discute de mes besoins ?", "answer": "Bien sûr, je lui donnerai votre numéro lors de son prochain passage.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Travaux confiés, ménage ou petites réparations", "english": "Tasks entrusted to the worker, cleaning or minor repairs"},
+      {"french": "Pièces prioritaires pour le ménage courant", "english": "Rooms prioritized for routine cleaning"},
+      {"french": "Fourniture des produits et du matériel", "english": "Who supplies cleaning products and equipment"},
+      {"french": "Fréquence des visites", "english": "Frequency of visits"},
+      {"french": "Durée du ménage pour un appartement comparable", "english": "Cleaning time for a similar apartment"},
+      {"french": "Qualités appréciées dans son travail", "english": "Qualities valued in her work"},
+      {"french": "Montant payé par visite", "english": "Amount paid per visit"},
+      {"french": "Transmission de mon numéro à la personne recommandée", "english": "Passing my number to the recommended worker"}
+    ]
+  },
+  {
+    "id": "EO2-M007",
+    "theme": "arts-loisirs",
+    "title": "Mes premiers pas en danse",
+    "prompt": "Je vous accueille dans une école de danse. Vous souhaitez commencer à danser sans partenaire et vous hésitez entre plusieurs styles. Vous m’interrogez pour choisir un cours et faire un essai.",
+    "dialogue": {
+      "register": "vous",
+      "note": "Use vous at the dance school desk. You are a beginner coming alone. Find eligible classes first, compare what happens in each, and check the trial arrangements. Only pursue styles actually offered.",
+      "opening": "Bonjour, je n’ai jamais pris de cours de danse et je viendrais sans partenaire. J’aimerais trouver une formule qui me convienne.",
+      "closing": "Merci, je vais réserver un essai en salsa avant de choisir.",
+      "questions": [
+        {"topic": "Styles accessibles", "question": "Dans quels cours acceptez-vous les débutants qui viennent seuls ?", "answer": "Vous pouvez essayer la salsa ou le jazz moderne.", "follow_up_to": null},
+        {"topic": "Styles accessibles", "question": "En salsa, comment faites-vous pour former les couples ?", "answer": "Le professeur fait tourner les partenaires après chaque exercice.", "follow_up_to": 1, "condition": "If salsa is offered without explaining how partners are paired."},
+        {"topic": "Styles accessibles", "question": "Et en jazz moderne, qu’est-ce qu’on apprend pendant les premières séances ?", "answer": "On travaille les appuis et on construit une petite chorégraphie individuelle.", "follow_up_to": 1, "condition": "If modern jazz is offered without an outline of early lessons."},
+        {"topic": "Horaires et tarifs", "question": "Quels créneaux proposez-vous après dix-huit heures pour ces deux cours ?", "answer": "La salsa a lieu le mardi à dix-neuf heures et le jazz le jeudi à dix-huit heures trente.", "follow_up_to": null},
+        {"topic": "Horaires et tarifs", "question": "Combien de temps dure une séance dans chaque discipline ?", "answer": "Une heure en salsa et une heure et quart en jazz.", "follow_up_to": null},
+        {"topic": "Horaires et tarifs", "question": "Quel budget prévoir par mois pour l’un ou l’autre de ces cours ?", "answer": "C’est quarante dollars pour la salsa ou cinquante pour le jazz, à raison d’un cours par semaine.", "follow_up_to": null},
+        {"topic": "Essai en salsa", "question": "Serait-il possible d’essayer la salsa mardi prochain avant de m’engager ?", "answer": "Oui, il reste deux places pour un essai gratuit.", "follow_up_to": null},
+        {"topic": "Essai en salsa", "question": "Comment est-ce que je réserve une de ces places d’essai ?", "answer": "Il suffit de laisser votre nom à l’accueil avant lundi soir.", "follow_up_to": 7, "condition": "If trial spots remain but the booking process is unclear."}
+      ]
+    },
+    "hints": [
+      {"french": "Cours pour débutants sans partenaire", "english": "Classes for beginners without a partner"},
+      {"french": "Formation des couples en salsa", "english": "How salsa partners are paired"},
+      {"french": "Premiers apprentissages en jazz moderne", "english": "First skills taught in modern jazz"},
+      {"french": "Créneaux des deux cours après dix-huit heures", "english": "Evening slots after six for both classes"},
+      {"french": "Durée d’une séance dans chaque discipline", "english": "Length of each style’s class"},
+      {"french": "Tarif mensuel de chaque cours", "english": "Monthly fee for each class"},
+      {"french": "Possibilité d’essayer la salsa mardi prochain", "english": "Option to try salsa next Tuesday"},
+      {"french": "Démarche pour réserver une place d’essai", "english": "How to reserve a trial spot"}
+    ]
+  },
+  {
+    "id": "EO2-M008",
+    "theme": "voyages",
+    "title": "Manger végétarien au Canada",
+    "prompt": "Je suis ton amie et je vis au Canada. Tu prépares un voyage dans ma région et tu ne manges ni viande ni poisson. Tu me demandes comment trouver des repas végétariens au fil de tes déplacements.",
+    "dialogue": {
+      "register": "tu",
+      "note": "Use tu with a friend living in Canada. You need vegetarian food on the road, not necessarily vegan meals. Ask for tried options, ingredients to check and alternatives away from town, without treating local experience as a guarantee.",
+      "opening": "J’ai hâte de venir te voir ! J’essaie de prévoir comment manger végétarien, même les jours où je serai sur la route.",
+      "closing": "Merci, je saurai quoi demander au restaurant et quoi emporter pour mes excursions.",
+      "questions": [
+        {"topic": "Repas au restaurant", "question": "Dans ta ville, où est-ce que je trouverais facilement un plat végétarien le midi ?", "answer": "Les cafés près de l’université proposent des plats végétariens, surtout celui de la librairie.", "follow_up_to": null},
+        {"topic": "Repas au restaurant", "question": "Au café de la librairie, quel plat sans viande ni poisson tu me conseillerais ?", "answer": "Leur bol de lentilles aux légumes rôtis est délicieux.", "follow_up_to": 1, "condition": "If the bookstore café is recommended without a particular dish."},
+        {"topic": "Repas au restaurant", "question": "Pour un plat de ce genre, tu dépenses combien en général ?", "answer": "Autour de quinze dollars avant les taxes et le pourboire.", "follow_up_to": null},
+        {"topic": "Repas au restaurant", "question": "Et dans un restaurant traditionnel, à quels ingrédients cachés faut-il faire attention ?", "answer": "Il peut y avoir du bouillon de poulet dans les soupes ou du lard dans les fèves.", "follow_up_to": null},
+        {"topic": "Repas au restaurant", "question": "Comment tu t’y prends pour vérifier la composition d’une soupe ?", "answer": "Je demande au serveur de vérifier en cuisine si le bouillon est végétal.", "follow_up_to": 4, "condition": "If soup is flagged without explaining how to check it."},
+        {"topic": "Repas sur la route", "question": "Hors des grandes villes, comment repérer les restaurants qui ont des choix végétariens ?", "answer": "Je consulte les menus en ligne des restaurants sur mon trajet avant de partir.", "follow_up_to": null},
+        {"topic": "Repas sur la route", "question": "Si je préfère préparer un pique-nique, où faire mes provisions en chemin ?", "answer": "Les petites épiceries de village ont souvent un rayon de produits frais.", "follow_up_to": null},
+        {"topic": "Repas sur la route", "question": "Qu’est-ce que tu emportes pour avoir un repas complet sans avoir besoin de cuisiner ?", "answer": "Du pain, du houmous, des crudités et un fruit.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Endroits où déjeuner végétarien en ville", "english": "Where to get a vegetarian lunch in town"},
+      {"french": "Plat sans viande ni poisson au café de la librairie", "english": "Meatless, fish-free dish at the bookstore café"},
+      {"french": "Budget habituel pour un plat similaire", "english": "Typical cost of a similar dish"},
+      {"french": "Ingrédients cachés dans les plats traditionnels", "english": "Hidden ingredients in traditional dishes"},
+      {"french": "Vérification de la composition d’une soupe", "english": "Checking what goes into a soup"},
+      {"french": "Repérage des restaurants adaptés hors des villes", "english": "Finding suitable restaurants outside cities"},
+      {"french": "Commerces pour les provisions de pique-nique", "english": "Shops for picnic supplies"},
+      {"french": "Repas complet à emporter sans cuisson", "english": "A complete no-cook meal to take along"}
+    ]
+  },
+  {
+    "id": "EO2-M009",
+    "theme": "fetes",
+    "title": "Un souper aux saveurs du Québec",
+    "prompt": "Je suis ton ami québécois. Tu reçois des amis chez toi et tu veux leur faire goûter la cuisine du Québec. Tu me demandes de t’aider à composer un menu que tu pourras préparer toi-même.",
+    "dialogue": {
+      "register": "tu",
+      "note": "Use tu to seek menu advice from a friend from Quebec. You are cooking for guests, not hiring the friend. Choose dishes that work together and organize preparation around the actual main course suggested.",
+      "opening": "Pour mon souper de samedi, j’aimerais faire découvrir la cuisine québécoise à mes amis. J’ai besoin de tes idées !",
+      "closing": "Merci, avec la tourtière prête la veille, je pourrai profiter de mes invités.",
+      "questions": [
+        {"topic": "Plat principal", "question": "Quel plat québécois assez simple à partager me conseillerais-tu pour six personnes ?", "answer": "Une tourtière à la viande, avec une belle croûte dorée.", "follow_up_to": null},
+        {"topic": "Plat principal", "question": "Pour la garniture de ta tourtière, quelles viandes utilises-tu ?", "answer": "Je mélange du porc et du bœuf hachés à parts égales.", "follow_up_to": 1, "condition": "If a meat pie is suggested without naming the meats."},
+        {"topic": "Plat principal", "question": "Qu’est-ce qui donne à la garniture son goût si particulier ?", "answer": "Une pincée de cannelle et un peu de clou de girofle moulu.", "follow_up_to": null},
+        {"topic": "Équilibre du menu", "question": "Quelle entrée légère irait bien avant un plat aussi copieux ?", "answer": "Une petite salade de pommes et de céleri avec une vinaigrette à l’érable.", "follow_up_to": null},
+        {"topic": "Équilibre du menu", "question": "Avec la tourtière, tu servirais plutôt des légumes ou une autre garniture ?", "answer": "Des haricots verts et un peu de ketchup aux fruits maison.", "follow_up_to": null},
+        {"topic": "Équilibre du menu", "question": "Et comme dessert typiquement québécois, qu’est-ce que je pourrais proposer ?", "answer": "Des petites portions de pouding chômeur au sirop d’érable.", "follow_up_to": null},
+        {"topic": "Organisation en cuisine", "question": "Quelle partie du repas est-ce que je peux préparer dès la veille ?", "answer": "Tu peux cuire la tourtière la veille et la garder au réfrigérateur.", "follow_up_to": null},
+        {"topic": "Organisation en cuisine", "question": "Comment la réchauffer sans dessécher la pâte ?", "answer": "Au four, je la couvre de papier d’aluminium que je retire les dernières minutes.", "follow_up_to": 7, "condition": "If the pie can be cooked ahead but reheating is unexplained."}
+      ]
+    },
+    "hints": [
+      {"french": "Plat québécois à partager à six", "english": "Quebec dish to share among six people"},
+      {"french": "Viandes pour la garniture de la tourtière", "english": "Meats for the tourtière filling"},
+      {"french": "Assaisonnement caractéristique de la garniture", "english": "Distinctive seasoning of the filling"},
+      {"french": "Entrée légère avant un plat copieux", "english": "Light starter before a hearty main"},
+      {"french": "Légumes ou autre accompagnement de la tourtière", "english": "Vegetables or another side for tourtière"},
+      {"french": "Dessert typiquement québécois", "english": "A traditional Quebec dessert"},
+      {"french": "Préparatifs possibles la veille", "english": "What can be made the day before"},
+      {"french": "Réchauffage de la tourtière sans dessécher la pâte", "english": "Reheating tourtière without drying out the crust"}
+    ]
+  },
+  {
+    "id": "EO2-M010",
+    "theme": "arts-loisirs",
+    "title": "Un professeur de cuisine recommandé",
+    "prompt": "Je suis ton amie et je connais un professeur de cuisine. Tu voudrais apprendre à préparer des repas simples. Tu me demandes des renseignements sur ce professeur, ses cours et la façon de le joindre.",
+    "dialogue": {
+      "register": "tu",
+      "note": "You want a referral from a friend, so use tu. Establish how she knows the cooking teacher. Ask what she knows about suitability and terms, not for an account of attending. Verify the current offer with him.",
+      "opening": "Tu m’avais parlé d’un professeur de cuisine. J’aimerais apprendre à me débrouiller pour les repas de tous les jours.",
+      "closing": "Merci pour le contact ! Je vais lui faire préciser ses tarifs et ses disponibilités.",
+      "questions": [
+        {"topic": "Profil du professeur", "question": "D’où connais-tu ce professeur ?", "answer": "Il donne des cours dans le centre culturel où je travaille.", "follow_up_to": null},
+        {"topic": "Profil du professeur", "question": "Tu sais quelle est sa spécialité ?", "answer": "Il se spécialise dans les repas économiques à base de produits de saison.", "follow_up_to": null},
+        {"topic": "Profil du professeur", "question": "Est-ce que ses cours conviennent à quelqu’un qui débute complètement ?", "answer": "Oui, il propose un cycle pour les gens qui partent de zéro.", "follow_up_to": null},
+        {"topic": "Profil du professeur", "question": "Dans ce cycle, quelles techniques de base est-ce qu’il enseigne ?", "answer": "D’après son programme, il commence par la découpe des légumes et la cuisson des œufs.", "follow_up_to": 3, "condition": "If a beginner series exists but its content is unclear."},
+        {"topic": "Conditions et contact", "question": "Il travaille en petit groupe ou il donne des cours particuliers ?", "answer": "Au centre, il prend des groupes de six personnes.", "follow_up_to": null},
+        {"topic": "Conditions et contact", "question": "Tu as une idée des horaires qu’il propose en semaine ?", "answer": "Sur la dernière affiche, c’était le mercredi de dix-huit à vingt heures.", "follow_up_to": null},
+        {"topic": "Conditions et contact", "question": "Quel était le prix indiqué pour ce cycle, ingrédients compris ou non ?", "answer": "L’affiche annonçait cent vingt dollars pour quatre cours, ingrédients inclus.", "follow_up_to": null},
+        {"topic": "Conditions et contact", "question": "Tu pourrais m’envoyer ses coordonnées professionnelles pour que je le contacte directement ?", "answer": "Oui, je t’envoie l’adresse électronique de son atelier ce soir.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Lien avec le professeur", "english": "How the friend knows the teacher"},
+      {"french": "Spécialité culinaire du professeur", "english": "Teacher’s culinary specialty"},
+      {"french": "Cours adaptés aux grands débutants", "english": "Suitability for complete beginners"},
+      {"french": "Techniques au programme du cycle débutant", "english": "Techniques in the beginner series"},
+      {"french": "Cours individuels ou en petit groupe", "english": "Individual or small-group lessons"},
+      {"french": "Horaires connus en semaine", "english": "Known weekday schedule"},
+      {"french": "Tarif annoncé du cycle et inclusion des ingrédients", "english": "Advertised series price and whether ingredients are included"},
+      {"french": "Coordonnées professionnelles du professeur", "english": "Teacher’s professional contact details"}
+    ]
+  },
+  {
+    "id": "EO2-M011",
+    "theme": "logement",
+    "title": "Des invités dans notre appartement",
+    "prompt": "Nous partageons un appartement. Je viens de te dire que j’aimerais y inviter des amis. Tu me poses des questions sur cette visite pour qu’on puisse s’organiser sans se gêner.",
+    "dialogue": {
+      "register": "tu",
+      "note": "Use tu with your flatmate. You both know the apartment, but the visit is still a proposal. Clarify numbers, timing, use of shared rooms and cleanup before agreeing; overnight guests are not a given.",
+      "opening": "Ça me fait plaisir que tu reçoives tes amis ici. Voyons comment on peut s’organiser tous les deux.",
+      "closing": "Merci, comme ça je pourrai travailler au calme et retrouver la cuisine en ordre le lendemain.",
+      "questions": [
+        {"topic": "Amis et horaires", "question": "Tu pensais les inviter quel jour ?", "answer": "Samedi prochain, si ça te convient.", "follow_up_to": null},
+        {"topic": "Amis et horaires", "question": "Vous serez combien en tout, toi compris ?", "answer": "On sera cinq, moi compris.", "follow_up_to": null},
+        {"topic": "Amis et horaires", "question": "Vers quelle heure est-ce que tes amis arriveront ?", "answer": "Ils arriveront vers dix-sept heures pour regarder le match.", "follow_up_to": null},
+        {"topic": "Amis et horaires", "question": "Ils repartiront dans la soirée ou certains voudraient dormir ici ?", "answer": "Mon frère aimerait passer la nuit, les autres partiront vers vingt-deux heures.", "follow_up_to": null},
+        {"topic": "Amis et horaires", "question": "Où pensais-tu installer ton frère pour la nuit ?", "answer": "J’ai un matelas gonflable pour lui dans ma chambre.", "follow_up_to": 4, "condition": "If the brother may stay overnight without a sleeping arrangement."},
+        {"topic": "Pièces communes", "question": "À part le salon, de quelles pièces communes aurez-vous besoin pour le match ?", "answer": "On utilisera seulement la cuisine en plus, pour préparer des sandwichs.", "follow_up_to": null},
+        {"topic": "Pièces communes", "question": "Je dois travailler à partir de vingt heures, comment pourrait-on limiter le bruit à ce moment-là ?", "answer": "On fermera la porte du salon et on baissera le son de la télé.", "follow_up_to": null},
+        {"topic": "Pièces communes", "question": "Comment comptes-tu t’organiser pour ranger le salon et la cuisine après leur départ ?", "answer": "Je rangerai le salon avec mon frère et je ferai la vaisselle avant de me coucher.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Jour envisagé pour la visite", "english": "Proposed day for the visit"},
+      {"french": "Nombre total de personnes, hôte compris", "english": "Total number of people, including the host"},
+      {"french": "Heure d’arrivée des amis", "english": "Friends’ arrival time"},
+      {"french": "Départs le soir ou invités pour la nuit", "english": "Evening departures or overnight guests"},
+      {"french": "Couchage prévu pour le frère", "english": "Sleeping arrangements for the brother"},
+      {"french": "Espaces communs nécessaires en plus du salon", "english": "Shared spaces needed besides the living room"},
+      {"french": "Réduction du bruit à partir de vingt heures", "english": "Keeping noise down after eight"},
+      {"french": "Rangement du salon et de la cuisine", "english": "Tidying the living room and kitchen"}
+    ]
+  },
+  {
+    "id": "EO2-M012",
+    "theme": "hebergements-touristiques",
+    "title": "Un chalet sur la côte",
+    "prompt": "Je travaille dans une agence immobilière qui propose des locations de vacances. Vous avez repéré dans notre vitrine un chalet en bord de mer. Vous me demandez s’il est libre et à quelles conditions vous pourriez le louer.",
+    "dialogue": {
+      "register": "vous",
+      "note": "Use vous with the real estate agent responsible for a specific advertised seaside cottage. Check your dates and sleeping needs before assessing beach access, the full cost and written rental terms. A seaside location need not mean a private beach.",
+      "opening": "Bonjour, le chalet avec les volets bleus en vitrine m’intéresse pour une semaine en juillet.",
+      "closing": "Merci, je vais lire le contrat et en discuter avec les autres avant de verser l’acompte.",
+      "questions": [
+        {"topic": "Disponibilité et situation", "question": "Serait-il libre du douze au dix-neuf juillet pour quatre adultes ?", "answer": "Oui, les sept nuits sont encore disponibles pour quatre.", "follow_up_to": null},
+        {"topic": "Disponibilité et situation", "question": "Comment les couchages sont-ils répartis entre les chambres ?", "answer": "Il y a deux chambres, chacune avec un grand lit double.", "follow_up_to": null},
+        {"topic": "Disponibilité et situation", "question": "Depuis le chalet, comment rejoint-on la plage à pied ?", "answer": "Un sentier descend jusqu’à la plage en cinq minutes, avec un escalier à la fin.", "follow_up_to": null},
+        {"topic": "Disponibilité et situation", "question": "L’escalier est-il raide ou assez facile à descendre ?", "answer": "La pente est douce et il y a une rampe tout le long.", "follow_up_to": 3, "condition": "If the beach path has stairs but their steepness is unclear."},
+        {"topic": "Budget de location", "question": "Quel est le loyer pour cette semaine-là ?", "answer": "Le loyer est de mille deux cents dollars pour les sept nuits.", "follow_up_to": null},
+        {"topic": "Budget de location", "question": "Quels frais faut-il ajouter, par exemple pour le ménage ou le linge ?", "answer": "Seul le ménage coûte quatre-vingts dollars de plus, le linge et les taxes sont compris.", "follow_up_to": null},
+        {"topic": "Engagement", "question": "Que faut-il faire pour bloquer les dates auprès de votre agence ?", "answer": "Nous vous envoyons le contrat à signer et demandons un acompte de trois cents dollars.", "follow_up_to": null},
+        {"topic": "Engagement", "question": "Si nous devons annuler, dans quelles conditions récupérera-t-on cet acompte ?", "answer": "Il est remboursé intégralement jusqu’à trente jours avant l’arrivée, puis il reste acquis à l’agence.", "follow_up_to": 7, "condition": "If an advance payment is required without cancellation terms."}
+      ]
+    },
+    "hints": [
+      {"french": "Disponibilité pour quatre adultes du 12 au 19 juillet", "english": "Availability for four adults from July 12 to 19"},
+      {"french": "Répartition des lits entre les chambres", "english": "Bed arrangements in the bedrooms"},
+      {"french": "Accès à pied à la plage", "english": "Walking access to the beach"},
+      {"french": "Difficulté de la descente par l’escalier", "english": "Difficulty of going down the stairs"},
+      {"french": "Loyer pour la semaine choisie", "english": "Rent for the selected week"},
+      {"french": "Suppléments éventuels pour le ménage ou le linge", "english": "Potential cleaning or linen charges"},
+      {"french": "Formalités pour bloquer les dates", "english": "Steps to secure the dates"},
+      {"french": "Conditions de remboursement de l’acompte en cas d’annulation", "english": "Deposit refund conditions upon cancellation"}
+    ]
+  },
+  {
+    "id": "EO2-M013",
+    "theme": "arrivee",
+    "title": "Mes premières courses dans le quartier",
+    "prompt": "Je suis votre voisin. Vous venez de vous installer dans l’immeuble et vous souhaitez faire vos courses à pied. Vous me demandez où trouver différents produits et à quels moments les commerces sont ouverts.",
+    "dialogue": {
+      "register": "vous",
+      "note": "As a new resident, use vous with a neighbour who shops locally. You share a starting point. Map everyday purchases to walkable shops and useful opening hours, allowing for changes rather than expecting official schedules.",
+      "opening": "Bonjour, je viens de déballer mes cartons et il faut maintenant remplir le frigo ! Je voudrais tout faire à pied.",
+      "closing": "Merci, je vais commencer par l’épicerie et garder ma matinée de samedi pour le marché.",
+      "questions": [
+        {"topic": "Courses de tous les jours", "question": "Où faites-vous vos courses pour les produits de base, comme le lait et les pâtes ?", "answer": "À la petite épicerie derrière la bibliothèque.", "follow_up_to": null},
+        {"topic": "Courses de tous les jours", "question": "Combien de temps mettez-vous pour rejoindre cette épicerie à pied depuis chez nous ?", "answer": "À peine six minutes par la rue piétonne.", "follow_up_to": 1, "condition": "If a grocery store is named without a walking time."},
+        {"topic": "Courses de tous les jours", "question": "Savez-vous jusqu’à quelle heure elle reste ouverte en semaine ?", "answer": "D’habitude, elle ferme à vingt heures du lundi au vendredi.", "follow_up_to": null},
+        {"topic": "Courses de tous les jours", "question": "Est-ce qu’on y trouve aussi des produits d’entretien ou faut-il aller ailleurs ?", "answer": "Il y a de la lessive et quelques nettoyants au fond du magasin.", "follow_up_to": null},
+        {"topic": "Produits frais", "question": "Pour les fruits et légumes de saison, quelle adresse me recommanderiez-vous dans le quartier ?", "answer": "Je préfère le marché de la place, à dix minutes d’ici.", "follow_up_to": null},
+        {"topic": "Produits frais", "question": "Quels jours et à quelles heures se tient ce marché ?", "answer": "Le mercredi et le samedi de huit heures à treize heures.", "follow_up_to": 5, "condition": "If a market is suggested without its schedule."},
+        {"topic": "Produits frais", "question": "Comment sont les prix du marché par rapport à ceux de l’épicerie ?", "answer": "Les légumes locaux sont souvent moins chers, surtout en fin de matinée.", "follow_up_to": null},
+        {"topic": "Produits frais", "question": "Et le dimanche matin, où est-ce que je peux acheter du pain frais ?", "answer": "La boulangerie en face du parc ouvre dès sept heures le dimanche.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Épicerie pour les produits de base, lait et pâtes", "english": "Where to buy staples such as milk and pasta"},
+      {"french": "Temps de marche jusqu’à l’épicerie depuis l’immeuble", "english": "Walking time from the building to the grocery store"},
+      {"french": "Heure de fermeture de l’épicerie en semaine", "english": "Grocery store closing time on weekdays"},
+      {"french": "Présence de produits d’entretien sur place", "english": "Availability of cleaning supplies in the store"},
+      {"french": "Bonne adresse pour les fruits et légumes de saison", "english": "Local spot for seasonal fruit and vegetables"},
+      {"french": "Jours et heures du marché", "english": "Market days and hours"},
+      {"french": "Comparaison des prix du marché et de l’épicerie", "english": "Market prices compared with grocery store prices"},
+      {"french": "Pain frais le dimanche matin", "english": "Fresh bread on Sunday morning"}
+    ]
+  },
+  {
+    "id": "EO2-M014",
+    "theme": "fetes",
+    "title": "Un anniversaire au restaurant",
+    "prompt": "Je travaille dans un restaurant. Vous organisez un repas d’anniversaire pour un proche et vous envisagez de réunir douze personnes chez nous. Vous m’interrogez sur les places, le menu et la réservation.",
+    "dialogue": {
+      "register": "vous",
+      "note": "Use vous with restaurant staff. You are organizing a birthday for twelve, not just attending. Check whether everyone can sit together, then clarify the food, birthday arrangements and commitment before booking.",
+      "opening": "Bonjour, j’aimerais fêter l’anniversaire de ma sœur chez vous avec toute la famille.",
+      "closing": "Merci, je vais vérifier les choix de plats avec ma famille avant de réserver.",
+      "questions": [
+        {"topic": "Accueil du groupe", "question": "Pourriez-vous accueillir douze personnes samedi prochain à dix-neuf heures ?", "answer": "Oui, nous pouvons encore recevoir un groupe de cette taille à cette heure-là.", "follow_up_to": null},
+        {"topic": "Accueil du groupe", "question": "Serait-il possible d’être tous à la même table, dans un endroit assez calme ?", "answer": "Oui, on peut dresser une grande table dans le petit salon.", "follow_up_to": null},
+        {"topic": "Accueil du groupe", "question": "Ce petit salon serait-il réservé à notre famille ou partagé avec d’autres clients ?", "answer": "Vous l’auriez pour vous seuls jusqu’à vingt-deux heures.", "follow_up_to": 2, "condition": "If a separate room is offered without specifying exclusive use."},
+        {"topic": "Menu d’anniversaire", "question": "Pour douze personnes, doit-on choisir un menu commun ou chacun peut-il commander à la carte ?", "answer": "Nous proposons un menu de groupe avec deux plats principaux au choix.", "follow_up_to": null},
+        {"topic": "Menu d’anniversaire", "question": "Quels sont les deux plats proposés dans ce menu ?", "answer": "Du saumon grillé ou un risotto aux champignons.", "follow_up_to": 4, "condition": "If the group menu offers two unspecified mains."},
+        {"topic": "Menu d’anniversaire", "question": "À combien revient le menu par personne, boissons comprises ou non ?", "answer": "Trente-cinq dollars par personne, boissons en supplément.", "follow_up_to": null},
+        {"topic": "Menu d’anniversaire", "question": "Pour les bougies, peut-on apporter notre propre gâteau sans frais ?", "answer": "Oui, nous le garderons au frais et le servirons gratuitement.", "follow_up_to": null},
+        {"topic": "Réservation", "question": "Quelles démarches faut-il faire pour confirmer la réservation du groupe ?", "answer": "Il faut nous appeler avant mardi avec le choix des plats et verser cinquante dollars d’acompte.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Disponibilité pour douze samedi à dix-neuf heures", "english": "Availability for twelve on Saturday at seven"},
+      {"french": "Grande table au calme pour tout le groupe", "english": "One quiet table for the whole group"},
+      {"french": "Usage privé ou partagé du petit salon", "english": "Private or shared use of the small dining room"},
+      {"french": "Menu commun ou commande à la carte", "english": "Set menu or à la carte orders"},
+      {"french": "Deux plats principaux du menu de groupe", "english": "Two main courses on the group menu"},
+      {"french": "Prix par personne et inclusion des boissons", "english": "Price per person and whether drinks are included"},
+      {"french": "Possibilité d’apporter un gâteau sans frais", "english": "Bringing a birthday cake at no extra charge"},
+      {"french": "Démarches pour confirmer la réservation du groupe", "english": "Steps to confirm the group booking"}
+    ]
+  },
+  {
+    "id": "EO2-M015",
+    "theme": "arrivee",
+    "title": "Soins et absences pour maladie au Canada",
+    "prompt": "Je suis votre collègue. Vous venez de vous installer au Canada et vous cherchez à comprendre comment vous faire soigner, payer vos médicaments et prévenir l’entreprise en cas de maladie. Vous me demandez des explications.",
+    "dialogue": {
+      "register": "vous",
+      "note": "Use vous with a new colleague in Canada. Ask about their experience of routine care, prescriptions and this employer’s sick leave process. Your provincial eligibility, insurance coverage and pay require confirmation from the relevant offices.",
+      "opening": "Je découvre encore le système de santé ici. Vos conseils me seraient utiles pour savoir quoi faire si je tombe malade.",
+      "closing": "Merci, je vais vérifier ma couverture et consulter notre politique sur les absences.",
+      "questions": [
+        {"topic": "Accès aux soins", "question": "Pour un problème sans urgence, où prenez-vous rendez-vous d’habitude ?", "answer": "Je contacte la clinique de mon quartier par téléphone.", "follow_up_to": null},
+        {"topic": "Accès aux soins", "question": "Qu’est-ce qu’on vous demande de présenter à l’accueil de la clinique ?", "answer": "On me demande ma carte d’assurance maladie et une pièce d’identité.", "follow_up_to": 1, "condition": "If a clinic is mentioned without check-in requirements."},
+        {"topic": "Accès aux soins", "question": "À qui puis-je m’adresser pour vérifier si je bénéficie déjà du régime public ?", "answer": "L’organisme d’assurance maladie de la province pourra confirmer votre situation.", "follow_up_to": null},
+        {"topic": "Médicaments sur ordonnance", "question": "Quand le médecin vous prescrit un médicament, comment obtenez-vous le traitement ?", "answer": "Le médecin envoie mon ordonnance à la pharmacie et je vais chercher le médicament.", "follow_up_to": null},
+        {"topic": "Médicaments sur ordonnance", "question": "Comment savez-vous quelle part du prix des médicaments reste à votre charge ?", "answer": "La pharmacie vérifie mon assurance et m’indique le solde avant le paiement.", "follow_up_to": null},
+        {"topic": "Médicaments sur ordonnance", "question": "Où trouver le détail des médicaments couverts par notre assurance collective ?", "answer": "Dans la brochure de l’assureur sur notre portail du personnel.", "follow_up_to": null},
+        {"topic": "Congé de maladie", "question": "Chez nous, qui faut-il prévenir si on est trop malade pour travailler ?", "answer": "Dans l’équipe, on appelle notre responsable avant le début du service.", "follow_up_to": null},
+        {"topic": "Congé de maladie", "question": "Comment vérifier si mes jours de maladie seront rémunérés ?", "answer": "Les ressources humaines peuvent vous expliquer la politique applicable à votre contrat.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Premier contact pour un problème sans urgence", "english": "First contact for a non-urgent problem"},
+      {"french": "Documents présentés à l’accueil de la clinique", "english": "Documents shown at clinic reception"},
+      {"french": "Organisme compétent pour vérifier la couverture publique", "english": "Authority to check public health coverage"},
+      {"french": "Obtention d’un médicament prescrit", "english": "Getting a prescribed medication"},
+      {"french": "Vérification du reste à payer en pharmacie", "english": "Checking out-of-pocket pharmacy costs"},
+      {"french": "Liste des médicaments couverts par le régime collectif", "english": "List of medications covered by the group plan"},
+      {"french": "Personne à prévenir en cas d’absence pour maladie", "english": "Who to notify about a sick day"},
+      {"french": "Vérification de la rémunération des jours de maladie", "english": "Checking whether sick days are paid"}
+    ]
+  },
+  {
+    "id": "EO2-M016",
+    "theme": "logement",
+    "title": "Le regard de l’ancien locataire",
+    "prompt": "Je suis l’ancien locataire de l’appartement que vous visitez. Vous hésitez encore à le louer. Vous m’interrogez sur la vie dans l’immeuble, les relations avec le gardien et les environs.",
+    "dialogue": {
+      "register": "vous",
+      "note": "Use vous with the former tenant during your viewing. Assess lived experience that the visit cannot reveal, including the caretaker’s responsiveness and neighbourhood at night. Current lease terms are for the landlord.",
+      "opening": "Bonjour, j’aime bien la disposition des pièces, mais j’aimerais savoir comment vous viviez ici au quotidien.",
+      "closing": "Merci, votre expérience me donne une idée beaucoup plus précise de la vie dans l’immeuble.",
+      "questions": [
+        {"topic": "Entretien de l’immeuble", "question": "Du temps où vous habitiez ici, de quoi s’occupait le gardien ?", "answer": "Il entretenait les espaces communs et intervenait pour les petites pannes.", "follow_up_to": null},
+        {"topic": "Entretien de l’immeuble", "question": "Quand vous lui signaliez une panne, combien de temps mettait-il à intervenir ?", "answer": "Pour ma sonnette, il est passé dès le lendemain.", "follow_up_to": 1, "condition": "If minor repairs were his responsibility but response time is unclear."},
+        {"topic": "Entretien de l’immeuble", "question": "Y avait-il des problèmes récurrents dans l’immeuble, comme des coupures de chauffage ?", "answer": "Le chauffage fonctionnait bien, mais l’ascenseur tombait souvent en panne.", "follow_up_to": null},
+        {"topic": "Voisinage", "question": "Quelles relations aviez-vous avec les voisins du palier ?", "answer": "On s’entendait bien, on se rendait de petits services.", "follow_up_to": null},
+        {"topic": "Voisinage", "question": "Depuis la chambre, est-ce qu’on entendait beaucoup les autres appartements ?", "answer": "J’entendais parfois des pas au-dessus, mais jamais les conversations.", "follow_up_to": null},
+        {"topic": "Vie dans le quartier", "question": "Comment décririez-vous l’ambiance de la rue le soir, surtout le week-end ?", "answer": "Elle s’animait à la sortie du cinéma, puis redevenait calme.", "follow_up_to": null},
+        {"topic": "Vie dans le quartier", "question": "Quels commerces fréquentiez-vous à pied pour vos achats courants ?", "answer": "J’allais à la supérette du coin et à la boulangerie du parc.", "follow_up_to": null},
+        {"topic": "Vie dans le quartier", "question": "En rentrant tard du centre, comment faisiez-vous pour revenir ici sans voiture ?", "answer": "Je prenais le bus de nuit qui s’arrêtait devant le cinéma.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Responsabilités du gardien à l’époque", "english": "Caretaker’s duties during the tenancy"},
+      {"french": "Délai d’intervention du gardien en cas de panne", "english": "Caretaker’s response time for minor faults"},
+      {"french": "Problèmes récurrents, notamment de chauffage", "english": "Recurring problems, including heating issues"},
+      {"french": "Entente avec les voisins du palier", "english": "Relations with neighbours on the same floor"},
+      {"french": "Bruits des autres appartements dans la chambre", "english": "Noise from other apartments in the bedroom"},
+      {"french": "Ambiance de la rue le soir et le week-end", "english": "Street atmosphere in the evening and on weekends"},
+      {"french": "Commerces du quotidien accessibles à pied", "english": "Everyday shops within walking distance"},
+      {"french": "Retour tardif depuis le centre sans voiture", "english": "Getting home late from downtown without a car"}
+    ]
+  },
+  {
+    "id": "EO2-M017",
+    "theme": "arrivee",
+    "title": "Un premier rendez-vous médical au Québec",
+    "prompt": "Je suis votre voisine au Québec. Vous venez d’arriver et vous n’avez pas encore de médecin de famille. Vous me demandez comment trouver un médecin et obtenir une consultation non urgente près de chez vous.",
+    "dialogue": {
+      "register": "vous",
+      "note": "Use vous with your Quebec neighbour. You need routine care now and a family doctor longer term. Ask how she found local help and booked, leaving personal eligibility and available appointments to official services and clinics.",
+      "opening": "Bonjour, j’aimerais consulter un médecin pour un suivi, sans urgence. Je ne sais pas par où commencer ici.",
+      "closing": "Merci, je vais vérifier les possibilités de rendez-vous et me renseigner sur l’inscription au guichet.",
+      "questions": [
+        {"topic": "Recherche d’un médecin", "question": "Sans médecin de famille, par où me conseillez-vous de commencer mes recherches ?", "answer": "À votre place, je commencerais par le site Rendez-vous santé Québec, c’est là que j’ai trouvé une consultation.", "follow_up_to": null},
+        {"topic": "Recherche d’un médecin", "question": "Comment avez-vous limité la recherche sur ce site aux cliniques du quartier ?", "answer": "J’ai entré mon code postal et choisi un petit rayon de recherche.", "follow_up_to": 1, "condition": "If a booking website is suggested without explaining local searches."},
+        {"topic": "Recherche d’un médecin", "question": "Quelle clinique du secteur avez-vous pu essayer personnellement ?", "answer": "Celle près du centre sportif, à côté de la pharmacie.", "follow_up_to": null},
+        {"topic": "Prise de rendez-vous", "question": "De quels renseignements avez-vous eu besoin pour réserver ?", "answer": "J’avais ma carte d’assurance maladie sous la main et j’ai indiqué le motif de la visite.", "follow_up_to": null},
+        {"topic": "Prise de rendez-vous", "question": "Combien de temps avez-vous attendu avant d’obtenir une consultation ?", "answer": "Pour mon suivi, j’ai trouvé une place trois jours plus tard.", "follow_up_to": null},
+        {"topic": "Prise de rendez-vous", "question": "Si je ne trouve aucune plage libre, qui pourrait m’orienter vers une autre solution ?", "answer": "J’essaierais le service téléphonique 811 pour demander une orientation.", "follow_up_to": null},
+        {"topic": "Suivi à long terme", "question": "Et pour trouver un médecin qui me suive régulièrement, quelle démarche avez-vous faite de votre côté ?", "answer": "Je me suis inscrite au Guichet d’accès à un médecin de famille.", "follow_up_to": null},
+        {"topic": "Suivi à long terme", "question": "Où puis-je vérifier si je remplis les conditions pour m’inscrire à ce guichet ?", "answer": "Vous trouverez les critères sur le site officiel du gouvernement du Québec.", "follow_up_to": 7, "condition": "If the registry is mentioned without an eligibility source."}
+      ]
+    },
+    "hints": [
+      {"french": "Recherche d’une consultation sans médecin de famille", "english": "Finding an appointment without a family doctor"},
+      {"french": "Recherche de cliniques proches sur le site", "english": "Finding nearby clinics on the website"},
+      {"french": "Clinique du secteur connue personnellement", "english": "Local clinic the neighbour has used"},
+      {"french": "Renseignements demandés pour réserver", "english": "Information requested for booking"},
+      {"french": "Délai vécu avant une consultation", "english": "Actual wait for an appointment"},
+      {"french": "Service d’orientation en l’absence de plage libre", "english": "Where to seek guidance if no slots are open"},
+      {"french": "Démarche pour un suivi médical régulier", "english": "Steps toward regular care with a family doctor"},
+      {"french": "Source des critères d’inscription au guichet", "english": "Where to check eligibility for the registry"}
+    ]
+  },
+  {
+    "id": "EO2-M018",
+    "theme": "loisirs-clubs-jeux",
+    "title": "Des sorties en groupe grâce à un site",
+    "prompt": "Je suis ton ami et j’utilise régulièrement un site de sorties en groupe. Tu voudrais rencontrer du monde en participant à des activités. Tu me demandes comment le site fonctionne avant de t’inscrire.",
+    "dialogue": {
+      "register": "tu",
+      "note": "Use tu with a friend who uses a group outing website. You are considering joining, not hosting. Distinguish account setup from signing up for one outing and membership costs from activity expenses.",
+      "opening": "Tes sorties en groupe ont l’air sympas. J’aimerais bien rencontrer des gens, mais je ne connais pas du tout ton site.",
+      "closing": "Merci, je vais regarder les prochaines balades et m’inscrire à celle qui me tente le plus.",
+      "questions": [
+        {"topic": "Découverte du site", "question": "Quel genre de sorties est-ce qu’on y trouve pour faire connaissance tranquillement ?", "answer": "Il y a des balades en petit comité et des soirées jeux.", "follow_up_to": null},
+        {"topic": "Découverte du site", "question": "Comment tu repères les balades près de chez toi ?", "answer": "Je choisis la rubrique marche et je filtre par quartier.", "follow_up_to": 1, "condition": "If walks are suggested without search instructions."},
+        {"topic": "Découverte du site", "question": "Est-ce qu’on peut consulter les annonces avant de créer un compte ?", "answer": "Oui, tu vois le programme, mais pas le point de rencontre exact.", "follow_up_to": null},
+        {"topic": "Découverte du site", "question": "Quelles informations faut-il donner pour ouvrir un compte ?", "answer": "Une adresse électronique, un pseudonyme et ta ville suffisent.", "follow_up_to": null},
+        {"topic": "Première participation", "question": "Quels frais faut-il prévoir entre l’accès au site et les sorties elles-mêmes ?", "answer": "L’accès est gratuit et chacun paie ses dépenses sur place.", "follow_up_to": null},
+        {"topic": "Première participation", "question": "Une fois que j’ai trouvé une sortie, comment obtenir une place ?", "answer": "Tu cliques sur « Participer » et la personne qui organise valide ta demande.", "follow_up_to": null},
+        {"topic": "Première participation", "question": "Comment je saurai que l’organisateur a accepté ma demande ?", "answer": "Tu recevras une notification dans ta messagerie sur le site.", "follow_up_to": 6, "condition": "If approval is needed but notification is unexplained."},
+        {"topic": "Première participation", "question": "Et si j’ai un empêchement, comment libérer ma place pour quelqu’un d’autre ?", "answer": "Tu peux te désinscrire depuis la fiche de la sortie.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Sorties propices aux nouvelles rencontres", "english": "Outings where it is easy to meet people"},
+      {"french": "Recherche de balades près de chez soi", "english": "Finding walks close to home"},
+      {"french": "Consultation des annonces sans compte", "english": "Viewing listings without an account"},
+      {"french": "Informations nécessaires à la création du compte", "english": "Information needed to set up an account"},
+      {"french": "Coût du site et dépenses liées aux sorties", "english": "Website fees and outing expenses"},
+      {"french": "Démarche pour obtenir une place à une sortie", "english": "How to get a place on an outing"},
+      {"french": "Confirmation de la demande par l’organisateur", "english": "Notification of the organizer’s approval"},
+      {"french": "Désinscription en cas d’empêchement", "english": "Withdrawing if unable to attend"}
+    ]
+  },
+  {
+    "id": "EO2-M019",
+    "theme": "sorties-spectacles",
+    "title": "Un dîner entre collègues",
+    "prompt": "Je travaille dans un restaurant proche de vos bureaux. Vous êtes chargé d’organiser un dîner entre collègues après une réunion. Vous m’interrogez pour voir si notre restaurant convient à votre équipe.",
+    "dialogue": {
+      "register": "vous",
+      "note": "Use vous with restaurant staff. The work meeting limits your group’s arrival and dining time. Check availability, dietary needs, billing and flexibility with numbers before committing; this is not a private celebration.",
+      "opening": "Bonjour, notre équipe cherche une table pour jeudi après la réunion. Nous aurons un peu plus d’une heure pour dîner.",
+      "closing": "Merci, je vais faire circuler la carte au bureau et vous rappeler avec l’effectif exact.",
+      "questions": [
+        {"topic": "Horaire du dîner", "question": "Auriez-vous une table pour huit jeudi à dix-neuf heures trente ?", "answer": "Oui, une table pour huit est encore libre à cette heure-là.", "follow_up_to": null},
+        {"topic": "Horaire du dîner", "question": "Si la réunion se prolonge, combien de temps gardez-vous la table ?", "answer": "On vous la garde un quart d’heure, sauf si vous nous téléphonez.", "follow_up_to": null},
+        {"topic": "Formule et règlement", "question": "Quelle formule nous permettrait de dîner en un peu plus d’une heure ?", "answer": "Notre formule express comprend un plat et un dessert, servis en cinquante minutes environ.", "follow_up_to": null},
+        {"topic": "Formule et règlement", "question": "Dans la formule express, quel plat conviendrait à mes deux collègues végétariens ?", "answer": "Ils pourront prendre le curry de pois chiches au lait de coco.", "follow_up_to": 3, "condition": "If an express menu is offered without a vegetarian choice."},
+        {"topic": "Formule et règlement", "question": "Pourriez-vous m’envoyer la carte pour que chacun choisisse son plat à l’avance ?", "answer": "Oui, je peux vous la transmettre par courriel dès ce soir.", "follow_up_to": null},
+        {"topic": "Formule et règlement", "question": "À quel prix proposez-vous cette formule, avec une boisson sans alcool ?", "answer": "Avec une boisson sans alcool, elle revient à vingt-huit dollars par personne.", "follow_up_to": null},
+        {"topic": "Formule et règlement", "question": "Est-ce que chacun pourra avoir une facture séparée pour sa note de frais ?", "answer": "Oui, nous pouvons préparer une facture détaillée par personne.", "follow_up_to": null},
+        {"topic": "Confirmation de l’effectif", "question": "Jusqu’à quand puis-je vous confirmer le nombre exact de participants ?", "answer": "Il nous faudra le nombre définitif mercredi avant midi.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Table pour huit jeudi à dix-neuf heures trente", "english": "Table for eight on Thursday at 7:30 p.m."},
+      {"french": "Délai de tolérance en cas de retard", "english": "How long the table is held if late"},
+      {"french": "Formule adaptée à un dîner d’un peu plus d’une heure", "english": "Meal option for just over an hour"},
+      {"french": "Plat végétarien dans la formule express", "english": "Vegetarian dish on the express menu"},
+      {"french": "Envoi de la carte pour choisir à l’avance", "english": "Getting the menu to choose in advance"},
+      {"french": "Prix de la formule avec boisson sans alcool", "english": "Set meal price with a soft drink"},
+      {"french": "Factures individuelles pour les notes de frais", "english": "Individual receipts for expense claims"},
+      {"french": "Date limite de confirmation du nombre de convives", "english": "Deadline for confirming the final headcount"}
+    ]
+  },
+  {
+    "id": "EO2-M020",
+    "theme": "logement",
+    "title": "Des travaux dans la salle de bains",
+    "prompt": "Je représente une entreprise de rénovation. Vous envisagez de remplacer la baignoire de votre logement par une douche. Vous me demandez quelles prestations nous proposons, combien de temps dureraient les travaux et quelles garanties sont prévues.",
+    "dialogue": {
+      "register": "vous",
+      "note": "Use vous with a renovation contractor. Your proposed conversion is clear, but feasibility, timing and cost depend on inspection. Distinguish included work, disruption and contractual remedies before ordering anything.",
+      "opening": "Bonjour, j’aimerais remplacer ma baignoire par une douche et comprendre ce qu’impliquerait le chantier.",
+      "closing": "Merci, je vais commencer par la visite technique et attendre le devis écrit avant de décider.",
+      "questions": [
+        {"topic": "Étude du projet", "question": "Prenez-vous en charge toute la transformation, de la dépose de la baignoire à la pose de la douche ?", "answer": "Oui, nos équipes assurent la dépose, la plomberie, l’étanchéité et l’installation.", "follow_up_to": null},
+        {"topic": "Étude du projet", "question": "Que faut-il vérifier sur place avant de choisir le modèle de douche ?", "answer": "Il faut contrôler les dimensions et la position de l’évacuation.", "follow_up_to": null},
+        {"topic": "Étude du projet", "question": "Comment se passe la première visite pour établir le devis ?", "answer": "Un technicien prend les mesures sur rendez-vous et vous envoie un devis détaillé sans frais.", "follow_up_to": null},
+        {"topic": "Déroulement du chantier", "question": "Après acceptation du devis, sous quel délai pourriez-vous commencer ?", "answer": "En ce moment, il faut compter environ trois semaines.", "follow_up_to": null},
+        {"topic": "Déroulement du chantier", "question": "Combien de jours dure habituellement ce genre de chantier ?", "answer": "Environ quatre jours ouvrables si la plomberie est en bon état.", "follow_up_to": null},
+        {"topic": "Déroulement du chantier", "question": "Pendant ces quatre jours, combien de temps l’eau sera-t-elle coupée dans le reste du logement ?", "answer": "En général, deux heures le premier jour pour isoler les conduites.", "follow_up_to": 5, "condition": "If a four-day job is estimated without details of water shutoffs."},
+        {"topic": "Garantie et intervention", "question": "Quelle garantie écrite proposez-vous sur la pose de la douche ?", "answer": "Notre contrat couvre les défauts de pose pendant deux ans.", "follow_up_to": null},
+        {"topic": "Garantie et intervention", "question": "En cas de fuite liée à la pose, comment faire jouer cette garantie ?", "answer": "Notre service après-vente organise une intervention sans frais sur présentation de votre facture.", "follow_up_to": 7, "condition": "If installation faults are covered but claim steps are unclear."}
+      ]
+    },
+    "hints": [
+      {"french": "Étendue des prestations, de la dépose à la pose", "english": "Scope of services from removal to installation"},
+      {"french": "Vérifications sur place avant le choix de la douche", "english": "On-site checks before choosing a shower"},
+      {"french": "Déroulement de la visite pour le devis", "english": "What happens at the estimate visit"},
+      {"french": "Délai avant le début des travaux", "english": "Wait before work can start"},
+      {"french": "Durée habituelle du chantier", "english": "Typical length of the job"},
+      {"french": "Durée de la coupure d’eau ailleurs dans le logement", "english": "Length of water shutoff elsewhere in the home"},
+      {"french": "Durée et portée de la garantie sur la pose", "english": "Length and scope of the installation warranty"},
+      {"french": "Démarche sous garantie en cas de fuite liée à la pose", "english": "Making a warranty claim for an installation-related leak"}
+    ]
+  },
+  {
+    "id": "EO2-M021",
+    "theme": "travail",
+    "title": "Au quotidien dans une entreprise étrangère",
+    "prompt": "Je suis ton ami et je travaille dans une entreprise à l’étranger. Tu aimerais savoir comment on y travaille. Tu m’interroges sur ma formation, mes tâches et mes rapports avec les autres salariés.",
+    "dialogue": {
+      "register": "tu",
+      "note": "Use tu with a friend employed abroad. Discover one workplace through their own role, training and relationships. Find out what the job is before probing its challenges; this is not a recruitment interview.",
+      "opening": "Depuis que tu travailles à l’étranger, je me demande à quoi ressemblent tes journées dans cette entreprise.",
+      "closing": "Merci, je comprends mieux comment tu as trouvé ta place dans cette équipe.",
+      "questions": [
+        {"topic": "Poste et apprentissage", "question": "Quel poste occupes-tu exactement dans l’entreprise ?", "answer": "Je suis responsable des expéditions dans une fabrique de vélos.", "follow_up_to": null},
+        {"topic": "Poste et apprentissage", "question": "Quelle formation avais-tu suivie avant de travailler dans les expéditions ?", "answer": "J’avais fait deux ans d’études en logistique.", "follow_up_to": 1, "condition": "If the friend handles shipping but has not mentioned qualifications."},
+        {"topic": "Poste et apprentissage", "question": "À ton arrivée, comment t’a-t-on appris les méthodes de l’entreprise ?", "answer": "Une collègue m’a accompagné pendant mes deux premières semaines.", "follow_up_to": null},
+        {"topic": "Responsabilités quotidiennes", "question": "Par quoi commences-tu une journée ordinaire ?", "answer": "Je vérifie les commandes à envoyer et je répartis les colis par destination.", "follow_up_to": null},
+        {"topic": "Responsabilités quotidiennes", "question": "Quelle partie du travail demande le plus d’attention ?", "answer": "Coordonner les départs quand un transporteur prend du retard.", "follow_up_to": null},
+        {"topic": "Responsabilités quotidiennes", "question": "Quand un camion arrive en retard, comment réorganises-tu les départs ?", "answer": "Je donne la priorité aux commandes urgentes et je réserve un autre camion au besoin.", "follow_up_to": 5, "condition": "If carrier delays are a problem but the response is unclear."},
+        {"topic": "Relations de travail", "question": "Comment ça se passe entre les équipes de l’atelier et des expéditions ?", "answer": "On se parle tous les matins et on s’entraide quand les commandes s’accumulent.", "follow_up_to": null},
+        {"topic": "Relations de travail", "question": "Et avec ta direction, est-ce que tu te sens libre de proposer des changements ?", "answer": "Oui, ma responsable m’a même laissé revoir le classement des colis.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Poste occupé dans l’entreprise", "english": "Position held in the company"},
+      {"french": "Formation préalable au travail dans les expéditions", "english": "Training before working in shipping"},
+      {"french": "Apprentissage des méthodes à l’arrivée", "english": "Learning company procedures on arrival"},
+      {"french": "Premières tâches de la journée", "english": "First tasks of the day"},
+      {"french": "Tâche qui demande le plus de vigilance", "english": "Task requiring the most care"},
+      {"french": "Réorganisation des départs en cas de retard", "english": "Rescheduling departures when a truck is late"},
+      {"french": "Collaboration entre l’atelier et les expéditions", "english": "Cooperation between production and shipping"},
+      {"french": "Liberté de proposer des changements à la direction", "english": "Freedom to suggest changes to management"}
+    ]
+  },
+  {
+    "id": "EO2-M022",
+    "theme": "voyages",
+    "title": "Consulter un médecin pendant un voyage",
+    "prompt": "Je suis ton amie francophone et je vis au Canada. Tu viens bientôt dans mon pays. Tu me demandes comment consulter un médecin pendant ton séjour et comment obtenir de l’aide en cas d’urgence.",
+    "dialogue": {
+      "register": "tu",
+      "note": "Use tu with a French-speaking friend in Canada. Prepare for a visit, not a move. Distinguish routine consultations from emergency help. Your friend can describe local options, but the clinic and your insurer confirm charges and coverage.",
+      "opening": "Avant de venir te voir, j’aimerais savoir vers qui me tourner si j’ai besoin de soins sur place.",
+      "closing": "Merci, je retiens le numéro d’urgence et je vais vérifier les conditions de mon assurance voyage.",
+      "questions": [
+        {"topic": "Consultation pendant le séjour", "question": "Pour un souci qui peut attendre, où me conseillerais-tu de consulter près de chez toi ?", "answer": "J’appellerais d’abord la clinique près de la gare.", "follow_up_to": null},
+        {"topic": "Consultation pendant le séjour", "question": "Comment vérifier si cette clinique reçoit les voyageurs de passage ?", "answer": "Son secrétariat pourra te le confirmer au téléphone.", "follow_up_to": 1, "condition": "If a clinic is suggested without confirming access for travellers."},
+        {"topic": "Consultation pendant le séjour", "question": "Pour avoir un rendez-vous chez toi, tu t’y prends combien de temps à l’avance ?", "answer": "Personnellement, je réserve souvent deux ou trois jours avant.", "follow_up_to": null},
+        {"topic": "Consultation pendant le séjour", "question": "Quels documents me conseillerais-tu d’emporter pour une consultation ?", "answer": "Je prendrais mon passeport et mon attestation d’assurance voyage.", "follow_up_to": null},
+        {"topic": "Consultation pendant le séjour", "question": "À qui demander si je dois avancer les frais médicaux ?", "answer": "La clinique et ton assureur pourront te préciser les modalités de paiement.", "follow_up_to": null},
+        {"topic": "Aide en cas d’urgence", "question": "En cas de danger immédiat, quel numéro faut-il appeler au Canada pour avoir une ambulance ?", "answer": "Il faut appeler le 911 tout de suite.", "follow_up_to": null},
+        {"topic": "Aide en cas d’urgence", "question": "Si je dois appeler le 911, quelles indications de lieu dois-je pouvoir donner ?", "answer": "L’adresse exacte ou, dehors, le croisement et un point de repère proche.", "follow_up_to": 6, "condition": "If 911 is named without explaining how to give a location."},
+        {"topic": "Aide en cas d’urgence", "question": "Comment repérer à l’avance l’hôpital le plus proche qui dispose d’un service d’urgence ?", "answer": "Je consulterais le répertoire officiel des établissements de santé de la province.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Lieu de consultation pour un problème non urgent", "english": "Where to seek non-urgent care"},
+      {"french": "Accueil des voyageurs par la clinique", "english": "Whether the clinic sees visitors"},
+      {"french": "Délai habituel pour obtenir un rendez-vous", "english": "Typical lead time for an appointment"},
+      {"french": "Documents utiles pour une consultation", "english": "Useful documents for a consultation"},
+      {"french": "Vérification de l’avance des frais médicaux", "english": "Checking whether medical fees are payable upfront"},
+      {"french": "Numéro pour demander une ambulance en urgence", "english": "Emergency number for an ambulance"},
+      {"french": "Indications de lieu à donner au 911", "english": "Location details to give a 911 operator"},
+      {"french": "Repérage d’un hôpital avec service d’urgence", "english": "Finding a hospital with an emergency department"}
+    ]
+  },
+  {
+    "id": "EO2-M023",
+    "theme": "voyages",
+    "title": "Un séjour en français avec mes enfants",
+    "prompt": "Je suis votre professeur de français. Vous voulez partir en famille dans une ville francophone pour pratiquer la langue avec vos enfants. Vous me demandez conseil pour choisir une destination et préparer le séjour.",
+    "dialogue": {
+      "register": "vous",
+      "note": "Use vous with your French teacher. You are travelling with your children, not looking for a host family. Choose a city around family interests and beginner needs, then seek learning ideas rather than booking guarantees.",
+      "opening": "J’aimerais profiter de nos vacances en famille pour parler français avec mes enfants. Ils débutent et ils adorent les histoires.",
+      "closing": "Merci, on va préparer de petits dialogues avant le départ et tenir notre carnet tous ensemble.",
+      "questions": [
+        {"topic": "Destination en famille", "question": "Quelle ville francophone nous conseilleriez-vous pour une première semaine d’immersion avec des enfants ?", "answer": "Je vous suggère Québec, où vous trouverez beaucoup d’activités familiales en français.", "follow_up_to": null},
+        {"topic": "Destination en famille", "question": "À Québec, quel secteur serait pratique pour faire des visites courtes à pied avec eux ?", "answer": "Le Vieux-Québec permet de relier plusieurs sites proches en faisant des pauses.", "follow_up_to": 1, "condition": "If Quebec City is suggested without a suitable area."},
+        {"topic": "Destination en famille", "question": "À quelle période de l’année les promenades seraient-elles agréables sans qu’il fasse trop chaud ?", "answer": "Je privilégierais le début de septembre, souvent assez doux.", "follow_up_to": null},
+        {"topic": "Activités en français", "question": "Quelle sortie autour des histoires conviendrait à de jeunes débutants ?", "answer": "Une heure du conte en bibliothèque avec des albums illustrés.", "follow_up_to": null},
+        {"topic": "Activités en français", "question": "Comment aider les enfants à suivre le conte s’ils ne comprennent pas tous les mots ?", "answer": "Vous pourriez regarder les images avec eux et les inviter à deviner la suite.", "follow_up_to": 4, "condition": "If storytelling is recommended without comprehension tips."},
+        {"topic": "Activités en français", "question": "Dans quelles situations pourraient-ils oser parler à des gens sur place ?", "answer": "Ils pourraient commander une collation dans un café ou demander un plan au musée.", "follow_up_to": null},
+        {"topic": "Préparation et suivi", "question": "Quels petits dialogues pourrions-nous répéter en famille avant de partir ?", "answer": "Vous pourriez vous entraîner à commander au comptoir et à demander votre chemin.", "follow_up_to": null},
+        {"topic": "Préparation et suivi", "question": "Comment garder une trace de leurs progrès pendant la semaine ?", "answer": "Un carnet commun serait idéal pour noter chaque jour une phrase que chacun a réussi à dire.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Ville francophone pour une semaine d’immersion en famille", "english": "French-speaking city for a week of family immersion"},
+      {"french": "Secteur de Québec pour de courtes visites à pied", "english": "Area of Quebec City for short visits on foot"},
+      {"french": "Saison propice aux promenades sans forte chaleur", "english": "Season for walks without intense heat"},
+      {"french": "Sortie autour des histoires pour jeunes débutants", "english": "Story-based outing for young beginners"},
+      {"french": "Aide à la compréhension du conte", "english": "Helping children follow the story"},
+      {"french": "Occasions de parler aux gens sur place", "english": "Opportunities to speak to people locally"},
+      {"french": "Dialogues à répéter avant le départ", "english": "Dialogues to rehearse before leaving"},
+      {"french": "Suivi des progrès pendant le séjour", "english": "Tracking progress during the stay"}
+    ]
+  },
+  {
+    "id": "EO2-M024",
+    "theme": "sorties-spectacles",
+    "title": "Les astuces d’un ami après une journée au parc",
+    "prompt": "Je suis ton ami. Je viens de passer une journée au parc d’attractions de la région. Tu veux y aller à ton tour et tu me demandes ce que tu devrais privilégier ou éviter pendant ta visite.",
+    "dialogue": {
+      "register": "tu",
+      "note": "Use tu with a friend who visited the amusement park. You want first-hand recommendations, not official times or prices. Compare preferences, queues and actual spending before deciding how to spend your day.",
+      "opening": "J’ai vu tes photos du parc ! Avant d’y aller, j’aimerais bien savoir ce qui valait vraiment le détour.",
+      "closing": "Merci pour tes astuces, je vais arriver tôt et garder du temps pour la rivière.",
+      "questions": [
+        {"topic": "Manèges à privilégier", "question": "Quelle attraction t’a le plus marqué pendant ta journée ?", "answer": "La descente de la rivière en bouée, sans hésiter.", "follow_up_to": null},
+        {"topic": "Manèges à privilégier", "question": "Qu’est-ce qui t’a tellement plu dans cette descente en bouée ?", "answer": "Les virages inattendus et les éclats de rire quand on s’est fait arroser.", "follow_up_to": 1, "condition": "If the river ride is singled out without a reason."},
+        {"topic": "Manèges à privilégier", "question": "Moi qui ai le vertige, quel manège tu me déconseillerais ?", "answer": "La tour de chute libre, on y reste suspendu tout en haut.", "follow_up_to": null},
+        {"topic": "Temps sur place", "question": "À quelle heure es-tu arrivé par rapport à l’ouverture ?", "answer": "J’étais devant les grilles vingt minutes avant l’ouverture.", "follow_up_to": null},
+        {"topic": "Temps sur place", "question": "À quel moment as-tu rencontré les plus longues files d’attente ?", "answer": "Juste après le déjeuner, surtout devant les manèges aquatiques.", "follow_up_to": null},
+        {"topic": "Temps sur place", "question": "Comment as-tu profité de ce moment sans trop attendre ?", "answer": "J’en ai profité pour voir un spectacle de magie sous le chapiteau.", "follow_up_to": 5, "condition": "If a busy period is identified without a way around it."},
+        {"topic": "Dépenses", "question": "Combien as-tu payé ton billet d’entrée ?", "answer": "J’ai payé quarante dollars en l’achetant en ligne.", "follow_up_to": null},
+        {"topic": "Dépenses", "question": "En dehors du billet, quelles dépenses as-tu faites sur place ?", "answer": "J’ai dépensé quinze dollars pour le repas et cinq pour un casier.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Attraction la plus marquante de la journée", "english": "Most memorable attraction of the day"},
+      {"french": "Attrait de la descente en bouée", "english": "Appeal of the river tube ride"},
+      {"french": "Manège à éviter en cas de vertige", "english": "Ride to avoid if afraid of heights"},
+      {"french": "Heure d’arrivée par rapport à l’ouverture", "english": "Arrival time relative to opening"},
+      {"french": "Période où les files étaient les plus longues", "english": "When queues were longest"},
+      {"french": "Façon d’éviter l’attente aux heures chargées", "english": "How to avoid waiting at peak times"},
+      {"french": "Prix payé pour le billet d’entrée", "english": "Amount paid for admission"},
+      {"french": "Autres dépenses faites dans le parc", "english": "Other expenses inside the park"}
+    ]
+  },
+  {
+    "id": "EO2-M025",
+    "theme": "culture-medias",
+    "title": "La musique de mon ami",
+    "prompt": "Je suis ton ami et je fais de la musique en amateur. Tu aimerais mieux connaître cette passion. Tu m’interroges sur mon instrument, les occasions que j’ai de jouer en public et mes goûts musicaux.",
+    "dialogue": {
+      "register": "tu",
+      "note": "Use tu with an amateur musician friend. Start with their instrument and how they learned. Establish whether they perform before exploring concerts, then compare listening and playing preferences. You are not applying for lessons.",
+      "opening": "On parle souvent de musique, mais je connais mal ta vie de musicien. Raconte-moi un peu !",
+      "closing": "Merci, je ne te savais pas aussi passionné de jazz. Ça me donne envie d’entendre ton trio !",
+      "questions": [
+        {"topic": "Instrument et pratique", "question": "De quel instrument joues-tu en ce moment ?", "answer": "Je joue du saxophone alto.", "follow_up_to": null},
+        {"topic": "Instrument et pratique", "question": "Qu’est-ce qui t’a attiré dans le son du saxophone ?", "answer": "J’aime son timbre chaud, presque aussi expressif qu’une voix.", "follow_up_to": 1, "condition": "If a saxophone is named without explaining its appeal."},
+        {"topic": "Instrument et pratique", "question": "Comment tu as appris à en jouer, avec un professeur ou en autodidacte ?", "answer": "J’ai commencé seul, puis j’ai pris des cours le soir.", "follow_up_to": null},
+        {"topic": "Instrument et pratique", "question": "Tu arrives à t’entraîner à quel rythme en dehors du travail ?", "answer": "Je joue une demi-heure trois soirs par semaine.", "follow_up_to": null},
+        {"topic": "Devant le public", "question": "Est-ce que tu as déjà eu l’occasion de donner des concerts ?", "answer": "Oui, je joue parfois avec un trio dans les cafés.", "follow_up_to": null},
+        {"topic": "Devant le public", "question": "Avec le trio, comment vous choisissez les morceaux à jouer dans les cafés ?", "answer": "Chacun propose un morceau et on essaie les trois en répétition.", "follow_up_to": 5, "condition": "If a café trio is mentioned without explaining repertoire choices."},
+        {"topic": "Goûts musicaux", "question": "Le style que tu préfères écouter, c’est aussi celui que tu aimes jouer ?", "answer": "Pas vraiment, j’écoute surtout du rock, mais j’adore jouer du jazz.", "follow_up_to": null},
+        {"topic": "Goûts musicaux", "question": "Quel morceau de jazz te fait particulièrement plaisir à jouer ?", "answer": "J’adore reprendre un blues instrumental que notre pianiste a composé.", "follow_up_to": 7, "condition": "If jazz is a favourite to play but no piece is named."}
+      ]
+    },
+    "hints": [
+      {"french": "Instrument joué actuellement", "english": "Instrument currently played"},
+      {"french": "Attrait du son du saxophone", "english": "Appeal of the saxophone’s sound"},
+      {"french": "Apprentissage avec un professeur ou en autodidacte", "english": "Learning with a teacher or independently"},
+      {"french": "Fréquence et durée des répétitions hors travail", "english": "Practice frequency and duration outside work"},
+      {"french": "Occasions de jouer en concert", "english": "Opportunities to play concerts"},
+      {"french": "Choix des morceaux pour les concerts du trio", "english": "Choosing pieces for the trio’s performances"},
+      {"french": "Styles préférés à écouter et à jouer", "english": "Favourite styles to listen to and play"},
+      {"french": "Morceau de jazz préféré à jouer", "english": "Favourite jazz piece to play"}
+    ]
+  },
+  {
+    "id": "EO2-M026",
+    "theme": "vie-quartier",
+    "title": "Mes premières ventes en ligne",
+    "prompt": "Je suis ton amie et je revends régulièrement des objets sur Internet. Tu veux faire de la place chez toi en vendant tes propres affaires. Tu me demandes comment choisir un site et réussir tes premières ventes.",
+    "dialogue": {
+      "register": "tu",
+      "note": "Use tu with an experienced seller friend. You are selling your own things, not buying hers. Match the sales channel to the objects, work through an example listing and ask about practical payment and handover precautions.",
+      "opening": "J’ai fait du tri chez moi et je ne sais pas par où commencer pour vendre mes affaires sur Internet.",
+      "closing": "Merci, je vais commencer par photographier la lampe et comparer les annonces du quartier.",
+      "questions": [
+        {"topic": "Objets et plateformes", "question": "Entre une lampe, des livres et des vêtements, qu’est-ce qui se revend facilement d’après toi ?", "answer": "Chez moi, les petites lampes en bon état partent vite.", "follow_up_to": null},
+        {"topic": "Objets et plateformes", "question": "Pour une lampe, tu choisirais un site de petites annonces locales ou une plateforme spécialisée ?", "answer": "Je choisirais un site local pour éviter l’envoi d’un objet fragile.", "follow_up_to": 1, "condition": "If lamps sell readily but no platform is recommended."},
+        {"topic": "Objets et plateformes", "question": "Sur le site local que tu utilises, quels frais dois-tu payer pour vendre ?", "answer": "Je ne paie rien pour une annonce simple, seulement si je veux la mettre en avant.", "follow_up_to": null},
+        {"topic": "Annonce efficace", "question": "Comment fixer un prix raisonnable pour ma lampe d’occasion ?", "answer": "Je comparerais les annonces de modèles semblables en tenant compte de l’état de ta lampe.", "follow_up_to": null},
+        {"topic": "Annonce efficace", "question": "Quels détails faire apparaître sur les photos pour rassurer les acheteurs ?", "answer": "On devrait voir la lampe allumée, son interrupteur et les éventuelles marques d’usure.", "follow_up_to": null},
+        {"topic": "Annonce efficace", "question": "En dehors de ce qu’on voit sur les photos, que faut-il préciser dans le texte ?", "answer": "Je préciserais les dimensions, le type d’ampoule et le quartier où la récupérer.", "follow_up_to": null},
+        {"topic": "Remise et paiement", "question": "Où donnes-tu rendez-vous aux acheteurs pour remettre un petit objet en main propre ?", "answer": "Je choisis un endroit public fréquenté en pleine journée.", "follow_up_to": null},
+        {"topic": "Remise et paiement", "question": "Comment t’assures-tu d’avoir reçu le paiement avant de laisser partir l’objet ?", "answer": "Pour une remise en main propre, je vérifie les espèces sur place.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Facilité de revente des lampes, livres et vêtements", "english": "Ease of reselling lamps, books and clothes"},
+      {"french": "Site local ou plateforme spécialisée pour une lampe", "english": "Local or specialist site for a lamp"},
+      {"french": "Frais de vente sur le site local", "english": "Selling fees on the local site"},
+      {"french": "Estimation du prix d’une lampe d’occasion", "english": "Pricing a second-hand lamp"},
+      {"french": "Détails à montrer sur les photos", "english": "Details to show in photos"},
+      {"french": "Informations écrites en complément des photos", "english": "Written details to supplement the photos"},
+      {"french": "Lieu de remise en main propre d’un petit objet", "english": "Meeting place for handing over a small item"},
+      {"french": "Vérification du paiement avant la remise", "english": "Checking payment before handover"}
+    ]
+  },
+  {
+    "id": "EO2-M027",
+    "theme": "vie-quartier",
+    "title": "Des vêtements d’enfant de seconde main",
+    "prompt": "Je suis votre collègue et je vends des vêtements que mes enfants ne portent plus. Vous aimeriez en acheter pour votre enfant. Vous me posez des questions pour voir si certaines pièces lui conviendraient.",
+    "dialogue": {
+      "register": "vous",
+      "note": "Use vous with a colleague selling their children’s used clothing. You need items that fit your child, not the whole collection. Check sizes, condition and price for the same pieces before arranging an inspection at work.",
+      "opening": "Vous m’avez dit que vous vendiez des vêtements d’enfant. Je cherche quelques affaires pour la rentrée de ma fille.",
+      "closing": "Merci, je vais comparer les mesures avec ses vêtements et regarder les deux pièces demain.",
+      "questions": [
+        {"topic": "Taille et coupe", "question": "Qu’est-ce qu’il vous reste en taille huit ans ?", "answer": "Un jean bleu et une veste imperméable jaune.", "follow_up_to": null},
+        {"topic": "Taille et coupe", "question": "Le jean a-t-il une taille réglable pour un enfant assez mince ?", "answer": "Oui, il y a deux élastiques à boutons à l’intérieur.", "follow_up_to": 1, "condition": "If jeans are available without waistband details."},
+        {"topic": "Taille et coupe", "question": "Pour la veste, quelle est la longueur des manches depuis l’épaule ?", "answer": "Elles mesurent quarante-cinq centimètres.", "follow_up_to": 1, "condition": "If a jacket is available without sleeve measurements."},
+        {"topic": "État et prix", "question": "Dans quel état sont les genoux du jean et les poignets de la veste ?", "answer": "Les genoux sont un peu délavés, mais les poignets sont impeccables.", "follow_up_to": null},
+        {"topic": "État et prix", "question": "Est-ce que la veste protège encore bien de la pluie ?", "answer": "Oui, mon fils l’a portée sous une grosse averse sans être mouillé.", "follow_up_to": null},
+        {"topic": "État et prix", "question": "Combien demandez-vous pour chaque pièce ?", "answer": "Huit dollars pour le jean et quinze pour la veste.", "follow_up_to": null},
+        {"topic": "État et prix", "question": "Si je prends les deux, quel prix pourriez-vous me faire ?", "answer": "Je pourrais vous laisser l’ensemble pour vingt dollars.", "follow_up_to": 6, "condition": "If separate prices are given without a bundle offer."},
+        {"topic": "Examen avant achat", "question": "Quand pourriez-vous les apporter au bureau pour que je les voie avant de me décider ?", "answer": "Demain, je les aurai avec moi à la pause de midi.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Vêtements encore disponibles en huit ans", "english": "Clothing still available in size eight"},
+      {"french": "Réglage de la taille du jean", "english": "Adjustable waistband on the jeans"},
+      {"french": "Longueur des manches de la veste depuis l’épaule", "english": "Jacket sleeve length from the shoulder"},
+      {"french": "Usure aux genoux du jean et aux poignets de la veste", "english": "Wear at the knees of the jeans and the jacket cuffs"},
+      {"french": "Imperméabilité actuelle de la veste", "english": "Whether the jacket still keeps rain out"},
+      {"french": "Prix de chaque vêtement", "english": "Price of each garment"},
+      {"french": "Prix proposé pour les deux vêtements ensemble", "english": "Offer for both garments together"},
+      {"french": "Moment pour voir les vêtements au bureau avant achat", "english": "When to inspect the clothes at work before buying"}
+    ]
+  },
+  {
+    "id": "EO2-M028",
+    "theme": "arts-loisirs",
+    "title": "Les cours de cuisine de mon voisin",
+    "prompt": "Je suis votre voisin et je donne des cours de cuisine. Vous souhaitez apprendre à préparer des plats pour vos repas de semaine. Vous m’interrogez sur le contenu de mes cours et les conditions pour y participer.",
+    "dialogue": {
+      "register": "vous",
+      "note": "Use vous with a neighbour who teaches cooking. You can ask directly about upcoming sessions, hands-on work, supplies and payment. Establish a beginner option and its booking terms before asking about a missed paid lesson.",
+      "opening": "Bonjour, je voudrais varier mes repas de semaine, mais je débute en cuisine. Vos cours m’intéressent.",
+      "closing": "Merci, je vais vérifier que mon samedi est libre avant de vous régler la séance.",
+      "questions": [
+        {"topic": "Apprentissage en cuisine", "question": "Quel cours me conseilleriez-vous pour apprendre des recettes rapides sans expérience ?", "answer": "Mon atelier « Prêt en trente minutes » est ouvert aux débutants.", "follow_up_to": null},
+        {"topic": "Apprentissage en cuisine", "question": "Au prochain atelier « Prêt en trente minutes », quels plats allez-vous préparer ?", "answer": "Un sauté de légumes et des galettes de lentilles.", "follow_up_to": 1, "condition": "If the quick workshop is recommended without naming dishes."},
+        {"topic": "Apprentissage en cuisine", "question": "Est-ce qu’on cuisine chacun de son côté ou est-ce qu’on suit une démonstration ?", "answer": "Je montre les gestes, puis chacun prépare sa portion.", "follow_up_to": null},
+        {"topic": "Prochaine séance", "question": "À quelle date aura lieu la prochaine séance où il reste de la place ?", "answer": "Il me reste trois places samedi prochain, de dix à douze heures.", "follow_up_to": null},
+        {"topic": "Prochaine séance", "question": "Où donnez-vous le cours, chez vous ou dans une cuisine collective ?", "answer": "Dans la cuisine collective du centre de quartier.", "follow_up_to": null},
+        {"topic": "Prochaine séance", "question": "Combien coûte la séance et que fournissez-vous pour ce prix ?", "answer": "Pour trente dollars, je fournis les ingrédients et tout le matériel.", "follow_up_to": null},
+        {"topic": "Inscription et report", "question": "Que dois-je faire pour réserver une place samedi ?", "answer": "Il me faut votre nom et le règlement de la séance à l’avance par virement.", "follow_up_to": null},
+        {"topic": "Inscription et report", "question": "En cas d’empêchement, combien de temps à l’avance faut-il vous prévenir pour reporter une séance déjà payée ?", "answer": "Si vous me prévenez au moins deux jours avant, je reporte votre paiement sur la séance suivante.", "follow_up_to": 7, "condition": "If payment is upfront and rescheduling terms are missing."}
+      ]
+    },
+    "hints": [
+      {"french": "Cours de recettes rapides pour débutants", "english": "Quick-recipe class for beginners"},
+      {"french": "Plats du prochain atelier de cuisine rapide", "english": "Dishes in the next quick-cooking workshop"},
+      {"french": "Pratique individuelle ou démonstration", "english": "Individual practice or demonstration"},
+      {"french": "Date de la prochaine séance avec places libres", "english": "Date of the next session with openings"},
+      {"french": "Lieu du cours, domicile ou cuisine collective", "english": "Class location, home or community kitchen"},
+      {"french": "Prix de la séance et fournitures incluses", "english": "Session fee and included supplies"},
+      {"french": "Réservation d’une place pour samedi", "english": "Booking a spot for Saturday"},
+      {"french": "Préavis pour reporter une séance déjà payée", "english": "Notice required to reschedule a prepaid session"}
+    ]
+  },
+  {
+    "id": "EO2-M029",
+    "theme": "voyages",
+    "title": "Une première croisière",
+    "prompt": "Je suis ton amie et je rentre de croisière. Tu envisages de faire un voyage semblable. Tu me demandes de te raconter mon séjour pour savoir si cette formule te conviendrait.",
+    "dialogue": {
+      "register": "tu",
+      "note": "Use tu with a friend back from a cruise. Find out where she went and how much time she spent ashore. Weigh her actual experience and personal costs, not today’s offers from the cruise line.",
+      "opening": "Tes photos de croisière m’ont donné envie d’essayer. J’aimerais savoir ce que tu as vraiment pensé de cette façon de voyager.",
+      "closing": "Merci, je vais comparer les itinéraires en regardant de près la durée des escales et les suppléments.",
+      "questions": [
+        {"topic": "Itinéraire en mer", "question": "De quel port es-tu partie et quel itinéraire avez-vous suivi ?", "answer": "On est partis de Seattle pour longer la côte de l’Alaska, puis on est revenus à Seattle.", "follow_up_to": null},
+        {"topic": "Itinéraire en mer", "question": "Combien de jours as-tu passés en voyage, escales comprises ?", "answer": "Huit jours en tout, avec quatre escales.", "follow_up_to": null},
+        {"topic": "Itinéraire en mer", "question": "Parmi ces quatre escales, laquelle t’a laissé le meilleur souvenir ?", "answer": "Celle de Juneau, pour ses montagnes qui plongent dans la mer.", "follow_up_to": 2, "condition": "If four stops are mentioned without a favourite."},
+        {"topic": "Itinéraire en mer", "question": "À Juneau, tu as eu assez de temps pour explorer la ville à ton rythme ?", "answer": "Oui, on a eu sept heures à terre, largement assez pour visiter le centre.", "follow_up_to": 3, "condition": "If Juneau stands out but time ashore is unclear."},
+        {"topic": "Vie à bord", "question": "Comment as-tu trouvé ta cabine, surtout pour dormir ?", "answer": "Le lit était confortable, mais le bruit des moteurs me réveillait parfois.", "follow_up_to": null},
+        {"topic": "Vie à bord", "question": "Qu’est-ce que tu faisais les jours où le bateau restait en mer ?", "answer": "J’assistais aux conférences sur la faune et je guettais les baleines sur le pont.", "follow_up_to": null},
+        {"topic": "Budget personnel", "question": "Combien as-tu payé par personne pour la croisière de base ?", "answer": "Mille cent dollars américains par personne en cabine double, repas compris.", "follow_up_to": null},
+        {"topic": "Budget personnel", "question": "Et en plus de ce prix, combien as-tu dépensé sur le bateau et pendant les escales ?", "answer": "J’ai dépensé cent dollars américains à bord et deux cents en excursions.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Port de départ et trajet de la croisière", "english": "Departure port and cruise route"},
+      {"french": "Durée du voyage, escales comprises", "english": "Trip length including stops"},
+      {"french": "Escale préférée parmi les quatre", "english": "Favourite of the four port stops"},
+      {"french": "Temps disponible pour explorer Juneau librement", "english": "Time available to explore Juneau independently"},
+      {"french": "Confort de la cabine pour dormir", "english": "Cabin comfort for sleeping"},
+      {"french": "Occupations pendant les journées en mer", "english": "Activities on days at sea"},
+      {"french": "Prix de base de la croisière par personne", "english": "Base cruise fare per person"},
+      {"french": "Dépenses supplémentaires à bord et aux escales", "english": "Extra spending aboard and at port stops"}
+    ]
+  },
+  {
+    "id": "EO2-M030",
+    "theme": "logement",
+    "title": "La maison que vend mon ami",
+    "prompt": "Je suis ton ami et je mets ma maison en vente. Tu cherches à devenir propriétaire et cette maison pourrait te convenir. Tu m’interroges avant de décider si tu vas la visiter en vue d’un achat.",
+    "dialogue": {
+      "register": "tu",
+      "note": "Use tu with your friend, the homeowner. You are a prospective buyer, not a tenant. Explore space, repairs, asking price and recurring costs; arrange an initial visit without treating a friendly account as a professional inspection.",
+      "opening": "Ta maison pourrait bien correspondre à ce que je cherche. J’aimerais avoir quelques précisions avant de venir la voir.",
+      "closing": "Merci, je passerai samedi pour voir les pièces et regarder les factures avec toi.",
+      "questions": [
+        {"topic": "Espaces de vie", "question": "Quelle surface habitable fait la maison, sans compter le garage éventuel ?", "answer": "Elle fait cent vingt mètres carrés, sans garage.", "follow_up_to": null},
+        {"topic": "Espaces de vie", "question": "Comment les chambres sont-elles réparties entre les étages ?", "answer": "Il y en a deux à l’étage et une au rez-de-chaussée.", "follow_up_to": null},
+        {"topic": "État de la maison", "question": "Quels gros travaux as-tu faits depuis que tu habites là ?", "answer": "J’ai fait refaire la toiture et remplacer les fenêtres.", "follow_up_to": null},
+        {"topic": "État de la maison", "question": "Tu as encore les factures pour le toit et les fenêtres ?", "answer": "Oui, je les ai gardées avec les garanties des deux entreprises.", "follow_up_to": 3, "condition": "If roof and window work is mentioned without documentation."},
+        {"topic": "État de la maison", "question": "À ta connaissance, quelles réparations faudrait-il prévoir à court terme ?", "answer": "Il faudrait remplacer quelques planches de la terrasse cet été.", "follow_up_to": null},
+        {"topic": "Budget et visite", "question": "Quel prix demandes-tu pour la maison ?", "answer": "J’en demande quatre cent vingt mille dollars.", "follow_up_to": null},
+        {"topic": "Budget et visite", "question": "À combien se sont élevées tes taxes foncières l’an dernier ?", "answer": "À environ quatre mille dollars pour l’année.", "follow_up_to": null},
+        {"topic": "Budget et visite", "question": "Quand pourrais-je visiter la maison et regarder les factures avec toi ?", "answer": "Samedi matin, je serai là pour te faire visiter et te montrer le dossier.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Surface habitable hors garage", "english": "Living area excluding any garage"},
+      {"french": "Répartition des chambres par niveau", "english": "Bedrooms on each floor"},
+      {"french": "Principaux travaux réalisés par le propriétaire", "english": "Major improvements made by the owner"},
+      {"french": "Factures pour la toiture et les fenêtres", "english": "Invoices for the roof and windows"},
+      {"french": "Réparations à prévoir à court terme", "english": "Repairs expected in the near future"},
+      {"french": "Prix de vente demandé", "english": "Asking price"},
+      {"french": "Montant annuel des taxes foncières", "english": "Annual property taxes"},
+      {"french": "Visite de la maison et consultation des factures", "english": "House viewing and review of invoices"}
+    ]
+  },
+  {
+    "id": "EO2-M031",
+    "theme": "voyages",
+    "title": "Deux séjours pour apprendre une langue",
+    "prompt": "Je travaille dans une agence de séjours linguistiques. Vous souhaitez partir deux semaines à l’étranger pour améliorer votre anglais. Vous me demandez de comparer nos offres avant de choisir.",
+    "dialogue": {
+      "register": "vous",
+      "note": "Use vous with a language travel agent. You are an adult with two weeks abroad, not a parent booking for a child. Establish dates and level before comparing two available programmes on teaching, accommodation and total cost.",
+      "opening": "Bonjour, je suis de niveau intermédiaire en anglais et j’aimerais surtout gagner en aisance à l’oral pendant deux semaines en août.",
+      "closing": "Merci, je vais comparer les deux devis en tenant compte du transport et du temps de conversation.",
+      "questions": [
+        {"topic": "Séjours disponibles", "question": "Quelles destinations proposez-vous aux adultes de mon niveau pour les deux premières semaines d’août ?", "answer": "Il reste de la place à Seattle et à Portland pour cette période.", "follow_up_to": null},
+        {"topic": "Séjours disponibles", "question": "Entre Seattle et Portland, où aurais-je le plus d’heures de conversation par semaine ?", "answer": "Seattle prévoit quinze heures de conversation contre dix à Portland.", "follow_up_to": 1, "condition": "If Seattle and Portland are available without conversation hours."},
+        {"topic": "Séjours disponibles", "question": "Comment se pratique l’oral dans chacun de ces programmes ?", "answer": "À Seattle, vous faites des jeux de rôle en classe, à Portland, des enquêtes en ville.", "follow_up_to": null},
+        {"topic": "Hébergement et déplacements", "question": "Quels hébergements sont proposés dans les deux villes ?", "answer": "À Seattle, c’est une résidence étudiante et à Portland, une famille d’accueil.", "follow_up_to": null},
+        {"topic": "Hébergement et déplacements", "question": "Dans la famille d’accueil à Portland, quels repas pourrai-je partager avec mes hôtes ?", "answer": "Vous prendrez le petit-déjeuner et le dîner avec eux.", "follow_up_to": 4, "condition": "If a Portland host family is offered without meal details."},
+        {"topic": "Hébergement et déplacements", "question": "Pour chaque formule, quel trajet faut-il prévoir entre le logement et l’école ?", "answer": "Dix minutes à pied à Seattle et vingt minutes de bus en moyenne à Portland.", "follow_up_to": null},
+        {"topic": "Comparaison des coûts", "question": "À combien reviennent les deux semaines de cours avec hébergement dans chaque ville ?", "answer": "En dollars américains, c’est mille huit cents à Seattle et mille six cents à Portland.", "follow_up_to": null},
+        {"topic": "Comparaison des coûts", "question": "Pourriez-vous détailler dans deux devis les frais qui restent à ma charge ?", "answer": "Oui, j’y indiquerai le transport et les repas non compris pour chaque destination.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Destinations disponibles en août pour adultes de niveau intermédiaire", "english": "August destinations for intermediate adult learners"},
+      {"french": "Heures de conversation hebdomadaires à Seattle et à Portland", "english": "Weekly conversation hours in Seattle and Portland"},
+      {"french": "Activités orales proposées dans chaque programme", "english": "Speaking activities on each programme"},
+      {"french": "Modes d’hébergement dans les deux villes", "english": "Accommodation types in both cities"},
+      {"french": "Repas partagés avec la famille d’accueil à Portland", "english": "Meals shared with the Portland host family"},
+      {"french": "Trajet entre logement et école pour chaque formule", "english": "Commute between accommodation and school for each option"},
+      {"french": "Prix de deux semaines de cours avec logement par ville", "english": "Two-week course and accommodation price in each city"},
+      {"french": "Devis comparatifs des frais à prévoir en plus", "english": "Comparative quotes detailing extra expenses"}
+    ]
+  },
+  {
+    "id": "EO2-M032",
+    "theme": "fetes",
+    "title": "Une salle municipale pour une fête",
+    "prompt": "Je travaille au service des locations de la mairie. Vous recherchez une salle des fêtes pour une réunion familiale de soixante personnes. Vous me demandez comment réserver une salle adaptée et quelles consignes respecter.",
+    "dialogue": {
+      "register": "vous",
+      "note": "Use vous with municipal rental staff. Your family needs seated space for sixty. Check the date and permitted hours, then equipment, safety responsibilities and the money and paperwork required to secure the room.",
+      "opening": "Bonjour, je cherche une salle municipale pour réunir soixante personnes autour d’un repas le premier samedi de juin.",
+      "closing": "Merci, je vais préparer le dossier et prévoir le temps de rangement dans notre programme.",
+      "questions": [
+        {"topic": "Salle et créneau", "question": "Quelle salle serait libre ce samedi-là pour soixante personnes assises ?", "answer": "La salle des Tilleuls est disponible et peut accueillir quatre-vingts convives à table.", "follow_up_to": null},
+        {"topic": "Salle et créneau", "question": "Sur quel créneau aurions-nous accès à la salle des Tilleuls, installation et rangement compris ?", "answer": "De quatorze heures à minuit, rangement terminé.", "follow_up_to": 1, "condition": "If the Tilleuls hall is free but access hours are unclear."},
+        {"topic": "Équipement et sécurité", "question": "Les tables et les chaises sont-elles fournies en nombre suffisant pour notre groupe ?", "answer": "Oui, vous aurez dix tables et quatre-vingts chaises à disposition.", "follow_up_to": null},
+        {"topic": "Équipement et sécurité", "question": "De quels équipements dispose-t-on pour conserver et réchauffer les plats ?", "answer": "La cuisine comprend deux grands réfrigérateurs et un four.", "follow_up_to": null},
+        {"topic": "Équipement et sécurité", "question": "Quelles consignes de sécurité doit-on suivre pour installer les tables et les décorations ?", "answer": "Les sorties et les allées doivent rester dégagées et les bougies sont interdites.", "follow_up_to": null},
+        {"topic": "Coût et réservation", "question": "Quel est le tarif de location pour ce créneau du samedi ?", "answer": "La mairie facture trois cents dollars, ménage compris.", "follow_up_to": null},
+        {"topic": "Coût et réservation", "question": "Faut-il prévoir une caution en plus du prix de la salle ?", "answer": "Oui, une caution de deux cents dollars, rendue après vérification des lieux.", "follow_up_to": null},
+        {"topic": "Coût et réservation", "question": "Quels documents dois-je remettre à la mairie pour réserver ?", "answer": "Il nous faut le formulaire signé et une attestation d’assurance pour la fête.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Salle libre pour soixante personnes assises", "english": "Available hall for sixty seated guests"},
+      {"french": "Accès à la salle des Tilleuls, installation et rangement compris", "english": "Access hours for the Tilleuls hall including setup and cleanup"},
+      {"french": "Tables et chaises disponibles pour le groupe", "english": "Tables and chairs available for the group"},
+      {"french": "Matériel pour conserver et réchauffer les plats", "english": "Equipment for storing and reheating food"},
+      {"french": "Règles de sécurité pour les tables et les décorations", "english": "Safety rules for table layout and decorations"},
+      {"french": "Tarif de location pour le créneau du samedi", "english": "Rental fee for the Saturday time slot"},
+      {"french": "Caution éventuelle en plus de la location", "english": "Possible security deposit on top of rent"},
+      {"french": "Documents de réservation à remettre à la mairie", "english": "Booking documents to submit to the town hall"}
+    ]
+  },
+  {
+    "id": "EO2-M033",
+    "theme": "benevolat-associations",
+    "title": "Une association au service des aînés",
+    "prompt": "Je suis ton ami et je suis salarié d’une association d’aide aux personnes âgées dont je suis aussi membre. Son travail t’intéresse. Tu m’interroges sur ses actions, ses membres et ses sources de financement.",
+    "dialogue": {
+      "register": "tu",
+      "note": "Use tu with a friend who belongs to and works for an association helping older people. Distinguish his paid duties from members’ contributions and explore how activities are funded. You are learning about the organization, not applying for a shift.",
+      "opening": "Tu me parles souvent des personnes que vous aidez. J’aimerais mieux comprendre ce que fait ton association.",
+      "closing": "Merci, je vois maintenant tout le travail qu’il y a derrière vos visites aux aînés.",
+      "questions": [
+        {"topic": "Besoins et actions", "question": "Dans ton association, quels besoins des personnes âgées cherchez-vous à satisfaire en priorité ?", "answer": "On cherche avant tout à rompre l’isolement des aînés qui vivent seuls.", "follow_up_to": null},
+        {"topic": "Besoins et actions", "question": "Pour rompre cet isolement, qu’est-ce que vous organisez concrètement ?", "answer": "On propose des visites à domicile et des repas collectifs.", "follow_up_to": 1, "condition": "If isolation is a priority but specific activities are missing."},
+        {"topic": "Besoins et actions", "question": "Comment les personnes qui souhaitent une visite se font-elles connaître ?", "answer": "Elles peuvent nous appeler directement ou demander à un proche de le faire.", "follow_up_to": 2, "condition": "If home visits are offered without explaining referrals."},
+        {"topic": "Membres et responsabilités", "question": "Qui retrouve-t-on parmi les membres de l’association ?", "answer": "Des retraités, des étudiants et quelques professionnels du secteur social.", "follow_up_to": null},
+        {"topic": "Membres et responsabilités", "question": "Toi, en tant que salarié, à quoi consacres-tu tes journées ?", "answer": "Je planifie les visites et je rappelle les familles pour faire le point.", "follow_up_to": null},
+        {"topic": "Membres et responsabilités", "question": "Quelle part du travail repose sur les bénévoles ?", "answer": "Ce sont eux qui rendent visite aux aînés et préparent les repas collectifs.", "follow_up_to": null},
+        {"topic": "Financement des activités", "question": "D’où vient l’argent qui vous permet de fonctionner ?", "answer": "La ville nous accorde une subvention et nous recevons des dons de particuliers.", "follow_up_to": null},
+        {"topic": "Financement des activités", "question": "À quoi servent plus précisément les dons des particuliers ?", "answer": "Ils servent surtout à acheter les ingrédients pour les repas.", "follow_up_to": 7, "condition": "If private donations are mentioned without explaining their use."}
+      ]
+    },
+    "hints": [
+      {"french": "Besoins prioritaires des personnes âgées", "english": "Older people’s most pressing needs"},
+      {"french": "Actions menées contre l’isolement", "english": "Activities to reduce isolation"},
+      {"french": "Démarche pour demander une visite", "english": "How to request a visit"},
+      {"french": "Profils des membres de l’association", "english": "Backgrounds of association members"},
+      {"french": "Tâches quotidiennes de l’ami salarié", "english": "Paid staff member’s daily duties"},
+      {"french": "Responsabilités confiées aux bénévoles", "english": "Responsibilities handled by volunteers"},
+      {"french": "Sources de financement de l’association", "english": "Sources of funding for the association"},
+      {"french": "Utilisation des dons des particuliers", "english": "How individual donations are used"}
+    ]
+  },
+  {
+    "id": "EO2-M034",
+    "theme": "ecole-etudes",
+    "title": "Progresser en français au quotidien",
+    "prompt": "Je suis votre professeur de français. Vous aimeriez progresser rapidement en pratiquant davantage entre les cours. Vous me demandez de vous aider à mettre en place une méthode adaptée à vos difficultés.",
+    "dialogue": {
+      "register": "vous",
+      "note": "Use vous with your own French teacher, who knows your recent classroom work. Identify one priority and design manageable practice, feedback and progress checks. Seek realistic improvements rather than a promised result.",
+      "opening": "J’ai vingt minutes par jour pour travailler entre les cours. J’aimerais les utiliser au mieux pour parler plus facilement.",
+      "closing": "Merci, je vais commencer ce soir avec un premier enregistrement que nous pourrons comparer aux suivants.",
+      "questions": [
+        {"topic": "Priorité de travail", "question": "D’après mes dernières interventions en classe, qu’est-ce qui me freine le plus à l’oral ?", "answer": "Vous cherchez longtemps vos mots quand vous devez raconter un événement passé.", "follow_up_to": null},
+        {"topic": "Priorité de travail", "question": "Pour raconter un événement sans trop hésiter, quel exercice puis-je faire seul ?", "answer": "Vous pourriez enregistrer une anecdote d’une minute en vous aidant de trois mots-clés.", "follow_up_to": 1, "condition": "If recounting events is difficult and no exercise has been given."},
+        {"topic": "Priorité de travail", "question": "Comment choisir ces trois mots-clés sans rédiger tout mon récit ?", "answer": "Un mot pour le contexte, un pour l’incident et un pour la fin, ça suffit.", "follow_up_to": 2, "condition": "If three keywords are suggested without selection guidance."},
+        {"topic": "Pratique quotidienne", "question": "Comment répartir mes vingt minutes entre l’écoute et la prise de parole ?", "answer": "Je vous conseille cinq minutes d’écoute d’un récit et quinze minutes pour raconter le vôtre.", "follow_up_to": null},
+        {"topic": "Pratique quotidienne", "question": "Où trouver des récits courts qui correspondent à mon niveau ?", "answer": "La médiathèque propose des témoignages audio classés par niveau.", "follow_up_to": null},
+        {"topic": "Pratique quotidienne", "question": "Avec qui pourrais-je m’entraîner à réagir spontanément à des questions sur mon récit ?", "answer": "Un camarade différent après chaque cours serait un bon partenaire pour cet exercice.", "follow_up_to": null},
+        {"topic": "Correction et progrès", "question": "En réécoutant mes enregistrements, quelles erreurs devrais-je corriger en premier ?", "answer": "Les changements de temps qui rendent la chronologie confuse sont à corriger en priorité.", "follow_up_to": null},
+        {"topic": "Correction et progrès", "question": "Au bout de deux semaines, comment pourrons-nous mesurer mes progrès ensemble ?", "answer": "Nous comparerons deux enregistrements de même durée et compterons les longues hésitations.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Difficulté principale repérée en classe à l’oral", "english": "Main speaking difficulty observed in class"},
+      {"french": "Exercice individuel pour raconter sans trop hésiter", "english": "Solo exercise for telling a story with fewer pauses"},
+      {"french": "Choix de trois mots-clés sans rédiger le récit", "english": "Choosing three keywords without scripting the story"},
+      {"french": "Répartition des vingt minutes entre écoute et parole", "english": "Dividing twenty minutes between listening and speaking"},
+      {"french": "Sources de récits courts adaptés au niveau", "english": "Sources of short stories at the right level"},
+      {"french": "Partenaire pour répondre spontanément à des questions", "english": "Partner for practising spontaneous answers"},
+      {"french": "Erreurs à corriger en priorité à la réécoute", "english": "Errors to correct first when listening back"},
+      {"french": "Évaluation des progrès après deux semaines", "english": "Assessing progress after two weeks"}
+    ]
+  },
+  {
+    "id": "EO2-M035",
+    "theme": "garde-enfants-animaux",
+    "title": "La garde de mon enfant au Canada",
+    "prompt": "Je suis ton ami et j’habite au Canada depuis plusieurs années. Tu viens de t’y installer avec ton enfant et tu reprends bientôt le travail. Tu me demandes quelles solutions de garde tu pourrais envisager.",
+    "dialogue": {
+      "register": "tu",
+      "note": "Use tu with a local friend after moving to Canada. Give your child’s age and work pattern before comparing care options. Ask for local experience and reliable contacts, not guaranteed fees, eligibility or a vacancy.",
+      "opening": "Je reprends le travail dans un mois. Pour ma fille de deux ans, il me faudrait une solution de garde du lundi au vendredi.",
+      "closing": "Merci, je vais contacter les deux types de garderies et vérifier leurs horaires avant de choisir.",
+      "questions": [
+        {"topic": "Solutions de garde", "question": "Dans le coin, quelles possibilités de garde existent pour une enfant de son âge ?", "answer": "Les parents cherchent souvent une place en garderie collective ou en milieu familial.", "follow_up_to": null},
+        {"topic": "Solutions de garde", "question": "Entre la garderie collective et le milieu familial, quelle différence as-tu remarquée dans la taille des groupes ?", "answer": "Les groupes que j’ai vus en milieu familial étaient plus petits.", "follow_up_to": 1, "condition": "If both settings are mentioned without comparing group sizes."},
+        {"topic": "Solutions de garde", "question": "Je finis parfois à dix-huit heures, quelle formule te paraît la plus souple le soir ?", "answer": "Certains milieux familiaux du quartier proposent des horaires décalés, à vérifier directement avec eux.", "follow_up_to": null},
+        {"topic": "Solutions de garde", "question": "Si aucune place ne se libère à temps, quelle solution provisoire pourrais-je envisager ?", "answer": "Tu pourrais partager une garde à domicile avec une autre famille.", "follow_up_to": null},
+        {"topic": "Recherche et budget", "question": "Où puis-je trouver une liste fiable des services de garde de notre secteur ?", "answer": "Le site de la province propose un répertoire par secteur.", "follow_up_to": null},
+        {"topic": "Recherche et budget", "question": "Comment savoir si une place sera disponible le mois prochain ?", "answer": "Chaque service pourra te renseigner sur ses disponibilités et sa liste d’attente.", "follow_up_to": null},
+        {"topic": "Recherche et budget", "question": "Quels frais faut-il penser à comparer en plus du tarif de base ?", "answer": "Les repas, les couches et les heures supplémentaires sont parfois facturés à part.", "follow_up_to": null},
+        {"topic": "Recherche et budget", "question": "Auprès de qui puis-je vérifier si j’ai droit à une aide pour la garde ?", "answer": "Le service provincial chargé des aides aux familles pourra étudier ton dossier.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Types de garde adaptés à l’âge de l’enfant", "english": "Care options suited to the child’s age"},
+      {"french": "Taille des groupes en garderie collective et en milieu familial", "english": "Group sizes in centres and home-based care"},
+      {"french": "Souplesse des horaires pour une fin de travail à dix-huit heures", "english": "Schedule flexibility when work ends at six"},
+      {"french": "Solution temporaire en attendant une place", "english": "Temporary option while waiting for a place"},
+      {"french": "Répertoire local des services de garde", "english": "Local childcare directory"},
+      {"french": "Vérification des places pour le mois prochain", "english": "Checking availability for next month"},
+      {"french": "Frais à comparer en plus du tarif de base", "english": "Fees to compare beyond the basic rate"},
+      {"french": "Organisme à consulter pour les aides à la garde", "english": "Where to check eligibility for childcare support"}
+    ]
+  },
+  {
+    "id": "EO2-M036",
+    "theme": "garde-enfants-animaux",
+    "title": "Un compagnon pour mon appartement",
+    "prompt": "Je travaille dans une animalerie. Vous envisagez d’adopter un petit animal pour la première fois. Vous me décrivez votre mode de vie et me demandez de vous aider à choisir un compagnon dont vous pourrez prendre soin.",
+    "dialogue": {
+      "register": "vous",
+      "note": "Use vous with pet shop staff. Explain your space and schedule before seeking a suitable pet. Check social needs, habitat, routine, lifespan and costs before adoption. Seek husbandry guidance, not a medical diagnosis.",
+      "opening": "Bonjour, je vis en appartement et je travaille la journée. J’ai de la place pour un grand enclos et du temps matin et soir.",
+      "closing": "Merci, je vais mesurer la place disponible et refaire mon budget avant d’adopter un animal.",
+      "questions": [
+        {"topic": "Choix d’un animal", "question": "Quel petit animal pourrait convenir à mon rythme de vie pour une première adoption ?", "answer": "Vous pourriez envisager le cochon d’Inde, à condition de bien prévoir son installation.", "follow_up_to": null},
+        {"topic": "Choix d’un animal", "question": "Un cochon d’Inde supporte-t-il de vivre seul ou lui faut-il un compagnon ?", "answer": "Il vaut mieux accueillir deux cochons d’Inde compatibles, ils sont très sociables.", "follow_up_to": 1, "condition": "If a guinea pig is suggested without explaining social needs."},
+        {"topic": "Choix d’un animal", "question": "Sur combien d’années est-ce que je m’engage en général avec ces animaux ?", "answer": "Souvent cinq à sept ans, parfois davantage.", "follow_up_to": null},
+        {"topic": "Installation et soins", "question": "Quelle place faut-il réserver à l’enclos pour deux cochons d’Inde ?", "answer": "Je conseille au moins deux mètres carrés au sol et des cachettes pour chacun.", "follow_up_to": null},
+        {"topic": "Installation et soins", "question": "Que doivent-ils avoir à manger et à boire au quotidien ?", "answer": "Du foin et de l’eau fraîche en permanence, des légumes riches en vitamine C et des granulés adaptés.", "follow_up_to": null},
+        {"topic": "Installation et soins", "question": "En dehors des repas, quels soins demandent-ils chaque jour ?", "answer": "Il faut retirer la litière souillée, vérifier leur état et leur consacrer du temps hors de l’enclos sous surveillance.", "follow_up_to": null},
+        {"topic": "Budget pour deux", "question": "Combien coûterait l’équipement de départ pour les deux ?", "answer": "L’enclos, les abris et les accessoires reviennent à environ deux cents dollars.", "follow_up_to": null},
+        {"topic": "Budget pour deux", "question": "Et par mois, quel budget prévoir pour la nourriture et la litière ?", "answer": "Il faut environ soixante dollars pour les deux, hors frais vétérinaires.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Petit animal adapté au quotidien d’un débutant", "english": "Small pet suited to a beginner’s routine"},
+      {"french": "Besoin de compagnie du cochon d’Inde", "english": "Guinea pig’s need for companionship"},
+      {"french": "Durée habituelle de l’engagement", "english": "Usual length of the commitment"},
+      {"french": "Espace nécessaire à l’enclos pour deux cochons d’Inde", "english": "Enclosure space for two guinea pigs"},
+      {"french": "Alimentation et boisson quotidiennes", "english": "Daily food and water needs"},
+      {"french": "Soins quotidiens en dehors des repas", "english": "Daily care apart from meals"},
+      {"french": "Coût de l’équipement initial pour deux animaux", "english": "Initial equipment cost for two pets"},
+      {"french": "Budget mensuel de nourriture et de litière", "english": "Monthly food and bedding budget"}
+    ]
+  },
+  {
+    "id": "EO2-M037",
+    "theme": "ecole-etudes",
+    "title": "Apprendre un métier à l’âge adulte",
+    "prompt": "Je vous accueille dans un centre de formation professionnelle. Vous souhaitez vous reconvertir dans un métier manuel. Vous m’interrogez sur les cursus accessibles aux adultes, leur durée, leurs tarifs et l’inscription.",
+    "dialogue": {
+      "register": "vous",
+      "note": "Use vous with training centre staff. You are an adult changing careers without trade experience. Compare eligible courses before narrowing the discussion to practical work, full costs and application steps. Enquiring is not admission.",
+      "opening": "Bonjour, je voudrais apprendre un métier manuel en partant de zéro. J’aime travailler le bois et réparer des objets.",
+      "closing": "Merci, je vais préparer mon dossier pour la menuiserie et vérifier le budget pour les outils.",
+      "questions": [
+        {"topic": "Parcours accessibles", "question": "Quelles formations proposez-vous dans ces domaines aux adultes sans expérience ?", "answer": "La menuiserie et la restauration de meubles sont ouvertes aux débutants.", "follow_up_to": null},
+        {"topic": "Parcours accessibles", "question": "Entre la menuiserie et la restauration de meubles, qu’est-ce qui change dans les projets réalisés ?", "answer": "En menuiserie, on fabrique du neuf ; en restauration, on répare des pièces anciennes.", "follow_up_to": 1, "condition": "If both wood trades are offered without comparing projects."},
+        {"topic": "Parcours accessibles", "question": "Combien de temps dure chaque cursus à temps plein ?", "answer": "Neuf mois en menuiserie et six mois en restauration.", "follow_up_to": null},
+        {"topic": "Formation en menuiserie", "question": "La fabrication m’attire davantage. Quand débute votre prochaine session de menuiserie ?", "answer": "Elle commence en septembre et il reste des places.", "follow_up_to": null},
+        {"topic": "Formation en menuiserie", "question": "Quelle part de la semaine les élèves passent-ils à pratiquer en atelier ?", "answer": "Quatre jours sur cinq, le vendredi étant réservé à la théorie.", "follow_up_to": null},
+        {"topic": "Formation en menuiserie", "question": "À combien s’élèvent les frais de formation pour les neuf mois ?", "answer": "Les frais de cours s’élèvent à deux mille dollars pour l’ensemble du cursus.", "follow_up_to": null},
+        {"topic": "Formation en menuiserie", "question": "Quel budget dois-je ajouter pour les outils et les équipements de protection ?", "answer": "L’atelier prête les machines, mais il faut compter trois cents dollars pour les outils à main et les protections.", "follow_up_to": null},
+        {"topic": "Candidature", "question": "Comment déposer mon dossier pour la session de septembre ?", "answer": "Le dossier se dépose en ligne avant le premier juillet, avec notre formulaire et une pièce d’identité.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Formations manuelles accessibles sans expérience", "english": "Hands-on programmes open to beginners"},
+      {"french": "Projets en menuiserie et en restauration de meubles", "english": "Projects in woodworking and furniture restoration"},
+      {"french": "Durée de chaque cursus à temps plein", "english": "Full-time length of each programme"},
+      {"french": "Début de la prochaine session de menuiserie", "english": "Start of the next woodworking course"},
+      {"french": "Temps consacré à la pratique en atelier", "english": "Time spent on workshop practice"},
+      {"french": "Frais de formation pour les neuf mois", "english": "Tuition for the nine months"},
+      {"french": "Dépenses supplémentaires en outils et protections", "english": "Extra spending on tools and protective equipment"},
+      {"french": "Dépôt du dossier pour la session de septembre", "english": "Applying for the September session"}
+    ]
+  },
+  {
+    "id": "EO2-M038",
+    "theme": "sport",
+    "title": "En forêt près de Toronto",
+    "prompt": "Je suis votre voisin et je travaille dans une agence qui organise des randonnées. Vous aimeriez marcher en forêt près de Toronto. Vous m’interrogez sur les circuits de mon agence pour en choisir un.",
+    "dialogue": {
+      "register": "vous",
+      "note": "Use vous with a neighbour who works for an agency near Toronto. Give your walking limits before seeking a suitable forest route. Ask about that agency’s logistics and inclusions; use its booking desk to secure a spot.",
+      "opening": "Bonjour, je cherche une randonnée en forêt près de Toronto pour samedi. Je débute et je préfère marcher moins de trois heures.",
+      "closing": "Merci, je vais vérifier les places auprès de l’agence et préparer mes chaussures pour samedi.",
+      "questions": [
+        {"topic": "Choix du sentier", "question": "Quel circuit de votre agence conviendrait à un débutant samedi prochain ?", "answer": "Il reste des places pour une boucle guidée de six kilomètres en forêt dans la vallée de la Rouge.", "follow_up_to": null},
+        {"topic": "Choix du sentier", "question": "Combien de temps faut-il pour parcourir cette boucle de six kilomètres avec les pauses ?", "answer": "Deux heures et demie environ, pauses comprises.", "follow_up_to": 1, "condition": "If a six-kilometre loop is offered without a duration."},
+        {"topic": "Choix du sentier", "question": "Quel est le passage le plus exigeant sur ce parcours ?", "answer": "Une courte montée sur des racines juste après le ruisseau.", "follow_up_to": null},
+        {"topic": "Choix du sentier", "question": "Quelles chaussures conseillez-vous pour ne pas glisser sur ces racines ?", "answer": "Des chaussures de marche à semelles bien crantées.", "follow_up_to": 3, "condition": "If roots are mentioned without footwear advice."},
+        {"topic": "Départ et retour", "question": "Est-ce que l’agence prévoit un transport depuis Toronto ou doit-on rejoindre le sentier par nos propres moyens ?", "answer": "Un minibus part du centre de Toronto et nous ramène après la marche.", "follow_up_to": null},
+        {"topic": "Départ et retour", "question": "Où et à quelle heure faut-il retrouver le minibus pour le départ ?", "answer": "Samedi à huit heures devant l’entrée principale de la gare centrale.", "follow_up_to": 5, "condition": "If a minibus is provided without a meeting point or time."},
+        {"topic": "Départ et retour", "question": "Vers quelle heure le groupe sera-t-il de retour à Toronto ?", "answer": "Le retour est prévu vers treize heures.", "follow_up_to": null},
+        {"topic": "Coût de la sortie", "question": "Quel est le prix par personne avec le guide et le transport aller-retour ?", "answer": "Quarante-cinq dollars canadiens, guide et minibus compris.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Circuit du samedi adapté aux débutants", "english": "Saturday route suitable for beginners"},
+      {"french": "Durée de la boucle de six kilomètres avec pauses", "english": "Duration of the six-kilometre loop including breaks"},
+      {"french": "Passage le plus difficile du parcours", "english": "Most challenging section of the route"},
+      {"french": "Chaussures adaptées au passage sur les racines", "english": "Footwear for crossing exposed roots"},
+      {"french": "Transport organisé depuis Toronto ou accès autonome", "english": "Organized transport from Toronto or independent travel"},
+      {"french": "Lieu et heure de départ du minibus", "english": "Minibus departure point and time"},
+      {"french": "Heure prévue du retour à Toronto", "english": "Expected return time in Toronto"},
+      {"french": "Tarif par personne avec guide et trajet aller-retour", "english": "Per-person price including guide and round-trip travel"}
+    ]
+  },
+  {
+    "id": "EO2-M039",
+    "theme": "arrivee",
+    "title": "La vie quotidienne avant de partir au Canada",
+    "prompt": "Je suis membre d’une association franco-canadienne. Vous préparez votre installation au Canada et vous aimeriez vous familiariser avec la vie sur place. Vous me questionnez sur les habitudes des habitants et les moyens de vous intégrer.",
+    "dialogue": {
+      "register": "vous",
+      "note": "Use vous with a Franco-Canadian association member before immigrating. Learn about everyday routines and ways to build local ties through their experience. Specify where you plan to settle; this is not immigration or legal advice.",
+      "opening": "Je prépare mon arrivée à Ottawa et j’aimerais pouvoir imaginer une journée ordinaire là-bas, au-delà des démarches administratives.",
+      "closing": "Merci, entre les activités de quartier et votre rencontre d’accueil, j’ai déjà des pistes pour faire connaissance.",
+      "questions": [
+        {"topic": "Rythme de vie", "question": "Autour de vous, à quoi ressemble une journée de travail en matière d’horaires ?", "answer": "Beaucoup de mes proches travaillent de huit heures à seize heures, avec une courte pause à midi.", "follow_up_to": null},
+        {"topic": "Rythme de vie", "question": "Comment les gens de votre quartier se rendent-ils au travail en hiver ?", "answer": "Plusieurs prennent le bus et d’autres font le trajet en voiture à plusieurs.", "follow_up_to": null},
+        {"topic": "Rythme de vie", "question": "Qu’est-ce qui vous a le plus aidé à vous adapter aux déplacements dans la neige ?", "answer": "Des bottes qui accrochent bien et quelques minutes de marge pour chaque trajet.", "follow_up_to": null},
+        {"topic": "Liens avec les habitants", "question": "Quand on emménage, comment se présente-t-on aux voisins sans les déranger ?", "answer": "Dans mon immeuble, on se présente simplement en se croisant dans le hall.", "follow_up_to": null},
+        {"topic": "Liens avec les habitants", "question": "Dans quelles situations du quotidien peut-on facilement parler français à Ottawa ?", "answer": "J’utilise le français à la bibliothèque et dans plusieurs commerces de mon quartier.", "follow_up_to": null},
+        {"topic": "Liens avec les habitants", "question": "Quelles activités de quartier favorisent les rencontres en dehors du travail ?", "answer": "Les jardins collectifs et les clubs de marche attirent beaucoup de nouveaux voisins.", "follow_up_to": null},
+        {"topic": "Accueil associatif", "question": "Que propose votre association pour aider les nouveaux arrivants à créer des liens ?", "answer": "Nous organisons une rencontre d’accueil mensuelle avec des habitants de longue date.", "follow_up_to": null},
+        {"topic": "Accueil associatif", "question": "Comment pourrai-je participer à cette rencontre dès mon arrivée ?", "answer": "Vous pouvez vous inscrire sur notre site en choisissant la date qui vous convient.", "follow_up_to": 7, "condition": "If a welcome event exists without sign-up instructions."}
+      ]
+    },
+    "hints": [
+      {"french": "Horaires d’une journée de travail dans l’entourage", "english": "Typical workday hours among local acquaintances"},
+      {"french": "Déplacements vers le travail en hiver", "english": "Winter commuting habits"},
+      {"french": "Astuces pour se déplacer dans la neige", "english": "Tips for getting around in snow"},
+      {"french": "Façon de se présenter aux nouveaux voisins", "english": "How to introduce yourself to new neighbours"},
+      {"french": "Occasions de parler français à Ottawa", "english": "Everyday opportunities to speak French in Ottawa"},
+      {"french": "Activités de quartier pour rencontrer des gens hors travail", "english": "Neighbourhood activities for meeting people outside work"},
+      {"french": "Aide de l’association pour créer des liens", "english": "Association support for making connections"},
+      {"french": "Inscription à la rencontre d’accueil dès l’arrivée", "english": "Joining the welcome event upon arrival"}
+    ]
+  },
+  {
+    "id": "EO2-M040",
+    "theme": "sorties-spectacles",
+    "title": "Un dimanche en famille à préparer",
+    "prompt": "Je suis ton amie et j’aimerais organiser une sortie en famille dimanche. Tu m’as proposé de m’aider à trouver une idée. Tu m’interroges pour préciser mes envies et les contraintes à respecter.",
+    "dialogue": {
+      "register": "tu",
+      "note": "Use tu with the friend planning her family outing. Sunday is fixed. Your job is to gather constraints and offer targeted help, not to ask her for tourist recommendations or assume you are invited.",
+      "opening": "Je veux bien t’aider à trouver une idée pour dimanche. Dis-moi un peu ce qui conviendrait à toute ta famille.",
+      "closing": "Merci, je vais chercher deux sorties accessibles en bus qui respectent ton budget.",
+      "questions": [
+        {"topic": "Famille et disponibilité", "question": "Qui participera à la sortie, et quel âge ont les enfants s’il y en a ?", "answer": "Nous serons deux adultes avec nos enfants de quatre et neuf ans.", "follow_up_to": null},
+        {"topic": "Famille et disponibilité", "question": "De combien de temps disposerez-vous dimanche, trajets compris ?", "answer": "De dix heures à seize heures au plus tard.", "follow_up_to": null},
+        {"topic": "Envies de chacun", "question": "Malgré leur différence d’âge, quelles activités plaisent aux deux enfants ?", "answer": "Ils adorent les animaux et les activités où ils peuvent toucher des objets.", "follow_up_to": null},
+        {"topic": "Envies de chacun", "question": "Et vous, les adultes, vous préféreriez participer ou regarder les enfants s’amuser ?", "answer": "On aimerait bien faire quelque chose tous ensemble.", "follow_up_to": null},
+        {"topic": "Envies de chacun", "question": "S’il pleut, quel genre de sortie à l’intérieur vous tenterait ?", "answer": "Un atelier de découverte au musée des sciences serait parfait.", "follow_up_to": null},
+        {"topic": "Trajet et dépenses", "question": "Comment comptez-vous vous déplacer, en voiture ou en transports en commun ?", "answer": "On prendra le bus, la voiture est au garage.", "follow_up_to": null},
+        {"topic": "Trajet et dépenses", "question": "Quel temps de trajet en bus accepterais-tu à l’aller avec les enfants ?", "answer": "Une demi-heure maximum, de préférence sans changement.", "follow_up_to": 6, "condition": "If travelling by bus without a time limit."},
+        {"topic": "Trajet et dépenses", "question": "Quelle somme veux-tu consacrer au total aux entrées, au transport et au repas ?", "answer": "Pas plus de quatre-vingts dollars pour nous quatre, tout compris.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Participants et âge des enfants éventuels", "english": "Participants and ages of any children"},
+      {"french": "Temps disponible dimanche, trajets compris", "english": "Available time on Sunday including travel"},
+      {"french": "Activités qui plaisent aux deux enfants malgré leur différence d’âge", "english": "Activities both children enjoy despite their age gap"},
+      {"french": "Participation des adultes ou simple observation", "english": "Whether adults want to join in or watch"},
+      {"french": "Sortie à l’intérieur en cas de pluie", "english": "Indoor outing in case of rain"},
+      {"french": "Choix entre voiture et transports en commun", "english": "Choice between driving and public transit"},
+      {"french": "Durée maximale de l’aller en bus avec les enfants", "english": "Maximum one-way bus time with the children"},
+      {"french": "Budget familial total pour les entrées, le trajet et le repas", "english": "Total family budget for admission, travel and food"}
+    ]
+  },
+  {
+    "id": "EO2-M041",
+    "theme": "vie-quartier",
+    "title": "La commode de mon voisin",
+    "prompt": "Je suis votre voisin. J’ai affiché une annonce dans le hall pour vendre une commode. Vous cherchez un meuble de rangement et vous me posez des questions avant de décider si vous allez l’acheter.",
+    "dialogue": {
+      "register": "vous",
+      "note": "Use vous with the neighbouring seller. The advertised item is a chest of drawers. Check fit, function, defects, price and safe transfer between apartments. Arrange to inspect before buying rather than assuming delivery.",
+      "opening": "Bonjour, j’ai vu votre annonce pour la commode. Elle pourrait aller dans mon entrée si elle n’est pas trop profonde.",
+      "closing": "Merci, je vais mesurer mon entrée et passer la voir ce soir avant de prendre une décision.",
+      "questions": [
+        {"topic": "Dimensions, rangement et état", "question": "Quelles sont les dimensions de la commode, poignées comprises ?", "answer": "Elle fait un mètre de large, quatre-vingts centimètres de haut et quarante-cinq de profondeur avec les poignées.", "follow_up_to": null},
+        {"topic": "Dimensions, rangement et état", "question": "Comment le rangement est-il organisé à l’intérieur ?", "answer": "Il y a quatre grands tiroirs sur toute la largeur.", "follow_up_to": null},
+        {"topic": "Dimensions, rangement et état", "question": "Les quatre tiroirs coulissent-ils bien ou y en a-t-il un qui coince ?", "answer": "Celui du bas accroche un peu, les trois autres glissent bien.", "follow_up_to": 2, "condition": "If four drawers are described without their condition."},
+        {"topic": "Dimensions, rangement et état", "question": "À part le tiroir qui accroche, quels défauts avez-vous remarqués sur le meuble ?", "answer": "Il y a une petite trace de verre sur le dessus, rien d’autre.", "follow_up_to": 3, "condition": "If one drawer sticks and other defects have not been discussed."},
+        {"topic": "Prix et visite", "question": "Quel prix demandez-vous pour la commode dans cet état ?", "answer": "Je la vends soixante dollars.", "follow_up_to": null},
+        {"topic": "Prix et visite", "question": "Est-ce que je pourrais passer ce soir pour la regarder de près ?", "answer": "Oui, je serai chez moi à partir de dix-huit heures.", "follow_up_to": null},
+        {"topic": "Transport entre voisins", "question": "Peut-on retirer les tiroirs pour alléger la commode pendant le transport ?", "answer": "Oui, ils s’enlèvent en soulevant légèrement l’avant.", "follow_up_to": null},
+        {"topic": "Transport entre voisins", "question": "Si je la prends, à quel moment seriez-vous disponible pour m’aider à la transporter jusqu’à mon étage ?", "answer": "Demain matin, je pourrai vous donner un coup de main dans l’ascenseur.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Dimensions de la commode avec les poignées", "english": "Chest dimensions including handles"},
+      {"french": "Organisation des rangements intérieurs", "english": "Interior storage layout"},
+      {"french": "Fonctionnement des quatre tiroirs", "english": "How smoothly the four drawers slide"},
+      {"french": "Autres défauts en dehors du tiroir qui accroche", "english": "Other defects besides the sticking drawer"},
+      {"french": "Prix demandé dans l’état actuel", "english": "Asking price in its present condition"},
+      {"french": "Possibilité de voir la commode ce soir", "english": "Possibility of viewing the chest this evening"},
+      {"french": "Retrait des tiroirs pour alléger le meuble", "english": "Removing drawers to lighten the chest"},
+      {"french": "Disponibilité du vendeur pour aider au transport entre étages", "english": "Seller’s availability to help move the chest between floors"}
+    ]
+  },
+  {
+    "id": "EO2-M042",
+    "theme": "arrivee",
+    "title": "À table au Canada",
+    "prompt": "Je suis ton amie canadienne. Avant de venir vivre au Canada, tu souhaites te faire une idée des habitudes alimentaires sur place. Tu m’interroges sur les repas que prennent les gens autour de moi.",
+    "dialogue": {
+      "register": "tu",
+      "note": "Use tu with your Canadian friend before moving. Explore ordinary meals and routines through household examples, not national stereotypes. Learn local meal names in context and distinguish weekday habits from weekend hospitality.",
+      "opening": "J’essaie d’imaginer ma future vie au Canada. Côté repas, j’aimerais bien savoir comment ça se passe chez toi.",
+      "closing": "Merci, je comprends mieux le rythme des repas et je saurai quoi faire si on m’invite à souper.",
+      "questions": [
+        {"topic": "Repas de la journée", "question": "Dans ta famille, comment vous appelez les trois repas de la journée ?", "answer": "Chez nous, au Québec, on dit déjeuner, dîner et souper.", "follow_up_to": null},
+        {"topic": "Repas de la journée", "question": "Au déjeuner, qu’est-ce que vous mangez avant de partir travailler ?", "answer": "Le plus souvent, des rôties avec du beurre d’arachide et un fruit.", "follow_up_to": 1, "condition": "If déjeuner means breakfast locally but no foods were mentioned."},
+        {"topic": "Repas de la journée", "question": "Vers quelle heure tes collègues s’arrêtent-ils pour manger le midi ?", "answer": "La plupart font une pause vers midi et demi.", "follow_up_to": null},
+        {"topic": "Repas de la journée", "question": "Ils apportent plutôt leur repas ou ils sortent acheter quelque chose ?", "answer": "Beaucoup apportent les restes de la veille dans une boîte à lunch.", "follow_up_to": null},
+        {"topic": "Souper en famille", "question": "Le soir, à quelle heure vous retrouvez-vous à table en semaine ?", "answer": "On soupe ensemble vers dix-huit heures trente.", "follow_up_to": null},
+        {"topic": "Souper en famille", "question": "Quel plat revient souvent sur votre table quand vous manquez de temps ?", "answer": "Des pâtes aux légumes avec du fromage râpé.", "follow_up_to": null},
+        {"topic": "Invitations du week-end", "question": "Qu’est-ce qui change dans vos repas du week-end quand vous recevez des amis ?", "answer": "On fait durer le souper et chacun apporte souvent une partie du repas.", "follow_up_to": null},
+        {"topic": "Invitations du week-end", "question": "Quand chacun apporte quelque chose, comment vous répartissez les plats ?", "answer": "La personne qui reçoit prépare le plat principal et propose aux autres de se partager les entrées et le dessert.", "follow_up_to": 7, "condition": "If guests contribute food but nobody explains how dishes are assigned."}
+      ]
+    },
+    "hints": [
+      {"french": "Noms des trois repas dans la famille", "english": "Family names for the three daily meals"},
+      {"french": "Contenu du repas du matin avant le travail", "english": "What the family eats before work in the morning"},
+      {"french": "Horaire de la pause de midi au travail", "english": "Timing of the lunch break at work"},
+      {"french": "Repas apporté ou acheté le midi", "english": "Bringing or buying lunch"},
+      {"french": "Heure du repas du soir en semaine", "english": "Weekday evening mealtime"},
+      {"french": "Plat habituel quand le temps manque", "english": "Usual dish when short on time"},
+      {"french": "Repas du week-end avec des amis à la maison", "english": "Weekend meals with friends at home"},
+      {"french": "Répartition des plats entre hôtes et invités", "english": "Division of dishes between hosts and guests"}
+    ]
+  },
+  {
+    "id": "EO2-M043",
+    "theme": "benevolat-associations",
+    "title": "Un coup de main au festival culturel",
+    "prompt": "Je suis votre voisine et j’organise un festival culturel dans le quartier. Vous aimeriez m’aider bénévolement. Vous me proposez vos services et me posez des questions pour choisir une mission et préparer votre participation.",
+    "dialogue": {
+      "register": "vous",
+      "note": "Use vous with the neighbour organizing a cultural festival. Offer volunteer help, not just attendance. Find a real need, establish the whole time commitment and check equipment, supervision and how to confirm one shift.",
+      "opening": "Bonjour, je voudrais vous donner un coup de main pour le festival. Je suis libre samedi après-midi et j’aime bien accueillir le public.",
+      "closing": "Merci, je vous confirme ma présence à l’accueil samedi. Je passerai d’abord chercher mon badge comme prévu.",
+      "questions": [
+        {"topic": "Mission proposée", "question": "Dans quelle partie du festival manquez-vous encore de bénévoles samedi après-midi ?", "answer": "Il nous manque quelqu’un à l’accueil des ateliers de danse.", "follow_up_to": null},
+        {"topic": "Mission proposée", "question": "À l’accueil des ateliers de danse, quelles tâches me confieriez-vous ?", "answer": "Vous vérifierez les inscriptions et orienterez les danseurs vers leur salle.", "follow_up_to": 1, "condition": "If the dance workshop desk needs help but duties are unclear."},
+        {"topic": "Mission proposée", "question": "Quel horaire faut-il prévoir en comptant la préparation et le rangement ?", "answer": "De treize heures à dix-sept heures trente, avec une demi-heure de rangement à la fin.", "follow_up_to": null},
+        {"topic": "Mission proposée", "question": "Où dois-je me présenter en arrivant sur le site ?", "answer": "Au stand des bénévoles, juste à l’entrée du centre culturel.", "follow_up_to": null},
+        {"topic": "Consignes et matériel", "question": "Comment vais-je apprendre à vérifier les inscriptions ?", "answer": "La responsable vous montrera le registre et fera les premières vérifications avec vous.", "follow_up_to": null},
+        {"topic": "Consignes et matériel", "question": "Quel matériel fournissez-vous et que faut-il apporter soi-même ?", "answer": "Nous fournissons le badge au stand et le registre à l’accueil. Vous aurez seulement besoin d’apporter un stylo.", "follow_up_to": null},
+        {"topic": "Consignes et matériel", "question": "En cas de problème, à qui m’adresser si la responsable est occupée ?", "answer": "Le coordinateur du stand des bénévoles pourra prendre le relais.", "follow_up_to": null},
+        {"topic": "Engagement", "question": "Pour confirmer ce créneau, est-ce que je peux simplement vous donner mon accord maintenant ?", "answer": "Oui, votre accord suffit, je vous inscrirai sur la liste.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Besoins en bénévoles le samedi après-midi", "english": "Volunteer needs on Saturday afternoon"},
+      {"french": "Tâches à l’accueil des ateliers de danse", "english": "Duties at the dance workshop desk"},
+      {"french": "Temps total de présence, préparation et rangement compris", "english": "Full shift including setup and cleanup"},
+      {"french": "Point de rendez-vous des bénévoles à l’arrivée", "english": "Volunteer check-in point on arrival"},
+      {"french": "Accompagnement pour vérifier les inscriptions", "english": "Guidance on checking registrations"},
+      {"french": "Matériel fourni et affaires à apporter", "english": "Equipment supplied and items to bring"},
+      {"french": "Personne à joindre si la responsable est occupée", "english": "Backup contact if the supervisor is busy"},
+      {"french": "Confirmation immédiate du créneau bénévole", "english": "Confirming the volunteer shift now"}
+    ]
+  },
+  {
+    "id": "EO2-M044",
+    "theme": "culture-medias",
+    "title": "Dans le public d’une émission",
+    "prompt": "Je suis ton ami et j’ai assisté en studio à l’enregistrement d’une émission de télévision. Tu aimerais vivre la même expérience dans le public. Tu me demandes comment j’ai obtenu ma place et comment s’est passée la séance.",
+    "dialogue": {
+      "register": "tu",
+      "note": "Use tu with a friend who attended a TV recording as an audience member. Learn from their own application and time in the studio, not how to become a contestant. The production team confirms current requirements.",
+      "opening": "Je t’ai aperçu dans le public à la télé ! Ça m’a donné envie d’assister à un enregistrement moi aussi.",
+      "closing": "Merci, je vais consulter le site de l’émission et prévoir assez de temps pour toute la séance.",
+      "questions": [
+        {"topic": "Demande de place", "question": "À quel type d’émission as-tu assisté en studio ?", "answer": "À une émission de divertissement avec des humoristes et des invités.", "follow_up_to": null},
+        {"topic": "Demande de place", "question": "Par quel moyen as-tu demandé une place dans le public ?", "answer": "J’ai rempli un formulaire sur le site de l’émission.", "follow_up_to": null},
+        {"topic": "Demande de place", "question": "Qu’est-ce que tu as dû préciser dans ce formulaire ?", "answer": "Mon âge, mes coordonnées et les dates où j’étais disponible.", "follow_up_to": 2, "condition": "If an application form is mentioned without its contents."},
+        {"topic": "Demande de place", "question": "Combien de temps après ta demande as-tu reçu une réponse ?", "answer": "J’ai reçu une invitation par courriel au bout de cinq jours.", "follow_up_to": null},
+        {"topic": "Demande de place", "question": "As-tu eu des frais à payer pour assister à l’enregistrement ?", "answer": "Non, ma place dans le public était gratuite.", "follow_up_to": null},
+        {"topic": "Le jour de l’enregistrement", "question": "Qu’est-ce qu’on t’a demandé de montrer à l’entrée du studio ?", "answer": "Mon invitation sur mon téléphone et une pièce d’identité.", "follow_up_to": null},
+        {"topic": "Le jour de l’enregistrement", "question": "Quelles consignes le public a-t-il reçues avant que les caméras se mettent à tourner ?", "answer": "On devait éteindre nos téléphones et attendre le signal pour applaudir.", "follow_up_to": null},
+        {"topic": "Le jour de l’enregistrement", "question": "Entre ton arrivée et ta sortie du studio, combien de temps ça t’a pris en tout ?", "answer": "Presque quatre heures, avec l’attente et les reprises.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Type d’émission enregistrée en studio", "english": "Type of show recorded in the studio"},
+      {"french": "Démarche pour demander une place dans le public", "english": "How to apply for an audience seat"},
+      {"french": "Renseignements demandés dans le formulaire", "english": "Information requested on the form"},
+      {"french": "Délai de réponse à la demande", "english": "Response time after applying"},
+      {"french": "Frais éventuels pour assister à l’enregistrement", "english": "Possible charge for attending the recording"},
+      {"french": "Justificatifs présentés à l’entrée du studio", "english": "Documents shown at the studio entrance"},
+      {"french": "Consignes au public avant le tournage", "english": "Audience instructions before filming"},
+      {"french": "Durée totale sur place, de l’arrivée à la sortie", "english": "Total time at the studio from arrival to departure"}
+    ]
+  },
+  {
+    "id": "EO2-M045",
+    "theme": "escapades-tourisme",
+    "title": "Une ville vue par mon collègue",
+    "prompt": "Je suis votre collègue et je reviens d’une semaine dans une ville que vous ne connaissez pas. Vous êtes curieux de la découvrir. Vous me demandez de vous parler de sa taille, de ses quartiers et de mes déplacements.",
+    "dialogue": {
+      "register": "vous",
+      "note": "Use vous with a colleague who spent a week in an unfamiliar city. Establish the city first. Ask about its scale through their experience and compare areas they actually visited, rather than expecting population figures or transport policy.",
+      "opening": "Vous voilà de retour ! Je connais mal cette région et j’aimerais me faire une idée de la ville où vous avez passé la semaine.",
+      "closing": "Merci, vos exemples m’aident à situer les quartiers et à mieux imaginer les distances.",
+      "questions": [
+        {"topic": "Premiers repères", "question": "Dans quelle ville avez-vous passé cette semaine finalement ?", "answer": "J’étais à Seattle, sur la côte ouest des États-Unis.", "follow_up_to": null},
+        {"topic": "Premiers repères", "question": "Seattle vous a paru compacte ou plutôt étendue ?", "answer": "Assez étendue, surtout quand on veut passer d’un quartier à l’autre en contournant les lacs.", "follow_up_to": 1, "condition": "If Seattle is named without an impression of its size."},
+        {"topic": "Quartiers découverts", "question": "Dans quel quartier logiez-vous pendant cette semaine ?", "answer": "J’avais une chambre en plein centre, près du marché.", "follow_up_to": null},
+        {"topic": "Quartiers découverts", "question": "Quelle ambiance y avait-il autour du marché le soir ?", "answer": "Les rues se vidaient assez vite une fois les étals fermés.", "follow_up_to": 3, "condition": "If accommodation was by the market without an account of evenings."},
+        {"topic": "Quartiers découverts", "question": "Quel autre quartier vous a semblé le plus différent du centre ?", "answer": "Ballard, avec ses petites maisons, son port et ses nombreux cafés.", "follow_up_to": null},
+        {"topic": "Distances et déplacements", "question": "Comment avez-vous fait le trajet du centre jusqu’à Ballard ?", "answer": "J’ai pris un bus direct depuis le centre.", "follow_up_to": null},
+        {"topic": "Distances et déplacements", "question": "En bus, ça vous a pris combien de temps à l’aller ?", "answer": "Environ une demi-heure en dehors des heures de pointe.", "follow_up_to": 6, "condition": "If the colleague took a bus but did not mention journey time."},
+        {"topic": "Distances et déplacements", "question": "Pour quelles visites avez-vous pu vous passer des transports et tout faire à pied ?", "answer": "J’ai relié le marché, le musée d’art et le front de mer à pied.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Nom de la ville visitée", "english": "Name of the city visited"},
+      {"french": "Impression de taille et d’étendue de Seattle", "english": "Impression of Seattle’s size and spread"},
+      {"french": "Quartier du logement pendant le séjour", "english": "Area where the colleague stayed"},
+      {"french": "Ambiance du secteur du marché le soir", "english": "Evening atmosphere around the market"},
+      {"french": "Quartier qui contraste le plus avec le centre", "english": "Neighbourhood that contrasts most with downtown"},
+      {"french": "Moyen de transport du centre à Ballard", "english": "Travel method from downtown to Ballard"},
+      {"french": "Durée de l’aller en bus", "english": "One-way bus travel time"},
+      {"french": "Visites réalisables entièrement à pied", "english": "Sights reachable entirely on foot"}
+    ]
+  },
+  {
+    "id": "EO2-M046",
+    "theme": "sport",
+    "title": "Une semaine sur les sentiers au Canada",
+    "prompt": "Je travaille dans un office de tourisme au Canada. Vous voulez consacrer une semaine à la randonnée dans notre région. Vous me demandez de vous aider à construire un programme adapté à votre niveau, sans voiture.",
+    "dialogue": {
+      "register": "vous",
+      "note": "Use vous at a Canadian tourist office. You have a week without a car. Give the season and hiking ability before asking about a base, trail progression, transport, access and fallback plans. Staff advise; check conditions daily.",
+      "opening": "Bonjour, je viens une semaine en septembre sans voiture. J’ai l’habitude de marcher quatre heures par jour sur des sentiers peu accidentés.",
+      "closing": "Merci, je vais chercher une chambre près de la navette et vérifier l’état des sentiers chaque matin.",
+      "questions": [
+        {"topic": "Base et liaisons", "question": "Où me conseillez-vous de loger pour rejoindre plusieurs sentiers sans voiture ?", "answer": "Dans le village au pied du parc, desservi par une navette de randonnée.", "follow_up_to": null},
+        {"topic": "Base et liaisons", "question": "En septembre, quels jours la navette dessert-elle les départs de randonnée ?", "answer": "Elle circule tous les jours jusqu’à la fin du mois.", "follow_up_to": 1, "condition": "If a shuttle serves the village but September service is unclear."},
+        {"topic": "Base et liaisons", "question": "À quelles heures passent la première navette du village et la dernière pour rentrer ?", "answer": "La première part à huit heures et la dernière quitte les sentiers à dix-sept heures.", "follow_up_to": null},
+        {"topic": "Programme de marche", "question": "Comment répartir les randonnées sur sept jours pour augmenter la difficulté progressivement ?", "answer": "Je suggère deux balades au bord du lac, puis deux circuits en forêt, une journée de repos et deux sorties sur les hauteurs.", "follow_up_to": null},
+        {"topic": "Programme de marche", "question": "Pour les deux sorties sur les hauteurs, quelle durée et quel dénivelé dois-je prévoir chaque jour ?", "answer": "Trois heures et deux cents mètres de montée le premier jour, quatre heures et trois cents mètres le second.", "follow_up_to": 4, "condition": "If two upland walks are suggested without time or elevation gain."},
+        {"topic": "Programme de marche", "question": "Si les hauteurs sont impraticables, quel parcours plus abrité pourrait les remplacer ?", "answer": "Le sentier du vallon est plus abrité, à condition qu’il soit ouvert.", "follow_up_to": null},
+        {"topic": "Accès au parc", "question": "Existe-t-il une formule qui couvre à la fois l’accès au parc et les navettes pendant mes sept jours ?", "answer": "Oui, le forfait découverte les inclut pendant sept jours consécutifs à partir de la première utilisation, pour soixante dollars canadiens.", "follow_up_to": null},
+        {"topic": "Accès au parc", "question": "Où vérifier chaque matin les conditions de marche et les éventuelles fermetures ?", "answer": "Le bulletin quotidien des sentiers est disponible sur le site du parc.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Lieu de séjour proche de plusieurs sentiers sans voiture", "english": "Place to stay with car-free access to several trails"},
+      {"french": "Jours de circulation de la navette en septembre", "english": "Days the shuttle runs in September"},
+      {"french": "Premier départ du village et dernier retour des sentiers", "english": "First departure from the village and last shuttle back"},
+      {"french": "Progression de la difficulté au fil des sept jours", "english": "Gradual increase in difficulty over seven days"},
+      {"french": "Durée et dénivelé des deux sorties en hauteur", "english": "Duration and elevation gain of both higher walks"},
+      {"french": "Parcours abrité en remplacement des hauteurs", "english": "Sheltered alternative to the higher trails"},
+      {"french": "Forfait de sept jours pour le parc et les navettes", "english": "Seven-day pass for park access and shuttles"},
+      {"french": "Bulletin des conditions de marche et fermetures éventuelles", "english": "Trail conditions and possible closure updates"}
+    ]
+  },
+  {
+    "id": "EO2-M047",
+    "theme": "travail",
+    "title": "Trouver un emploi avec une agence de placement",
+    "prompt": "Je travaille dans une agence de placement au Canada. Vous venez d’arriver et vous recherchez un emploi. Vous me présentez votre expérience et vous m’interrogez sur les offres actuelles et la façon de poser votre candidature.",
+    "dialogue": {
+      "register": "vous",
+      "note": "Use vous with a placement agent in Canada. State your work background and availability, ask about real openings and compare conditions before pursuing one. A referral is not a job offer or a ruling on work authorization.",
+      "opening": "Bonjour, je viens de m’installer ici. J’ai trois ans d’expérience en vente et je cherche un emploi à temps plein en journée.",
+      "closing": "Merci, je vais vous envoyer mon CV pour le poste en librairie et préciser mes disponibilités.",
+      "questions": [
+        {"topic": "Postes à pourvoir", "question": "Quelles offres avez-vous en ce moment qui correspondent à mon profil ?", "answer": "Nous avons deux postes à temps plein de jour, en librairie et en magasin de sport.", "follow_up_to": null},
+        {"topic": "Postes à pourvoir", "question": "En quoi les tâches diffèrent-elles entre la librairie et le magasin de sport ?", "answer": "En librairie, vous gérez aussi les commandes ; en magasin de sport, vous faites des démonstrations de matériel.", "follow_up_to": 1, "condition": "If both retail jobs are open without a description of duties."},
+        {"topic": "Postes à pourvoir", "question": "Pour chaque poste, quelle durée de contrat propose l’employeur ?", "answer": "Six mois en magasin de sport et un contrat permanent en librairie.", "follow_up_to": null},
+        {"topic": "Postes à pourvoir", "question": "Quels sont les taux horaires proposés pour les deux emplois ?", "answer": "Vingt dollars canadiens en librairie et vingt-deux au magasin de sport.", "follow_up_to": null},
+        {"topic": "Candidature en librairie", "question": "Je préfère un poste permanent, quelles compétences exige la librairie en plus de la vente ?", "answer": "Il faut savoir utiliser un logiciel de gestion des stocks.", "follow_up_to": null},
+        {"topic": "Candidature en librairie", "question": "Faut-il maîtriser leur logiciel en particulier ou une expérience avec un outil similaire suffit-elle ?", "answer": "Une expérience comparable suffit, l’équipe présente son logiciel à l’arrivée.", "follow_up_to": 5, "condition": "If inventory software is required without specifying acceptable experience."},
+        {"topic": "Candidature en librairie", "question": "À quelle date la librairie souhaite-t-elle que la personne commence ?", "answer": "Elle souhaite une entrée en poste au début du mois prochain.", "follow_up_to": null},
+        {"topic": "Candidature en librairie", "question": "Comment vous transmettre ma candidature pour que vous la présentiez à la librairie ?", "answer": "Vous pouvez m’envoyer votre CV par courriel avec vos disponibilités, je le transmettrai au responsable.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Offres actuelles correspondant au profil", "english": "Current vacancies matching the applicant’s profile"},
+      {"french": "Différences de tâches en librairie et en magasin de sport", "english": "Different duties in the bookshop and the sports shop"},
+      {"french": "Durée du contrat pour chaque poste", "english": "Contract length for each job"},
+      {"french": "Comparaison des salaires horaires", "english": "Comparison of hourly wages"},
+      {"french": "Compétences supplémentaires exigées en librairie", "english": "Additional skills required for the bookshop job"},
+      {"french": "Maîtrise du logiciel précis ou expérience équivalente", "english": "Familiarity with the specific software or equivalent experience"},
+      {"french": "Date de début souhaitée par la librairie", "english": "Bookshop’s preferred start date"},
+      {"french": "Envoi de la candidature par l’intermédiaire de l’agence", "english": "Submitting the application through the agency"}
+    ]
+  },
+  {
+    "id": "EO2-M048",
+    "theme": "hebergements-touristiques",
+    "title": "Trouver une maison près de la mer",
+    "prompt": "Je travaille à l’office de tourisme d’une station balnéaire. Vous cherchez une maison à louer pour vos vacances en bord de mer. Vous m’interrogez pour orienter vos recherches et savoir à qui vous adresser.",
+    "dialogue": {
+      "register": "vous",
+      "note": "Use vous at a tourist office. No specific house is selected. Share dates and household needs, compare coastal areas and use the listings to reach owners. They confirm availability, total price and contract terms, not the tourist adviser.",
+      "opening": "Bonjour, nous serons six pour une semaine en août. Nous aimerions louer une maison entière près de la mer et aller à la plage à pied.",
+      "closing": "Merci, je vais comparer les annonces des deux secteurs et écrire aux propriétaires pour nos dates.",
+      "questions": [
+        {"topic": "Secteurs de recherche", "question": "Dans quels secteurs trouve-t-on des maisons pour six à moins de dix minutes à pied de la plage ?", "answer": "Vous en trouverez du côté du vieux port et de la plage des Pins.", "follow_up_to": null},
+        {"topic": "Secteurs de recherche", "question": "Entre le vieux port et la plage des Pins, quel secteur est le plus calme le soir ?", "answer": "La plage des Pins est plus tranquille, les restaurants du port ferment tard.", "follow_up_to": 1, "condition": "If both areas are suggested without comparing evening noise."},
+        {"topic": "Secteurs de recherche", "question": "Et dans lequel des deux secteurs peut-on faire les courses le plus facilement sans voiture ?", "answer": "Au vieux port, il y a un marché et deux épiceries accessibles à pied.", "follow_up_to": null},
+        {"topic": "Annonces et prix", "question": "Où puis-je consulter les annonces de maisons référencées par votre office ?", "answer": "Notre site propose un répertoire dans la rubrique des locations de vacances.", "follow_up_to": null},
+        {"topic": "Annonces et prix", "question": "Dans ce répertoire, comment sélectionner uniquement les maisons avec trois chambres séparées ?", "answer": "Vous pouvez combiner les filtres « maison entière » et « trois chambres ».", "follow_up_to": 4, "condition": "If a directory exists but bedroom filters are unexplained."},
+        {"topic": "Annonces et prix", "question": "Pour ce type de maison, quelle fourchette de prix voyez-vous à la semaine en août ?", "answer": "Les annonces affichent généralement entre mille cinq cents et deux mille dollars la semaine, hors suppléments.", "follow_up_to": null},
+        {"topic": "Contact avec les loueurs", "question": "Comment vérifier auprès des loueurs si une maison est encore libre pour notre semaine ?", "answer": "Le formulaire de chaque annonce permet d’envoyer vos dates directement au propriétaire.", "follow_up_to": null},
+        {"topic": "Contact avec les loueurs", "question": "Quelles précisions sur les frais faut-il demander par écrit avant de réserver ?", "answer": "L’idéal est d’obtenir un total incluant le ménage, le linge et les taxes, avec la caution indiquée séparément.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Secteurs avec maisons pour six à moins de dix minutes à pied de la plage", "english": "Areas with houses for six within a ten-minute walk of the beach"},
+      {"french": "Calme en soirée au vieux port et à la plage des Pins", "english": "Evening quiet around the old port and Pines Beach"},
+      {"french": "Facilité des courses sans voiture dans les deux secteurs", "english": "Ease of shopping without a car in both areas"},
+      {"french": "Accès aux annonces référencées par l’office", "english": "Where to find tourist office rental listings"},
+      {"french": "Sélection des maisons avec trois chambres dans le répertoire", "english": "Filtering the directory for three-bedroom houses"},
+      {"french": "Fourchette de prix hebdomadaires en août", "english": "Weekly price range in August"},
+      {"french": "Vérification des disponibilités auprès des loueurs", "english": "Checking availability with the owners"},
+      {"french": "Frais à faire préciser par écrit avant réservation", "english": "Charges to clarify in writing before booking"}
+    ]
+  },
+  {
+    "id": "EO2-M049",
+    "theme": "sport",
+    "title": "Des vacances sportives comme les tiennes",
+    "prompt": "Je suis ton amie et je rentre d’un séjour sportif. Tu as envie de faire le même genre de vacances. Tu m’interroges sur ce que j’ai fait, le déroulement du séjour et mon expérience sur place.",
+    "dialogue": {
+      "register": "tu",
+      "note": "Use tu with a friend who has completed a sports holiday. Establish the sport, location and level before exploring the daily workload, supervision, accommodation and actual expenses. Her experience helps you plan but does not guarantee a place.",
+      "opening": "Tu as l’air ravie de tes vacances sportives ! Ça me tente aussi, mais j’aimerais savoir si je pourrais suivre le rythme.",
+      "closing": "Merci, je vais chercher un stage d’initiation avec des demi-journées libres comme le tien.",
+      "questions": [
+        {"topic": "Choix du séjour", "question": "Quel sport as-tu pratiqué et dans quel cadre ?", "answer": "J’ai fait du kayak de mer dans une baie abritée près de Seattle.", "follow_up_to": null},
+        {"topic": "Choix du séjour", "question": "Tu avais déjà fait du kayak avant de partir ou c’était une initiation ?", "answer": "C’était une initiation, je n’avais jamais tenu une pagaie.", "follow_up_to": 1, "condition": "If kayaking is mentioned without the starting level."},
+        {"topic": "Choix du séjour", "question": "À quelle période es-tu partie et pour combien de temps ?", "answer": "Je suis partie cinq jours au début de juillet.", "follow_up_to": null},
+        {"topic": "Effort et encadrement", "question": "Comment se répartissaient les séances de sport et le temps libre sur une journée ?", "answer": "On pagayait deux heures le matin et on avait l’après-midi libre.", "follow_up_to": null},
+        {"topic": "Effort et encadrement", "question": "Qu’est-ce qui t’a demandé le plus d’efforts au début ?", "answer": "J’avais du mal à garder le cap quand le vent se levait.", "follow_up_to": null},
+        {"topic": "Effort et encadrement", "question": "Comment as-tu appris à garder le cap malgré le vent ?", "answer": "La monitrice m’a montré comment corriger ma trajectoire avec de petits coups de pagaie.", "follow_up_to": 5, "condition": "If steering in wind was difficult without explaining how it improved."},
+        {"topic": "Hébergement et dépenses", "question": "Où logeais-tu par rapport au point de départ des sorties ?", "answer": "Dans une auberge à cinq minutes à pied de la plage de départ.", "follow_up_to": null},
+        {"topic": "Hébergement et dépenses", "question": "Combien as-tu payé en tout pour le stage, le matériel et l’hébergement ?", "answer": "Six cent cinquante dollars américains pour moi, location du kayak et quatre nuits comprises.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Sport pratiqué et cadre du séjour", "english": "Sport and setting of the holiday"},
+      {"french": "Expérience préalable en kayak ou initiation", "english": "Prior kayaking experience or first lessons"},
+      {"french": "Période et durée du séjour", "english": "Time of year and length of stay"},
+      {"french": "Répartition quotidienne entre sport et temps libre", "english": "Daily balance of exercise and free time"},
+      {"french": "Principal effort demandé au début", "english": "Biggest initial challenge"},
+      {"french": "Technique pour garder le cap malgré le vent", "english": "Technique for staying on course in the wind"},
+      {"french": "Situation de l’hébergement par rapport aux départs", "english": "Location of accommodation relative to outings"},
+      {"french": "Dépense totale pour le stage, le matériel et le logement", "english": "Total cost of lessons, gear and accommodation"}
+    ]
+  },
+  {
+    "id": "EO2-M050",
+    "theme": "spectacles-festivals",
+    "title": "Une soirée à choisir au guichet",
+    "prompt": "Je travaille à la billetterie d’une salle de spectacles. Vous aimeriez sortir à deux vendredi soir mais vous ne savez pas quoi choisir. Vous m’interrogez sur la programmation, les places disponibles et les tarifs.",
+    "dialogue": {
+      "register": "vous",
+      "note": "Use vous with box office staff. Friday and two seats are fixed; the show is not. Compare available performances and start times before narrowing down adjacent seats, sightlines and actual ticket costs.",
+      "opening": "Bonjour, on voudrait sortir à deux vendredi soir. On aime autant la musique que les comédies et on n’a pas encore choisi.",
+      "closing": "Merci, je vais prendre les deux places au balcon pour la comédie.",
+      "questions": [
+        {"topic": "Programme du vendredi", "question": "Quels spectacles avez-vous vendredi soir avec encore de la place pour deux ?", "answer": "Il reste des places pour un concert de jazz et une comédie.", "follow_up_to": null},
+        {"topic": "Programme du vendredi", "question": "À quelles heures commencent le concert de jazz et la comédie ?", "answer": "Le concert commence à dix-huit heures trente et la comédie à vingt heures.", "follow_up_to": 1, "condition": "If both performances are available without start times."},
+        {"topic": "Programme du vendredi", "question": "On ne sera libres qu’à dix-neuf heures, de quoi parle la comédie ?", "answer": "C’est l’histoire de deux voisins qui échangent leurs appartements par erreur.", "follow_up_to": null},
+        {"topic": "Programme du vendredi", "question": "Combien de temps dure la pièce, entracte compris s’il y en a un ?", "answer": "Une heure quarante-cinq, avec un entracte de quinze minutes.", "follow_up_to": null},
+        {"topic": "Placement en salle", "question": "Dans quelles parties de la salle reste-t-il deux places côte à côte pour cette pièce ?", "answer": "Au premier rang du balcon ou sur le côté au parterre.", "follow_up_to": null},
+        {"topic": "Placement en salle", "question": "Depuis le premier rang du balcon, la rambarde risque-t-elle de gêner la vue ?", "answer": "Non, les sièges sont surélevés et vous verrez toute la scène.", "follow_up_to": 5, "condition": "If front balcony seats are offered without sightline details."},
+        {"topic": "Prix des billets", "question": "Quel est le tarif par personne au balcon et au parterre ?", "answer": "Trente dollars au balcon et quarante au parterre.", "follow_up_to": null},
+        {"topic": "Prix des billets", "question": "Avec les frais de billetterie, à combien reviennent les deux places au balcon ?", "answer": "Soixante-quatre dollars pour les deux, tous frais compris.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Spectacles du vendredi soir encore disponibles pour deux", "english": "Friday evening shows with tickets left for two"},
+      {"french": "Horaires du concert de jazz et de la comédie", "english": "Start times for the jazz concert and the comedy"},
+      {"french": "Sujet de la comédie", "english": "Plot of the comedy"},
+      {"french": "Durée de la pièce avec entracte éventuel", "english": "Length of the play including any interval"},
+      {"french": "Emplacements disponibles pour deux places voisines", "english": "Available sections for two adjacent seats"},
+      {"french": "Visibilité au premier rang du balcon malgré la rambarde", "english": "View past the railing from the front row of the balcony"},
+      {"french": "Prix individuel au balcon et au parterre", "english": "Price per person in the balcony and stalls"},
+      {"french": "Total pour deux au balcon, frais compris", "english": "Total for two balcony seats including fees"}
+    ]
+  },
+  {
+    "id": "EO2-M051",
+    "theme": "ecole-etudes",
+    "title": "Inscrire mon enfant à l’école au Québec",
+    "prompt": "Je travaille au secrétariat d’une école primaire au Québec. Vous venez d’arriver avec votre enfant et vous souhaitez l’inscrire dans notre établissement. Vous m’interrogez sur les démarches et l’organisation de la scolarité.",
+    "dialogue": {
+      "register": "vous",
+      "note": "Use vous with a Quebec primary school secretary. You want to enrol your child after arriving. Confirm catchment and capacity before discussing documents, assessment, school hours and support. The school team, not the parent, decides placement.",
+      "opening": "Bonjour, nous venons d’emménager dans le quartier. Mon fils a huit ans et j’aimerais qu’il puisse reprendre l’école rapidement.",
+      "closing": "Merci, je vais réunir ses documents et prendre rendez-vous avec votre secrétariat.",
+      "questions": [
+        {"topic": "Accueil et inscription", "question": "Comment puis-je vérifier si notre logement se trouve dans le secteur de votre école ?", "answer": "Nous pouvons vérifier votre rue et votre code postal dans le répertoire du centre de services scolaire.", "follow_up_to": null},
+        {"topic": "Accueil et inscription", "question": "S’il relève de votre secteur, reste-t-il des places pour un enfant de huit ans cette année ?", "answer": "Nous avons encore des places pour cet âge, sous réserve de l’étude de son dossier.", "follow_up_to": null},
+        {"topic": "Accueil et inscription", "question": "Quels documents dois-je préparer pour ouvrir son dossier ?", "answer": "Il nous faut son acte de naissance, vos justificatifs de résidence et ses derniers bulletins si vous les avez.", "follow_up_to": null},
+        {"topic": "Accueil et inscription", "question": "Comment obtenir un rendez-vous pour vous remettre le dossier ?", "answer": "Le secrétariat prend les rendez-vous par téléphone le matin pour la semaine en cours.", "follow_up_to": null},
+        {"topic": "Scolarité de l’enfant", "question": "Comment l’équipe décide-t-elle dans quelle classe intégrer un nouvel élève ?", "answer": "Elle examine son parcours et peut organiser une rencontre pour évaluer ses acquis.", "follow_up_to": null},
+        {"topic": "Scolarité de l’enfant", "question": "Si cette rencontre a lieu, que devra faire mon fils pendant l’évaluation ?", "answer": "On pourra lui proposer une courte lecture et quelques exercices de calcul.", "follow_up_to": 5, "condition": "If an assessment meeting is possible but its tasks are unspecified."},
+        {"topic": "Scolarité de l’enfant", "question": "Quel soutien proposez-vous aux élèves qui apprennent encore le français ?", "answer": "Selon leurs besoins, ils peuvent travailler en petit groupe avec une enseignante de français.", "follow_up_to": null},
+        {"topic": "Scolarité de l’enfant", "question": "À quelles heures commencent et se terminent les cours dans votre école ?", "answer": "Les cours commencent à huit heures quinze et se terminent à quinze heures.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Vérification du secteur scolaire selon le domicile", "english": "Checking the school catchment area for the home address"},
+      {"french": "Places disponibles cette année pour un enfant de huit ans", "english": "Places this year for an eight-year-old"},
+      {"french": "Documents à fournir pour le dossier d’inscription", "english": "Documents for the enrolment file"},
+      {"french": "Rendez-vous pour le dépôt du dossier", "english": "Appointment to submit the file"},
+      {"french": "Critères de placement d’un nouvel élève", "english": "How a new pupil’s class is chosen"},
+      {"french": "Activités possibles lors de la rencontre d’évaluation", "english": "Possible activities at the assessment meeting"},
+      {"french": "Aide aux élèves en apprentissage du français", "english": "Support for pupils learning French"},
+      {"french": "Heures de début et de fin des cours", "english": "Start and end of the school day"}
+    ]
+  },
+  {
+    "id": "EO2-M052",
+    "theme": "culture-medias",
+    "title": "Ce qui te plaît tant au Canada",
+    "prompt": "Je suis ton amie et je te dis souvent que j’aime particulièrement le Canada. Tu voudrais comprendre cet attachement. Tu me poses des questions sur mes rencontres, la cuisine et les paysages qui m’ont marquée.",
+    "dialogue": {
+      "register": "tu",
+      "note": "Use tu with a friend who loves Canada. Ask for memories that explain her attachment to people, food and scenery, rather than travel arrangements. Do not assume she is Canadian or that her experiences represent everyone.",
+      "opening": "Chaque fois que tu parles du Canada, tu as le sourire. J’aimerais comprendre ce qui te plaît tant là-bas.",
+      "closing": "Merci pour ces souvenirs, je comprends pourquoi tu parles du Canada avec autant de tendresse.",
+      "questions": [
+        {"topic": "Rencontres marquantes", "question": "Qu’est-ce que tu apprécies le plus chez les gens que tu as rencontrés au Canada ?", "answer": "Leur façon de mettre les nouveaux venus à l’aise, même quand ils ne connaissent personne.", "follow_up_to": null},
+        {"topic": "Rencontres marquantes", "question": "Tu te souviens d’un moment où quelqu’un t’a mise à l’aise comme ça ?", "answer": "À mon premier pique-nique de quartier, une voisine m’a présenté tous les invités.", "follow_up_to": 1, "condition": "If welcoming newcomers is mentioned without a personal example."},
+        {"topic": "Rencontres marquantes", "question": "As-tu gardé des liens avec certaines personnes depuis ces rencontres ?", "answer": "Oui, j’échange encore des nouvelles avec cette voisine chaque mois.", "follow_up_to": null},
+        {"topic": "Souvenirs de cuisine", "question": "Quel plat découvert au Canada te manque le plus quand tu n’y es pas ?", "answer": "La soupe aux pois que j’ai goûtée dans une cabane à sucre au Québec.", "follow_up_to": null},
+        {"topic": "Souvenirs de cuisine", "question": "Dans cette soupe aux pois, c’est surtout le goût ou le souvenir du repas qui te plaît ?", "answer": "Les deux, le goût fumé me rappelle la grande tablée où tout le monde riait.", "follow_up_to": 4, "condition": "If pea soup is named without explaining its appeal."},
+        {"topic": "Paysages et émotions", "question": "Parmi les paysages que tu as vus au Canada, lequel t’a le plus touchée ?", "answer": "Les rives du Saint-Laurent en automne, près de Québec.", "follow_up_to": null},
+        {"topic": "Paysages et émotions", "question": "Qu’est-ce qui t’a frappée sur les rives du Saint-Laurent à cette saison ?", "answer": "Le contraste entre l’eau grise et les feuilles d’un rouge éclatant.", "follow_up_to": 6, "condition": "If the St. Lawrence is named without describing the scene."},
+        {"topic": "Paysages et émotions", "question": "Quand tu repenses à tout ça, qu’est-ce qui te donne le plus envie de retourner au Canada ?", "answer": "Retrouver les gens qui m’y ont accueillie, surtout pour partager un autre repas.", "follow_up_to": null}
+      ]
+    },
+    "hints": [
+      {"french": "Qualité la plus appréciée chez les personnes rencontrées", "english": "Most valued quality in the people she met"},
+      {"french": "Souvenir d’un geste qui a mis à l’aise", "english": "Memory of a gesture that made her feel welcome"},
+      {"french": "Liens conservés depuis les rencontres", "english": "Connections kept since those encounters"},
+      {"french": "Plat découvert au Canada qui manque le plus", "english": "Dish from Canada she misses most"},
+      {"french": "Goût de la soupe aux pois ou souvenir du repas", "english": "Taste of the pea soup or memory of the meal"},
+      {"french": "Paysage canadien le plus émouvant", "english": "Canadian landscape that moved her most"},
+      {"french": "Particularité des rives du Saint-Laurent à cette saison", "english": "Distinctive feature of the St. Lawrence shores that season"},
+      {"french": "Raison principale de vouloir retourner au Canada", "english": "Main reason for wanting to return to Canada"}
+    ]
+  }
+]

@@ -8929,23 +8929,23 @@ summary.settings-row__head:hover strong { color: var(--primary); }
 .access-area { --switch-size: 1.3rem; }
 .access-task { --switch-size: 1.1rem; }
 .account-admin .access-matrix tbody tr { height: 44px; }
-.access-matrix input[role="switch"] {
+.account-admin [role="switch"] {
   appearance: none; position: relative; display: inline-grid; vertical-align: middle;
   scroll-margin-block: calc(var(--admin-nav-height) + 4rem) 5rem;
   font-size: var(--switch-size); width: 1.8em; height: 1em; margin: 0; padding: 0.125em;
   background: var(--text-faint); border: 0; border-radius: 99px; cursor: pointer;
 }
-.access-matrix input[role="switch"]::after {
+.account-admin [role="switch"]::after {
   content: ""; position: absolute; width: 44px; height: 44px;
   left: 50%; top: 50%; transform: translate(-50%, -50%);
 }
-.access-matrix input[role="switch"]::before {
+.account-admin [role="switch"]::before {
   content: ""; width: 0.75em; height: 0.75em; border-radius: 50%;
   background: var(--surface); transition: transform 0.15s ease;
 }
-.access-matrix input[role="switch"]:checked { background: var(--home-destination-accent); }
-.access-matrix input[role="switch"]:checked::before { transform: translateX(0.8em); }
-.access-matrix input[role="switch"]:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
+.account-admin [role="switch"]:is(:checked, [aria-checked="true"]) { background: var(--home-destination-accent); }
+.account-admin [role="switch"]:is(:checked, [aria-checked="true"])::before { transform: translateX(0.8em); }
+.account-admin [role="switch"]:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
 .access-matrix input[role="switch"][inert] { opacity: 0.32; filter: grayscale(1); }
 @media (max-width: 760px) {
   .account-admin { --admin-nav-height: 61px; }

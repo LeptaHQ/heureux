@@ -165,10 +165,37 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(chart).to_be_visible()
         expect(chart.locator(".stats-bars__col")).to_have_count(30)
         self.assert_no_horizontal_overflow()
-        tabs.get_by_text("Tests Custom").click()
+        tabs.get_by_text("New Content").click()
         expect(self.page.get_by_text("Aucun test Custom disponible.")).to_be_visible()
         tabs.get_by_text("Comptes").click()
         expect(self.page.get_by_role("heading", name="Nouveau compte")).to_be_visible()
+        self.assert_no_horizontal_overflow()
+
+    def test_admin_new_content_switches_publish_independently(self):
+        call_command("import_content", stdout=StringIO())
+        self.user.username = "corn"
+        self.user.is_staff = self.user.is_superuser = True
+        self.user.save()
+        self.page.goto(self.live_server_url + reverse("study:administration"))
+        expect(self.page.get_by_role("switch")).to_have_count(0)
+        tab = self.page.get_by_role("link", name="New Content")
+        tab.click()
+        tests = self.page.get_by_role("switch", name="Tests Custom")
+        sujets = self.page.get_by_role("switch", name="2026 Sujets")
+        expect(tests).not_to_be_checked()
+        expect(sujets).not_to_be_checked()
+        self.page.set_viewport_size({"width": 320, "height": 844})
+        self.assert_no_horizontal_overflow()
+        tests.click()
+        expect(tests).to_be_checked()
+        expect(sujets).not_to_be_checked()
+        sujets.click()
+        expect(sujets).to_be_checked()
+        expect(tests).to_be_checked()
+        tests.click()
+        expect(tests).not_to_be_checked()
+        expect(sujets).to_be_checked()
+        expect(tab).to_have_attribute("aria-current", "page")
         self.assert_no_horizontal_overflow()
 
     def test_admin_task_switches_preserve_paused_choices_across_saves(self):

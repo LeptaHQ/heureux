@@ -15,7 +15,7 @@
     {% else %}
     <a class="link-with-icon" style="--icon-accent: {{ selected_prompt.theme.color }};" href="{% subject_group_url part.slug task.slug selected_prompt.theme.slug %}">{% include "study/shared/partials/ui_icon.html" with name=selected_prompt.theme.icon only %}<span>{{ selected_prompt.theme.display_name }}</span></a>
     {% if ee_response %}
-      · {{ ee_source_month.name }} 2025
+      · {{ ee_source_month.name }} {{ ee_source_month.year }}
     {% else %}
       · <a href="{% subject_group_url part.slug task.slug selected_prompt.theme.slug selected_prompt.family.slug %}">{{ selected_prompt.family.name }}</a>
     {% endif %}
@@ -130,7 +130,7 @@
           {% for equivalent in ee_equivalent_subjects %}
             <li>
               <a href="{% subject_url 'study:response_detail' part.slug task.slug equivalent.prompt.pk %}" target="_blank" rel="noopener noreferrer">
-                <span class="chip">{{ equivalent.month.name }} 2025</span>
+                <span class="chip">{{ equivalent.month.name }} {{ equivalent.month.year }}</span>
                 {{ equivalent.prompt.text }}
               </a>
             </li>

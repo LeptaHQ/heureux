@@ -14,12 +14,12 @@
   <nav class="task-nav admin-tabs" aria-label="Administration">
     <a href="{{ admin_url }}{% querystring tab=None %}"{% if tab == "overview" %} class="is-active" aria-current="page"{% endif %}>Vue d’ensemble</a>
     <a href="{{ admin_url }}{% querystring tab='accounts' group=None page=None %}"{% if tab == "accounts" %} class="is-active" aria-current="page"{% endif %}>Comptes</a>
-    <a href="{{ admin_url }}{% querystring tab='tests' %}"{% if tab == "tests" %} class="is-active" aria-current="page"{% endif %}>Tests Custom</a>
+    <a href="{{ admin_url }}{% querystring tab='content' %}"{% if tab == "content" %} class="is-active" aria-current="page"{% endif %}>New Content</a>
   </nav>
   {% if tab == "overview" %}
     {% include "study/account/partials/admin_overview.html" %}
-  {% elif tab == "tests" %}
-    {% include "study/account/partials/admin_tests.html" %}
+  {% elif tab == "content" %}
+    {% include "study/account/partials/admin_content.html" %}
   {% else %}
   <div class="settings-layout">
     <nav class="account-picker" aria-label="Comptes">

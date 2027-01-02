@@ -120,7 +120,8 @@ def _tache_two_response_ids_by_subject_key(content_keys):
 
 
 def _tache_two_subject_month(month_slug):
-    month = next((m for m in catalogue.tache_two_subject_months() if m.slug == month_slug), None)
+    months = catalogue.tache_two_subject_months(include_2026=True)
+    month = next((m for m in months if m.slug == month_slug), None)
     if month is None:
         raise Http404
     return month
@@ -145,7 +146,7 @@ def tache_two_publication(month_slug, batch_number, subject_number):
 def _tache_two_progress(user, months):
     """Attach material-specific progress to Tâche 2 months and subjects."""
     months = tuple(months)
-    dialogues = catalogue.tache_two_dialogues()
+    dialogues = catalogue.tache_two_dialogues(include_2026=True)
     content_keys = [
         content_module.tache_two_subject_content_key(
             month.slug,
@@ -182,6 +183,8 @@ def _tache_two_progress(user, months):
                     batch.number,
                     subject.number,
                 )
+                if month.slug == "2026" and content_key not in response_id_by_content_key:
+                    continue
                 progress = progress_by_content_key.get(
                     content_key,
                     _EMPTY_SUBJECT_PROGRESS,
@@ -213,19 +216,23 @@ def _tache_two_progress(user, months):
                         ),
                     }
                 )
+            if not subjects:
+                continue
             batch_summary = summarize_subject_progress(batch_progress.values())
             batch_rows.append(
                 {
                     "number": batch.number,
                     "number_label": batch.number_label,
                     "subjects": tuple(subjects),
-                    "subject_count": batch.subject_count,
+                    "subject_count": len(subjects),
                     "question_count": sum(subject["question_count"] for subject in subjects),
                     "first_subject_number": batch.first_subject_number,
                     "last_subject_number": batch.last_subject_number,
                     **batch_summary,
                 }
             )
+        if not batch_rows:
+            continue
         month_summary = summarize_subject_progress(month_progress.values())
         month_rows.append(
             {
@@ -233,8 +240,8 @@ def _tache_two_progress(user, months):
                 "slug": month.slug,
                 "name": month.name,
                 "batches": tuple(batch_rows),
-                "batch_count": month.batch_count,
-                "subject_count": month.subject_count,
+                "batch_count": len(batch_rows),
+                "subject_count": sum(batch["subject_count"] for batch in batch_rows),
                 "question_count": sum(batch["question_count"] for batch in batch_rows),
                 **month_summary,
             }
@@ -279,10 +286,10 @@ def _tache_two_progress_by_content_key(user, months, *, summary_only=False):
 def _tache_two_theme_progress(user, months=None, *, deduplicate=False, summary_only=False):
     """Group Tâche 2 subjects with in-progress themes first."""
     if months is None:
-        months = catalogue.tache_two_subject_months()
+        months = catalogue.tache_two_subject_months(include_2026=True)
     months = tuple(months)
-    dialogues = catalogue.tache_two_dialogues()
-    themes, mapping = catalogue.tache_two_subject_themes()
+    dialogues = catalogue.tache_two_dialogues(include_2026=True)
+    themes, mapping = catalogue.tache_two_subject_themes(include_2026=True)
     progress_by_content_key, response_id_by_content_key = (
         _tache_two_progress_by_content_key(user, months, summary_only=summary_only)
     )
@@ -297,6 +304,8 @@ def _tache_two_theme_progress(user, months=None, *, deduplicate=False, summary_o
                     batch.number,
                     subject.number,
                 )
+                if month.slug == "2026" and content_key not in response_id_by_content_key:
+                    continue
                 theme_slug = mapping.get(content_key)
                 if theme_slug not in subjects_by_theme:
                     continue
@@ -1203,7 +1212,7 @@ def _task_card(
     ):
         subject_state = _tache_two_progress(
             user,
-            catalogue.tache_two_subject_months(),
+            catalogue.tache_two_subject_months(include_2026=True),
         )
     if task.available:
         if not with_stats:
@@ -1545,14 +1554,17 @@ def expression_task_summaries(now, user, tasks, content_counts=None):
                 batch.number,
                 subject.number,
             )
-            for month in catalogue.tache_two_subject_months()
+            for month in catalogue.tache_two_subject_months(include_2026=True)
             for batch in month.batches
             for subject in batch.subjects
+            if month.slug != "2026" or content_module.tache_two_subject_content_key(
+                month.slug, batch.number, subject.number,
+            ) in response_id_by_content_key
         )
     if ee_tache_three_task_id is not None:
         ee_tache_three_keys = tuple(
             key
-            for key in catalogue.ee_subject_keys(3)
+            for key in catalogue.ee_tache_three_sources_by_key()
             if key in response_id_by_content_key
         )
         if ee_tache_three_keys:

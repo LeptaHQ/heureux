@@ -315,7 +315,8 @@ def subject_picker(request, spec):
         def comparison_subjects():
             for pk, title, theme, label, content_key, group in publications.iterator():
                 month, source = sources[content_key]
-                yield PickerSubject(pk, title, theme, label, f"{label} · {month.name} · {source.combinaison}", group)
+                edition = f"{month.name} {month.year}" if month.year == 2026 else month.name
+                yield PickerSubject(pk, title, theme, label, f"{label} · {edition} · {source.combinaison}", group)
 
         entries = comparison_subjects()
     else:
@@ -325,7 +326,11 @@ def subject_picker(request, spec):
         ))
         ids_by_slug = {slug: pk for pk, _, _, _, slug in publications}
         entries = (
-            PickerSubject(pk, display_writing_prompt(title), theme, label, label, ids_by_slug.get(canonical_slugs.get(slug, slug), pk))
+            PickerSubject(
+                pk, display_writing_prompt(title), theme, label,
+                f"{label} · Série 2026" if spec.number == 2 and slug.startswith("2026-") else label,
+                ids_by_slug.get(canonical_slugs.get(slug, slug), pk),
+            )
             for pk, title, theme, label, slug in publications
         )
     setup_url = reverse(spec.route_names["setup"])

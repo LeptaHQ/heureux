@@ -370,7 +370,7 @@ def _session_request(request):
 
 
 def _dialogue_instruction(subject):
-    return (live_conversation.subject_instruction(subject.role, catalogue.tache_two_dialogues()[subject.key])
+    return (live_conversation.subject_instruction(subject.role, catalogue.tache_two_dialogues(include_2026=True)[subject.key])
             if subject.role else None)
 
 

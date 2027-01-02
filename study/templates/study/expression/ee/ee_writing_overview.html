@@ -34,7 +34,7 @@
 
   <div class="home-destinations area-section">
     {% url 'study:task_browse' part.slug task.slug as subjects_url %}
-    {% include "study/shared/partials/destination_link.html" with url=subjects_url title="Sujets" description="Les sujets 2025 classés par thème, avec leurs réponses modèles." icon="file-text" tone="expression" title_id="ee-writing-subjects-choice-title" choice="subjects" only %}
+    {% include "study/shared/partials/destination_link.html" with url=subjects_url title="Sujets" description="Les sujets classés par thème, avec leurs réponses modèles." icon="file-text" tone="expression" title_id="ee-writing-subjects-choice-title" choice="subjects" only %}
     {% if formulations_url %}
       {% include "study/shared/partials/destination_link.html" with url=formulations_url title="Formulations" description="Des constructions réutilisables par fonction et par thème, avec des exemples tirés des réponses modèles." icon="sparkles" tone="tache-3" title_id="ee-writing-formulations-choice-title" choice="formulations" only %}
     {% endif %}

@@ -328,7 +328,7 @@ def _responses(user, task, slug, audio):
                 tracks.setdefault(track, []).append(page)
         else:
             dialogue = published_dialogue(prompt)
-            hints = registry.tache_two_subject_hints().get(prompt.content_key, ())
+            hints = registry.tache_two_subject_hints(include_2026=True).get(prompt.content_key, ())
             page.update(
                 tache_two_subject=True, subject_prompt_note=prompt_note_presentation(prompt, value),
                 hints=hints, sections=hint_section_presentation(dialogue, hints),

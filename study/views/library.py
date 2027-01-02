@@ -19,6 +19,7 @@ from django.views.decorators.http import require_http_methods, require_POST
 
 from study.accounts.access import access_for, accessible_annotations, accessible_cards, accessible_phrases, accessible_tasks
 from study.catalogue import registry as catalogue
+from study.catalogue import sujets_2026
 from study.catalogue import loader as content_module
 from study.review import queue as queue_module
 from study.review.presentation import scope_label
@@ -483,20 +484,15 @@ def _has_ee_tache_three_content(task):
 
 
 def _ee_tache_three_subject_context(user, task, *, deduplicate=False):
-    source_months = _ee_tache_three_source_months()
-    source_rows = [
-        (month, combinaison)
-        for month in source_months
-        for combinaison in month.combinaisons
-    ]
-    source_keys = [combinaison.content_key for _month, combinaison in source_rows]
+    sources = _ee_tache_three_sources_by_key()
     prompts = _lean_prompt_rows(Prompt.objects.filter(
-        content_key__in=source_keys, theme__task=task, is_active=True, response__is_active=True,
+        content_key__in=sources, theme__task=task, is_active=True, response__is_active=True,
     )).select_related("theme").order_by()
     prompts_by_key = {prompt.content_key: prompt for prompt in with_written_progress(prompts, user)}
     if not prompts_by_key and not _has_ee_tache_three_content(task):
         return None
     theme_data, theme_slug_by_key = _ee_subject_theme_data(3)
+    theme_slug_by_key = {**theme_slug_by_key, **sujets_2026.debates()[1]}
     theme_names = {
         content_module.ee_subject_theme_name(3, theme) for theme in theme_data
     }
@@ -505,7 +501,7 @@ def _ee_tache_three_subject_context(user, task, *, deduplicate=False):
         for prompt in prompts_by_key.values() if prompt.theme.is_active
     }
     if (
-        set(source_keys) - prompts_by_key.keys()
+        set(catalogue.ee_subject_keys(3)) - prompts_by_key.keys()
         or theme_names - themes_by_name.keys()
     ):
         raise RuntimeError("EE Tâche 3 content is not synchronized")
@@ -518,7 +514,9 @@ def _ee_tache_three_subject_context(user, task, *, deduplicate=False):
         )
 
     sources_by_theme = {theme.slug: [] for theme in theme_data}
-    for month, combinaison in source_rows:
+    for key, (month, combinaison) in sources.items():
+        if key not in prompts_by_key:
+            continue
         sources_by_theme[theme_slug_by_key[combinaison.content_key]].append(
             (month, combinaison)
         )
@@ -554,7 +552,7 @@ def _ee_tache_three_subject_context(user, task, *, deduplicate=False):
                     "month_slug": source_month.slug,
                     "month_name": source_month.name,
                     "month_number": source_month.number,
-                    "year": 2025,
+                    "year": source_month.year,
                     "is_alias": not prompt.is_canonical,
                     "equivalent_count": (
                         response_occurrence_counts[prompt.response_id] - 1
@@ -592,7 +590,7 @@ def _ee_tache_three_subject_context(user, task, *, deduplicate=False):
         "subject_themes": subject_themes,
         "_progress_by_response": progress_by_response,
         "theme_count": len(subject_themes),
-        "month_count": len(source_months),
+        "month_count": len(_ee_tache_three_source_months()),
         "subject_count": len(all_progress),
         "distinct_count": response_count,
         "subject_summary": summary,
@@ -710,19 +708,15 @@ def _ee_writing_tache(task):
 
 
 def _ee_writing_sujet_ids_by_slug(task, tache):
-    expected = {
-        source.slug
-        for category in _ee_writing_source_categories(tache)
-        for source in category.sujets
-    }
+    sources = _ee_writing_sources_by_slug(tache)
     actual = dict(
         WritingSujet.objects.filter(
             task=task,
             is_active=True,
-            slug__in=expected,
+            slug__in=sources,
         ).values_list("slug", "pk")
     )
-    return actual if set(actual) == expected else None
+    return actual if all(s.year == 2026 or s.slug in actual for s in sources.values()) else None
 
 
 def _ee_writing_subject_context(
@@ -733,30 +727,26 @@ def _ee_writing_subject_context(
     allow_unsynchronized=False,
     deduplicate=False,
 ):
-    """Build the themed 2025 writing directory with shared canonical progress."""
-    source_categories = _ee_writing_source_categories(tache)
+    """Build the themed writing directory with shared canonical progress."""
+    source_categories = _ee_writing_source_categories(tache, include_2026=True)
     theme_data, _ = _ee_subject_theme_data(tache)
     icon_by_slug = {theme.slug: theme.icon for theme in theme_data}
     canonical_slug_by_slug = (
         content_module.ee_writing_canonical_slug_by_slug(tache)
     )
-    source_by_slug = {
-        source.slug: source
-        for category in source_categories
-        for source in category.sujets
-    }
+    source_by_slug = _ee_writing_sources_by_slug(tache)
     sujets = WritingSujet.objects.filter(
         task=task, is_active=True, slug__in=source_by_slug,
     ).only("pk", "slug").order_by("order", "pk")
     sujets_by_slug = {sujet.slug: sujet for sujet in sujets}
-    if set(source_by_slug) != set(sujets_by_slug):
+    if any(s.year != 2026 and s.slug not in sujets_by_slug for s in source_by_slug.values()):
         if allow_unsynchronized:
             return None
         raise RuntimeError(f"EE Tâche {tache} writing content is not synchronized")
 
     canonical_by_slug = {
-        slug: sujets_by_slug[canonical_slug_by_slug[slug]]
-        for slug in source_by_slug
+        slug: sujets_by_slug[canonical_slug_by_slug.get(slug, slug)]
+        for slug in sujets_by_slug
     }
     canonical_ids = {
         sujet.pk for sujet in canonical_by_slug.values()
@@ -779,6 +769,8 @@ def _ee_writing_subject_context(
         rows = []
         category_progress = []
         for source in source_category.sujets:
+            if source.slug not in sujets_by_slug:
+                continue
             sujet = sujets_by_slug[source.slug]
             canonical = canonical_by_slug[source.slug]
             if deduplicate and canonical.pk in seen_sujets:
@@ -834,9 +826,9 @@ def _ee_writing_subject_context(
     return {
         "categories": categories,
         "category_count": len(categories),
-        "sujet_count": len(source_by_slug),
+        "sujet_count": len(sujets_by_slug),
         "distinct_count": len(canonical_ids),
-        "response_count": sum(bool(source.versions) for source in source_by_slug.values()),
+        "response_count": sum(bool(source_by_slug[slug].versions) for slug in sujets_by_slug),
         "personalized_count": sum(
             item.is_personalized for item in distinct_progress
         ),
@@ -862,22 +854,15 @@ def _ee_writing_overview_context(user, task, tache, sujet_ids_by_slug):
     canonical_slug_by_slug = (
         content_module.ee_writing_canonical_slug_by_slug(tache)
     )
-    canonical_ids = {
-        sujet_ids_by_slug[canonical_slug_by_slug[source.slug]]
-        for category in source_categories
-        for source in category.sujets
-    }
     from collections import Counter
     weights = Counter(
-        sujet_ids_by_slug[canonical_slug_by_slug[source.slug]]
-        for category in source_categories
-        for source in category.sujets
+        sujet_ids_by_slug[canonical_slug_by_slug.get(slug, slug)] for slug in sujet_ids_by_slug
     )
     progress = writing_occurrence_progress(user, task, weights)
     return {
         "category_count": len(source_categories),
         "sujet_count": sum(weights.values()),
-        "distinct_count": len(canonical_ids),
+        "distinct_count": len(weights),
         "subject_progress": progress,
         "writing_tache": tache,
     }
@@ -2097,7 +2082,7 @@ def _tache_two_theme_items(theme_slug, mapping, *, deduplicate):
             "number": subject.number,
             "title": subject.title,
         }
-        for month in catalogue.tache_two_subject_months()
+        for month in catalogue.tache_two_subject_months(include_2026=True)
         for batch in month.batches
         for subject in batch.subjects
         if mapping.get(
@@ -2131,7 +2116,7 @@ def _tache_two_theme_neighbors(
     Returns ``(theme, position, total, previous, next, items)`` where the
     neighbours and ordered items carry the subject-detail routing fields.
     """
-    themes, mapping = catalogue.tache_two_subject_themes()
+    themes, mapping = catalogue.tache_two_subject_themes(include_2026=True)
     theme_by_slug = {theme.slug: theme for theme in themes}
     target_key = content_module.tache_two_subject_content_key(
         month_slug, batch_number, subject_number,
@@ -2161,12 +2146,13 @@ def task_subject_batch(request, part_slug, task_slug, month_slug, batch_number):
     task = _memory_task(part_slug, task_slug)
     month = _tache_two_subject_month(month_slug)
     _tache_two_subject_batch(month, batch_number)
-    month = _tache_two_progress(request.user, (month,))["months"][0]
-    batch = next(
-        batch
-        for batch in month["batches"]
-        if batch["number"] == batch_number
-    )
+    months = _tache_two_progress(request.user, (month,))["months"]
+    if not months:
+        raise Http404
+    month = months[0]
+    batch = next((batch for batch in month["batches"] if batch["number"] == batch_number), None)
+    if batch is None:
+        raise Http404
     return render(
         request,
         "study/expression/eo/tache_2/tache_two_subject_batch.html",
@@ -2301,7 +2287,7 @@ def task_subject_detail(
     )
     theme_navigation = {}
     if subject_theme and subject_position in (1, subject_total):
-        themes, mapping = catalogue.tache_two_subject_themes()
+        themes, mapping = catalogue.tache_two_subject_themes(include_2026=True)
         theme_navigation = routing.theme_boundary_navigation(
             request, [(theme.slug, theme.name) for theme in themes], subject_theme.slug,
             position=subject_position, total=subject_total,
@@ -2330,7 +2316,7 @@ def task_subject_detail(
         }
         for index, item in enumerate(navigation_items, start=1)
     ]
-    subject_hints = catalogue.tache_two_subject_hints()[selected_prompt.content_key]
+    subject_hints = catalogue.tache_two_subject_hints(include_2026=True)[selected_prompt.content_key]
     subject_hint_sections = hint_section_presentation(
         published_dialogue(selected_prompt),
         subject_hints,

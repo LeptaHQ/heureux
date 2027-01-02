@@ -17,6 +17,7 @@ from types import MappingProxyType
 from typing import TYPE_CHECKING
 
 from study.catalogue import loader as content
+from study.catalogue import sujets_2026
 from study.expression.eo.tache_2.dialogues import TacheTwoDialogue, load_tache_two_dialogues
 from study.expression.eo.tache_2.history import LocationHistory, load_location_history
 
@@ -58,28 +59,37 @@ def _eo3_sources() -> tuple[_Eo3Source, ...]:
     return _eo3_source_catalogue()[0]
 
 
-@lru_cache(maxsize=1)
-def tache_two_subject_months() -> tuple[content.TacheTwoSubjectMonthData, ...]:
+@lru_cache(maxsize=2)
+def tache_two_subject_months(*, include_2026=False) -> tuple[content.TacheTwoSubjectMonthData, ...]:
+    if include_2026:
+        return (*tache_two_subject_months(), sujets_2026.oral().month)
     return content.load_tache_two_subject_months()
 
 
-@lru_cache(maxsize=1)
-def tache_two_subject_themes() -> tuple[
+@lru_cache(maxsize=2)
+def tache_two_subject_themes(*, include_2026=False) -> tuple[
     tuple[content.TacheTwoThemeData, ...], Mapping[str, str]
 ]:
+    if include_2026:
+        themes, mapping = tache_two_subject_themes()
+        return themes, MappingProxyType({**mapping, **sujets_2026.oral().themes})
     themes, mapping = content.load_tache_two_subject_themes()
     return themes, MappingProxyType(mapping)
 
 
-@lru_cache(maxsize=1)
-def tache_two_subject_hints() -> Mapping[str, tuple[content.SubjectHintData, ...]]:
+@lru_cache(maxsize=2)
+def tache_two_subject_hints(*, include_2026=False) -> Mapping[str, tuple[content.SubjectHintData, ...]]:
+    if include_2026:
+        return MappingProxyType({**tache_two_subject_hints(), **sujets_2026.oral().hints})
     return MappingProxyType(
         content.load_tache_two_subject_hints(months=tache_two_subject_months())
     )
 
 
-@lru_cache(maxsize=1)
-def tache_two_dialogues() -> Mapping[str, TacheTwoDialogue]:
+@lru_cache(maxsize=2)
+def tache_two_dialogues(*, include_2026=False) -> Mapping[str, TacheTwoDialogue]:
+    if include_2026:
+        return MappingProxyType({**tache_two_dialogues(), **sujets_2026.oral().dialogues})
     return MappingProxyType(
         load_tache_two_dialogues(months=tache_two_subject_months())
     )
@@ -160,8 +170,10 @@ def eo_tache_three_family_labels() -> Mapping[tuple[str, str], str]:
     return MappingProxyType(content.load_eo_tache_three_family_labels())
 
 
-@lru_cache(maxsize=1)
-def ee_tache_three_months() -> tuple[content.EeTacheThreeMonth, ...]:
+@lru_cache(maxsize=2)
+def ee_tache_three_months(*, include_2026=False) -> tuple[content.EeTacheThreeMonth, ...]:
+    if include_2026:
+        return (*ee_tache_three_months(), sujets_2026.debates()[0])
     return content.load_ee_tache_three_months()
 
 
@@ -178,8 +190,11 @@ def ee_subject_themes(tache: int) -> tuple[
     return themes, MappingProxyType(mapping)
 
 
-@lru_cache(maxsize=2)
-def ee_writing_categories(tache: int) -> tuple[content.WritingCategoryData, ...]:
+@lru_cache(maxsize=4)
+def ee_writing_categories(tache: int, *, include_2026=False) -> tuple[content.WritingCategoryData, ...]:
+    if include_2026:
+        archive = ee_writing_categories(tache)
+        return sujets_2026.writing_categories(archive) if tache == 2 else archive
     return content.load_ee_writing_categories(tache)
 
 
@@ -190,7 +205,7 @@ def ee_tache_three_sources_by_key() -> Mapping[
     return MappingProxyType(
         {
             combinaison.content_key: (month, combinaison)
-            for month in ee_tache_three_months()
+            for month in ee_tache_three_months(include_2026=True)
             for combinaison in month.combinaisons
         }
     )
@@ -203,7 +218,7 @@ def ee_writing_sources_by_slug(
     return MappingProxyType(
         {
             source.slug: source
-            for category in ee_writing_categories(tache)
+            for category in ee_writing_categories(tache, include_2026=True)
             for source in category.sujets
         }
     )
@@ -232,6 +247,8 @@ def legacy_reading_cards() -> Mapping[tuple[str, str, str, str], tuple[str, str]
 
 def clear_catalogue_cache() -> None:
     """Discard all shared catalogue entries, including their derived indexes."""
+    sujets_2026.oral.cache_clear()
+    sujets_2026.debates.cache_clear()
     _eo3_source_catalogue.cache_clear()
     tache_two_subject_months.cache_clear()
     tache_two_subject_themes.cache_clear()

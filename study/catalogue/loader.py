@@ -882,12 +882,13 @@ def _oral_model_content(response: ResponseData) -> dict:
     }
 
 
-def _assemble_oral_semantic_responses(storage, task, source_keys, path=None):
+def _assemble_oral_semantic_responses(storage, task, source_keys, path=None, *, groups=None):
     occurrences = {
         prompt.content_key: (prompt, response)
         for response in storage for prompt in response.prompts
     }
-    groups = load_oral_semantic_groups(task, source_keys, path=path)
+    if groups is None:
+        groups = load_oral_semantic_groups(task, source_keys, path=path)
     order = {key: index for index, key in enumerate(source_keys)}
     responses = []
     for group in sorted(groups, key=lambda group: order[group.members[0]]):
@@ -1694,10 +1695,12 @@ class _TacheTwoOccurrence:
 
 def parse_tache_two_storage_responses(
     months: Optional[Tuple[TacheTwoSubjectMonthData, ...]] = None,
+    *, category_by_key=None,
 ) -> List[ResponseData]:
     """Reconstruct the published body/deck identities for migration and validation."""
     months = months or load_tache_two_subject_months()
-    category_by_key = tache_two_category_by_content_key()
+    if category_by_key is None:
+        category_by_key = tache_two_category_by_content_key()
     theme_prompt_numbers: Dict[str, int] = {}
     occurrences: List[_TacheTwoOccurrence] = []
     for month in months:
@@ -2536,6 +2539,7 @@ class EeTacheThreeMonth:
     slug: str
     name: str
     combinaisons: Tuple[EeTacheThreeCombinaison, ...]
+    year: int = 2025
 
 
 def ee_subject_theme_name(tache: int, theme: EeSubjectThemeData) -> str:
@@ -3491,9 +3495,12 @@ def _ee_tache_three_prompt_model(source: EeTacheThreeCombinaison) -> dict:
 
 def parse_ee_tache_three_responses(
     months: Optional[Tuple[EeTacheThreeMonth, ...]] = None,
+    *, extra_themes=None,
 ) -> List[ResponseData]:
     months = months or load_ee_tache_three_months()
     themes, theme_slug_by_key = load_ee_subject_themes(3)
+    if extra_themes:
+        theme_slug_by_key = {**theme_slug_by_key, **extra_themes}
     theme_by_slug = {theme.slug: theme for theme in themes}
     canonical_by_key = ee_canonical_by_content_key(3)
     occurrences = [

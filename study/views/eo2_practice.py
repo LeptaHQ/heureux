@@ -42,10 +42,10 @@ PHOTO_TOKEN = "atelier-photo"
 @lru_cache(maxsize=1)
 def practice_topics():
     # Only publication metadata is shared; visibility and practice are read per request.
-    themes, mapping = catalogue.tache_two_subject_themes()
+    themes, mapping = catalogue.tache_two_subject_themes(include_2026=True)
     names = {theme.slug: theme.name for theme in themes}
     topics = {}
-    for month in catalogue.tache_two_subject_months():
+    for month in catalogue.tache_two_subject_months(include_2026=True):
         for batch in month.batches:
             for subject in batch.subjects:
                 args = (month.slug, batch.number, subject.number)

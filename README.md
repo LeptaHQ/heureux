@@ -558,9 +558,10 @@ importing new notebooks. With no CE entries, the library shows **Aucun test
 disponible** rather than empty batches.
 
 CE and CO each have 40 standard tests. **Custom** tests start at 101 and
-are hidden by default. In the account menu, the administrator can select
-**Publier les tests Custom** or **Masquer les tests Custom** for both modes.
-Content imports preserve that choice.
+are hidden by default. In **Admin → New Content**, **Tests Custom** publishes
+or hides both modes together. The independent **2026 Sujets** switch controls
+the additional EO2, EE2 and EE3 subjects, also hidden by default. Both switches
+apply to all accounts. Imports preserve their settings and learners’ progress.
 
 CE Tests 1–40 and 101–104 contain 39 reading passages each. Tests 101–104 use
 Séries 41–44 respectively. To add another test, create a

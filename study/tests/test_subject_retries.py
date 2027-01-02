@@ -381,8 +381,9 @@ class SubjectRetryCatalogueTests(TestCase):
                 saved = self.client.get(directory_url, {"etat": "retry", "tri": "az"})
                 selected = saved.context["directory_selection"]["rows"]
                 self.assertEqual([r["prompt"].response_id for r in selected], [response.pk])
+                self.assertContains(saved, "data-t1-table-theme open", count=1)
                 if part == "ee":
-                    self.assertContains(saved, '<th scope="col">Contenu</th>')
+                    self.assertContains(saved, 'class="t1-table__versions-col">Contenu</th>')
                     self.assertContains(saved, f'{selected[0]["document_count"]} documents')
                 detail = self.client.get(response_detail_url(response))
                 self.assertContains(detail, key)
@@ -427,7 +428,8 @@ class SubjectRetryCatalogueTests(TestCase):
                 self.assertEqual(sum('FROM "study_subjectretry"' in q["sql"] for q in queries), 1)
                 rows = saved.context["directory_selection"]["rows"]
                 self.assertEqual([r["progress_sujet"].pk for r in rows], [canonical.pk])
-                self.assertContains(saved, '<th scope="col">Versions</th>', count=int(tache == 1))
+                self.assertContains(saved, "data-t1-table-theme open", count=1)
+                self.assertContains(saved, 'class="t1-table__versions-col">Versions</th>', count=int(tache == 1))
                 publications = self.client.get(directory_url, {"etat": "retry", "deduplicate": "0"})
                 self.assertEqual(len(publications.context["directory_selection"]["rows"]), len(group.members))
                 alias_url = reverse("study:writing_sujet_detail", args=["ee", task.slug, alias.pk])

@@ -1,4 +1,5 @@
-<div class="t1-collection subject-collection sortable-subject-directory" data-subject-collection data-collection-view>
+<div class="t1-collection subject-collection sortable-subject-directory" data-subject-collection data-collection-view
+     {% if directory_selection.active %}data-status-filter="{{ directory_selection.status }}" data-directory-order="{{ directory_selection.order }}"{% endif %}>
   <div class="t1-themes t1-table-groups">
     {% include "study/shared/partials/collection_table_header.html" with variant="subject-directory" column_1="Thème" column_2="Sujets" column_3="Progression" only %}
     {% for group in groups %}

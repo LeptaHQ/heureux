@@ -412,8 +412,14 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
     def test_writing_picker_saves_and_filters_retry_without_changing_completion(self):
         task = factories.make_task(factories.make_part("ee"), "tache-1")
         sujet = factories.make_writing_sujet(task, slug="invitation", prompt="Invitez une amie à dîner.")
+        factories.make_writing_sujet(task, category="sorties", category_label="Sorties")
         picker = self.live_server_url + reverse("study:ee1_subject_picker")
+        self.page.set_viewport_size({"width": 320, "height": 700})
         self.page.goto(picker)
+        groups = self.page.locator("[data-simulation-picker-results] [data-t1-table-theme]")
+        expect(groups).to_have_count(2)
+        self.page.locator("#theme-sorties > summary").click()
+        self.assert_no_horizontal_overflow()
         row = self.page.locator(f"#sujet-{sujet.pk}")
         done = row.get_by_role("checkbox")
         retry = row.get_by_role("button", name=f"À refaire : {sujet.prompt}")
@@ -435,6 +441,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(self.page.locator(".oral-sujet-result-count")).to_contain_text("0 à refaire")
         waiting.pop().continue_()
         expect(self.page.locator(".oral-sujet-result-count")).to_contain_text("1 à refaire")
+        expect(self.page.locator("#theme-sorties table")).to_be_hidden()
         self.page.unroute(pattern)
         expect(done).to_be_checked()
         self.assertTrue(self.page.evaluate("window.sameSubjectDocument"))
@@ -442,9 +449,12 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         filtered = picker + "?etat=retry&deduplicate=0"
         self.page.goto(filtered)
         self.page.evaluate("window.pickerDocument = true")
+        expect(groups).to_have_count(1)
+        expect(groups.locator(".t1-theme__title")).to_have_text("Invitations")
         expect(retry).to_have_attribute("aria-pressed", "true")
         retry.click()
         expect(row).to_have_count(0)
+        expect(groups).to_have_count(0)
         self.assertEqual(self.page.url, filtered)
         self.assertTrue(self.page.evaluate("window.pickerDocument"))
         self.page.goto(picker)
@@ -3443,6 +3453,52 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(row.locator(".progress-status")).to_have_text("Terminé")
         self.assert_no_horizontal_overflow()
 
+    def test_filtered_directory_drops_empty_groups_and_updates_matching_counts(self):
+        other = factories.make_theme("autre", order=2, task=self.task)
+        factories.make_response(theme=other)
+        second = self.second.response.prompts.get()
+        second.family = factories.make_family("second")
+        second.save(update_fields=["family"])
+        self.page.set_viewport_size({"width": 320, "height": 700})
+        self.page.goto(self.live_server_url + reverse(
+            "study:task_browse", args=["eo", "tache-3"],
+        ) + "?etat=new&tri=az")
+        theme = self.page.locator(f"#theme-{self.theme.slug}")
+        groups = self.page.locator("[data-t1-table-theme][open]")
+        for mode in ("Tableau", "Cartes"):
+            self.page.get_by_role("button", name=mode, exact=True).click()
+            expect(groups).to_have_count(2)
+            expect(theme.locator("th[scope=rowgroup]")).to_have_count(2)
+            self.assert_no_horizontal_overflow()
+        self.click_subject_marker(theme.get_by_role("checkbox").first)
+        expect(theme.locator("th[scope=rowgroup]")).to_have_count(1)
+        expect(theme.locator(".t1-theme__count")).to_have_text("1 sujet")
+        expect(theme.locator("summary .progress-status")).to_have_text("0/1")
+        self.click_subject_marker(theme.get_by_role("checkbox"))
+        expect(theme).to_have_count(0)
+        expect(groups).to_have_count(1)
+        expect(self.page.locator("[data-subject-result-count]")).to_have_text("1 sujet")
+        expect(self.page.locator("#theme-autre").get_by_role("checkbox")).to_be_focused()
+
+    def test_eo3_picker_keeps_the_practice_themes_open_after_saving_a_marker(self):
+        self.theme.delete()
+        self._import_eo_tache_three_content()
+        self.page.set_viewport_size({"width": 320, "height": 700})
+        self.page.goto(self.live_server_url + reverse("study:task_browse", args=["eo", "tache-3"]))
+        groups = self.page.locator("[data-t1-table-theme]")
+        labels = groups.locator(".t1-theme__title").all_inner_texts()
+        self.page.goto(self.live_server_url + reverse("study:eo3_topic_picker"))
+        expect(groups.locator(".t1-theme__title")).to_have_text(labels)
+        expect(groups.locator("[data-subject-family-group]")).to_have_count(61)
+        group = groups.first
+        group.locator("summary").click()
+        expect(group.locator("th[scope=rowgroup]").first).to_be_visible()
+        group.locator("[data-subject-retry-key] button").first.click()
+        expect(self.page.locator(".oral-sujet-result-count")).to_contain_text("1 à refaire")
+        expect(group.locator('[aria-pressed="true"]')).to_be_visible()
+        expect(self.page.locator("[data-t1-table-theme][open]")).to_have_count(1)
+        self.assert_no_horizontal_overflow()
+
     def test_shared_subject_table_keeps_sorting_and_completion(self):
         first = self.first.response.prompts.get(is_canonical=True)
         second = self.second.response.prompts.get(is_canonical=True)
@@ -4312,8 +4368,13 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 expect(total).to_have_text(f"{completed}/{denominator}")
                 expect(shared_rows.locator('[aria-checked="true"]')).to_have_count(keys.count(shared))
                 expect(shared_rows.locator('[data-subject-retry-key] button[aria-pressed="true"]')).to_have_count(keys.count(shared))
-                # En cours d’abord puts the completed publications after the unstarted ones.
-                expect(rows.last.locator("[data-subject-retry-key]")).to_have_attribute("data-subject-retry-key", shared)
+                # En cours d’abord moves each completed publication to the end of its own group.
+                self.assertTrue(shared_rows.evaluate_all("""rows => rows.every(row => {
+                    const body = row.parentElement;
+                    return rows.includes(body.lastElementChild) &&
+                      (!body.hasAttribute("data-subject-family-group") ||
+                       body.firstElementChild.matches(".subject-subheading"));
+                })"""))
                 self.assertTrue(self.page.evaluate("window.sameSubjectDocument === true"))
                 self.assertEqual(self.page.url, selection)
                 self.page.reload()

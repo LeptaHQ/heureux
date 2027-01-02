@@ -11330,6 +11330,10 @@ button.home-destination {
 }
 .ee1-evaluation__corrections p { color: var(--text-soft); }
 .eo2-topic-table tr[id] { scroll-margin-top: 5rem; }
+[data-simulation-picker-results] .t1-table-group > .t1-theme__head {
+  grid-template-columns: 1rem 1.85rem minmax(0, 1fr) auto;
+}
+[data-simulation-picker-results] .t1-theme__meta { display: flex; }
 .eo2-topic-table :is(.subject-retry, .subject-completion-check) { display: grid; place-items: center; }
 .eo2-topic-table :is(th, td):not(:first-child) { width: 1%; text-align: center; white-space: nowrap; }
 .eo2-topic-table td:nth-child(2) > a { display: grid; min-width: 2rem; min-height: 2rem; place-items: center; }
@@ -15472,8 +15476,8 @@ html:not([data-collection-view-mode="table"]) .subject-collection .t1-table__pro
 }
 .subject-subheading small { margin-left: 0.5rem; color: var(--text-soft); font-weight: 400; }
 .subject-subheading__progress { float: right; }
-html:not([data-collection-view-mode="table"]) .subject-subheading,
-html:not([data-collection-view-mode="table"]) .subject-subheading th {
+html:not([data-collection-view-mode="table"]) .subject-collection .subject-subheading,
+html:not([data-collection-view-mode="table"]) .subject-collection .subject-subheading th {
   display: block;
 }
 @media (max-width: 640px) {

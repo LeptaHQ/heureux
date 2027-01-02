@@ -316,7 +316,7 @@ def subject_picker(request, spec):
             for pk, title, theme, label, content_key, group in publications.iterator():
                 month, source = sources[content_key]
                 edition = f"{month.name} {month.year}" if month.year == 2026 else month.name
-                yield PickerSubject(pk, title, theme, label, f"{label} · {edition} · {source.combinaison}", group)
+                yield PickerSubject(pk, title, theme, label, f"{edition} · {source.combinaison}", group)
 
         entries = comparison_subjects()
     else:
@@ -328,7 +328,7 @@ def subject_picker(request, spec):
         entries = (
             PickerSubject(
                 pk, display_writing_prompt(title), theme, label,
-                f"{label} · Série 2026" if spec.number == 2 and slug.startswith("2026-") else label,
+                "Série 2026" if spec.number == 2 and slug.startswith("2026-") else "",
                 ids_by_slug.get(canonical_slugs.get(slug, slug), pk),
             )
             for pk, title, theme, label, slug in publications

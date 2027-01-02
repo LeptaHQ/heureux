@@ -130,6 +130,7 @@ from ..templatetags.study_markdown import render_markdown_prose
 from .helpers import (
     FUNCTIONAL_PHRASE_CATEGORY_NAMES,
     MATURE_DAYS,
+    _eo3_display_groups,
     _memory_progress,
     _review_batches,
     _route_task,
@@ -620,6 +621,21 @@ def _has_ee_tache_one_content(task):
     return WritingSujet.objects.filter(task=task, is_active=True).exists()
 
 
+def _writing_category_summary(rows):
+    return {
+        "count": len(rows),
+        "progress": progress_summary(
+            total=len(rows),
+            started=sum(row["progress"].started for row in rows),
+            completed=sum(row["progress"].completed for row in rows),
+        ),
+        "personalized_count": len({
+            row.get("progress_sujet", row["sujet"]).pk
+            for row in rows if row["is_personalized"]
+        }),
+    }
+
+
 def _ee_tache_one_subject_context(user, task):
     """Group EE Tâche 1 messages by theme."""
     sujets = list(
@@ -661,17 +677,7 @@ def _ee_tache_one_subject_context(user, task):
         current["sujets"].append(row)
 
     for category in categories:
-        category["count"] = len(category["sujets"])
-        category["personalized_count"] = sum(
-            row["is_personalized"] for row in category["sujets"]
-        )
-        category["progress"] = progress_summary(
-            total=category["count"],
-            started=sum(row["progress"].started for row in category["sujets"]),
-            completed=sum(
-                row["progress"].completed for row in category["sujets"]
-            ),
-        )
+        category.update(_writing_category_summary(category["sujets"]))
         category["to_write_count"] = sum(
             not row["has_model_response"] for row in category["sujets"]
         )
@@ -767,7 +773,6 @@ def _ee_writing_subject_context(
     seen_sujets = set()
     for source_category in source_categories:
         rows = []
-        category_progress = []
         for source in source_category.sujets:
             if source.slug not in sujets_by_slug:
                 continue
@@ -777,7 +782,6 @@ def _ee_writing_subject_context(
                 continue
             seen_sujets.add(canonical.pk)
             progress = progress_by_canonical[canonical.pk]
-            category_progress.append(progress)
             all_progress.append(progress)
             row = {
                 "sujet": sujet,
@@ -799,26 +803,13 @@ def _ee_writing_subject_context(
             rows.append(row)
         if deduplicate and not rows:
             continue
-        category_summary = progress_summary(
-            total=len(category_progress),
-            started=sum(item.started for item in category_progress),
-            completed=sum(item.completed for item in category_progress),
-        )
         categories.append(
             {
                 "slug": source_category.slug,
                 "label": source_category.label,
                 "icon": icon_by_slug[source_category.slug],
                 "sujets": rows,
-                "count": len(rows),
-                "progress": category_summary,
-                "personalized_count": len(
-                    {
-                        row["progress_sujet"].pk
-                        for row in rows
-                        if row["is_personalized"]
-                    }
-                ),
+                **_writing_category_summary(rows),
             }
         )
 
@@ -1213,9 +1204,17 @@ def _oral_subject_themes(
     prompts = list(prompts)
     taxonomy = catalogue.eo_tache_three_taxonomy()
     if any(prompt.content_key in taxonomy.by_source for prompt in prompts):
-        return _classified_oral_subject_themes(
-            themes, response_progress, prompts, taxonomy, deduplicate=deduplicate,
+        groups = _eo3_display_groups(
+            {item["theme"].pk: item["theme"] for item in themes},
+            prompts, taxonomy, deduplicate=deduplicate,
         )
+        for group in groups:
+            for row in group["subjects"]:
+                row["progress"] = response_progress[row["prompt"].response_id]
+            for collection in [group, *group["families"]]:
+                ids = {row["prompt"].response_id for row in collection["subjects"]}
+                collection.update(summarize_subject_progress(response_progress[pk] for pk in ids))
+        return groups
     subjects_by_theme = {item["theme"].pk: [] for item in themes}
     family_labels = catalogue.eo_tache_three_family_labels()
     for prompt in prompts:
@@ -1291,66 +1290,33 @@ def _oral_subject_themes(
     return groups
 
 
-def _classified_oral_subject_themes(themes, response_progress, prompts, taxonomy, *, deduplicate):
-    source_themes = {item["theme"].pk: item["theme"] for item in themes}
-    icons = {theme.slug: theme.icon for theme in source_themes.values()}
-    family_labels = catalogue.eo_tache_three_family_labels()
-    groups = {}
-    seen = set()
-    for prompt in prompts:
-        if deduplicate and prompt.response_id in seen:
-            continue
-        seen.add(prompt.response_id)
-        source = source_themes[prompt.theme_id]
-        category = taxonomy.by_source.get(prompt.content_key)
-        theme_slug = category.theme.slug if category else source.slug
-        theme_name = category.theme.label if category else source.display_name
-        family = prompt.family
-        family_slug = category.slug if category else family.slug
-        family_name = (
-            category.label if category else
-            family_labels.get((source.slug, family.content_key), family.name)
-        )
-        group = groups.setdefault(theme_slug, {
-            "slug": theme_slug, "name": theme_name,
-            "icon": icons.get(theme_slug, "users"), "subjects": [], "_families": {},
-            "_order": category.theme.order if category else source.order,
-        })
-        subgroup = group["_families"].setdefault(family_slug, {
-            "slug": family_slug, "name": family_name, "subjects": [],
-            "_order": category.order if category else family.order,
-        })
-        row = {"prompt": prompt, "progress": response_progress[prompt.response_id],
-               "display_category": category, "source_theme": source}
-        group["subjects"].append(row)
-        subgroup["subjects"].append(row)
-    result = sorted(groups.values(), key=lambda group: (group["_order"], group["slug"]))
-    for group in result:
-        group["families"] = sorted(
-            group.pop("_families").values(),
-            key=lambda family: (family["_order"], family["slug"]),
-        )
-        for collection in [group, *group["families"]]:
-            ids = {row["prompt"].response_id for row in collection["subjects"]}
-            collection["subject_count"] = len(collection["subjects"])
-            collection.update(summarize_subject_progress(response_progress[pk] for pk in ids))
-            collection.pop("_order")
-    return result
+def _directory_group(group, rows, *, oral):
+    if "sujets" in group:
+        return {**group, "sujets": rows, **_writing_category_summary(rows)}
+
+    # Oral progress counts unique responses; EE3 counts every displayed publication.
+    if oral:
+        unique = {}
+        for row in rows:
+            if "response_id" in row:
+                key = row["response_id"] or row["content_key"]
+            else:
+                key = row["prompt"].response_id
+            unique[key] = row["progress"]
+        progress = unique.values()
+    else:
+        progress = (row["progress"] for row in rows)
+    return {**group, "subjects": rows, "subject_count": len(rows), **summarize_subject_progress(progress)}
 
 
 def _subject_directory_selection(request, task, groups, *, writing_sujets=False):
-    if writing_sujets:
-        groups = [
-            {"slug": group["slug"], "name": group["label"], "subjects": group["sujets"]}
-            for group in groups
-        ]
     params = routing.subject_directory_filters(request.GET)
     theme = params.get("theme", "")
     status = params.get("etat", "")
     order = params.get("tri", "")
     statuses = (("new", "À commencer"), ("active", "En cours"), ("done", "Terminés"), ("retry", "À refaire"))
     selection = {
-        "themes": [(group["slug"], group["name"]) for group in groups],
+        "themes": [(group["slug"], group["label" if writing_sujets else "name"]) for group in groups],
         "status_choices": statuses,
         "extra_orders": (("reprendre", "En cours d’abord"),),
         "theme": theme,
@@ -1373,41 +1339,45 @@ def _subject_directory_selection(request, task, groups, *, writing_sujets=False)
                 return response_id in retry_ids
             return not status or row["progress"].status == status
 
-        rows, sections = [], []
+        def title_key(row):
+            if writing_sujets:
+                title = row["prompt"]
+            else:
+                title = row["title"] if "title" in row else row["prompt"].text
+            folded = unicodedata.normalize("NFD", title.casefold())
+            return "".join(c for c in folded if not unicodedata.combining(c))
+
+        def selected_rows(subjects):
+            matches = [row for row in subjects if matches_status(row)]
+            if order in ("az", "za"):
+                matches.sort(key=title_key, reverse=order == "za")
+            elif order == "reprendre":
+                rank = {"active": 0, "new": 1, "done": 2}
+                matches = [{**row, "catalogue_order": index} for index, row in enumerate(matches)]
+                matches.sort(key=lambda row: rank[row["progress"].status])
+            return matches
+
+        rows, selected = [], []
+        oral = task.part.slug == "eo"
         for group in groups:
             if theme and theme != group["slug"]:
                 continue
-            for section in group.get("families") or [group]:
-                label = group["name"] if section is group else f'{group["name"]} · {section["name"]}'
-                matches = [row for row in section["subjects"] if matches_status(row)]
-                if not order and section is not group and matches:
-                    unique = {row["prompt"].response_id: row["progress"] for row in matches}
-                    sections.append({
-                        "slug": section["slug"],
-                        "name": section["name"] if theme else label,
-                        "theme_slug": group["slug"],
-                        "subjects": matches,
-                        "subject_count": len(matches),
-                        **summarize_subject_progress(unique.values()),
-                    })
-                rows.extend({**row, "directory_theme": label} for row in matches)
-        if order in ("az", "za"):
-            def title_key(row):
-                if writing_sujets:
-                    title = row["prompt"]
-                else:
-                    title = row["title"] if "title" in row else row["prompt"].text
-                folded = unicodedata.normalize("NFD", title.casefold())
-                return "".join(c for c in folded if not unicodedata.combining(c))
-
-            rows.sort(key=title_key, reverse=order == "za")
-        elif order == "reprendre":
-            rank = {"active": 0, "new": 1, "done": 2}
-            for index, row in enumerate(rows):
-                row["catalogue_order"] = index
-            rows.sort(key=lambda row: rank[row["progress"].status])
+            if group.get("families"):
+                families = []
+                matches = []
+                for family in group["families"]:
+                    members = selected_rows(family["subjects"])
+                    if members:
+                        families.append(_directory_group(family, members, oral=oral))
+                        matches.extend(members)
+                group = {**group, "families": families}
+            else:
+                matches = selected_rows(group["sujets" if writing_sujets else "subjects"])
+            if matches:
+                selected.append(_directory_group(group, matches, oral=oral))
+                rows.extend(matches)
         selection["rows"] = rows
-        selection["sections"] = sections
+        selection["groups"] = selected
     return selection
 
 

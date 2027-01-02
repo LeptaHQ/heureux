@@ -82,8 +82,9 @@
       focus?.hasAttribute("aria-checked") ? '[role="checkbox"]' : "[data-subject-retry-key] button";
     let nextFocus;
     if (remove && focus && rows.some(row => row.contains(focus))) {
-      const all = rowsIn(collection), index = all.indexOf(focus.closest("tr"));
-      const remaining = all.filter(row => !rows.includes(row));
+      const visible = rowsIn(collection).filter(row => !row.closest("details:not([open])"));
+      const index = visible.indexOf(focus.closest("tr"));
+      const remaining = visible.filter(row => !rows.includes(row));
       nextFocus = remaining[Math.min(index, remaining.length - 1)]?.querySelector(selector) ||
         document.querySelector("[data-subject-directory-search] input[type=search]");
     }
@@ -102,7 +103,18 @@
     }
     for (const theme of themes) {
       if (!theme) continue;
-      const s = summary(rowsIn(theme), !rows[0].hasAttribute("data-progress-weight"));
+      const members = rowsIn(theme);
+      if (!members.length) { theme.remove(); continue; }
+      if (remove) {
+        theme.querySelector("summary .t1-theme__count").textContent = sizeLabel(members.length);
+        const chip = theme.querySelector("summary .chip--accent");
+        if (chip) {
+          const n = members.filter(row => row.classList.contains("is-personalized")).length;
+          if (n) chip.textContent = `${n} personnalisé${n === 1 ? "" : "s"}`;
+          else chip.remove();
+        }
+      }
+      const s = summary(members, !members[0].hasAttribute("data-progress-weight"));
       const badge = theme.querySelector("summary .progress-status");
       badge.textContent = s.fraction;
       badgeState(badge, s.status);
@@ -117,12 +129,18 @@
     }
     if (status && collection.dataset.directoryOrder === "reprendre") {
       const rank = {active: 0, new: 1, done: 2};
-      const ordered = rowsIn(collection).sort((a, b) => rank[statusOf(a)] - rank[statusOf(b)] ||
-        Number(a.dataset.catalogueOrder) - Number(b.dataset.catalogueOrder));
-      ordered.forEach((row, index) => {
-        const body = row.parentElement;
-        if (body.rows[index] !== row) body.insertBefore(row, body.rows[index]);
-      });
+      for (const table of tables) {
+        for (const body of table.tBodies) {
+          const members = rowsIn(body);
+          let next = members[0];
+          members.sort((a, b) => rank[statusOf(a)] - rank[statusOf(b)] ||
+            Number(a.dataset.catalogueOrder) - Number(b.dataset.catalogueOrder));
+          for (const row of members) {
+            if (row === next) next = next.nextElementSibling;
+            else body.insertBefore(row, next);
+          }
+        }
+      }
     }
     if (status) for (const table of tables) table?.dispatchEvent(new Event("heureux:subject-rows-changed"));
     if (nextFocus) nextFocus.focus({preventScroll: true});

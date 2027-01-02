@@ -41,14 +41,18 @@
       // Do not replace newer optimistic changes with an older snapshot.
       if (version !== revision) return;
       const focused = document.activeElement;
-      const row = focused.closest("tbody tr");
+      const row = focused.closest("tbody tr[id]");
       const marker = focused.closest(`[${retryKey}]`) ? `[${retryKey}] button` :
         focused.closest(`[${completionKey}]`) ? `[${completionKey}] button` :
         focused.matches("button[aria-checked]") ? "button[aria-checked]" : null;
-      const index = row?.sectionRowIndex;
+      const visibleRows = "tbody tr[id]:not(details:not([open]) *)";
+      const index = Array.from(results.querySelectorAll(visibleRows)).indexOf(row);
+      for (const group of results.querySelectorAll("details[id]")) {
+        fresh.querySelector(`#${CSS.escape(group.id)}`)?.toggleAttribute("open", group.open);
+      }
       results.replaceChildren(...fresh.childNodes);
       if (row && marker) {
-        const rows = results.querySelectorAll("tbody tr");
+        const rows = results.querySelectorAll(visibleRows);
         const target = document.getElementById(row.id) || rows[Math.min(index, rows.length - 1)];
         (target?.querySelector(marker) || document.getElementById("subject-directory-search"))?.focus({preventScroll: true});
       }

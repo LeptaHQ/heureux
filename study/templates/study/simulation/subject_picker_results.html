@@ -1,7 +1,16 @@
 <div id="{{ picker.results_id }}" data-simulation-picker-results>
   {% if page.paginator.count %}
     <p class="oral-sujet-result-count">{{ page.paginator.count }} sujet{{ page.paginator.count|pluralize }}{% if directory_selection.active %} sur {{ total }}{% elif picker.show_status_summary %} · <span data-total="done">{{ done_total }}</span> <span data-done-label>terminé{% if done_total > 1 %}s{% endif %}</span> · <span data-total="retry">{{ retry_total }}</span> à refaire{% elif picker.show_practice_summary %} · {{ practiced_total }} déjà pratiqué{{ practiced_total|pluralize }}{% if picker.retry_markers %} · {{ retry_total }} à refaire{% endif %}{% endif %}</p>
-    {% include "study/simulation/subject_picker_table.html" %}
+    {% regroup page by theme as themes %}
+    <div class="t1-table-groups">
+      {% for theme in themes %}
+        <details class="t1-theme t1-table-group" id="theme-{{ theme.grouper }}"
+                 {% if full_catalogue and theme.list.0.training %}data-training-topic{% else %}data-t1-table-theme{% endif %}{% if not full_catalogue or directory_selection.active %} open{% endif %}>
+          {% include "study/shared/partials/theme_group_summary.html" with title=theme.list.0.theme_label icon=theme.list.0.theme_icon|default:picker.icon count=theme.list|length count_label="sujet" hide_progress=True only %}
+          {% include "study/simulation/subject_picker_table.html" with subjects=theme.list %}
+        </details>
+      {% endfor %}
+    </div>
     {% include "study/simulation/eo2_pager.html" %}
   {% else %}
     <p class="oral-sujet-result-count" role="status">Aucun sujet ne correspond à ces filtres.</p>

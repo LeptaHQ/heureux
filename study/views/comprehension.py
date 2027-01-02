@@ -475,6 +475,10 @@ def _comprehension_group_number(test_number):
     return ((test_number - 1) // COMPREHENSION_GROUP_SIZE) + 1
 
 
+def _comprehension_group_label(number):
+    return "Custom" if number >= _comprehension_group_number(FIRST_CUSTOM_TEST) else f"Batch {number}"
+
+
 def _comprehension_groups(tests):
     groups = []
     for number in sorted({_comprehension_group_number(test.number) for test in tests if test.is_accessible}):
@@ -549,7 +553,7 @@ def _comprehension_groups(tests):
         groups.append(
             {
                 "number": number,
-                "label": "Custom" if custom else f"Batch {number}",
+                "label": _comprehension_group_label(number),
                 "custom": custom,
                 "start": start,
                 "end": max(tests_by_number) if custom else end,
@@ -850,6 +854,9 @@ def comprehension_simulation(request, mode):
         return render(request, "study/comprehension/co/simulation.html", {
             **context, "test": test, **_comprehension_history(request, test, simulation=True),
         })
+    for test in available:
+        test.batch_number = _comprehension_group_number(test.number)
+        test.batch_label = _comprehension_group_label(test.batch_number)
     context.update(comprehension_picker_context(request, available, practice_allowed=mode in request.access.modes))
     template = (
         "study/comprehension/co/partials/simulation_results.html" if request.headers.get("X-Requested-With") == "fetch"

@@ -2555,7 +2555,7 @@ class TaskOrganizationTests(TestCase):
             for row in group["subjects"]
         ))
 
-    def test_oral_directory_sorts_across_subthemes_and_filters_by_progress(self):
+    def test_oral_directory_sorts_within_subthemes_and_filters_by_progress(self):
         done = self.response_card.response.prompts.get()
         active = factories.make_spine_card(
             theme=self.theme, family=factories.make_family("deuxieme"),
@@ -2571,8 +2571,8 @@ class TaskOrganizationTests(TestCase):
         )
         url = self._task_url("study:task_browse")
         for sort, expected in (
-            ("az", [done, new, active]), ("za", [active, new, done]),
-            ("reprendre", [active, new, done]),
+            ("az", [done, new, active]), ("za", [new, done, active]),
+            ("reprendre", [new, done, active]),
         ):
             with self.subTest(sort=sort):
                 page = self.client.get(url, {"tri": sort})
@@ -2581,7 +2581,8 @@ class TaskOrganizationTests(TestCase):
                     expected,
                 )
                 self.assertContains(page, "data-subject-collection-row", count=3)
-                self.assertNotContains(page, 'scope="rowgroup"')
+                self.assertContains(page, "data-t1-table-theme open", count=1)
+                self.assertContains(page, 'scope="rowgroup"', count=2)
 
         selected = self.client.get(url, {"theme": self.theme.slug, "etat": "active"})
         self.assertContains(selected, 'scope="rowgroup"', count=1)
@@ -2589,6 +2590,8 @@ class TaskOrganizationTests(TestCase):
         self.assertContains(selected, prompt_detail_url(active))
         self.assertNotContains(selected, prompt_detail_url(done))
         self.assertNotContains(selected, prompt_detail_url(new))
+        group, = selected.context["directory_selection"]["groups"]
+        self.assertEqual((group["subject_count"], group["total"], group["status"]), (1, 1, "active"))
 
     def test_oral_directory_expands_themes_with_shared_subject_progress(self):
         canonical = self.response_card.response.prompts.get(is_canonical=True)
@@ -2709,6 +2712,13 @@ class TaskOrganizationTests(TestCase):
                 and row["prompt"].theme_id == self.theme.pk
                 for row in family["subjects"]
             ))
+        selected = self.client.get(self._task_url("study:task_browse"), {
+            "deduplicate": "0", "etat": "done", "tri": "az",
+        })
+        group, = selected.context["directory_selection"]["groups"]
+        self.assertEqual((group["subject_count"], group["completed"], group["total"]), (2, 1, 1))
+        self.assertContains(selected, "data-subject-family-group", count=2)
+        self.assertContains(selected, "data-family-fraction>1/1", count=2)
 
     def test_nested_family_labels_are_scoped_without_renaming_shared_families(self):
         canonical = self.response_card.response.prompts.get(is_canonical=True)

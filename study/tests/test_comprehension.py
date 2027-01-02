@@ -3030,6 +3030,18 @@ class ReadingSimulationTests(TestCase):
         ComprehensionTest.objects.filter(pk=self.test.pk).update(is_active=False)
         self.assertRedirects(self.client.get(question), picker)
 
+    def test_filtered_simulation_picker_only_groups_matching_published_tests(self):
+        for number in (2, 6, 101):
+            factories.make_comprehension_test(number=number)
+        factories.make_comprehension_test(number=102, is_published=False)
+        page = self.client.get(reverse("study:reading_simulation"), {
+            "q": "Test", "etat": "new", "tri": "za",
+        }, HTTP_X_REQUESTED_WITH="fetch")
+        self.assertContains(page, "data-comprehension-batch-group", count=3)
+        self.assertContains(page, "Compréhension écrite · Custom")
+        self.assertNotContains(page, "Test 102")
+        self.assertEqual([test.number for test in page.context["page"]], [101, 6, 2, 1])
+
     def test_picker_and_history_keep_exam_separate_from_practice(self):
         oral = factories.make_comprehension_test(mode=ComprehensionMode.ORALE)
         draft = factories.make_comprehension_test(number=2, is_published=False)
@@ -3216,6 +3228,7 @@ class OralComprehensionFlowTests(TestCase):
         self.assertEqual(numbers(q="10", etat="done"), [])
         self.client.post(reverse("study:comprehension_oral_start", args=[self.test.slug]), {"action": "simulation"})
         active = self.client.get(picker, {"etat": "active", "tri": "recent"})
+        self.assertContains(active, "data-comprehension-batch-group", count=2)
         self.assertEqual([(test.number, test.simulation_count) for test in active.context["page"]], [(1, 2), (10, 1)])
         self.assertContains(active, "Dernière séance :", count=2)
         self.assertEqual(numbers(etat="done"), [])

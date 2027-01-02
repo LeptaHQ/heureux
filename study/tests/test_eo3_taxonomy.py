@@ -233,6 +233,44 @@ class EO3TaxonomyViewTests(TestCase):
                     self.assertIsNone(detail.context["previous_prompt"])
                     self.assertEqual(detail.context["next_prompt"].pk, rows[1]["prompt"].pk)
 
+    def test_simulation_keeps_the_complete_practice_catalogue_in_display_order(self):
+        for mode, order in (("1", ""), ("0", "za")):
+            with self.subTest(deduplicate=mode, tri=order):
+                filters = {"deduplicate": mode, "tri": order}
+                directory = self.client.get(self.directory, filters)
+                themes = (directory.context["directory_selection"]["groups"] if order
+                          else directory.context["subject_themes"])
+                picker = self.client.get(reverse("study:eo3_topic_picker"), filters)
+                self.assertContains(picker, "data-t1-table-theme", count=len(themes))
+                self.assertContains(picker, 'id="topic-default"', count=1)
+                self.assertFalse(picker.context["page"].has_other_pages())
+                self.assertEqual(
+                    [(slug, label) for slug, label in picker.context["directory_selection"]["themes"]
+                     if slug != "entrainement"],
+                    [(group["slug"], group["name"]) for group in themes],
+                )
+                self.assertEqual(
+                    [(row["theme"], row["family"], row["row_id"]) for row in picker.context["page"]
+                     if not row["training"]],
+                    [(group["slug"], family["slug"], f'topic-{row["prompt"].pk}')
+                     for group in themes for family in group["families"] for row in family["subjects"]],
+                )
+
+    def test_filtered_simulation_and_back_link_use_the_display_theme_and_subtheme(self):
+        prompt = Prompt.objects.get(content_key="culture:p6")
+        category = catalogue.eo_tache_three_taxonomy().by_source[prompt.content_key]
+        picker = reverse("study:eo3_topic_picker")
+        page = self.client.get(picker, {
+            "theme": category.theme.slug, "q": category.label, "tri": "za", "deduplicate": "0",
+        })
+        self.assertContains(page, f'id="theme-{category.theme.slug}"')
+        self.assertContains(page, f'data-subject-family-group="{category.slug}"')
+        self.assertContains(page, escape(category.label))
+        self.assertContains(page, f'id="topic-{prompt.pk}"')
+        studio = self.client.get(reverse("study:eo_tache_three_live", args=[prompt.pk]))
+        self.assertEqual(studio.context["session_back_url"], f"{picker}?theme={category.theme.slug}")
+        self.assertEqual(studio.context["session_theme_label"], category.theme.label)
+
     def test_theme_boundary_links_follow_display_taxonomy_in_both_selection_modes(self):
         for mode in ("1", "0"):
             directory = self.client.get(self.directory, {"deduplicate": mode})

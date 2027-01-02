@@ -29,11 +29,10 @@ from study.simulation.evaluation import EvaluationError, is_older_report
 from study.simulation.oral_evaluation import PROVIDER_LABELS
 from study.simulation.oral_jobs import EO3_KEY_PREFIX
 from .eo2_practice import practice_topics, topic_prompts, write_topic_completion
-from .helpers import _route_task, tache_two_publication
+from .helpers import _eo3_display_groups, _route_task, tache_two_publication
 from .simulation import (
     PickerSubject,
     picker_rows,
-    prompt_themes,
     render_subject_picker,
     saved_session_context,
     studio_navigation,
@@ -65,6 +64,24 @@ def _opinion_prompts(task):
     return Prompt.objects.filter(theme__task=task, theme__is_active=True, is_active=True, response__is_active=True)
 
 
+def _opinion_subjects(task):
+    prompts = list(_opinion_prompts(task).select_related("theme", "family").only(
+        "text", "response_id", "content_key", "theme__slug", "theme__display_name",
+        "theme__order", "theme__icon", "family__name", "family__order", "family__slug", "family__content_key",
+    ).order_by("number", "pk"))
+    themes = _eo3_display_groups(
+        {prompt.theme_id: prompt.theme for prompt in prompts}, prompts, catalogue.eo_tache_three_taxonomy(),
+    )
+    return [
+        PickerSubject(
+            prompt.pk, prompt.text, theme["slug"], theme["name"], "", prompt.response_id,
+            family["slug"], family["name"], theme["icon"],
+        )
+        for theme in themes for family in theme["families"]
+        for prompt in (row["prompt"] for row in family["subjects"])
+    ]
+
+
 @require_GET
 @vary_on_headers("X-Requested-With")
 def opinion_picker(request):
@@ -77,20 +94,16 @@ def opinion_picker(request):
         ).values("subject_key").annotate(count=Count("pk"), latest=Max("created_at"))
     }
 
-    prompts = _opinion_prompts(task).order_by("theme__name", "number", "pk").values_list(
-        "pk", "text", "theme__slug", "theme__display_name", "response_id",
-    )
     training = PickerSubject(f"{EO3_KEY_PREFIX}default", OPINION_CONSIGNE, "entrainement",
-                             "Sujet d’entraînement", "Sujet d’entraînement", "default")
-    subjects = chain((training,), (
-        PickerSubject(f"{EO3_KEY_PREFIX}{pk}", title, theme, label, label, group)
-        for pk, title, theme, label, group in prompts.iterator()
-    ))
+                             "Sujet d’entraînement", "", "default")
+    subjects = chain((
+        replace(subject, key=f"{EO3_KEY_PREFIX}{subject.key}") for subject in _opinion_subjects(task)
+    ), (training,))
     practice = task.slug in request.access.task_slugs("eo")
     retries = subject_retry_ids(request, task, "response") if practice else set()
     if task.pk in subject_retry_ids(request, task, "training"):
         retries = retries | {training.group}
-    context = subject_picker_context(request, subjects, counts, retry_groups=retries)
+    context = subject_picker_context(request, subjects, counts, retry_groups=retries, full_catalogue=True)
 
     def row_for(subject):
         token = subject.key.removeprefix(EO3_KEY_PREFIX)
@@ -157,24 +170,20 @@ def _studio_navigation(request, task, subject, publication):
         selected = publication.get("prompt_id")
         if not selected:
             return studio_navigation(request, picker)
-        prompts = _opinion_prompts(task)
-        group = prompts.filter(pk=selected).values_list("theme__slug", "theme__display_name").first()
-        if group is None:
+        subjects = _opinion_subjects(task)
+        current = next((item for item in subjects if item.key == selected), None)
+        if current is None:
             return studio_navigation(request, picker)
-        theme, label = group
 
         def opinion_subjects(slug):
-            rows = prompts.filter(theme__slug=slug).order_by(
-                "family__order", "family__name", "number", "pk",
-            ).values_list("pk", "response_id", "text")
-            if slug != theme:
-                rows = rows[:1]
-            for pk, response_id, title in rows:
-                yield pk, response_id, title, reverse(_route_name(task), args=[pk])
+            for item in subjects:
+                if item.theme == slug:
+                    yield item.key, item.group, item.title, reverse(_route_name(task), args=[item.key])
 
         return studio_navigation(
-            request, picker, theme=theme, label=label, selected=selected,
-            themes=prompt_themes(prompts), subjects_for_theme=opinion_subjects,
+            request, picker, theme=current.theme, label=current.theme_label, selected=selected,
+            themes={item.theme: item.theme_label for item in subjects}.items(),
+            subjects_for_theme=opinion_subjects,
         )
     picker = "study:eo2_topic_picker"
     topics = practice_topics() if publication else {}

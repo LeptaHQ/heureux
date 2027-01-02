@@ -242,7 +242,7 @@ class WritingSujetViewTests(TestCase):
         SubjectRetry.objects.create(user=self.other, sujet=self.empty)
 
         for params, expected in (
-            ({"tri": "reprendre"}, [self.empty, self.single, self.multi]),
+            ({"tri": "reprendre"}, [self.multi, self.empty, self.single]),
             ({"theme": "sorties", "tri": "az"}, [self.single, self.empty]),
             ({"theme": "sorties", "tri": "za"}, [self.empty, self.single]),
             ({"theme": "sorties", "etat": "active"}, [self.empty]),
@@ -252,6 +252,7 @@ class WritingSujetViewTests(TestCase):
             with self.subTest(params=params):
                 page = self.client.get(url, params)
                 self.assertEqual([r["sujet"] for r in page.context["directory_selection"]["rows"]], expected)
+                self.assertContains(page, "data-t1-table-theme open", count=len({s.category for s in expected}))
                 self.assertContains(page, f'href="{url}" aria-label="Réinitialiser les filtres"')
                 self.assertNotContains(page, 'name="deduplicate"')
                 self.assertContains(page, self._detail_url(expected[0]))
@@ -259,6 +260,7 @@ class WritingSujetViewTests(TestCase):
         empty = self.client.get(url, {"theme": "invitations", "etat": "new"})
         self.assertContains(empty, "Aucun sujet ne correspond à ces filtres.")
         self.assertNotContains(empty, "data-subject-collection-row")
+        self.assertNotContains(empty, "data-t1-table-theme")
 
     def test_model_can_be_personalized_but_not_deleted(self):
         page = self.client.get(self._detail_url(self.multi))

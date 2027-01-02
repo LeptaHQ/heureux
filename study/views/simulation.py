@@ -53,6 +53,9 @@ class PickerSubject:
     theme_label: str
     caption: str
     group: str | int
+    family: str = ""
+    family_label: str = ""
+    theme_icon: str = ""
 
 
 def _fold(value):
@@ -74,7 +77,9 @@ def _picker_selection(request, statuses, *, theme="", default_status=""):
     }
 
 
-def _picker_page(request, rows, order, *, title, latest, count):
+def _picker_page(request, rows, order, *, title, latest, count, group, full_catalogue=False):
+    if full_catalogue:
+        positions = {group(row): index for index, row in enumerate(rows)}
     if order in {"az", "za"}:
         rows.sort(key=title, reverse=order == "za")
     elif order == "recent":
@@ -84,10 +89,20 @@ def _picker_page(request, rows, order, *, title, latest, count):
         rows.sort(key=recency, reverse=True)
     elif order == "least":
         rows.sort(key=count)
+    if full_catalogue:
+        # Practice keeps its theme and subtheme order, sorting only the subjects inside.
+        rows.sort(key=lambda row: positions[group(row)])
+        return Paginator(rows, len(rows) or 1).get_page(1)
+    # Group before paginating, ranking each theme or batch by its first matching row.
+    groups = {}
+    for row in rows:
+        theme, family = group(row)
+        groups.setdefault(theme, {}).setdefault(family, []).append(row)
+    rows = [row for families in groups.values() for members in families.values() for row in members]
     return Paginator(rows, 15).get_page(request.GET.get("page"))
 
 
-def subject_picker_context(request, subjects, attempts, *, done_groups=None, retry_groups=None):
+def subject_picker_context(request, subjects, attempts, *, done_groups=None, retry_groups=None, full_catalogue=False):
     statuses = MARKER_STATUSES if done_groups is not None else PICKER_STATUSES
     if retry_groups is not None:
         statuses = {**statuses, "retry": MARKER_STATUSES["retry"]}
@@ -119,7 +134,9 @@ def subject_picker_context(request, subjects, attempts, *, done_groups=None, ret
                 or (status == "done" and not complete)
                 or (status == "not-done" and done)
                 or (status == "retry" and not retry)
-                or (needle and needle not in _fold(f"{subject.title} {subject.caption}"))):
+                or (needle and needle not in _fold(
+                    f"{subject.title} {subject.theme_label} {subject.family_label} {subject.caption}"
+                ))):
             continue
         filtered.append(subject)
     if deduplicate:
@@ -129,12 +146,14 @@ def subject_picker_context(request, subjects, attempts, *, done_groups=None, ret
             request, filtered, order, title=lambda subject: _fold(subject.title),
             latest=lambda subject: attempts.get(subject.key, {}).get("latest"),
             count=lambda subject: attempts.get(subject.key, {}).get("count", 0),
+            group=attrgetter("theme", "family"), full_catalogue=full_catalogue,
         ),
+        "full_catalogue": full_catalogue,
         "total": len(total),
         "practiced_total": len(practiced_total), "done_total": len(done_total), "retry_total": len(retry_total),
         "directory_selection": {
             **selection,
-            "themes": sorted(themes.items(), key=lambda item: _fold(item[1])),
+            "themes": list(themes.items()) if full_catalogue else sorted(themes.items(), key=lambda item: _fold(item[1])),
             "unavailable_theme": theme and theme not in themes,
         },
     }
@@ -166,6 +185,7 @@ def comprehension_picker_context(request, tests, *, practice_allowed):
         "page": _picker_page(
             request, filtered, order, title=attrgetter("number"),
             latest=attrgetter("latest_simulation_at"), count=attrgetter("simulation_count"),
+            group=lambda test: (test.batch_number, ""),
         ),
         "total": len(tests), "retry_total": sum(test.marked_for_retry for test in tests) if practice_allowed else None,
         "directory_selection": selection, "test_picker": True,
@@ -177,6 +197,8 @@ def picker_rows(context, attempts, row_for):
     page.object_list = [
         {
             "title": subject.title, "caption": subject.caption,
+            "theme": subject.theme, "theme_label": subject.theme_label, "theme_icon": subject.theme_icon,
+            "family": subject.family, "family_label": subject.family_label,
             "count": attempts.get(subject.key, {}).get("count", 0),
             **row_for(subject),
         }

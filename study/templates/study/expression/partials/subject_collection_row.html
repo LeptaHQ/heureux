@@ -16,7 +16,6 @@
       {% endif %}
     </div>
     <span class="t1-table__subject-date">
-      {% if subject.directory_theme %}{{ subject.directory_theme }} · {% endif %}
       {% if legacy %}
         {% if not subject.is_personalized %}{% if subject.has_model_response %}Réponse modèle{% else %}<span class="badge-soon">À rédiger</span>{% endif %}{% endif %}
       {% elif kind == "eo2" %}

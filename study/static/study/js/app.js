@@ -235,7 +235,7 @@
       return {
         element: element,
         cards: element.open,
-        table: false
+        table: element.open
       };
     });
     var currentMode = null;

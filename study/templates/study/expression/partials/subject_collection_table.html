@@ -1,7 +1,7 @@
 {% extends "study/shared/partials/table.html" %}
 {% block native_table_classes %} t1-table--grouped subject-collection__table{% if not secondary_label %} subject-collection__table--response-only{% endif %}{% if kind == 'writing' or kind == 'ee3' %} subject-collection__table--with-actions{% endif %}{% endblock %}
 {% block native_table_attributes %} data-nested-sort-table role="table"{% endblock %}
-{% block native_table_caption %}{% if directory_selection.active %}Sujets de la sélection{% elif family %}Sujets du sous-thème {{ family.name }} · {{ title }}{% else %}Sujets du thème {{ title }}{% endif %}{% endblock %}
+{% block native_table_caption %}Sujets du thème {{ title }}{% endblock %}
 {% block native_table_columns %}
       <col class="t1-table__subject-column">
       {% if secondary_label %}<col class="t1-table__questions-column">{% endif %}

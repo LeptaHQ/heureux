@@ -3,13 +3,7 @@
   {% if directory_selection.active %}
     {% if directory_selection.rows %}
       <p class="oral-sujet-result-count" data-subject-result-count role="status">{{ directory_selection.rows|length }} sujet{{ directory_selection.rows|length|pluralize }}</p>
-      <div class="t1-collection subject-collection sortable-subject-directory" data-subject-collection data-collection-view data-status-filter="{{ directory_selection.status }}" data-directory-order="{{ directory_selection.order }}">
-        {% if directory_selection.sections %}
-          {% include "study/expression/partials/subject_collection_families.html" with sections=directory_selection.sections %}
-        {% else %}
-          {% include "study/expression/partials/subject_collection_table.html" with subjects=directory_selection.rows %}
-        {% endif %}
-      </div>
+      {% include "study/expression/partials/subject_collection.html" with groups=directory_selection.groups %}
     {% else %}
       <p class="oral-sujet-result-count">{% if directory_selection.status == 'retry' %}Aucun sujet à refaire ne correspond à ces filtres.{% else %}Aucun sujet ne correspond à ces filtres.{% endif %}</p>
     {% endif %}

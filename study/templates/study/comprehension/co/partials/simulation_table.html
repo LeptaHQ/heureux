@@ -1,7 +1,7 @@
 {% extends "study/shared/partials/table.html" %}
 {% load study_retries %}
 {% block native_table_classes %} eo2-topic-table co-test-table{% endblock %}
-{% block native_table_caption %}Tests de simulation · {{ mode_title }}{% endblock %}
+{% block native_table_caption %}Tests de simulation · {{ mode_title }} · {{ tests.0.batch_label }}{% endblock %}
 {% block native_table_head %}
   <thead><tr>
     <th scope="col"{% if directory_selection.order == 'az' %} aria-sort="ascending"{% elif directory_selection.order == 'za' %} aria-sort="descending"{% endif %}>Test</th>
@@ -12,7 +12,7 @@
 {% endblock %}
 {% block native_table_body %}
   <tbody>
-    {% for test in page %}
+    {% for test in tests %}
       <tr class="t1-table__row" id="test-{{ test.pk }}">
         <td class="t1-table__subject">
           <div class="t1-table__subject-copy">

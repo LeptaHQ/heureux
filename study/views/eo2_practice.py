@@ -119,7 +119,7 @@ def picker(request):
     }
     topics = practice_topics()
     subjects = (
-        PickerSubject(topic.key, topic.title, topic.theme_slug, topic.theme, f"{topic.theme} · {topic.source}",
+        PickerSubject(topic.key, topic.title, topic.theme_slug, topic.theme, topic.source,
                       publications[topic.key][1])
         for topic in (PHOTO, *topics.values()) if topic.key in publications
     )
@@ -143,6 +143,7 @@ def picker(request):
             "title": "Choisir un sujet",
             "heading_id": "eo2-title",
             "tone": "sim-tone--eo",
+            "icon": "microphone",
             "topic_markers": True,
             "retry_markers": practice,
             "results_id": "eo2-topic-results",

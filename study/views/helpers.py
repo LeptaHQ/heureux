@@ -283,6 +283,50 @@ def _tache_two_progress_by_content_key(user, months, *, summary_only=False):
     return progress_by_content_key, response_id_by_content_key
 
 
+def _eo3_display_groups(source_themes, prompts, taxonomy, *, deduplicate=False):
+    """Group publications by the same display taxonomy in practice and simulation."""
+    icons = {theme.slug: theme.icon for theme in source_themes.values()}
+    family_labels = catalogue.eo_tache_three_family_labels()
+    groups = {}
+    seen = set()
+    for prompt in prompts:
+        if deduplicate and prompt.response_id in seen:
+            continue
+        seen.add(prompt.response_id)
+        source = source_themes[prompt.theme_id]
+        category = taxonomy.by_source.get(prompt.content_key)
+        theme_slug = category.theme.slug if category else source.slug
+        theme_name = category.theme.label if category else source.display_name
+        family = prompt.family
+        family_slug = category.slug if category else family.slug
+        family_name = (
+            category.label if category else
+            family_labels.get((source.slug, family.content_key), family.name)
+        )
+        group = groups.setdefault(theme_slug, {
+            "slug": theme_slug, "name": theme_name,
+            "icon": icons.get(theme_slug, "users"), "subjects": [], "_families": {},
+            "_order": category.theme.order if category else source.order,
+        })
+        subgroup = group["_families"].setdefault(family_slug, {
+            "slug": family_slug, "name": family_name, "subjects": [],
+            "_order": category.order if category else family.order,
+        })
+        row = {"prompt": prompt, "display_category": category, "source_theme": source}
+        group["subjects"].append(row)
+        subgroup["subjects"].append(row)
+    result = sorted(groups.values(), key=lambda group: (group["_order"], group["slug"]))
+    for group in result:
+        group["families"] = sorted(
+            group.pop("_families").values(),
+            key=lambda family: (family["_order"], family["slug"]),
+        )
+        for collection in [group, *group["families"]]:
+            collection["subject_count"] = len(collection["subjects"])
+            collection.pop("_order")
+    return result
+
+
 def _tache_two_theme_progress(user, months=None, *, deduplicate=False, summary_only=False):
     """Group Tâche 2 subjects with in-progress themes first."""
     if months is None:

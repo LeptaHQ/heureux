@@ -1,7 +1,7 @@
 {% extends "study/expression/partials/subject_collection_table.html" %}
 {% block native_table_body %}
   {% for family in sections %}
-    <tbody role="rowgroup" id="theme-{% firstof family.theme_slug group.slug %}-family-{{ family.slug }}" data-subject-family-group="{{ family.slug }}">
+    <tbody role="rowgroup" id="theme-{{ group.slug }}-family-{{ family.slug }}" data-subject-family-group="{{ family.slug }}">
       <tr class="subject-subheading"><th scope="rowgroup" colspan="2">
         <span>{{ family.name }}</span>
         <small data-family-size>{{ family.subject_count }} sujet{{ family.subject_count|pluralize }}</small>

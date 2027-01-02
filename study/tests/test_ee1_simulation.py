@@ -244,6 +244,26 @@ class EE1SimulationTests(TestCase):
         self.assertEqual(self.client.get(export).json()["subject_retries"], [])
         self.assertTrue(SubjectRetry.objects.filter(user=self.owner, sujet=self.sujet).exists())
 
+    def test_filtered_picker_keeps_each_theme_together_before_pagination(self):
+        for index in range(16):
+            factories.make_writing_sujet(
+                self.task, slug=f"message-{index}", prompt=f"Message {index:02}",
+                category="sorties" if index % 2 else "invitations",
+                category_label="Sorties" if index % 2 else "Invitations",
+            )
+        url = reverse("study:ee1_subject_picker")
+        filters = {"q": "message", "etat": "new", "tri": "az"}
+        first = self.client.get(url, filters)
+        second = self.client.get(url, {**filters, "page": 2}, HTTP_X_REQUESTED_WITH="fetch")
+        self.assertContains(first, "data-t1-table-theme open", count=2)
+        self.assertContains(second, "data-t1-table-theme open", count=1)
+        self.assertContains(second, 'id="theme-sorties"')
+        self.assertNotContains(second, 'id="theme-invitations"')
+        self.assertEqual(
+            [row["title"] for page in (first, second) for row in page.context["page"]],
+            [f"Message {i:02}" for i in (*range(0, 16, 2), *range(1, 16, 2))],
+        )
+
     def test_subject_picker_loads_progress_for_the_visible_page(self):
         for index in range(16):
             factories.make_writing_sujet(self.task, slug=f"invit-{index}", prompt=f"Événement {index:02}", order=index + 3)

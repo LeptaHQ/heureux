@@ -1,8 +1,8 @@
 {% load static %}/* Heureux service worker — offline app shell. */
-var CACHE = "heureux-v404";
+var CACHE = "heureux-v406";
 var SHELL = [
   "{% url 'offline' %}",
-  "{% static 'study/css/app.css' %}?v=387",
+  "{% static 'study/css/app.css' %}?v=389",
   "{% static 'study/css/listening.css' %}?v=41",
   "{% static 'study/fonts/inter-latin-wght-normal.woff2' %}?v=1",
   "{% static 'study/js/theme-init.js' %}?v=13",
@@ -13,7 +13,7 @@ var SHELL = [
   "{% static 'study/js/expression/eo/tache_3/eo3-audio.js' %}?v=38",
   "{% static 'study/js/expression/eo/tache_3/eo3-cached-reader.js' %}?v=10",
   "{% static 'study/js/review/flashcards.js' %}?v=7",
-  "{% static 'study/js/app.js' %}?v=90",
+  "{% static 'study/js/app.js' %}?v=91",
   "{% static 'study/js/reader.js' %}?v=11",
   "{% static 'study/js/offline-store.js' %}?v=3",
   "{% static 'study/js/offline.js' %}?v=9",
@@ -21,9 +21,9 @@ var SHELL = [
   "{% static 'study/js/notes/annotations.js' %}?v=49",
   "{% static 'study/js/expression/eo/tache_2/eo2-question-languages.js' %}?v=3",
   "{% static 'study/js/expression/eo/tache_3/eo3-response-languages.js' %}?v=4",
-  "{% static 'study/js/expression/subject-directory.js' %}?v=4",
+  "{% static 'study/js/expression/subject-directory.js' %}?v=5",
   "{% static 'study/js/expression/subject-progress.js' %}?v=10",
-  "{% static 'study/js/expression/subject-retry.js' %}?v=5",
+  "{% static 'study/js/expression/subject-retry.js' %}?v=6",
   "{% static 'study/js/expression/ee/writing-word-count.js' %}?v=2",
   "{% static 'study/js/comprehension/comprehension-progress.js' %}?v=8",
   "{% static 'study/js/expression/memory-progress.js' %}?v=7",

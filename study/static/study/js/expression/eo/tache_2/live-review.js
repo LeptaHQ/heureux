@@ -145,6 +145,7 @@
 
   function clear() {
     window.HeureuxEO2Evaluation?.clear();
+    window.HeureuxSessionCopy?.("", "");
     painters = [];
     for (const id of ["turns", "count", "share-user", "share-model"]) by(id).replaceChildren();
     for (const id of ["fig-time", "fig-turns"]) by(id).textContent = "—";
@@ -157,6 +158,8 @@
   function render(captured, {elapsed = 0, saved = null} = {}) {
     const rows = captured.filter(row => row.text.trim()).map(row => ({...row, text: row.text.trim()}));
     if (!rows.length) { by("empty").hidden = false; return false; }
+    const response = rows.filter(row => row.speaker === "user").map(row => row.text).join("\n\n");
+    window.HeureuxSessionCopy?.(by("prompt").textContent, response);
     by("report").hidden = false;
     spoken = elapsed > 0 ? duration(elapsed) : "";
     by("fig-time").textContent = duration(elapsed);

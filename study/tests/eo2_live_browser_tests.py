@@ -368,6 +368,7 @@ class LiveConversationBrowserMixin:
         self.assertEqual(len(self.token_requests), 2)
         expect(self.page.locator("#lv-fig-turns")).to_have_text(str(len((spoken + last_words + ending).split())))
         expect(self.page.locator("#lv-share")).to_be_hidden()
+        self.assert_session_copy(prompt.text, spoken + last_words + ending)
         proposal = self.page.locator("#lv-proposal")
         expect(proposal.locator("#lv-proposal-lines > p")).to_have_text(paragraphs)
         expect(proposal.get_by_role("list")).to_have_count(0)
@@ -708,6 +709,10 @@ class LiveConversationBrowserMixin:
         expect(turns.locator('[data-speaker="model"]')).to_be_visible()
         expect(replies).to_have_accessible_name("Masquer les réponses de l’interlocuteur")
         expect(replies.locator('[data-icon="eye-off"]')).to_be_visible()
+        self.assert_session_copy(
+            self.token_replies["attempt"]["snapshot"]["prompt"],
+            "Pourriez-vous m’indiquer le tarif ?\n\nSi je m’inscrire ce soir, est-ce trop tard ?",
+        )
         self.assertEqual(len(self.token_requests), 2)
 
     def test_native_voice_failed_review_leaves_transcript_unmarked_and_can_retry(self):
@@ -1288,6 +1293,7 @@ class LiveConversationBrowserMixin:
             if not transcript.evaluate("el => el.open"):
                 transcript.locator("summary").click()
             expect(self.page.locator('#lv-turns [data-speaker="user"] .lv-turn__said ins')).to_have_text("prendre")
+            self.assert_session_copy(simulation.snapshot["prompt"], "Je veux prend un appareil.")
             self.assertEqual(len(calls), reviews)
             self.assert_no_horizontal_overflow()
 

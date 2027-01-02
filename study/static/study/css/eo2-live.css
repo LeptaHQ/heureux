@@ -209,6 +209,9 @@
 .lv-subject__consigne { display: flex; align-items: flex-start; gap: 0.6rem; }
 .lv-subject__consigne > p { flex: 1; min-width: 0; }
 .lv-subject__consigne .icon-button { flex: none; }
+.lv-subject__footer { display: flex; align-items: center; flex-wrap: wrap; gap: 0.5rem; }
+.lv-subject__footer .lv-glance { flex: 1; }
+.lv-subject__footer .prompt-copy-button { margin-inline-start: auto; }
 :is(#lv-subject-prompt, #writing-prompt-text) { line-height: 1.55; overflow-wrap: anywhere; }
 .lv-studio:not([data-mode="writing"]) #lv-subject-prompt { max-width: 72ch; }
 #lv-subject-status:empty { display: none; }
@@ -373,7 +376,7 @@ button.lv-mark[aria-expanded="true"] { box-shadow: 0 0 0 2px var(--lv-rule); }
 .lv-fineprint { max-width: 46rem; color: var(--text-faint); font-size: 0.8rem; line-height: 1.5; }
 .lv-done-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.55rem; }
 @media (pointer: coarse) {
-  .lv-studio :is(.lv-start-action, .lv-actions .icon-button, .lv-done-actions .icon-button, .lv-unavailable .icon-button, #lv-replies, #lv-proposal-copy) {
+  .lv-studio :is(.lv-start-action, .lv-actions .icon-button, .lv-done-actions .icon-button, .lv-unavailable .icon-button, .lv-subject__footer .prompt-copy-button, #lv-replies, #lv-proposal-copy) {
     width: 2.75rem;
     height: 2.75rem;
   }

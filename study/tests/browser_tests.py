@@ -1236,6 +1236,17 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.assertIsNone(request.post_data)
         self.assertEqual(query["code_challenge_method"], ["S256"])
 
+    def assert_session_copy(self, subject, response):
+        self.page.evaluate("""() => Object.defineProperty(navigator, "clipboard", {configurable:true,
+          value:{writeText: async text => { window.copiedSession = text; }}})""")
+        label = "Copier le sujet et ma réponse"
+        button = self.page.locator("#lv-subject").get_by_role("button", name=label, exact=True)
+        expect(button).to_have_attribute("title", label)
+        expect(button.locator('[data-icon="copy"]')).to_be_visible()
+        expect(button.locator("[data-prompt-copy-label]")).to_have_class("sr-only")
+        button.click()
+        self.assertEqual(self.page.evaluate("window.copiedSession"), f"Sujet :\n{subject}\n\nMa réponse :\n{response}")
+
     @override_settings(GROQ_API_KEY="")
     def test_writing_simulation_uses_inline_timer_and_shared_delete_confirmation(self):
         task = factories.make_task(factories.make_part("ee"), "tache-1")
@@ -1281,7 +1292,9 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(start.locator('[data-icon="play"]')).to_be_visible()
         start.click()
         self.assertEqual(stage_layout("Rédaction", "live"), shared_heading)
+        expect(self.page.locator("#lv-subject [data-prompt-copy]")).to_be_hidden()
         self.page.locator("#writing-body").fill("Ce brouillon reste en place.")
+        self.assert_session_copy(sujet.prompt, "Ce brouillon reste en place.")
         for label, icon in (("Enregistrer le brouillon", "save"), ("Remettre la réponse", "check")):
             button = self.page.get_by_role("button", name=label)
             expect(button).to_have_text("")
@@ -1370,6 +1383,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.get_by_role("button", name="Remettre la réponse").click()
         original = self.page.locator("#lv-transcript .lv-written-response")
         self.assertEqual(original.text_content(), body)
+        self.assert_session_copy(sujet.prompt, WritingSimulationAttempt.objects.get(user=self.user).body)
         expect(self.page.locator("#lv-transcript")).to_have_css("border-radius", "8px")
         for width in (320, 1280):
             self.page.set_viewport_size({"width": width, "height": 900})
@@ -1444,6 +1458,12 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(self.page.locator("#writing-body-word-status")).to_contain_text("40 mots")
         expect(self.page.locator("#writing-position-word-status")).to_contain_text("80 mots")
         expect(self.page.locator("[data-writing-word-count-display]")).to_have_text("122")
+        subject = (
+            f"{content.ee_tache_three_instruction(prompt.text)}\n\n"
+            f"Document 1 :\n{source.document1}\n\nDocument 2 :\n{source.document2}"
+        )
+        response = f"Regards croisés\n\n{synthesis}\n\n{opinion}"
+        self.assert_session_copy(subject, response)
         self.assert_no_horizontal_overflow()
         self.page.get_by_role("button", name="Enregistrer le brouillon").click()
         expect(title).to_have_value("Regards croisés")
@@ -1463,6 +1483,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.assert_no_horizontal_overflow()
         self.page.locator(".lv-saved li a").click()
         expect(self.page.locator("#lv-transcript")).to_contain_text("Regards croisés")
+        self.assert_session_copy(subject, response)
         self.page.get_by_role("link", name="Étudier ce sujet").click()
         expect(self.page).to_have_url(self.live_server_url + prompt_detail_url(prompt) + "?deduplicate=0")
         expect(self.page.locator("[data-subject-completion-form]").get_by_role("checkbox")).to_be_checked()

@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% load static %}
-{% block page_styles %}<link rel="stylesheet" href="{% static 'study/css/eo2-live.css' %}?v=51">{% endblock %}
+{% block page_styles %}<link rel="stylesheet" href="{% static 'study/css/eo2-live.css' %}?v=52">{% endblock %}
 {% block content %}
 <article class="lv-studio{% block studio_classes %}{% endblock %}" {% block studio_attributes %}{% endblock %}>
   <div class="lv-navigation" style="--subject-accent: {{ task.color }};">
@@ -65,6 +65,10 @@
 {% endblock %}
 {% block scripts %}
   {{ block.super }}
+  {% if session_show_clock or attempt %}
+    <script defer src="{% static 'study/js/shared/prompt-copy.js' %}?v=4"></script>
+    <script defer src="{% static 'study/js/simulation/session-copy.js' %}?v=1"></script>
+  {% endif %}
   <script defer src="{% static 'study/js/simulation/assessment-picker.js' %}?v=3"></script>
   <script defer src="{% static 'study/js/simulation/assessment-connection.js' %}?v=2"></script>
 {% endblock %}

@@ -14,16 +14,26 @@
     {% endif %}
     {% include "study/simulation/partials/writing_documents.html" with expanded=documents_expanded %}
     <div id="lv-subject-status">{% if session_is_debrief %}{% include "study/simulation/partials/session_status.html" %}{% endif %}</div>
-    <dl class="lv-glance">
-      {% if session_show_clock %}
-        <div><dt>Durée</dt><dd id="lv-fig-time">—</dd></div>
-        <div><dt>{% if monologue %}Mots transcrits{% else %}Vos répliques{% endif %}</dt><dd id="lv-fig-turns">—</dd></div>
-        <div class="lv-share" id="lv-share" hidden><dt>Part des mots</dt><dd><span>Vous <b id="lv-share-user"></b></span><span class="lv-share__bar" aria-hidden="true"><i id="lv-share-bar"></i></span><span>Interlocuteur <b id="lv-share-model"></b></span></dd></div>
-      {% else %}
-        <div><dt>Mots</dt><dd>{% if session_is_debrief %}{{ attempt.word_count|default:0 }} / {% endif %}{{ word_min }}–{{ word_max }}{% if not session_is_debrief %} mots{% endif %}</dd></div>
-        {% if session_subject_label %}<div><dt>Sujet</dt><dd>{{ session_subject_label }}</dd></div>{% endif %}
-        {% if session_section_limits and not session_is_debrief %}<div><dt>Sections</dt><dd>{{ session_section_limits }}</dd></div>{% endif %}
+    <div class="lv-subject__footer">
+      <dl class="lv-glance">
+        {% if session_show_clock %}
+          <div><dt>Durée</dt><dd id="lv-fig-time">—</dd></div>
+          <div><dt>{% if monologue %}Mots transcrits{% else %}Vos répliques{% endif %}</dt><dd id="lv-fig-turns">—</dd></div>
+          <div class="lv-share" id="lv-share" hidden><dt>Part des mots</dt><dd><span>Vous <b id="lv-share-user"></b></span><span class="lv-share__bar" aria-hidden="true"><i id="lv-share-bar"></i></span><span>Interlocuteur <b id="lv-share-model"></b></span></dd></div>
+        {% else %}
+          <div><dt>Mots</dt><dd>{% if session_is_debrief %}{{ attempt.word_count|default:0 }} / {% endif %}{{ word_min }}–{{ word_max }}{% if not session_is_debrief %} mots{% endif %}</dd></div>
+          {% if session_subject_label %}<div><dt>Sujet</dt><dd>{{ session_subject_label }}</dd></div>{% endif %}
+          {% if session_section_limits and not session_is_debrief %}<div><dt>Sections</dt><dd>{{ session_section_limits }}</dd></div>{% endif %}
+        {% endif %}
+      </dl>
+      {% if session_show_clock or response_copy or session_step == "live" %}
+        {% include "study/shared/partials/prompt_copy_button.html" with button_class="icon-button prompt-copy-button" source_id="lv-session-copy" label="Copier le sujet et ma réponse" label_hidden=True toast_message="Sujet et réponse copiés." error_message="Impossible de copier le sujet et la réponse." only %}
+        <script type="application/json" id="lv-session-copy"></script>
+        {% if not session_show_clock %}
+          {{ session_debrief_prompt|json_script:"writing-copy-prompt" }}
+          {{ documents|json_script:"writing-copy-documents" }}
+        {% endif %}
       {% endif %}
-    </dl>
+    </div>
   </div>
 </details>

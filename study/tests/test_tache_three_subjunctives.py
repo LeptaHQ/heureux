@@ -10,6 +10,14 @@ from study.expression.eo.tache_3.responses import load_tache_three_models, spoke
 
 
 REVIEWED_CLAUSES = {
+    "2026-eo3-m01": "il faut qu’il ait assez de clients",
+    "2026-eo3-m02": "Il faut que chacun puisse donner son avis",
+    "2026-eo3-m03": "il faut que les adultes soient prêts à prendre le relais",
+    "2026-eo3-m04": "jusqu’à ce que j’aie une vraie raison de le remplacer",
+    "2026-eo3-m05": "je serais content qu’on me fasse visiter les locaux",
+    "2026-eo3-m06": "je voudrais que les élèves apprennent à vérifier une information",
+    "2026-eo3-m07": "je ne suis pas convaincu qu’un jeune s’adapte toujours plus vite",
+    "2026-eo3-m08": "il se peut que la famille ait tout simplement moins de dépenses à couvrir",
     "culture-p1": "sans qu'on se sente obligé de tout changer d'un coup",
     "culture-p10": "n'exige pas que chaque pratique soit reproduite exactement",
     "culture-p11": "qu'un passage piéton soit aménagé près de l'école",
@@ -147,7 +155,7 @@ REVIEWED_CLAUSES = {
 class TacheThreeSubjunctiveTests(SimpleTestCase):
     def test_every_model_has_its_reviewed_subjunctive_in_spoken_content(self):
         models = load_tache_three_models()
-        self.assertEqual(len(REVIEWED_CLAUSES), 131)
+        self.assertEqual(len(REVIEWED_CLAUSES), 139)
         self.assertEqual(set(REVIEWED_CLAUSES), {key.split('/')[-1] for key in models})
         for group, clause in REVIEWED_CLAUSES.items():
             with self.subTest(group=group):

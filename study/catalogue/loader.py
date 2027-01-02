@@ -749,12 +749,21 @@ def load_ee_tache_one_subject_hints(
     }
 
 
+def eo3_sources(archive=None):
+    """All consignes for editorial validation, independent of publication state."""
+    from study.catalogue import sujets_2026
+
+    if archive is None:
+        archive = parse_responses()
+    return [*archive, *sujets_2026.opinions().values()]
+
+
 def load_tache_three_subject_hints(
     path: Optional[Path] = None, *,
     responses: Optional[List[ResponseData]] = None,
 ) -> Dict[str, SpeakingHintsData]:
     """Load one coherent speaking plan per bundled EO3 semantic identity."""
-    sources = parse_responses() if responses is None else responses
+    sources = eo3_sources() if responses is None else responses
     groups = {
         response.semantic_group.removeprefix("eo/tache-3/"): response.semantic_group
         for response in sources

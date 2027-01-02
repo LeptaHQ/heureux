@@ -53,6 +53,12 @@
         "economie:p7": "a41fae915b67e4c5f4fb41380481274a8a34f55c28b3cb821ea6a55e1f120780"
       },
       "note": "The question asks whether economic development and environmental protection can be compatible. Define the kind of activity or change involved, such as repairs, lower-resource processes or services, and explain the mechanism. New value does not always require more material output, but services also use resources. Compare impacts over the full activity and consider rising volumes. Efficiency improvements alone do not prove that total environmental harm is falling."
+    },
+    "2026-eo3-m04": {
+      "prompt_signatures": {
+        "tache3:2026:p04": "0aff9c258ede5c340310da5e807b22524bd41dbcd0644648677d1c7f4b537e37"
+      },
+      "note": "Consider the decision to replace a working device every year, not whether phones are useful in general. A phone that switches on may still lack something its owner needs. Compare what an upgrade would change in daily life with its financial and environmental costs. What happens to the old phone can also affect your judgement."
     }
   }
 }

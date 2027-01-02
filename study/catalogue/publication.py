@@ -18,6 +18,8 @@ def published_2026_parts():
 def _subject_keys(part):
     if part == "eo":
         return sujets_2026.oral().themes, ()
+    if part == "eo3":
+        return sujets_2026.opinions(), ()
     if part == "ee":
         slugs = [s.slug for s in registry.ee_writing_sources_by_slug(2).values() if s.year == 2026]
         return sujets_2026.debates()[1], slugs

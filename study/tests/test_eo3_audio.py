@@ -15,6 +15,7 @@ from django.test import SimpleTestCase, TestCase, override_settings
 from django.urls import reverse
 
 from study.catalogue import registry as catalogue
+from study.catalogue.publication import publish_sujets_2026
 from study.accounts.services import provision_user_study_data
 from study.review.presentation import card_payload
 from study.expression.eo.tache_3.audio import (
@@ -591,6 +592,20 @@ class EO3OnDemandNarrationTests(TestCase):
             self.url, data=json.dumps({"confirm_cost": True, "player_id": "eo3-response-player", "pin": AUDIO_PIN}),
             content_type="application/json",
         )
+
+    def test_2026_narration_follows_publication_even_after_audio_is_saved(self):
+        group = "2026-eo3-m01"
+        spec = narration_spec(catalogue.tache_three_public_models()[f"eo/tache-3/{group}"])
+        self.url = reverse("study:eo3_audio_prepare", args=[group, spec.fingerprint])
+        playback = reverse("study:eo3_audio", args=[group, spec.fingerprint])
+        with patch("study.audio.french.synthesize", return_value=(AUDIO, TIMING)) as provider:
+            self.assertEqual(self.prepare().status_code, 404)
+            self.assertTrue(publish_sujets_2026("eo3", True))
+            self.assertEqual(self.prepare().status_code, 200)
+            self.assertEqual(self.client.get(playback).status_code, 200)
+            self.assertTrue(publish_sujets_2026("eo3", False))
+            self.assertEqual(self.client.get(playback).status_code, 404)
+            provider.assert_called_once()
 
     def test_any_response_is_generated_once_then_reused(self):
         from study.expression.eo.tache_3.audio import narration_presentation

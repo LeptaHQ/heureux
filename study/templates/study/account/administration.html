@@ -19,7 +19,13 @@
   {% if tab == "overview" %}
     {% include "study/account/partials/admin_overview.html" %}
   {% elif tab == "content" %}
-    {% include "study/account/partials/admin_content.html" %}
+    <section class="admin-publications" aria-labelledby="admin-publication">
+      <header class="admin-section-head">
+        <h2 id="admin-publication">Publication</h2>
+        <span>{% include "study/shared/partials/ui_icon.html" with name="users" only %} Tous les comptes</span>
+      </header>
+      {% include "study/account/partials/admin_content.html" %}
+    </section>
   {% else %}
   <div class="settings-layout">
     <nav class="account-picker" aria-label="Comptes">

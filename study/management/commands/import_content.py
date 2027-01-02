@@ -132,9 +132,11 @@ class Command(BaseCommand):
         from study.expression.eo.tache_3.responses import load_archive_defaults, load_tache_three_models
         from study.expression.eo.tache_3.prompt_notes import load_tache_three_prompt_notes
 
-        load_tache_three_models(responses=standard_responses)
+        eo3_sources = content.eo3_sources(standard_responses)
+        eo3_models = load_tache_three_models(responses=eo3_sources)
         load_archive_defaults(standard_responses)
-        load_tache_three_prompt_notes(responses=standard_responses)
+        load_tache_three_prompt_notes(responses=eo3_sources)
+        content.load_tache_three_subject_hints(responses=eo3_sources)
         tache_two_responses = content.parse_tache_two_responses(
             subject_months
         )
@@ -144,6 +146,7 @@ class Command(BaseCommand):
         )
         responses = [
             *standard_responses,
+            *sujets_2026.opinion_responses(standard_responses, eo3_models),
             *tache_two_responses,
             *sujets_2026.oral_responses(tache_two_responses),
             *ee_tache_three_responses,

@@ -369,6 +369,52 @@
           }
         }
       ]
+    },
+    "2026-eo3-m04": {
+      "introduction": {
+        "french": "Avant d’acheter, me demander ce que le nouveau téléphone me permettrait de faire de plus.",
+        "english": "Before buying, ask what the new phone would actually let me do."
+      },
+      "nuance": {
+        "french": "La fin des mises à jour de sécurité peut poser problème pour les opérations bancaires.",
+        "english": "The end of security updates can matter for online banking."
+      },
+      "conclusion": {
+        "french": "Changer pour un besoin réel, pas à date fixe.",
+        "english": "Replace the phone for a real reason, not on a schedule."
+      },
+      "arguments": [
+        {
+          "point": {
+            "french": "Certaines nouveautés changent peu le quotidien.",
+            "english": "Some improvements make little difference in daily use."
+          },
+          "example": {
+            "french": "Un meilleur zoom sert peu pour les photos de famille autour de la table.",
+            "english": "Better long-distance photos are of little use for family pictures at the table."
+          }
+        },
+        {
+          "point": {
+            "french": "Regarder le coût sur un an, pas seulement la mensualité.",
+            "english": "Look at the yearly cost, not just the monthly payment."
+          },
+          "example": {
+            "french": "Cinquante dollars par mois, soit six cents dollars pour aller voir ma famille.",
+            "english": "Fifty dollars a month adds up to six hundred dollars towards a family visit."
+          }
+        },
+        {
+          "point": {
+            "french": "Mieux utiliser les matériaux de chaque appareil.",
+            "english": "Make better use of the materials in each phone."
+          },
+          "example": {
+            "french": "Trois appareils en état de marche, un seul utilisé : deux achats évitables.",
+            "english": "Three working phones and only one in use: two purchases could have been avoided."
+          }
+        }
+      ]
     }
   }
 }

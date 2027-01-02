@@ -33,11 +33,11 @@ class EO3TaxonomyTests(SimpleTestCase):
     def test_complete_immutable_partition_and_cache_lifecycle(self):
         taxonomy = catalogue.eo_tache_three_taxonomy()
         self.assertEqual((len(taxonomy.themes), len(taxonomy.by_group), len(taxonomy.by_source)),
-                         (9, 131, 167))
-        self.assertEqual(len({(v.theme.slug, v.slug) for v in taxonomy.by_group.values()}), 61)
+                         (9, 139, 175))
+        self.assertEqual(len({(v.theme.slug, v.slug) for v in taxonomy.by_group.values()}), 62)
         self.assertEqual(
             set(taxonomy.by_group),
-            {response.semantic_group for response in content.parse_responses()},
+            {response.semantic_group for response in content.eo3_sources()},
         )
         self.assertIs(catalogue.eo_tache_three_taxonomy(), taxonomy)
         with self.assertRaises(TypeError):
@@ -63,7 +63,7 @@ class EO3TaxonomyTests(SimpleTestCase):
                 with self.assertRaises(ValueError):
                     catalogue.eo_tache_three_taxonomy()
             self.assertEqual(load.call_count, 2)
-        self.assertEqual(len(catalogue.eo_tache_three_taxonomy().by_source), 167)
+        self.assertEqual(len(catalogue.eo_tache_three_taxonomy().by_source), 175)
 
     def test_row_labels_need_no_orm_relations_or_queries_for_any_task(self):
         taxonomy = catalogue.eo_tache_three_taxonomy()
@@ -79,7 +79,7 @@ class EO3TaxonomyTests(SimpleTestCase):
             "education:p5": "immigration",
         }.items():
             self.assertEqual(taxonomy.by_source[key].theme.slug, theme)
-        for source in content.parse_responses():
+        for source in content.eo3_sources():
             for prompt in source.prompts:
                 self.assertIs(taxonomy.by_source[prompt.content_key],
                               taxonomy.by_group[source.semantic_group])

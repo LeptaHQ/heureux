@@ -19,7 +19,7 @@ class TacheThreePromptNote:
 def load_tache_three_prompt_notes(
     path: Path = NOTES_PATH, *, responses=None,
 ) -> dict[str, TacheThreePromptNote]:
-    sources = content.parse_responses() if responses is None else responses
+    sources = content.eo3_sources() if responses is None else responses
     data = content.load_eo3_catalogue(path, "prompt_notes.json", responses=sources)
     if (
         not isinstance(data, dict)

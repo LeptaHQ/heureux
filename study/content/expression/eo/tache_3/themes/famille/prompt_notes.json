@@ -69,6 +69,18 @@
         "famille:p16": "36ebf15d7653f5671feb09204b2631e19ed5cdfe07b3e1e1c912f563ca85e2d4"
       },
       "note": "The prompt asks whether living with parents after 25 can be practical. Focus on costs, shared tasks, access to work or study, and the conditions needed for adult autonomy. It does not require proving that everyone should leave at a particular age. Discuss an arrangement with clear responsibilities and privacy. Distinguish financial convenience from emotional wellbeing, and acknowledge that staying may be chosen or constrained rather than equally available to all."
+    },
+    "2026-eo3-m03": {
+      "prompt_signatures": {
+        "tache3:2026:p03": "57fe7e8fafa12d25d5d9271d1d9c94c1bcdbb125406cf0e1c51bda5cd369fc1d"
+      },
+      "note": "The question asks about motives for bringing an animal into a household. Think about what different family members hope to share or learn, rather than simply listing the duties of a pet owner. A reason for wanting a pet is not a guarantee that the family can look after one. You can discuss that distinction without assuming every household has children."
+    },
+    "2026-eo3-m08": {
+      "prompt_signatures": {
+        "tache3:2026:p08": "78b76f745a400d5836687209a5e4a0d6fbd9fe0fe09c3208c69811f3dc3b4e81"
+      },
+      "note": "This is a question about how public benefits might affect support within a family, not about whether governments should provide benefits. Consider what relatives actually do before and after someone receives assistance. A smaller financial contribution might mean less need, less willingness to help, or a shift towards another kind of support. How would you tell the difference?"
     }
   }
 }

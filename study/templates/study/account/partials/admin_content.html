@@ -1,35 +1,50 @@
-<section class="admin-publications" aria-labelledby="admin-publication">
-  <header class="admin-section-head">
-    <h2 id="admin-publication">Publication</h2>
-    <span>{% include "study/shared/partials/ui_icon.html" with name="users" only %} Tous les comptes</span>
-  </header>
-  {% for item in publications %}
-    <form method="post" class="admin-publication access-section home-destination--{{ item.code }}"
-          {% if item.mode %}action="{% url 'study:custom_tests_publication' %}"{% endif %}>
-      {% csrf_token %}
-      {% if item.mode %}
-        <input type="hidden" name="mode" value="{{ item.mode }}">
-        <input type="hidden" name="next" value="{{ request.get_full_path }}">
-      {% else %}
-        <input type="hidden" name="action" value="sujets-2026">
-        <input type="hidden" name="part" value="{{ item.code }}">
-      {% endif %}
-      <div class="admin-publication__head">
-        <span class="admin-publication__code" id="code-{{ item.code }}">
-          {% include "study/shared/partials/ui_icon.html" with name=item.icon only %} {{ item.code|upper }}
-        </span>
-        <span class="admin-publication__status">{% if item.available %}{{ item.published|yesno:"En ligne,Non publiés" }}{% else %}À importer{% endif %}</span>
-        <button type="submit" role="switch" aria-labelledby="code-{{ item.code }} title-{{ item.code }}" aria-describedby="scope-{{ item.code }}"
-                aria-checked="{{ item.published|yesno:'true,false' }}" name="publish" value="{{ item.published|yesno:'0,1' }}"{% if not item.available %} disabled{% endif %}></button>
-      </div>
-      <h3 id="title-{{ item.code }}">{{ item.label }}</h3>
-      <p id="scope-{{ item.code }}">
-        {% if item.mode %}
-          {% if item.total %}{{ item.total }} test{{ item.total|pluralize }} personnalisé{{ item.total|pluralize }}{% else %}Aucun test personnalisé disponible{% endif %}
-        {% else %}
-          {{ item.total }} sujets 2026 · {{ item.tasks }}
-        {% endif %}
-      </p>
-    </form>
-  {% endfor %}
-</section>
+{% extends "study/shared/partials/table.html" %}
+{% block native_table_classes %} admin-publication-table{% endblock %}
+{% block native_table_caption %}Publication des nouveaux contenus{% endblock %}
+{% block native_table_head %}
+  <thead>
+    <tr>
+      <th scope="col">Épreuve</th>
+      <th scope="col">Contenu</th>
+      <th scope="col">Statut</th>
+    </tr>
+  </thead>
+{% endblock %}
+{% block native_table_body %}
+  <tbody>
+    {% for item in publications %}
+      <tr class="t1-table__row admin-publication access-section home-destination--{{ item.code|slice:':2' }}">
+        <th scope="row">
+          <span class="admin-publication__label">
+            <span class="admin-publication__code" id="code-{{ item.code }}">
+              {% include "study/shared/partials/ui_icon.html" with name=item.icon only %} {{ item.code|upper }}
+            </span>
+            <span class="admin-publication__title" id="title-{{ item.code }}">{{ item.label }}</span>
+          </span>
+        </th>
+        <td id="scope-{{ item.code }}">
+          {% if item.mode %}
+            {% if item.total %}{{ item.total }} test{{ item.total|pluralize }} personnalisé{{ item.total|pluralize }}{% else %}Aucun test personnalisé disponible{% endif %}
+          {% else %}
+            {{ item.total }} sujets 2026{% if item.code == "ee" %} · EE2 et EE3{% endif %}
+          {% endif %}
+        </td>
+        <td>
+          <form method="post"{% if item.mode %} action="{% url 'study:custom_tests_publication' %}"{% endif %}>
+            {% csrf_token %}
+            {% if item.mode %}
+              <input type="hidden" name="mode" value="{{ item.mode }}">
+              <input type="hidden" name="next" value="{{ request.get_full_path }}">
+            {% else %}
+              <input type="hidden" name="action" value="sujets-2026">
+              <input type="hidden" name="part" value="{{ item.part }}">
+            {% endif %}
+            <span class="admin-publication__status">{% if item.available %}{{ item.published|yesno:"En ligne,Non publiés" }}{% else %}À importer{% endif %}</span>
+            <button type="submit" role="switch" aria-labelledby="code-{{ item.code }} title-{{ item.code }}" aria-describedby="scope-{{ item.code }}"
+                    aria-checked="{{ item.published|yesno:'true,false' }}" name="publish" value="{{ item.published|yesno:'0,1' }}"{% if not item.available %} disabled{% endif %}></button>
+          </form>
+        </td>
+      </tr>
+    {% endfor %}
+  </tbody>
+{% endblock %}

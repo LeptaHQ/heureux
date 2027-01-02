@@ -21,6 +21,7 @@ from django.utils.html import escape
 
 from study.catalogue import registry as catalogue
 from study.catalogue import loader as content
+from study.catalogue.publication import publish_sujets_2026
 from study.accounts.services import provision_user_study_data
 from study.review.presentation import card_payload
 from study.models import (
@@ -54,6 +55,7 @@ class TacheThreeModelContentTests(SimpleTestCase):
     def setUpClass(cls):
         super().setUpClass()
         cls.sources = content.parse_responses()
+        cls.all_sources = content.eo3_sources(cls.sources)
         cls.payload = json.loads((MODELS_DIR / "immigration" / "responses.json").read_text())
 
     def setUp(self):
@@ -64,7 +66,7 @@ class TacheThreeModelContentTests(SimpleTestCase):
         with TemporaryDirectory() as directory:
             path = Path(directory) / "immigration.json"
             path.write_text(json.dumps(payload), encoding="utf-8")
-            return load_tache_three_models(path, responses=self.sources)
+            return load_tache_three_models(path, responses=self.all_sources)
 
     def test_argument_identities_are_optional_unique_and_independent_of_spoken_order(self):
         payload = deepcopy(self.payload)
@@ -118,13 +120,13 @@ class TacheThreeModelContentTests(SimpleTestCase):
 
     def test_reviewed_catalogue_covers_the_whole_oral_task_three_corpus(self):
         models = catalogue.tache_three_models()
-        self.assertEqual(len(models), 131)
-        self.assertEqual(set(models), {source.semantic_group for source in self.sources})
+        self.assertEqual(len(models), 139)
+        self.assertEqual(set(models), {source.semantic_group for source in self.all_sources})
         self.assertEqual(
             {key for model in models.values() for key, _text in model.source_prompts},
-            {prompt.content_key for source in self.sources for prompt in source.prompts},
+            {prompt.content_key for source in self.all_sources for prompt in source.prompts},
         )
-        self.assertEqual(sum(len(model.source_prompts) for model in models.values()), 167)
+        self.assertEqual(sum(len(model.source_prompts) for model in models.values()), 175)
         self.assertEqual(
             set(models),
             set(content.load_tache_three_subject_hints()),
@@ -1349,13 +1351,13 @@ class TacheThreeModelContentTests(SimpleTestCase):
         with TemporaryDirectory() as directory:
             root = Path(directory)
             with self.assertRaisesMessage(ValueError, "empty"):
-                load_tache_three_models(root, responses=self.sources)
+                load_tache_three_models(root, responses=self.all_sources)
             (root / "immigration.json").write_text(
                 json.dumps(self.payload).replace('"version": 1', '"version": 1, "version": 1'),
                 encoding="utf-8",
             )
             with self.assertRaises(ValueError):
-                load_tache_three_models(root / "immigration.json", responses=self.sources)
+                load_tache_three_models(root / "immigration.json", responses=self.all_sources)
         invalid = deepcopy(self.payload)
         invalid["responses"]["culture-p999"] = invalid["responses"]["culture-p1"]
         with self.assertRaisesMessage(ValueError, "coverage"):
@@ -1399,6 +1401,7 @@ class TacheThreeModelViewTests(TestCase):
             self.assertEqual(rendered.slice(*rendered.response_fields[field]), text, field)
 
     def test_publications_show_active_answers_and_keep_their_speaking_plans(self):
+        self.assertTrue(publish_sujets_2026("eo3", True))
         for group_model in catalogue.tache_three_public_models().values():
             for key, source_text in group_model.source_prompts:
                 with self.subTest(prompt=key):
@@ -1409,7 +1412,7 @@ class TacheThreeModelViewTests(TestCase):
                     self.assertEqual(page.context["selected_prompt"].text, source_text)
                     self.assert_model_order(page.content.decode(), model, root_class="answer-columns")
                     self.assertContains(page, "data-response-edit", count=1)
-                    self.assertContains(page, "Exemple concret", count=3)
+                    self.assertContains(page, "<span data-language-caption>Exemple concret</span>", count=3)
                     note = catalogue.tache_three_prompt_notes()[model.group]
                     self.assertContains(page, escape(note.note))
                     plan = catalogue.tache_three_subject_hints()[model.group]

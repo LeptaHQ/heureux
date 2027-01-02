@@ -58,10 +58,10 @@ class EO3ResponseLanguageTests(SimpleTestCase):
         response = response or self.model.response
         return language_presentation(self.model, response, response.arguments)
 
-    def test_complete_public_scope_has_131_models_and_1965_spoken_blocks(self):
+    def test_complete_public_scope_has_fifteen_spoken_blocks_per_model(self):
         models = scoped_models()
-        self.assertEqual(len(models), 131)
-        self.assertEqual(sum(len(public_fields(model)) for model in models.values()), 1965)
+        self.assertEqual(len(models), 139)
+        self.assertEqual(sum(len(public_fields(model)) for model in models.values()), 2085)
         fields = public_fields(self.model)
         self.assertEqual(len(fields), 15)
         self.assertNotIn(self.model.response.reformulation, fields.values())
@@ -153,7 +153,7 @@ class EO3ResponseLanguageTests(SimpleTestCase):
         with patch("study.management.commands.prepare_eo3_translations.deepl_translate") as provider:
             call_command("prepare_eo3_translations", "--dry-run", stdout=output)
         provider.assert_not_called()
-        self.assertIn("131 models; 1979 response blocks; 1979 missing translations", output.getvalue())
+        self.assertIn("139 models; 2099 response blocks; 2099 missing translations", output.getvalue())
         self.assertIn(f"{self.characters} source characters", output.getvalue())
 
     def test_preparation_requires_exact_confirmation_and_a_key(self):
@@ -1766,7 +1766,9 @@ class EO3ResponseLanguageViewTests(TestCase):
         import hashlib
 
         expected = json.loads(Path(__file__).with_name("eo3_response_language_anchors.json").read_text())
-        for group, model in scoped_models().items():
+        self.assertEqual(len(expected), 131)
+        for group in expected:
+            model = scoped_models()[group]
             prompt = self.prompt(model.source_prompts[0][0])
             for surface in ("detail", "back"):
                 rendered = render_current_response(prompt, model.response, surface, self.user)

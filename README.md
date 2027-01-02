@@ -561,10 +561,10 @@ importing new notebooks. With no CE entries, the library shows **Aucun test
 disponible** rather than empty batches.
 
 CE and CO each have 40 standard tests. **Custom** tests start at 101 and
-are hidden by default. **Admin → Nouveaux contenus** has four independent
+are hidden by default. **Admin → Nouveaux contenus** has five independent
 publication switches for all accounts: **CO** and **CE** control their respective
-custom tests, **EE** controls the 2026 EE2 and EE3 subjects together, and **EO**
-controls the 2026 EO2 subjects. The 2026 subjects are also hidden by default.
+custom tests, **EE** controls the 2026 EE2 and EE3 subjects together, and **EO2**
+and **EO3** each control their own 2026 series. The 2026 subjects are also hidden by default.
 Imports preserve each switch and learners’ progress.
 
 CE Tests 1–40 and 101–104 contain 39 reading passages each. Tests 101–104 use
@@ -1471,8 +1471,11 @@ seven theme names, retired vocabulary decks, and layout history. Archives are
 provenance, not competing current models. There is no old-path compatibility tree.
 
 EO3 subject navigation uses `study/content/expression/eo/tache_3/subject_taxonomy.json`:
-9 display themes and 61 specific subthemes cover all 131 semantic groups and
-167 exact formulations. Every equivalent formulation shares its group's display
+9 display themes and 61 subthemes cover the original 131 semantic groups and
+167 formulations. Publishing the eight practice questions in `sources/2026.json`
+brings the totals to 62 subthemes, 139 groups and 175 formulations. These are
+original exercises based on topics indexed in `study/content/expression/sources_2026.csv`,
+not official exam questions. Every equivalent formulation shares its group's display
 category. In the Sujets directory, grey dividers mark the subthemes in both
 Cards and Table views. These labels are presentation-only: the seven source/vocabulary themes,
 prompt numbers, ownership, URLs, answers and saved learner state remain unchanged.
@@ -1707,8 +1710,8 @@ vocabulary retains its own cards and learning history.
 
 EO task 3 provides a collapsed English **Comprendre la consigne** explanation on
 the subject and practice front,
-using the same disclosure style as EO2. The 131 source-pinned notes in
-`study/content/expression/eo/tache_3/themes/<current-theme>/prompt_notes.json` cover all 167 publications. Each explains
+using the same disclosure style as EO2. The 139 source-pinned notes in
+`study/content/expression/eo/tache_3/themes/<current-theme>/prompt_notes.json` cover all 175 publications. Each explains
 the exact question, useful terms, concrete discussion angles and scope traps
 without imposing a position or inventing a learner's biography. They remain
 editorial guidance, not personal answer content, and are excluded from annotation

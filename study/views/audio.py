@@ -13,7 +13,7 @@ from django.urls import reverse
 from django.views.decorators.http import require_GET, require_POST, require_safe
 from django.views.decorators.debug import sensitive_post_parameters, sensitive_variables
 
-from study.catalogue import registry as catalogue
+from study.catalogue import registry as catalogue, sujets_2026
 from study.catalogue.loader import ee_writing_canonical_slug_by_slug
 from study.accounts.services import authorize_audio_generation
 from study.audio import listening
@@ -257,6 +257,18 @@ def eo3_audio_playlist(request, prompt_id):
     })
 
 
+def _eo3_audio_model(group):
+    model = catalogue.tache_three_public_models().get(f"eo/tache-3/{group}")
+    if model is None:
+        raise Http404
+    key = model.source_prompts[0][0]
+    if key in sujets_2026.opinions() and not Prompt.objects.filter(
+        content_key=key, is_active=True, response__is_active=True,
+    ).exists():
+        raise Http404
+    return model
+
+
 def _requested_narration(model, fingerprint, user):
     """The published spec, or the requester's own edited copy, matching ``fingerprint``."""
     edition, spec = matching_public_narration(model, fingerprint)
@@ -494,10 +506,8 @@ def writing_audio_prepare(request, sujet_id, track, fingerprint, tache=2):
 @sensitive_variables("data")
 def eo3_audio_prepare(request, group, fingerprint):
     on_demand = on_demand_enabled()
-    model = catalogue.tache_three_public_models().get(f"eo/tache-3/{group}")
-    if not settings.EO3_AUDIO_ENABLED or model is None or (
-        not on_demand and model.group != SAMPLE_GROUP
-    ):
+    model = _eo3_audio_model(group)
+    if not settings.EO3_AUDIO_ENABLED or (not on_demand and model.group != SAMPLE_GROUP):
         raise Http404
     if settings.ON_VERCEL:
         return _audio_json({"message": "La préparation est disponible sur le déploiement Render."}, 503)
@@ -675,9 +685,7 @@ def writing_recording(request, sujet_id, track, fingerprint, tache=2):
 def eo3_audio(request, group, fingerprint):
     if not settings.EO3_AUDIO_ENABLED:
         raise Http404
-    model = catalogue.tache_three_public_models().get(f"eo/tache-3/{group}")
-    if model is None:
-        raise Http404
+    model = _eo3_audio_model(group)
     recording = saved_recordings([model.group], [request.user.pk]).filter(pk=fingerprint).first()
     if recording is None:
         raise Http404

@@ -704,7 +704,8 @@ its result is fewer reminders and disputes, not a promise to end every disagreem
 
 EO3 subject pages and practice fronts use a collapsed English **Comprendre la
 consigne** note, styled like the EO2 explanation. The source-pinned
-`expression/eo/tache_3/themes/<current-theme>/prompt_notes.json` collectively cover all 131 groups and 167 publications. Explain
+`expression/eo/tache_3/themes/<current-theme>/prompt_notes.json` collectively cover all 139 groups and 175 publications,
+including the eight original practice questions in `expression/eo/tache_3/sources/2026.json`. Explain
 the exact issue, significant qualifiers, useful distinctions and plausible
 discussion angles. Do not translate a ready-made answer or force its position.
 Check every equivalent source, including opposite question polarities and

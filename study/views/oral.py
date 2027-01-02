@@ -13,7 +13,7 @@ from study.expression.personalization import effective_response
 from study.navigation.routing import TACHE_TWO_PROMPT_KEY, subject_selection_url
 from study.expression.eo.tache_3.responses import annotation_arguments, response_text, reviewed_model
 from study.expression.eo.tache_3.prompt_notes import prompt_note_for_response
-from study.catalogue import registry as catalogue
+from study.catalogue import registry as catalogue, sujets_2026
 
 
 def oral_response_context(request, prompt):
@@ -58,6 +58,7 @@ def oral_response_context(request, prompt):
         "eo3_language": language_presentation(model, value, arguments),
         "reviewed_eo3": reviewed_eo3,
         "structured_eo3": structured_eo3,
+        "eo3_series_2026": structured_eo3 and prompt.content_key in sujets_2026.opinions(),
         "eo3_alternate_pistes": reviewed_eo3 and model.alternate_pistes,
         "single_response_eo3": prompt.theme.task.slug == "tache-3",
         "eo3_response_copy_text": response_text(value) if structured_eo3 else "",

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "EO3-M01",
+    "theme": "economie",
+    "family": "family:13",
+    "prompt": "Peut-on gagner beaucoup d’argent sans avoir fait de longues études ? Pourquoi ?"
+  },
+  {
+    "id": "EO3-M02",
+    "theme": "culture",
+    "family": "family:01",
+    "prompt": "Quitter son pays pour s’installer ailleurs : est-ce une décision facile à prendre, selon vous ?"
+  },
+  {
+    "id": "EO3-M03",
+    "theme": "famille",
+    "family": "family:09",
+    "prompt": "Qu’est-ce qui peut donner envie à une famille d’accueillir un animal chez elle ?"
+  },
+  {
+    "id": "EO3-M04",
+    "theme": "environnement",
+    "family": "family:15",
+    "prompt": "Que pensez-vous du fait de remplacer son téléphone tous les ans alors qu’il fonctionne encore ?"
+  },
+  {
+    "id": "EO3-M05",
+    "theme": "economie",
+    "family": "family:13",
+    "prompt": "Quand une personne rejoint une équipe, que peut faire son employeur pour qu’elle y trouve sa place ?"
+  },
+  {
+    "id": "EO3-M06",
+    "theme": "education",
+    "family": "family:04",
+    "prompt": "À quels apprentissages l’école devrait-elle consacrer plus de temps ? Pour quelles raisons ?"
+  },
+  {
+    "id": "EO3-M07",
+    "theme": "culture",
+    "family": "family:01",
+    "prompt": "A-t-on moins de mal à s’adapter à la vie dans un autre pays quand on est jeune ?"
+  },
+  {
+    "id": "EO3-M08",
+    "theme": "famille",
+    "family": "family:09",
+    "prompt": "Quand on reçoit des aides sociales, est-ce qu’on s’entraide moins en famille ? Qu’en pensez-vous ?"
+  }
+]

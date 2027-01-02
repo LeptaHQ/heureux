@@ -507,6 +507,98 @@
           }
         }
       ]
+    },
+    "2026-eo3-m03": {
+      "introduction": {
+        "french": "Enfants et adultes peuvent vouloir un animal pour des raisons différentes.",
+        "english": "Children and adults may want a pet for different reasons."
+      },
+      "nuance": {
+        "french": "Les adultes doivent pouvoir prendre le relais et payer le vétérinaire.",
+        "english": "Adults must be ready to take over and pay vet’s bills."
+      },
+      "conclusion": {
+        "french": "Compagnie, moments partagés et responsabilités supposent un engagement durable.",
+        "english": "Company, time together and responsibility require a lasting commitment."
+      },
+      "arguments": [
+        {
+          "point": {
+            "french": "Même en famille, on peut passer la journée seul.",
+            "english": "Even in a family, you may spend the day alone."
+          },
+          "example": {
+            "french": "Le père en télétravail apprécie la présence du chat pendant ses pauses.",
+            "english": "The father working from home enjoys the cat’s company during his breaks."
+          }
+        },
+        {
+          "point": {
+            "french": "Retrouver une activité qui plaît à toute la famille.",
+            "english": "Find an activity the whole family enjoys."
+          },
+          "example": {
+            "french": "Pour apprendre au chien à rapporter la balle, l’adolescente repart en promenade avec ses parents.",
+            "english": "Teaching the dog to fetch gets the teenager out walking with her parents."
+          }
+        },
+        {
+          "point": {
+            "french": "Apprendre aux enfants à penser aux besoins de l’animal.",
+            "english": "Teach children to notice another living creature’s needs."
+          },
+          "example": {
+            "french": "Avant de sortir jouer, le garçon remplit le bol vide de lui-même.",
+            "english": "Before going out to play, the boy fills the empty bowl without being reminded."
+          }
+        }
+      ]
+    },
+    "2026-eo3-m08": {
+      "introduction": {
+        "french": "Donner moins d’argent ne veut pas forcément dire qu’on a moins envie d’aider.",
+        "english": "Giving less money doesn’t necessarily mean being less willing to help."
+      },
+      "nuance": {
+        "french": "Si les proches croient que tout est réglé, ils risquent de ne plus prendre de nouvelles.",
+        "english": "Relatives may stop checking in if they think benefits cover everything."
+      },
+      "conclusion": {
+        "french": "L’essentiel, c’est de pouvoir compter sur ses proches en cas de besoin.",
+        "english": "What matters is being able to count on your family when you need them."
+      },
+      "arguments": [
+        {
+          "point": {
+            "french": "Voir si la famille continue à couvrir ce qui manque.",
+            "english": "Check whether the family still meets the remaining need."
+          },
+          "example": {
+            "french": "L’aide au logement couvre la moitié du manque. Ses parents paient toujours les cent dollars restants.",
+            "english": "Housing support covers half the shortfall. Her parents still pay the remaining hundred dollars."
+          }
+        },
+        {
+          "point": {
+            "french": "Moins de gêne financière peut permettre de se retrouver.",
+            "english": "Less financial strain can make it easier to see relatives again."
+          },
+          "example": {
+            "french": "Avec ses allocations et un accord de remboursement, il pourra peut-être retourner déjeuner chez son frère.",
+            "english": "With benefits and a repayment plan, the man may feel able to have Sunday lunch with his brother again."
+          }
+        },
+        {
+          "point": {
+            "french": "L’argent ne remplace pas la présence d’une personne de confiance.",
+            "english": "Money alone can’t provide a trusted companion."
+          },
+          "example": {
+            "french": "L’aide paie le taxi. Sa fille l’aide à se rappeler les explications du médecin.",
+            "english": "The benefit pays for the taxi. Her daughter helps her remember the doctor’s explanation."
+          }
+        }
+      ]
     }
   }
 }

@@ -102,7 +102,7 @@ def response_text(response):
 def load_tache_three_models(
     directory: Path = MODELS_DIR, *, responses=None,
 ) -> dict[str, TacheThreeModel]:
-    sources = content.parse_responses() if responses is None else responses
+    sources = content.eo3_sources() if responses is None else responses
     by_group = {source.semantic_group: source for source in sources}
     from study.expression.eo.tache_3.taxonomy import load_eo_tache_three_taxonomy
 

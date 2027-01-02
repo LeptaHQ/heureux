@@ -140,12 +140,13 @@ def _admin_publications():
             "total": bank["total"] if bank else 0, "available": bool(bank),
             "published": bool(bank and bank["published"]),
         })
-    for part, label, icon, tasks in (
-        ("ee", "Expression écrite", "pen-line", "EE2 et EE3"),
-        ("eo", "Expression orale", "microphone", "EO2"),
+    for part, code, label, icon in (
+        ("ee", "ee", "Expression écrite", "pen-line"),
+        ("eo", "eo2", "Expression orale", "microphone"),
+        ("eo3", "eo3", "Expression orale", "microphone"),
     ):
         publications.append({
-            "code": part, "label": label, "icon": icon, "tasks": tasks, **sujets_2026_summary(part),
+            "code": code, "label": label, "icon": icon, "part": part, **sujets_2026_summary(part),
         })
     return publications
 
@@ -158,7 +159,7 @@ def administration(request, learner_id=None):
         raise PermissionDenied
     if learner_id is None and request.method == "POST" and request.POST.get("action") == "sujets-2026":
         parts = request.POST.getlist("part")
-        if parts not in (["ee"], ["eo"]) or request.POST.getlist("publish") not in (["0"], ["1"]):
+        if parts not in (["ee"], ["eo"], ["eo3"]) or request.POST.getlist("publish") not in (["0"], ["1"]):
             return HttpResponseBadRequest("Publication invalide.")
         if not publish_sujets_2026(parts[0], request.POST["publish"] == "1"):
             messages.error(request, "Importez les sujets 2026 avant de modifier leur publication.")

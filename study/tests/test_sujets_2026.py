@@ -23,6 +23,7 @@ class Sujets2026Tests(TestCase):
         provision_user_study_data(cls.user)
         cls.admin = get_user_model().objects.create_superuser(username="corn")
         cls.oral = Prompt.objects.get(content_key="tache2:2026:batch-01:subject-01")
+        cls.opinion = Prompt.objects.get(content_key="tache3:2026:p02")
         cls.writing = WritingSujet.objects.get(task__part__slug="ee", task__slug="tache-2", slug="2026-combinaison-1")
         cls.debate = Prompt.objects.get(content_key="ee-tache3:2026:combinaison-1")
 
@@ -32,7 +33,7 @@ class Sujets2026Tests(TestCase):
         self.manager.force_login(self.admin)
         self.dashboard = reverse("study:administration", query={"tab": "content"})
 
-    def publish(self, enabled, parts=("ee", "eo")):
+    def publish(self, enabled, parts=("ee", "eo", "eo3")):
         for part in parts:
             result = self.manager.post(self.dashboard, {
                 "action": "sujets-2026", "part": part, "publish": "1" if enabled else "0",
@@ -43,6 +44,7 @@ class Sujets2026Tests(TestCase):
         self.assertNotContains(self.manager.get(reverse("study:administration")), "104 sujets 2026")
         self.assertContains(self.manager.get(reverse("study:administration"), {"tab": "tests"}), "104 sujets 2026")
         self.assertContains(self.manager.get(self.dashboard), "33 sujets 2026")
+        self.assertContains(self.manager.get(self.dashboard), "8 sujets 2026")
         data = {"action": "sujets-2026", "part": "ee", "publish": "1"}
         self.assertEqual(self.client.post(self.dashboard, data).status_code, 403)
         self.client.force_login(get_user_model().objects.create_superuser(username="other-admin"))
@@ -53,12 +55,13 @@ class Sujets2026Tests(TestCase):
         self.assertFalse(Prompt.objects.filter(pk__in=[self.oral.pk, self.debate.pk], is_active=True).exists())
 
     def test_only_the_selected_expression_bank_is_published_across_imports(self):
-        def check(ee, eo):
+        def check(ee, eo, eo3=False):
             self.assertEqual(WritingSujet.objects.get(pk=self.writing.pk).is_active, ee)
-            for prompt, enabled in ((self.debate, ee), (self.oral, eo)):
+            for prompt, enabled in ((self.debate, ee), (self.oral, eo), (self.opinion, eo3)):
                 prompt.refresh_from_db()
                 self.assertEqual((prompt.is_active, prompt.response.is_active), (enabled, enabled))
             self.assertEqual(Card.objects.active().filter(user=self.user, response=self.oral.response).exists(), eo)
+            self.assertEqual(Card.objects.active().filter(user=self.user, response=self.opinion.response).exists(), eo3)
 
         self.publish(True, ("ee",))
         check(True, False)
@@ -69,6 +72,46 @@ class Sujets2026Tests(TestCase):
         check(False, True)
         call_command("import_content", stdout=StringIO())
         check(False, True)
+        self.publish(True, ("eo3",))
+        self.publish(False, ("eo",))
+        call_command("import_content", stdout=StringIO())
+        check(False, False, True)
+
+    def test_opinions_follow_the_same_themes_in_practice_and_simulation(self):
+        browse = reverse("study:task_browse", args=["eo", "tache-3"])
+        picker = reverse("study:eo3_topic_picker")
+        detail = prompt_detail_url(self.opinion)
+        live = reverse("study:eo_tache_three_live", args=[self.opinion.pk])
+        search = reverse("study:search", query={"q": self.opinion.text, "scope": "subjects"})
+        for enabled in (None, True, False):
+            if enabled is not None:
+                self.publish(enabled, ("eo3",))
+            directory = self.client.get(browse)
+            practice = [
+                (theme["slug"], family["slug"], row["prompt"].text)
+                for theme in directory.context["subject_themes"]
+                for family in theme["families"] for row in family["subjects"]
+            ]
+            simulation = self.client.get(picker)
+            self.assertEqual(len(practice), 139 if enabled else 131)
+            self.assertEqual(practice, [
+                (row["theme"], row["family"], row["title"])
+                for row in simulation.context["page"] if not row["training"]
+            ])
+            if enabled:
+                self.assertIn(("immigration", "projets-de-vie-etranger", self.opinion.text), practice)
+                self.assertContains(self.client.get(search), detail)
+                self.assertEqual(self.client.get(live).status_code, 200)
+                for key in sujets_2026.opinions():
+                    prompt = Prompt.objects.get(content_key=key)
+                    page = self.client.get(prompt_detail_url(prompt))
+                    self.assertContains(page, "Série 2026")
+                    self.assertTrue(page.context["eo3_language"]["ready"])
+                    self.assertEqual(page.context["eo3_language"]["available"], 15)
+            else:
+                self.assertNotContains(self.client.get(search), detail)
+                for url in (detail, live):
+                    self.assertEqual(self.client.get(url).status_code, 404)
 
     def test_publication_changes_themed_study_and_simulation_without_a_restart(self):
         tasks = [
@@ -151,6 +194,7 @@ class Sujets2026Tests(TestCase):
     def test_theme_downloads_include_only_published_subjects(self):
         examples = [
             ("eo", "tache-2", self.oral.theme.slug, prompt_detail_url(self.oral)),
+            ("eo", "tache-3", "immigration", prompt_detail_url(self.opinion)),
             ("ee", "tache-2", self.writing.category,
              reverse("study:writing_sujet_detail", args=["ee", "tache-2", self.writing.pk])),
             ("ee", "tache-3", self.debate.theme.slug, prompt_detail_url(self.debate)),
@@ -162,13 +206,14 @@ class Sujets2026Tests(TestCase):
                     download = self.client.get(reverse("study:offline_theme", args=[part, task, theme]))
                     items = {item["url"]: item for item in download.json()["items"]}
                     self.assertEqual(url in items, enabled)
-                    if enabled and part == "eo":
+                    if enabled and (part, task) == ("eo", "tache-2"):
                         hint = sujets_2026.oral().hints[self.oral.content_key][0]
                         self.assertIn(escape(hint.english), items[url]["html"])
 
     def test_reimport_and_republication_keep_deck_and_private_progress(self):
         self.publish(True)
         card = Card.objects.active().get(user=self.user, response=self.oral.response)
+        opinion_card = Card.objects.active().get(user=self.user, response=self.opinion.response)
         card.subject_completed_at = timezone.now()
         card.state = CardState.REVIEW
         card.due = timezone.now()
@@ -183,10 +228,12 @@ class Sujets2026Tests(TestCase):
         self.publish(False)
         call_command("import_content", stdout=StringIO())
         self.assertFalse(Card.objects.active().filter(pk=card.pk).exists())
+        self.assertFalse(Card.objects.active().filter(pk=opinion_card.pk).exists())
         self.assertFalse(WritingSujet.objects.get(pk=self.writing.pk).is_active)
         self.assertFalse(Prompt.objects.get(pk=self.debate.pk).is_active)
         self.publish(True)
         restored = Card.objects.active().get(pk=card.pk)
+        self.assertTrue(Card.objects.active().filter(pk=opinion_card.pk).exists())
         self.assertEqual(restored.subject_completed_at, card.subject_completed_at)
         self.assertEqual((restored.state, restored.due, restored.interval_days), (card.state, card.due, 7))
         self.assertEqual(PersonalWritingResponse.objects.get(pk=draft.pk).body, draft.body)

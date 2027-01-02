@@ -151,6 +151,18 @@
         "economie:p20": "43dc7d59dde67bee63c3643eb3292038bf6a7fd21b19dc1e9f3ce1d15b4d1f2e"
       },
       "note": "This asks whether the hardest occupations receive the highest pay. Difficulty can be physical, technical, emotional or connected to responsibility. Compare those demands with recruitment conditions, employer resources and bargaining arrangements. A concrete pay-setting situation is more useful than unsupported rankings of occupations. Office work is not necessarily easy and manual work is not unskilled. Explaining market influences does not mean every resulting difference is fair."
+    },
+    "2026-eo3-m01": {
+      "prompt_signatures": {
+        "tache3:2026:p01": "89902a97a26345537ac787f6583ed22ffede55f3388106b8cf9334e033e64587"
+      },
+      "note": "The question is about earning a high income, not just finding a job or enjoying your work. Consider what a degree gives access to, then ask whether there are other ways to earn a great deal. Distinguish what a business earns from what its owner takes home. One possible route is enough to challenge a claim of necessity, not to promise anyone success."
+    },
+    "2026-eo3-m05": {
+      "prompt_signatures": {
+        "tache3:2026:p05": "1efbb871b5666a1c2390f6a649c54fdc2064b4ff60d01a25fc71f6012b65b12c"
+      },
+      "note": "The question asks what the employer can do, rather than what a new recruit should do alone. Consider what it takes to do the job, to feel comfortable asking questions and to become part of the team. Examples can show who would take action and how a newcomer would know that the effort was working."
     }
   }
 }

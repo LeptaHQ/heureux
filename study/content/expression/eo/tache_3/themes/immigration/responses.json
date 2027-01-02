@@ -524,6 +524,66 @@
         2,
         3
       ]
+    },
+    "2026-eo3-m02": {
+      "prompt_signatures": {
+        "tache3:2026:p02": "9adbe6c7084f85e2f87324fd60eaea0dce14e36cb41f798f8dd23db2c02e2aaa"
+      },
+      "reformulation": "Pourquoi peut-on hésiter à quitter son pays ?",
+      "position": "La décision est souvent difficile : il faut peser les liens familiaux, les risques et les projets de chacun.",
+      "position_claire": "À mon avis, la décision de quitter son pays est rarement facile à prendre. On peut avoir très envie de partir et pourtant hésiter au moment de donner une réponse définitive. Je pense que cela s’explique par plusieurs raisons.",
+      "arguments": [
+        {
+          "idea": "Tout d’abord, il est difficile de renoncer aux petits moments qu’on partage avec ses proches.",
+          "developpement": "Quand on habite à côté, on n’a pas besoin d’attendre les vacances pour se voir. On peut tout simplement passer chez l’autre en rentrant du travail.",
+          "exemple": "Imaginons une dame qui va chercher son petit-fils à l’école tous les mercredis. Elle a la possibilité de s’installer à l’étranger. Elle sait qu’ils pourront s’appeler, mais elle ne sera plus là pour écouter tout ce qu’il lui raconte sur le chemin du retour.",
+          "consequence": "Rien que l’idée de renoncer à ce rendez-vous du mercredi peut la faire hésiter, même si la vie à l’étranger l’attire."
+        },
+        {
+          "idea": "Ensuite, en partant, on risque de perdre une certaine sécurité sans savoir exactement ce qu’on va gagner.",
+          "developpement": "Comparer deux salaires, c’est assez facile. Ce qui est plus difficile, c’est de savoir combien il nous restera à la fin du mois.",
+          "exemple": "Supposons que j’aie un emploi stable et qu’on me propose un meilleur salaire à l’étranger. Avant d’accepter, je regarde les loyers près de mon futur lieu de travail. Je me rends compte que toute l’augmentation passerait dans le logement.",
+          "consequence": "Tout à coup, je suis beaucoup moins sûr que ça vaille la peine de quitter mon emploi."
+        },
+        {
+          "idea": "Et quand on vit en couple, ce qui est une chance pour l’un peut être un sacrifice pour l’autre.",
+          "developpement": "Il faut que chacun puisse donner son avis, puisque les deux vont vivre avec les conséquences de cette décision.",
+          "exemple": "Par exemple, on propose à un homme un poste à l’étranger au moment où sa femme termine ses études d’infirmière. Si elle part avec lui tout de suite, elle va manquer son dernier stage.",
+          "consequence": "Ils peuvent donc être d’accord sur l’envie de partir et avoir beaucoup de mal à choisir le bon moment."
+        }
+      ],
+      "nuance": "Bien sûr, si je pouvais passer six mois à l’étranger et retrouver ensuite mon poste, je tenterais plus volontiers l’expérience. Savoir que je peux revenir rendrait la décision moins inquiétante.",
+      "conclusion": "Pour moi, la difficulté, c’est donc de mettre en balance une belle occasion et ce qu’on risque de perdre, pour soi-même comme pour ses proches."
+    },
+    "2026-eo3-m07": {
+      "prompt_signatures": {
+        "tache3:2026:p07": "e969c1e32d15e608129b90e4553259cff5b6db912e2538815e38bea930b0be84"
+      },
+      "reformulation": "La jeunesse facilite-t-elle l’adaptation à un autre pays ?",
+      "position": "Elle peut aider, surtout à l’école, mais l’expérience et les conditions d’accueil comptent aussi.",
+      "position_claire": "Je dirais qu’on peut avoir moins de mal à s’adapter quand on est jeune, surtout si on va encore à l’école. Mais je ne suis pas convaincu qu’un jeune s’adapte toujours plus vite qu’une personne plus âgée. Ça dépend beaucoup de la façon dont chacun passe ses journées.",
+      "arguments": [
+        {
+          "idea": "À l’école, par exemple, on a beaucoup d’occasions de pratiquer la langue sans même y penser.",
+          "developpement": "On entend les mêmes expressions plusieurs fois par jour et, pour participer, on est souvent amené à les utiliser tout de suite.",
+          "exemple": "Imaginons un garçon qui vient d’arriver et qui veut jouer au foot à la récréation. Au début, il observe ce que font les autres quand ils s’interpellent. Au bout de quelques parties, il commence à réclamer le ballon à son tour.",
+          "consequence": "Son père, qui travaille à domicile dans sa langue maternelle, devra peut-être faire un effort particulier pour avoir autant d’occasions de pratiquer."
+        },
+        {
+          "idea": "Quand on est jeune, on a parfois aussi moins de choses à réorganiser en arrivant.",
+          "developpement": "Je pense aux jeunes adultes qui débutent dans la vie professionnelle, par rapport à ceux qui ont déjà consacré des années à leur carrière.",
+          "exemple": "Prenons deux personnes qui veulent travailler comme infirmières. L’une arrive juste avant de commencer ses études et s’inscrit sur place. L’autre a déjà exercé pendant quinze ans, mais dans son cas, on lui demande de faire un stage supplémentaire avant de pouvoir exercer.",
+          "consequence": "Pour la deuxième, ça peut être difficile d’accepter de reprendre une formation alors qu’elle pensait pouvoir travailler tout de suite."
+        },
+        {
+          "idea": "En revanche, l’expérience peut aider à se sentir moins perdu dans une situation nouvelle.",
+          "developpement": "Quand on a déjà dû refaire sa vie ailleurs, on sait parfois ce qui nous a aidés la première fois.",
+          "exemple": "Supposons qu’une mère et son fils de vingt ans regrettent tous les deux leurs amis. Lors de son dernier déménagement, la mère avait fait des connaissances dans une chorale. Elle s’inscrit donc à celle de son quartier. Son fils, qui quitte sa ville pour la première fois, ne sait pas trop par où commencer.",
+          "consequence": "Dans ce cas, c’est la mère qui a trouvé avant son fils un moyen de rencontrer du monde."
+        }
+      ],
+      "nuance": "Bien sûr, l’accueil compte aussi beaucoup. Un enfant peut passer toutes ses journées entouré de camarades et se sentir très seul si personne ne l’invite à jouer.",
+      "conclusion": "Je pense donc que la jeunesse peut aider, mais je regarderais tout autant les occasions que chacun a de participer à la vie quotidienne et l’expérience sur laquelle il peut s’appuyer."
     }
   }
 }

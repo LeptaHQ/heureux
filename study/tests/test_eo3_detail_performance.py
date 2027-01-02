@@ -34,7 +34,7 @@ class EO3SourceReuseTests(SimpleTestCase):
         self.addCleanup(catalogue.clear_catalogue_cache)
 
     def test_four_catalogues_share_one_parse_and_preserve_direct_validation(self):
-        sources = content.parse_responses()
+        sources = content.eo3_sources()
         cases = (
             (catalogue.tache_three_models, load_tache_three_models),
             (catalogue.tache_three_prompt_notes, load_tache_three_prompt_notes),

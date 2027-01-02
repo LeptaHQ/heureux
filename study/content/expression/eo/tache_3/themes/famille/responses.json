@@ -389,6 +389,66 @@
         2,
         4
       ]
+    },
+    "2026-eo3-m03": {
+      "prompt_signatures": {
+        "tache3:2026:p03": "57fe7e8fafa12d25d5d9271d1d9c94c1bcdbb125406cf0e1c51bda5cd369fc1d"
+      },
+      "reformulation": "Pourquoi une famille peut-elle vouloir adopter un animal ?",
+      "position": "La compagnie, les moments partagés et l’apprentissage des responsabilités peuvent motiver ce choix.",
+      "position_claire": "Je comprends très bien qu’une famille ait envie d’adopter un animal. Quand on demande à un enfant pourquoi il veut un chien, il répond souvent que c’est pour jouer avec lui. Mais je pense que les parents peuvent en avoir tout aussi envie, pour des raisons assez différentes.",
+      "arguments": [
+        {
+          "idea": "Tout d’abord, un animal peut nous tenir compagnie, même quand on ne vit pas seul.",
+          "developpement": "Dans une famille, on n’a pas forcément les mêmes horaires. On peut passer une bonne partie de la journée seul à la maison et avoir envie d’un peu de compagnie.",
+          "exemple": "Prenons l’exemple d’un père qui travaille à la maison pendant que sa femme est au bureau et que ses enfants sont à l’école. Quand il fait une pause, son chat vient s’installer à côté de lui. Il le caresse quelques minutes avant de reprendre son travail.",
+          "consequence": "Ça peut sembler peu de chose, mais cette présence peut l’aider à se sentir moins seul dans la journée."
+        },
+        {
+          "idea": "Ensuite, un animal peut donner à toute la famille une occasion de se retrouver autour d’une activité qui plaît à chacun.",
+          "developpement": "Quand les enfants grandissent, ce n’est pas toujours facile de trouver une sortie que tout le monde a encore envie de faire.",
+          "exemple": "Imaginons une adolescente qui n’a plus très envie de se promener avec ses parents. Par contre, quand il s’agit d’emmener le chien au bord de la rivière pour lui apprendre à rapporter une balle, elle est la première à vouloir sortir.",
+          "consequence": "Ce qui peut donner envie aux parents d’avoir un chien, c’est aussi de retrouver ces moments où ils peuvent discuter avec leur fille."
+        },
+        {
+          "idea": "Enfin, certains parents y voient une occasion d’apprendre à leurs enfants à prendre des responsabilités.",
+          "developpement": "S’occuper d’un animal, c’est penser à ses besoins, même quand on a envie de faire autre chose.",
+          "exemple": "Par exemple, un garçon s’est engagé à remplir le bol d’eau du chien. Au moment de sortir jouer, il vérifie le bol, voit qu’il est vide et le remplit sans qu’on le lui rappelle.",
+          "consequence": "C’est justement cette habitude que ses parents aimeraient lui voir prendre."
+        }
+      ],
+      "nuance": "Bien sûr, l’enfant peut se lasser. Avant d’adopter un animal, il faut que les adultes soient prêts à prendre le relais et à payer les frais de vétérinaire.",
+      "conclusion": "En somme, ce qui attire les familles, c’est la compagnie de l’animal, les moments qu’on peut partager et ce que les enfants peuvent apprendre, à condition que les adultes s’engagent dans la durée."
+    },
+    "2026-eo3-m08": {
+      "prompt_signatures": {
+        "tache3:2026:p08": "78b76f745a400d5836687209a5e4a0d6fbd9fe0fe09c3208c69811f3dc3b4e81"
+      },
+      "reformulation": "Les aides sociales affaiblissent-elles la solidarité familiale ?",
+      "position": "Pas forcément. Les proches peuvent donner moins d’argent et rester tout aussi présents.",
+      "position_claire": "Je ne pense pas que les aides sociales rendent forcément les familles moins solidaires. Si je n’ai plus besoin de prêter de l’argent à ma sœur à la fin du mois, est-ce que ça veut dire que j’ai moins envie de l’aider ? Je ne le crois pas.",
+      "arguments": [
+        {
+          "idea": "Tout d’abord, il se peut que la famille ait tout simplement moins de dépenses à couvrir.",
+          "developpement": "Pour savoir si les proches sont solidaires, je regarderais plutôt ce qu’ils font quand il reste un besoin.",
+          "exemple": "Supposons qu’il manque deux cents dollars par mois à une étudiante pour payer son loyer. Ses parents lui donnent la différence. Puis elle commence à toucher une aide au logement qui couvre la moitié de cette somme. Ses parents lui envoient donc cent dollars au lieu de deux cents.",
+          "consequence": "Ils lui donnent moins d’argent, mais ils continuent à payer tout ce qu’elle ne peut pas payer elle-même."
+        },
+        {
+          "idea": "Parfois, une aide financière permet même aux proches de se retrouver plus facilement.",
+          "developpement": "Quand on doit de l’argent à quelqu’un, on peut être gêné de le voir, surtout si on a déjà promis plusieurs fois de le rembourser.",
+          "exemple": "Imaginons un homme qui a perdu son emploi et qui emprunte de l’argent à son frère pour faire ses courses. Il commence à refuser les invitations du dimanche midi parce qu’il redoute qu’on lui demande quand il va rembourser son frère. Une fois qu’il touche ses allocations, il a de quoi payer ses courses sans emprunter. Il se met d’accord avec son frère sur la somme qu’il lui rendra chaque mois.",
+          "consequence": "Il se sentira peut-être plus à l’aise pour retourner déjeuner chez son frère le dimanche. Ils pourront enfin parler d’autre chose que d’argent."
+        },
+        {
+          "idea": "Et puis, il y a des choses qu’une somme d’argent versée tous les mois ne peut tout simplement pas faire à notre place.",
+          "developpement": "Quand on est inquiet à l’idée d’un rendez-vous important, on a parfois surtout besoin d’avoir quelqu’un de confiance à ses côtés.",
+          "exemple": "Par exemple, une dame âgée reçoit une aide suffisante pour payer le taxi jusqu’à l’hôpital. Elle demande quand même à sa fille de l’accompagner parce qu’elle a peur d’oublier ce que le médecin va lui dire.",
+          "consequence": "Sur le chemin du retour, elles reprennent ensemble ce que le médecin a dit. C’est une vraie forme de solidarité, même si sa fille n’a rien dépensé."
+        }
+      ],
+      "nuance": "Cela dit, les proches peuvent aussi croire que tout est réglé dès qu’une aide est accordée. S’ils ne prennent plus la peine d’appeler pour savoir comment ça se passe, la personne risque de se sentir abandonnée.",
+      "conclusion": "Je ne mesurerais donc pas la solidarité familiale au montant des sommes qu’on se donne. Ce qui compte pour moi, c’est de savoir si on peut toujours compter sur ses proches quand on a besoin d’eux."
     }
   }
 }

@@ -528,6 +528,36 @@
       ],
       "nuance": "Bien sûr, la lecture et le calcul restent prioritaires, et les arts demandent du matériel et des enseignants formés. Il faut donc leur donner une place raisonnable avec les moyens disponibles, sans les opposer aux apprentissages fondamentaux.",
       "conclusion": "Je garderais donc ces matières à l'école. Elles aident les élèves à s'exprimer, à découvrir d'autres cultures et parfois à trouver une voie professionnelle. Elles complètent ainsi les apprentissages fondamentaux."
+    },
+    "2026-eo3-m06": {
+      "prompt_signatures": {
+        "tache3:2026:p06": "f6f3968a8ff20b559ffc77bbfe0aa19d114a733625422114738b7f592efe4e3f"
+      },
+      "reformulation": "Que devrait-on travailler davantage à l’école ?",
+      "position": "Je donnerais plus de place à l’expression orale, à la gestion d’un budget et à la vérification de l’information.",
+      "position_claire": "Si je pouvais modifier l’emploi du temps des élèves, j’aimerais qu’ils passent plus de temps à s’exercer à trois choses qui leur serviront longtemps après l’école : prendre la parole, gérer leur argent et vérifier ce qu’ils lisent.",
+      "arguments": [
+        {
+          "idea": "Je commencerais par l’expression orale, parce que connaître la réponse et savoir l’expliquer à quelqu’un, ce sont deux choses différentes.",
+          "developpement": "Si un élève ne parle devant la classe qu’une fois par trimestre, il a très peu d’occasions de voir ce que ses camarades n’ont pas compris et de réessayer.",
+          "exemple": "Par exemple, en maths, une élève trouve la bonne réponse, mais au tableau, elle passe directement de la question au résultat. Un camarade lui demande d’où vient un chiffre. Elle reprend son explication en montrant le calcul qu’elle avait sauté.",
+          "consequence": "En faisant ça régulièrement, elle prendra l’habitude d’expliquer comment elle est arrivée au résultat."
+        },
+        {
+          "idea": "Je consacrerais aussi plus de temps à la gestion d’un budget.",
+          "developpement": "On peut être très bon en calcul et oublier de prévoir une dépense qui ne revient qu’une fois par an.",
+          "exemple": "Supposons qu’une classe doive déterminer si un jeune homme a les moyens d’acheter une voiture. Une fois les mensualités et l’essence déduites de son revenu, il lui reste quatre-vingts dollars par mois. Puis les élèves découvrent que l’assurance coûte mille deux cents dollars par an.",
+          "consequence": "Ça fait cent dollars à mettre de côté chaque mois. Les élèves comprennent alors pourquoi cette voiture, qui semblait à sa portée, dépasse en réalité son budget."
+        },
+        {
+          "idea": "Enfin, je voudrais que les élèves apprennent à vérifier une information avant de la transmettre.",
+          "developpement": "À mon avis, il faut leur laisser le temps de remonter à la source et de comparer ce qu’elle dit vraiment à ce qu’on en raconte.",
+          "exemple": "Par exemple, un message annonce que la bibliothèque du quartier sera fermée le samedi. La classe retrouve le compte rendu du conseil municipal et découvre qu’un élu a proposé cette fermeture, mais que rien n’a été décidé.",
+          "consequence": "Les élèves peuvent alors expliquer pourquoi il est trop tôt pour annoncer la fermeture de la bibliothèque."
+        }
+      ],
+      "nuance": "Bien sûr, on ne peut pas prolonger indéfiniment la journée de classe. C’est pourquoi je prendrais une partie du temps déjà prévu en maths ou en français, au lieu d’ajouter trois nouvelles matières.",
+      "conclusion": "En somme, j’aimerais qu’en sortant de l’école, les élèves sachent expliquer une idée, voir ce qu’ils peuvent se permettre d’acheter et distinguer une proposition d’une décision."
     }
   }
 }

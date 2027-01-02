@@ -691,6 +691,98 @@
           }
         }
       ]
+    },
+    "2026-eo3-m02": {
+      "introduction": {
+        "french": "Avoir envie de partir et prendre la décision, ce n’est pas la même chose.",
+        "english": "Wanting to leave and deciding to go are two different things."
+      },
+      "nuance": {
+        "french": "Retrouver mon poste après six mois faciliterait la décision.",
+        "english": "Being able to return to my job after six months would make it easier to try."
+      },
+      "conclusion": {
+        "french": "Comparer ce qu’on espère gagner à ce qu’on risque de perdre, pour soi et ses proches.",
+        "english": "Weigh the opportunity against what you and your loved ones might lose."
+      },
+      "arguments": [
+        {
+          "point": {
+            "french": "Difficile de renoncer aux petits moments avec ses proches.",
+            "english": "Ordinary moments with loved ones are hard to give up."
+          },
+          "example": {
+            "french": "La grand-mère ne pourrait plus rentrer de l’école avec son petit-fils le mercredi.",
+            "english": "The grandmother would miss walking home with her grandson every Wednesday."
+          }
+        },
+        {
+          "point": {
+            "french": "Quitter un emploi stable sans être sûr d’y gagner.",
+            "english": "Giving up a steady job may not pay off."
+          },
+          "example": {
+            "french": "Le loyer plus élevé absorberait toute mon augmentation.",
+            "english": "Higher rent would use up my whole pay rise."
+          }
+        },
+        {
+          "point": {
+            "french": "Une chance pour l’un peut être un sacrifice pour l’autre.",
+            "english": "One partner’s opportunity may be the other’s sacrifice."
+          },
+          "example": {
+            "french": "Si elle partait avec lui tout de suite, elle manquerait son dernier stage d’infirmière.",
+            "english": "If she left with him straight away, she would miss her final nursing placement."
+          }
+        }
+      ]
+    },
+    "2026-eo3-m07": {
+      "introduction": {
+        "french": "La jeunesse peut aider, mais il faut regarder le quotidien de chacun.",
+        "english": "Being young can help, but look at each newcomer’s daily life."
+      },
+      "nuance": {
+        "french": "Même à l’école, l’enfant peut se sentir seul si personne ne l’invite à jouer.",
+        "english": "Even at school a child can feel isolated if no one invites them to play."
+      },
+      "conclusion": {
+        "french": "Tenir compte de l’âge, des occasions de participer et de l’expérience.",
+        "english": "Consider age, opportunities to take part and previous experience."
+      },
+      "arguments": [
+        {
+          "point": {
+            "french": "À l’école, on pratique la langue plusieurs fois par jour.",
+            "english": "School provides repeated chances to practise the language."
+          },
+          "example": {
+            "french": "Le garçon apprend à réclamer le ballon. Son père travaille chez lui dans sa langue.",
+            "english": "The boy learns to ask for the ball. His father works from home in his own language."
+          }
+        },
+        {
+          "point": {
+            "french": "Débuter sa carrière sur place peut demander moins de changements que la reprendre ailleurs.",
+            "english": "Starting a career abroad can mean fewer changes than resuming one."
+          },
+          "example": {
+            "french": "L’étudiante s’inscrit sur place. L’infirmière expérimentée doit refaire un stage.",
+            "english": "One student enrols locally. The experienced nurse has to complete another placement."
+          }
+        },
+        {
+          "point": {
+            "french": "L’expérience peut aider à se sentir moins perdu.",
+            "english": "Past experience can make starting again less intimidating."
+          },
+          "example": {
+            "french": "La mère rejoint une chorale. Son fils ne sait pas où faire des connaissances.",
+            "english": "The mother joins a choir again. Her son doesn’t know where to meet people."
+          }
+        }
+      ]
     }
   }
 }

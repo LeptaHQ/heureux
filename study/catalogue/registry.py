@@ -50,7 +50,7 @@ def _eo3_source_catalogue():
             source.semantic_group, source.theme,
             tuple(_PromptSignature(prompt.content_key, prompt.text) for prompt in source.prompts),
         )
-        for source in sources
+        for source in content.eo3_sources(sources)
     )
     return identities, MappingProxyType(load_archive_defaults(sources))
 
@@ -248,6 +248,7 @@ def legacy_reading_cards() -> Mapping[tuple[str, str, str, str], tuple[str, str]
 def clear_catalogue_cache() -> None:
     """Discard all shared catalogue entries, including their derived indexes."""
     sujets_2026.oral.cache_clear()
+    sujets_2026.opinions.cache_clear()
     sujets_2026.debates.cache_clear()
     _eo3_source_catalogue.cache_clear()
     tache_two_subject_months.cache_clear()

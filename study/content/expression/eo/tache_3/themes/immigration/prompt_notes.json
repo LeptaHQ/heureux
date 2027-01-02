@@ -93,6 +93,18 @@
         "economie:p14": "79d17d5e367a7912ef49262836b9c115f682bf64ff9c336adda82b852ba7de5f"
       },
       "note": "The wording suggests people often emigrate because they have no other choice. Distinguish leaving danger, responding to severe economic pressure and pursuing a chosen project such as joining a partner. A constrained choice is not always literal absence of alternatives, and several motives can coexist. Explain the differences without inventing which category is the majority. Avoid assuming people who stay are safer or have more freedom than those who leave."
+    },
+    "2026-eo3-m02": {
+      "prompt_signatures": {
+        "tache3:2026:p02": "9adbe6c7084f85e2f87324fd60eaea0dce14e36cb41f798f8dd23db2c02e2aaa"
+      },
+      "note": "Focus on the decision before departure. Why might someone hesitate even after getting a job offer or permission to move? Consider what the person stands to gain, what they would leave behind and who else is affected. You can contrast a temporary move with a permanent one. Difficulties after arrival matter here only if anticipating them influences the choice."
+    },
+    "2026-eo3-m07": {
+      "prompt_signatures": {
+        "tache3:2026:p07": "e969c1e32d15e608129b90e4553259cff5b6db912e2538815e38bea930b0be84"
+      },
+      "note": "Compare younger and older newcomers rather than discussing immigration in general. Ask which parts of settling in might be easier at a particular stage of life, and why. Think about the opportunities people have to practise the language, their responsibilities and any useful experience they bring. Age may be only one factor among several."
     }
   }
 }

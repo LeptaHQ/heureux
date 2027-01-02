@@ -12,6 +12,7 @@
     {% if eo3_display_category %}
     <a class="link-with-icon" href="{% subject_group_url part.slug task.slug eo3_display_category.theme.slug %}"><span>{{ eo3_display_category.theme.label }}</span></a>
       · <a href="{% subject_group_url part.slug task.slug eo3_display_category.theme.slug eo3_display_category.slug %}">{{ eo3_display_category.label }}</a>
+      {% if eo3_series_2026 %} · Série 2026{% endif %}
     {% else %}
     <a class="link-with-icon" style="--icon-accent: {{ selected_prompt.theme.color }};" href="{% subject_group_url part.slug task.slug selected_prompt.theme.slug %}">{% include "study/shared/partials/ui_icon.html" with name=selected_prompt.theme.icon only %}<span>{{ selected_prompt.theme.display_name }}</span></a>
     {% if ee_response %}

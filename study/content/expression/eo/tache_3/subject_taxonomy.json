@@ -98,7 +98,15 @@
           "label": "Liens familiaux et éloignement",
           "groups": [
             "eo/tache-3/famille-p5",
-            "eo/tache-3/famille-p10"
+            "eo/tache-3/famille-p10",
+            "eo/tache-3/2026-eo3-m08"
+          ]
+        },
+        {
+          "slug": "animaux-de-compagnie",
+          "label": "Animaux de compagnie",
+          "groups": [
+            "eo/tache-3/2026-eo3-m03"
           ]
         },
         {
@@ -143,7 +151,8 @@
           "label": "Missions et programmes de l'école",
           "groups": [
             "eo/tache-3/culture-p13",
-            "eo/tache-3/education-p18"
+            "eo/tache-3/education-p18",
+            "eo/tache-3/2026-eo3-m06"
           ]
         },
         {
@@ -283,7 +292,8 @@
           "slug": "reduction-des-dechets",
           "label": "Réduction des déchets",
           "groups": [
-            "eo/tache-3/environnement-p3"
+            "eo/tache-3/environnement-p3",
+            "eo/tache-3/2026-eo3-m04"
           ]
         },
         {
@@ -336,7 +346,8 @@
           "label": "Formation et parcours professionnels",
           "groups": [
             "eo/tache-3/education-p12",
-            "eo/tache-3/sante-p3"
+            "eo/tache-3/sante-p3",
+            "eo/tache-3/2026-eo3-m01"
           ]
         },
         {
@@ -362,7 +373,8 @@
           "groups": [
             "eo/tache-3/economie-p3",
             "eo/tache-3/economie-p17",
-            "eo/tache-3/famille-p7"
+            "eo/tache-3/famille-p7",
+            "eo/tache-3/2026-eo3-m05"
           ]
         },
         {
@@ -509,7 +521,8 @@
           "groups": [
             "eo/tache-3/culture-p5",
             "eo/tache-3/culture-p25",
-            "eo/tache-3/economie-p14"
+            "eo/tache-3/economie-p14",
+            "eo/tache-3/2026-eo3-m02"
           ]
         },
         {
@@ -527,7 +540,8 @@
             "eo/tache-3/culture-p1",
             "eo/tache-3/culture-p9",
             "eo/tache-3/culture-p30",
-            "eo/tache-3/education-p1"
+            "eo/tache-3/education-p1",
+            "eo/tache-3/2026-eo3-m07"
           ]
         },
         {

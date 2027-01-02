@@ -748,6 +748,66 @@
       ],
       "nuance": "Cependant, certaines rémunérations reconnaissent effectivement des risques, des horaires ou des responsabilités. Les métiers de bureau peuvent aussi être très exigeants, et les métiers manuels mobilisent des compétences. Dire que la difficulté n'explique pas tout n'empêche pas de défendre une meilleure compensation des contraintes mal reconnues.",
       "conclusion": "En conclusion, difficulté et salaire peuvent être liés, mais ils ne suivent pas une règle automatique. Pour comprendre les écarts, il faut regarder les conditions réelles, le recrutement et les règles de salaire, sans classer la valeur des personnes d'après leur paie."
+    },
+    "2026-eo3-m01": {
+      "prompt_signatures": {
+        "tache3:2026:p01": "89902a97a26345537ac787f6583ed22ffede55f3388106b8cf9334e033e64587"
+      },
+      "reformulation": "Faut-il étudier longtemps pour avoir un revenu élevé ?",
+      "position": "Non. Une qualification peut ouvrir des portes, mais le savoir-faire et la clientèle comptent aussi.",
+      "position_claire": "Oui, à mon avis, on peut gagner beaucoup d’argent sans passer des années à l’université. Quand ma voiture tombe en panne, par exemple, ce que je suis prêt à payer, c’est la réparation. Je ne demande pas au garagiste combien d’années il a étudié.",
+      "arguments": [
+        {
+          "idea": "Tout d’abord, je comprends pourquoi on associe les longues études aux salaires élevés.",
+          "developpement": "Dans certains métiers, il faut avoir un diplôme précis pour pouvoir présenter sa candidature. Les études donnent donc accès à des postes bien rémunérés qu’on ne pourrait pas occuper autrement.",
+          "exemple": "Prenons l’exemple d’une entreprise qui cherche un ingénieur pour concevoir un pont. Même un excellent dessinateur qui a vingt ans d’expérience ne pourra pas obtenir ce poste si l’entreprise exige un diplôme d’ingénieur qu’il n’a pas.",
+          "consequence": "Dans ce cas, le diplôme ouvre vraiment une porte. Mais ce n’est pas la seule."
+        },
+        {
+          "idea": "Dans d’autres métiers, ce qui vaut cher, c’est surtout la capacité à résoudre un problème difficile.",
+          "developpement": "Quand très peu de personnes savent d’où vient une panne et comment y remédier, celle qui en est capable est bien placée pour négocier son salaire.",
+          "exemple": "Imaginons une mécanicienne qui a appris sur le terrain à réparer les machines d’une boulangerie. Un matin, le four tombe en panne. Elle repère le problème et remet le four en marche à temps pour sauver la première fournée.",
+          "consequence": "Si plusieurs boulangeries recherchent cette compétence, elle peut demander un salaire élevé sans avoir fait de longues études."
+        },
+        {
+          "idea": "On peut aussi augmenter ses revenus en développant sa propre entreprise.",
+          "developpement": "Quand les clients reviennent régulièrement, on peut embaucher du personnel et accepter plus de commandes que si on travaillait seul.",
+          "exemple": "Prenons le cas d’un coiffeur qui a commencé comme apprenti. Son salon marche tellement bien qu’il doit refuser des clients. Il en ouvre un deuxième où il peut enfin les accueillir. Une fois les salaires, les loyers et les autres dépenses payés, il lui reste dix mille dollars par mois au lieu de quatre mille.",
+          "consequence": "Dans son cas, c’est le développement de son activité qui a fait la différence."
+        }
+      ],
+      "nuance": "Bien sûr, il aurait aussi pu perdre de l’argent. Pour bien vivre de ses deux salons, il faut qu’il ait assez de clients dans chacun d’eux. Le simple fait d’en ouvrir un deuxième ne garantit rien.",
+      "conclusion": "Je dirais donc que les longues études sont un moyen de gagner beaucoup d’argent. Un savoir-faire rare ou une entreprise qui marche bien peuvent donner le même résultat."
+    },
+    "2026-eo3-m05": {
+      "prompt_signatures": {
+        "tache3:2026:p05": "1efbb871b5666a1c2390f6a649c54fdc2064b4ff60d01a25fc71f6012b65b12c"
+      },
+      "reformulation": "Comment aider un nouveau collègue à trouver sa place dans l’équipe ?",
+      "position": "L’employeur peut clarifier les attentes, créer des occasions de travailler ensemble et faire le point après quelques jours.",
+      "position_claire": "Si je commençais un nouvel emploi demain, je serais content qu’on me fasse visiter les locaux. Mais une fois assis à mon bureau, j’aurais encore deux questions : par quoi je commence et à qui je peux demander de l’aide ? À mon avis, c’est là que l’employeur a un vrai rôle à jouer.",
+      "arguments": [
+        {
+          "idea": "Pour commencer, le responsable peut expliquer clairement ce qu’il attend de la personne les premiers jours.",
+          "developpement": "Quand tout est nouveau, on a du mal à distinguer ce qu’il faut faire tout de suite de ce qui peut attendre.",
+          "exemple": "Imaginons une employée qui débute dans une agence de voyages. Son responsable lui confie trois réservations à vérifier et lui montre un dossier déjà rempli. Il lui explique que, pour le moment, c’est lui qui s’occupe des changements de billets.",
+          "consequence": "Elle peut se mettre au travail sans se demander si elle est en train de laisser de côté quelque chose de plus urgent."
+        },
+        {
+          "idea": "Mais savoir quoi faire, ce n’est pas encore se sentir membre de l’équipe. Je proposerais aussi à la nouvelle recrue de travailler avec un collègue.",
+          "developpement": "Quand on cherche ensemble la solution à un vrai problème, la conversation s’engage beaucoup plus facilement que si on nous présente dix personnes à la suite.",
+          "exemple": "Supposons qu’un client appelle l’agence pour savoir comment voyager avec son fauteuil roulant. La nouvelle employée trouve un hôtel adapté. Son collègue lui montre comment vérifier si le car qui doit y conduire le client est accessible, lui aussi.",
+          "consequence": "La prochaine fois qu’elle aura une question sur les transports, elle saura à qui s’adresser et ils auront déjà travaillé ensemble."
+        },
+        {
+          "idea": "Enfin, je pense que le responsable devrait prévoir un moment pour reparler avec elle une semaine plus tard.",
+          "developpement": "Il y a des difficultés qu’on ne découvre qu’en essayant de travailler seul.",
+          "exemple": "Par exemple, notre collègue explique que, deux fois déjà, elle a appelé un hôtel que quelqu’un d’autre venait de contacter. Elle ne savait pas que l’équipe notait tous les appels dans un fichier commun.",
+          "consequence": "Son responsable peut lui montrer où le trouver et comment y noter ses propres appels. Comme ça, ses collègues ne feront pas non plus le même travail qu’elle."
+        }
+      ],
+      "nuance": "Bien sûr, un collègue qui a déjà du mal à finir son propre travail pourra difficilement aider quelqu’un à s’intégrer. Il faut que le responsable lui laisse du temps pour le faire.",
+      "conclusion": "Pour moi, un bon accueil ne s’arrête donc pas à la première matinée. La personne sait par où commencer, elle a quelqu’un avec qui travailler et elle peut parler de ce qui lui pose encore problème."
     }
   }
 }

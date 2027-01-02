@@ -36,7 +36,8 @@ class SpeakingHintsContentTests(SimpleTestCase):
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
-        cls.responses = content.parse_responses()
+        cls.archive = content.parse_responses()
+        cls.responses = content.eo3_sources(cls.archive)
         cls.payload = content.load_eo3_catalogue(content.TACHE_THREE_SUBJECT_HINTS_PATH, "hints.json")
 
     def setUp(self):
@@ -51,8 +52,8 @@ class SpeakingHintsContentTests(SimpleTestCase):
 
     def test_all_groups_have_distinct_compact_bilingual_plans(self):
         plans = content.load_tache_three_subject_hints(responses=self.responses)
-        self.assertEqual(len(plans), 131)
-        self.assertEqual(sum(len(response.prompts) for response in self.responses), 167)
+        self.assertEqual(len(plans), 139)
+        self.assertEqual(sum(len(response.prompts) for response in self.responses), 175)
         self.assertEqual(set(plans), {response.semantic_group for response in self.responses})
         self.assertEqual(len(set(plans.values())), len(plans))
         for identity, plan in plans.items():
@@ -73,7 +74,7 @@ class SpeakingHintsContentTests(SimpleTestCase):
     def test_semantic_identity_not_body_hash_selects_the_plan(self):
         plans = catalogue.tache_three_subject_hints()
         by_body = {}
-        for response in self.responses:
+        for response in self.archive:
             for prompt in response.prompts:
                 by_body.setdefault(prompt.model_content["body_hash"], set()).add(response.semantic_group)
         split_models = [identities for identities in by_body.values() if len(identities) > 1]

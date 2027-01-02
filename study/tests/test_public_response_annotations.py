@@ -12,6 +12,7 @@ from django.urls import reverse
 from django.utils import timezone
 
 from study.catalogue import registry as catalogue
+from study.catalogue.publication import publish_sujets_2026
 from study.accounts.services import provision_user_study_data
 from study.models import Annotation, AnnotationKind, Card, PersonalResponse, Prompt
 from study.notes.anchors import AnnotationRootText
@@ -395,8 +396,9 @@ class PublicResponsePreservationTests(TestCase):
         )
 
     def test_all_eo3_models_preserve_unchanged_detail_and_practice_sections(self):
+        self.assertTrue(publish_sujets_2026("eo3", True))
         models = catalogue.tache_three_public_models()
-        self.assertEqual(len(models), 131)
+        self.assertEqual(len(models), 139)
         cards_before = list(Card.objects.filter(user=self.user).order_by("pk").values())
         for model in models.values():
             prompt = self.prompt(model.source_prompts[0][0])

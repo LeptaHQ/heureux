@@ -21,7 +21,7 @@ class TacheThreePromptNoteTests(SimpleTestCase):
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
-        cls.sources = content.parse_responses()
+        cls.sources = content.eo3_sources()
         cls.payload = content.load_eo3_catalogue(NOTES_PATH, "prompt_notes.json")
 
     def setUp(self):
@@ -36,10 +36,10 @@ class TacheThreePromptNoteTests(SimpleTestCase):
 
     def test_every_group_and_every_exact_variant_has_an_explanation(self):
         notes = load_tache_three_prompt_notes(responses=self.sources)
-        self.assertEqual(len(notes), 131)
-        self.assertEqual(sum(len(row.source_prompts) for row in notes.values()), 167)
+        self.assertEqual(len(notes), 139)
+        self.assertEqual(sum(len(row.source_prompts) for row in notes.values()), 175)
         self.assertEqual(set(notes), {row.semantic_group for row in self.sources})
-        self.assertEqual(len({row.note for row in notes.values()}), 131)
+        self.assertEqual(len({row.note for row in notes.values()}), 139)
         for source in self.sources:
             note = notes[source.semantic_group]
             with self.subTest(group=source.semantic_group):

@@ -30,8 +30,8 @@ class ContentHierarchyTests(SimpleTestCase):
         self.assertEqual(len(taxonomy.themes), 9)
         self.assertEqual({path.name for path in self.root.iterdir()}, {theme.slug for theme in taxonomy.themes})
         models = load_tache_three_models()
-        self.assertEqual(len(models), 131)
-        self.assertEqual(sum(len(model.source_prompts) for model in models.values()), 167)
+        self.assertEqual(len(models), 139)
+        self.assertEqual(sum(len(model.source_prompts) for model in models.values()), 175)
         seen = set()
         for path in self.root.glob("*/responses.json"):
             for key in json.loads(path.read_text())["responses"]:

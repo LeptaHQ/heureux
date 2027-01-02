@@ -4,9 +4,10 @@ The comparison IDs, not the order of the files or a provider's publication
 date, own the study identities. Each entry is a single new semantic group.
 """
 
+import hashlib
 import json
 from collections import Counter, defaultdict
-from dataclasses import dataclass, replace
+from dataclasses import asdict, dataclass, replace
 from functools import lru_cache
 from types import MappingProxyType
 from typing import Mapping
@@ -16,7 +17,7 @@ from study.expression.eo.tache_2.dialogues import (
     QUESTION_COUNT, TacheTwoDialogue, parse_tache_two_dialogues,
 )
 
-PROMPT_PREFIXES = {"eo": "tache2:2026:", "ee": "ee-tache3:2026:"}
+PROMPT_PREFIXES = {"eo": "tache2:2026:", "eo3": "tache3:2026:", "ee": "ee-tache3:2026:"}
 
 
 def _subjects(paths, task, count, fields, themes):
@@ -34,7 +35,7 @@ def _subjects(paths, task, count, fields, themes):
                 if not isinstance(row[field], str) or not row[field].strip():
                     raise ValueError(f"{key} needs {field}")
             rows[key] = row
-    width = len(str(count))
+    width = max(2, len(str(count)))
     expected = [f"{task}-M{number:0{width}d}" for number in range(1, count + 1)]
     if rows.keys() != set(expected):
         raise ValueError(f"{task} 2026 comparison IDs differ: {sorted(rows.keys() ^ set(expected))}")
@@ -107,6 +108,57 @@ def oral_responses(archive):
     return content._assemble_oral_semantic_responses(
         storage, "eo/tache-2", extra.themes, groups=extra.groups,
     )
+
+
+@dataclass(frozen=True)
+class OpinionSource:
+    semantic_group: str
+    theme: str
+    prompts: tuple[content.PromptData, ...]
+
+
+@lru_cache(maxsize=1)
+def opinions():
+    themes = content.load_themes()
+    names = {theme.slug: theme.name for theme in themes}
+    families = {content.family_content_key(order): name for name, order in content.parse_families()[1]}
+    rows = _subjects(
+        [content.EO_TACHE_THREE_DIR / "sources/2026.json"], "EO3", 8, {"prompt", "family"}, themes,
+    )
+    sources = {}
+    numbers = Counter()
+    for row in rows:
+        key = PROMPT_PREFIXES["eo3"] + "p" + row["id"].removeprefix("EO3-M")
+        theme = names[row["theme"]]
+        numbers[theme] += 1
+        if row["family"] not in families:
+            raise ValueError(f"Unknown EO3 family for {key}")
+        prompt = content.PromptData(key, theme, numbers[theme], row["prompt"], families[row["family"]], True)
+        sources[key] = OpinionSource(f"eo/tache-3/2026-{row['id'].lower()}", theme, (prompt,))
+    return MappingProxyType(sources)
+
+
+def opinion_responses(archive, models):
+    """Only new publications use the reviewed model as their import source."""
+    from study.expression.eo.tache_3.responses import response_text
+
+    offsets = Counter(prompt.theme for response in archive for prompt in response.prompts)
+    for key, source in opinions().items():
+        prompt, = source.prompts
+        model = models[source.semantic_group].response
+        body = response_text(model)
+        response = content.ResponseData(
+            content_key=key, theme=prompt.theme, family=prompt.family, prompt=prompt.text,
+            semantic_group=source.semantic_group, semantic_rationale=model.reformulation,
+            reformulation=model.reformulation, position=model.position, position_claire=model.position_claire,
+            nuance=model.nuance, conclusion=model.conclusion, body=body, body_html=content._body_to_html(body),
+            body_hash=hashlib.sha256(body.encode("utf-8")).hexdigest(),
+            arguments=[content.ArgumentData(**asdict(argument)) for argument in model.arguments],
+        )
+        response.prompts = [replace(
+            prompt, number=offsets[prompt.theme] + prompt.number, model_content=content._oral_model_content(response),
+        )]
+        yield response
 
 
 def writing_categories(categories):

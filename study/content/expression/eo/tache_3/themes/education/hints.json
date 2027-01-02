@@ -783,6 +783,52 @@
         "french": "Tester des solutions, créer une histoire et coopérer, avec un jeu adapté et des limites.",
         "english": "Test solutions, create a story and cooperate, with a suitable game and limits."
       }
+    },
+    "2026-eo3-m06": {
+      "introduction": {
+        "french": "Pratiquer davantage l’oral, la gestion d’un budget et la vérification de l’information.",
+        "english": "Spend more time on speaking, budgeting and checking information."
+      },
+      "nuance": {
+        "french": "Utiliser les cours de maths et de français plutôt qu’ajouter des matières.",
+        "english": "Use existing maths and French lessons rather than adding subjects."
+      },
+      "conclusion": {
+        "french": "Expliquer une idée, évaluer un achat et distinguer une proposition d’une décision.",
+        "english": "Explain an idea, assess a purchase and distinguish a proposal from a decision."
+      },
+      "arguments": [
+        {
+          "point": {
+            "french": "Prendre souvent la parole pour apprendre à expliquer une réponse.",
+            "english": "Learn to explain an answer by speaking regularly."
+          },
+          "example": {
+            "french": "Grâce à la question d’un camarade, l’élève montre le calcul oublié.",
+            "english": "A classmate’s question prompts the pupil to show the missing calculation."
+          }
+        },
+        {
+          "point": {
+            "french": "Prévoir les dépenses annuelles dans le budget mensuel.",
+            "english": "Allow for annual expenses in a monthly budget."
+          },
+          "example": {
+            "french": "Il reste quatre-vingts dollars par mois, mais il en faut cent pour l’assurance auto.",
+            "english": "He has eighty dollars left each month but needs a hundred for car insurance."
+          }
+        },
+        {
+          "point": {
+            "french": "Remonter à la source avant de transmettre une nouvelle.",
+            "english": "Check the source before passing on news."
+          },
+          "example": {
+            "french": "Selon le compte rendu, fermer la bibliothèque le samedi n’est qu’une proposition.",
+            "english": "The council minutes show that closing the library on Saturdays is only a proposal."
+          }
+        }
+      ]
     }
   }
 }

@@ -1105,6 +1105,98 @@
           }
         }
       ]
+    },
+    "2026-eo3-m01": {
+      "introduction": {
+        "french": "On peut gagner beaucoup d’argent sans faire de longues études.",
+        "english": "High earnings are possible without lengthy studies."
+      },
+      "nuance": {
+        "french": "Il faut assez de clients dans les deux salons pour couvrir les frais et gagner de l’argent.",
+        "english": "Both salons need enough customers to cover their costs and make a profit."
+      },
+      "conclusion": {
+        "french": "Diplôme, compétence rare ou entreprise qui marche bien : plusieurs voies vers un revenu élevé.",
+        "english": "A degree, a rare skill or a thriving business can all lead to high earnings."
+      },
+      "arguments": [
+        {
+          "point": {
+            "french": "Certains postes bien payés exigent un diplôme précis.",
+            "english": "Some well-paid positions require a particular degree."
+          },
+          "example": {
+            "french": "Même expérimenté, le dessinateur n’a pas le diplôme d’ingénieur exigé pour le poste.",
+            "english": "An experienced draughtsperson cannot apply for the engineering job without the required degree."
+          }
+        },
+        {
+          "point": {
+            "french": "Un savoir-faire rare permet de négocier son salaire.",
+            "english": "A rare skill can help you negotiate higher pay."
+          },
+          "example": {
+            "french": "La mécanicienne sauve la première fournée. Plusieurs boulangeries recherchent ses compétences.",
+            "english": "The mechanic saves the first batch of bread. Several bakeries need her skills."
+          }
+        },
+        {
+          "point": {
+            "french": "Développer son entreprise peut augmenter ses revenus.",
+            "english": "Growing a business can raise its owner’s income."
+          },
+          "example": {
+            "french": "Le deuxième salon accueille les clients refusés. Il reste au coiffeur dix mille dollars par mois après les dépenses.",
+            "english": "The second salon takes the extra customers. The hairdresser earns ten thousand dollars a month after expenses."
+          }
+        }
+      ]
+    },
+    "2026-eo3-m05": {
+      "introduction": {
+        "french": "Après la visite, savoir par où commencer et à qui demander de l’aide.",
+        "english": "After the tour, know where to start and who to ask for help."
+      },
+      "nuance": {
+        "french": "Laisser aux collègues le temps d’aider.",
+        "english": "Give colleagues time to help."
+      },
+      "conclusion": {
+        "french": "Des priorités claires, un collègue avec qui travailler et un moment pour faire le point.",
+        "english": "Clear priorities, a colleague to work with and a chance to talk things over."
+      },
+      "arguments": [
+        {
+          "point": {
+            "french": "Expliquer les priorités des premiers jours.",
+            "english": "Make the first few days’ priorities clear."
+          },
+          "example": {
+            "french": "Trois réservations à vérifier pour la nouvelle employée. Le responsable garde les changements de billets.",
+            "english": "The new employee checks three bookings. Her manager handles ticket changes."
+          }
+        },
+        {
+          "point": {
+            "french": "Créer un premier lien en travaillant ensemble.",
+            "english": "Start a working relationship through a shared task."
+          },
+          "example": {
+            "french": "Elle trouve un hôtel adapté. Son collègue lui montre comment vérifier l’accès au car.",
+            "english": "She finds an accessible hotel. Her colleague shows her how to check the coach too."
+          }
+        },
+        {
+          "point": {
+            "french": "Refaire le point une semaine plus tard pour repérer les difficultés.",
+            "english": "Meet again after a week to identify difficulties."
+          },
+          "example": {
+            "french": "Après deux appels en double, le responsable lui montre le fichier commun des appels.",
+            "english": "After two duplicate calls, the manager shows her the team’s shared call log."
+          }
+        }
+      ]
     }
   }
 }

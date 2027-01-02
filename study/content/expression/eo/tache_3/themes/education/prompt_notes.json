@@ -109,6 +109,12 @@
         "technologie:p19": "f8dcaec92f7c8a1bf9589290693c4d037e29b256c8702bc71455736a907f0771"
       },
       "note": "This asks whether games contribute to children's development. Identify what a child actually practices: solving a problem with feedback, creating something or coordinating with others. Explain a particular game activity rather than claim all games raise intelligence or improve grades. Design, age, time and adult support shape the result. A possible learning benefit does not justify unlimited play or prove that the skill transfers automatically outside the game."
+    },
+    "2026-eo3-m06": {
+      "prompt_signatures": {
+        "tache3:2026:p06": "f6f3968a8ff20b559ffc77bbfe0aa19d114a733625422114738b7f592efe4e3f"
+      },
+      "note": "Choose areas of learning that you think deserve more time and explain what pupils would gain from that extra practice. You could discuss existing subjects, new topics or skills taught across several subjects. The point is to justify a change in emphasis, not simply to give a list of your favourite classes or describe everything a school does."
     }
   }
 }

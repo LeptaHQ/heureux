@@ -167,7 +167,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.assert_no_horizontal_overflow()
         tabs.get_by_text("Nouveaux contenus").click()
         expect(self.page.get_by_text("Aucun test personnalisé disponible")).to_have_count(2)
-        expect(self.page.get_by_role("switch", disabled=True)).to_have_count(4)
+        expect(self.page.get_by_role("switch", disabled=True)).to_have_count(5)
         tabs.get_by_text("Comptes").click()
         expect(self.page.get_by_role("heading", name="Nouveau compte")).to_be_visible()
         self.assert_no_horizontal_overflow()
@@ -181,23 +181,27 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(self.page.get_by_role("switch")).to_have_count(0)
         tab = self.page.get_by_role("link", name="Nouveaux contenus")
         tab.click()
+        table = self.page.get_by_role("table", name="Publication des nouveaux contenus")
+        expect(table.get_by_role("columnheader")).to_have_text(["Épreuve", "Contenu", "Statut"])
+        expect(table.get_by_role("rowheader")).to_have_count(5)
         switches = {
-            name[:2]: self.page.get_by_role("switch", name=name, exact=True)
-            for name in ("CO Compréhension orale", "CE Compréhension écrite", "EE Expression écrite", "EO Expression orale")
+            name.split()[0]: table.get_by_role("switch", name=name, exact=True)
+            for name in ("CO Compréhension orale", "CE Compréhension écrite", "EE Expression écrite",
+                         "EO2 Expression orale", "EO3 Expression orale")
         }
-        expect(self.page.get_by_role("switch")).to_have_count(4)
+        expect(self.page.get_by_role("switch")).to_have_count(5)
         for switch in switches.values():
             expect(switch).not_to_be_checked()
-        for width in (1280, 320):
+        for width in (1280, 720, 390, 320):
             self.page.set_viewport_size({"width": width, "height": 844})
             self.assert_no_horizontal_overflow()
-            first, second = [switches[code].bounding_box() for code in ("CO", "CE")]
-            if width == 1280:
-                self.assertAlmostEqual(first["y"], second["y"], delta=1)
-            else:
+            self.assertTrue(table.evaluate("el => el.offsetWidth <= el.parentElement.clientWidth"))
+            boxes = [switch.bounding_box() for switch in switches.values()]
+            for first, second in zip(boxes, boxes[1:]):
+                self.assertAlmostEqual(first["x"], second["x"], delta=1)
                 self.assertGreater(second["y"], first["y"] + first["height"])
         published = set()
-        for code in ("CO", "EE", "CE", "EO", "EE", "CO"):
+        for code in ("CO", "EE", "CE", "EO2", "EO3", "EO2", "EE", "CO"):
             switches[code].click()
             published.symmetric_difference_update([code])
             for key, switch in switches.items():

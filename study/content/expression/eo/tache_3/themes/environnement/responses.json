@@ -246,6 +246,36 @@
       ],
       "nuance": "Cependant, aucune activité n'est sans impact et certaines productions devront être réduites ou transformées. La transition demande des investissements et un accompagnement des travailleurs. Il faut examiner les effets réels, sans promettre une croissance matérielle illimitée ni reporter tout l'effort sur les consommateurs.",
       "conclusion": "En conclusion, réparer, produire avec moins de ressources et respecter des limites peut mieux concilier économie et environnement. Cela demande de vérifier les résultats : produire davantage ne garantit pas que l'on protège mieux la nature."
+    },
+    "2026-eo3-m04": {
+      "prompt_signatures": {
+        "tache3:2026:p04": "0aff9c258ede5c340310da5e807b22524bd41dbcd0644648677d1c7f4b537e37"
+      },
+      "reformulation": "Un téléphone qui fonctionne mérite-t-il d’être remplacé chaque année ?",
+      "position": "Je préfère le garder tant qu’il répond à mes besoins, pour éviter une dépense et du gaspillage.",
+      "position_claire": "Personnellement, je ne changerais pas de téléphone tous les ans. J’aime bien essayer un nouveau modèle, mais avant de l’acheter, je me poserais une question toute simple : qu’est-ce que je pourrai faire demain que je ne peux pas faire aujourd’hui ?",
+      "arguments": [
+        {
+          "idea": "Tout d’abord, certaines améliorations changent très peu de choses à l’usage qu’on fait de son téléphone.",
+          "developpement": "On voit la différence quand on compare deux appareils en magasin. Une fois chez soi, on ne se sert pas forcément de la fonction qui nous a tellement impressionnés.",
+          "exemple": "Par exemple, on me montre un téléphone qui prend des photos beaucoup plus nettes de très loin. Ça me plaît. Mais quand je regarde mes propres photos, je me rends compte que, la plupart du temps, je photographie ma famille autour de la table.",
+          "consequence": "Pour ce genre de photos, l’appareil que j’ai me convient très bien."
+        },
+        {
+          "idea": "Ensuite, il faut voir ce que ça coûte de faire ce choix tous les ans.",
+          "developpement": "Quand on paie en plusieurs fois, le téléphone peut sembler bon marché, parce qu’on a tendance à ne regarder que la mensualité.",
+          "exemple": "Supposons que le nouveau téléphone me coûte cinquante dollars de plus par mois pendant un an. Ça fait six cents dollars. Si je garde celui que j’ai déjà fini de payer, je pourrais consacrer cet argent à un voyage pour aller voir ma famille.",
+          "consequence": "Vu comme ça, je préfère de loin faire le voyage."
+        },
+        {
+          "idea": "Enfin, je trouve dommage qu’on utilise si peu les matériaux qui servent à fabriquer nos téléphones.",
+          "developpement": "Pour fabriquer un téléphone, il faut de l’énergie et des métaux qu’on extrait du sol. Si l’appareil passe l’essentiel de sa vie dans un tiroir, toutes ces ressources auront servi bien peu de temps.",
+          "exemple": "Par exemple, quelqu’un qui change de téléphone tous les ans peut se retrouver avec trois appareils en bon état à la maison et n’en utiliser qu’un seul.",
+          "consequence": "En gardant le premier trois ans, cette personne aurait pu éviter deux achats et laisser moins d’appareils dormir dans un tiroir."
+        }
+      ],
+      "nuance": "Cela dit, un téléphone peut encore fonctionner sans répondre à un besoin essentiel. S’il ne reçoit plus de mises à jour de sécurité, je comprends qu’une personne qui s’en sert pour ses opérations bancaires veuille le remplacer.",
+      "conclusion": "En conclusion, je ne fixerais pas de date pour changer de téléphone. Je garderais le mien jusqu’à ce que j’aie une vraie raison de le remplacer."
     }
   }
 }

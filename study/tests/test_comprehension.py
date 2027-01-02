@@ -1340,7 +1340,7 @@ class ReadingMigrationTests(TransactionTestCase):
 
 
 class ComprehensionImportTests(TestCase):
-    def test_admin_publishes_both_custom_banks_together_and_import_preserves_the_choice(self):
+    def test_admin_publishes_custom_banks_independently_and_import_preserves_each_choice(self):
         tests = [t for t in content.load_comprehension_tests() if t.number >= 40]
         command = Command()
         command._import_comprehension_tests(tests)
@@ -1351,7 +1351,7 @@ class ComprehensionImportTests(TestCase):
         listening_page = reverse("study:comprehension_oral_overview")
         self.client.force_login(learner)
         self.assertNotContains(self.client.get(reading), switch)
-        self.assertEqual(self.client.post(switch, {"publish": "1"}).status_code, 403)
+        self.assertEqual(self.client.post(switch, {"mode": "ecrite", "publish": "1"}).status_code, 403)
         for url in (reading, listening_page):
             page = self.client.get(url)
             self.assertContains(page, "Test 40")
@@ -1360,17 +1360,20 @@ class ComprehensionImportTests(TestCase):
         self.client.force_login(admin)
         admin_page = reverse("study:administration", query={"tab": "content"})
         hidden = self.client.get(admin_page)
-        self.assertContains(hidden, f'action="{switch}"')
-        self.assertFalse(hidden.context["custom_published"])
-        self.assertContains(hidden, "0 / 4 en ligne")
-        self.assertContains(hidden, "0 / 3 en ligne")
+        self.assertContains(hidden, f'action="{switch}"', count=2)
+        self.assertContains(hidden, "4 tests personnalisés")
+        self.assertContains(hidden, "3 tests personnalisés")
         self.assertEqual(self.client.get(switch).status_code, 405)
-        self.assertRedirects(self.client.post(switch, {"publish": "1", "next": admin_page}), admin_page)
+        for mode in ([], "ee", ["orale", "ecrite"]):
+            self.assertEqual(self.client.post(switch, {"mode": mode, "publish": "1"}).status_code, 400)
+        self.assertRedirects(self.client.post(switch, {
+            "mode": "orale", "publish": "1", "next": admin_page,
+        }), admin_page)
         command._import_comprehension_tests(tests)
-        published = self.client.get(admin_page)
-        self.assertTrue(published.context["custom_published"])
-        self.assertContains(published, "4 / 4 en ligne")
-        self.assertContains(published, "3 / 3 en ligne")
+        self.assertNotContains(self.client.get(reading), "Test 101")
+        self.assertContains(self.client.get(listening_page), "Test 101")
+        self.assertEqual(self.client.post(switch, {"mode": "ecrite", "publish": "1"}).status_code, 302)
+        command._import_comprehension_tests(tests)
         self.client.force_login(learner)
         for url, numbers in ((reading, [101, 102, 103, 104]), (listening_page, [101, 102, 103])):
             groups = self.client.get(url).context["groups"]
@@ -1381,7 +1384,11 @@ class ComprehensionImportTests(TestCase):
         ComprehensionQuestionStudy.objects.create(user=learner, question=attempt.test.questions.first())
 
         self.client.force_login(admin)
-        self.assertEqual(self.client.post(switch, {"publish": "0"}).status_code, 302)
+        self.assertEqual(self.client.post(switch, {"mode": "orale", "publish": "0"}).status_code, 302)
+        command._import_comprehension_tests(tests)
+        self.assertContains(self.client.get(reading), "Test 101")
+        self.assertNotContains(self.client.get(listening_page), "Test 101")
+        self.assertEqual(self.client.post(switch, {"mode": "ecrite", "publish": "0"}).status_code, 302)
         self.client.force_login(learner)
         self.assertEqual(list(ComprehensionTest.objects.filter(is_published=True).values_list("number", flat=True)), [40, 40])
         self.assertNotContains(self.client.get(reading), "Test 101")

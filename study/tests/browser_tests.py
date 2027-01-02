@@ -165,8 +165,9 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(chart).to_be_visible()
         expect(chart.locator(".stats-bars__col")).to_have_count(30)
         self.assert_no_horizontal_overflow()
-        tabs.get_by_text("New Content").click()
-        expect(self.page.get_by_text("Aucun test Custom disponible.")).to_be_visible()
+        tabs.get_by_text("Nouveaux contenus").click()
+        expect(self.page.get_by_text("Aucun test personnalisé disponible")).to_have_count(2)
+        expect(self.page.get_by_role("switch", disabled=True)).to_have_count(4)
         tabs.get_by_text("Comptes").click()
         expect(self.page.get_by_role("heading", name="Nouveau compte")).to_be_visible()
         self.assert_no_horizontal_overflow()
@@ -178,23 +179,30 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.user.save()
         self.page.goto(self.live_server_url + reverse("study:administration"))
         expect(self.page.get_by_role("switch")).to_have_count(0)
-        tab = self.page.get_by_role("link", name="New Content")
+        tab = self.page.get_by_role("link", name="Nouveaux contenus")
         tab.click()
-        tests = self.page.get_by_role("switch", name="Tests Custom")
-        sujets = self.page.get_by_role("switch", name="2026 Sujets")
-        expect(tests).not_to_be_checked()
-        expect(sujets).not_to_be_checked()
-        self.page.set_viewport_size({"width": 320, "height": 844})
-        self.assert_no_horizontal_overflow()
-        tests.click()
-        expect(tests).to_be_checked()
-        expect(sujets).not_to_be_checked()
-        sujets.click()
-        expect(sujets).to_be_checked()
-        expect(tests).to_be_checked()
-        tests.click()
-        expect(tests).not_to_be_checked()
-        expect(sujets).to_be_checked()
+        switches = {
+            name[:2]: self.page.get_by_role("switch", name=name, exact=True)
+            for name in ("CO Compréhension orale", "CE Compréhension écrite", "EE Expression écrite", "EO Expression orale")
+        }
+        expect(self.page.get_by_role("switch")).to_have_count(4)
+        for switch in switches.values():
+            expect(switch).not_to_be_checked()
+        for width in (1280, 320):
+            self.page.set_viewport_size({"width": width, "height": 844})
+            self.assert_no_horizontal_overflow()
+            first, second = [switches[code].bounding_box() for code in ("CO", "CE")]
+            if width == 1280:
+                self.assertAlmostEqual(first["y"], second["y"], delta=1)
+            else:
+                self.assertGreater(second["y"], first["y"] + first["height"])
+        published = set()
+        for code in ("CO", "EE", "CE", "EO", "EE", "CO"):
+            switches[code].click()
+            published.symmetric_difference_update([code])
+            for key, switch in switches.items():
+                expect(switch).to_have_attribute("aria-checked", "true" if key in published else "false")
+            expect(self.page.locator(".admin-publication__status", has_text="En ligne")).to_have_count(len(published))
         expect(tab).to_have_attribute("aria-current", "page")
         self.assert_no_horizontal_overflow()
 

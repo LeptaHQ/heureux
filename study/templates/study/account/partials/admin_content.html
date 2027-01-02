@@ -1,31 +1,35 @@
-<section class="settings-group" aria-labelledby="admin-publication">
-  <h2 id="admin-publication">Publication pour tous les comptes</h2>
-  <form method="post" class="settings-row settings-row__head access-section home-destination--comprehension" action="{% url 'study:custom_tests_publication' %}">
-    {% csrf_token %}
-    <input type="hidden" name="next" value="{{ request.get_full_path }}">
-    <div class="settings-row__copy">
-      <h3 id="admin-tests">Tests Custom</h3>
-      <span id="admin-tests-scope">
-        {% for bank in banks %}
-          {% if bank.mode == "ecrite" %}CE{% else %}CO{% endif %} : {{ bank.published }} / {{ bank.total }} en ligne{% if not forloop.last %} · {% endif %}
-        {% empty %}
-          Aucun test Custom disponible.
-        {% endfor %}
-      </span>
-    </div>
-    {% if banks %}
-      <button type="submit" role="switch" aria-labelledby="admin-tests" aria-describedby="admin-tests-scope"
-              aria-checked="{{ custom_published|yesno:'true,false' }}" name="publish" value="{{ custom_published|yesno:'0,1' }}"></button>
-    {% endif %}
-  </form>
-  <form method="post" class="settings-row settings-row__head access-section home-destination--expression">
-    {% csrf_token %}
-    <input type="hidden" name="action" value="sujets-2026">
-    <div class="settings-row__copy">
-      <h3 id="sujets-2026">2026 Sujets</h3>
-      <span id="sujets-2026-scope">EO2 · EE2 · EE3 · {{ sujets_2026|yesno:"En ligne,Non publiés" }}</span>
-    </div>
-    <button type="submit" role="switch" aria-labelledby="sujets-2026" aria-describedby="sujets-2026-scope"
-            aria-checked="{{ sujets_2026|yesno:'true,false' }}" name="publish" value="{{ sujets_2026|yesno:'0,1' }}"></button>
-  </form>
+<section class="admin-publications" aria-labelledby="admin-publication">
+  <header class="admin-section-head">
+    <h2 id="admin-publication">Publication</h2>
+    <span>{% include "study/shared/partials/ui_icon.html" with name="users" only %} Tous les comptes</span>
+  </header>
+  {% for item in publications %}
+    <form method="post" class="admin-publication access-section home-destination--{{ item.code }}"
+          {% if item.mode %}action="{% url 'study:custom_tests_publication' %}"{% endif %}>
+      {% csrf_token %}
+      {% if item.mode %}
+        <input type="hidden" name="mode" value="{{ item.mode }}">
+        <input type="hidden" name="next" value="{{ request.get_full_path }}">
+      {% else %}
+        <input type="hidden" name="action" value="sujets-2026">
+        <input type="hidden" name="part" value="{{ item.code }}">
+      {% endif %}
+      <div class="admin-publication__head">
+        <span class="admin-publication__code" id="code-{{ item.code }}">
+          {% include "study/shared/partials/ui_icon.html" with name=item.icon only %} {{ item.code|upper }}
+        </span>
+        <span class="admin-publication__status">{% if item.available %}{{ item.published|yesno:"En ligne,Non publiés" }}{% else %}À importer{% endif %}</span>
+        <button type="submit" role="switch" aria-labelledby="code-{{ item.code }} title-{{ item.code }}" aria-describedby="scope-{{ item.code }}"
+                aria-checked="{{ item.published|yesno:'true,false' }}" name="publish" value="{{ item.published|yesno:'0,1' }}"{% if not item.available %} disabled{% endif %}></button>
+      </div>
+      <h3 id="title-{{ item.code }}">{{ item.label }}</h3>
+      <p id="scope-{{ item.code }}">
+        {% if item.mode %}
+          {% if item.total %}{{ item.total }} test{{ item.total|pluralize }} personnalisé{{ item.total|pluralize }}{% else %}Aucun test personnalisé disponible{% endif %}
+        {% else %}
+          {{ item.total }} sujets 2026 · {{ item.tasks }}
+        {% endif %}
+      </p>
+    </form>
+  {% endfor %}
 </section>

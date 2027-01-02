@@ -451,10 +451,11 @@ def _comprehension_test_cards(
 def custom_tests_publication(request):
     if not is_account_admin(request.user):
         raise PermissionDenied
-    if request.POST.getlist("publish") not in (["0"], ["1"]):
+    modes = request.POST.getlist("mode")
+    if len(modes) != 1 or modes[0] not in ComprehensionMode.values or request.POST.getlist("publish") not in (["0"], ["1"]):
         return HttpResponseBadRequest("État de publication invalide.")
     acquire_study_data_lock()
-    custom_comprehension_tests().update(is_published=request.POST["publish"] == "1")
+    custom_comprehension_tests().filter(mode=modes[0]).update(is_published=request.POST["publish"] == "1")
     return redirect(_comprehension_safe_next(request) or "study:comprehension_hub")
 
 

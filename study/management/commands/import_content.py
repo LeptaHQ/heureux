@@ -19,7 +19,7 @@ from django.utils import timezone
 
 from study.catalogue import loader as content
 from study.catalogue import sujets_2026
-from study.catalogue.publication import sujets_2026_published
+from study.catalogue.publication import published_2026_parts
 from study.catalogue.retirement import active_phrases, written_response_ids
 from study.db.querysets import custom_comprehension_tests
 from study.expression.ee.prompts import display_writing_prompt
@@ -108,7 +108,7 @@ class Command(BaseCommand):
 
         self.stdout.write("Bundled content changed; parsing source files...")
         self.stdout.flush()
-        publish_2026 = sujets_2026_published()
+        published_2026 = published_2026_parts()
         subject_months = content.load_tache_two_subject_months()
         load_tache_two_dialogues(months=subject_months)
         ee_tache_three_months = content.load_ee_tache_three_months()
@@ -191,12 +191,12 @@ class Command(BaseCommand):
             ee_tache_two_categories,
             task_by_slug,
             task_key="ee/tache-2",
-            publish_2026=publish_2026,
+            publish_2026="ee" in published_2026,
         )
         theme_by_name = self._import_themes(themes, task_by_slug)
         family_by_name = self._import_families(families)
         response_by_key = self._import_responses(
-            responses, theme_by_name, family_by_name, publish_2026=publish_2026,
+            responses, theme_by_name, family_by_name, published_2026=published_2026,
         )
         prompt_index = self._import_prompts(
             responses, response_by_key, theme_by_name, family_by_name
@@ -586,8 +586,9 @@ class Command(BaseCommand):
         return mapping
 
     def _import_comprehension_tests(self, tests):
-        # The admin publishes both Custom banks together, independently of deployments.
-        publish_custom = custom_comprehension_tests().filter(is_published=True).exists()
+        published_modes = set(
+            custom_comprehension_tests().filter(is_published=True).values_list("mode", flat=True)
+        )
         # Release oral numbers before inserting a different edition. Never
         # repoint an attempt, completion or study marker to a replacement.
         retired_ids = list(
@@ -630,7 +631,10 @@ class Command(BaseCommand):
                 "description": test_data.description,
                 "expected_question_count": test_data.expected_question_count,
                 "order": test_data.order,
-                "is_published": publish_custom if test_data.number >= content.FIRST_CUSTOM_TEST else test_data.is_published,
+                "is_published": (
+                    test_data.mode in published_modes
+                    if test_data.number >= content.FIRST_CUSTOM_TEST else test_data.is_published
+                ),
                 "is_active": True,
             }
             test = existing_tests.get(test_data.slug)
@@ -826,7 +830,10 @@ class Command(BaseCommand):
             batch_size=IMPORT_BATCH_SIZE,
         )
 
-    def _import_responses(self, responses, theme_by_name, family_by_name, *, publish_2026=False):
+    def _import_responses(self, responses, theme_by_name, family_by_name, *, published_2026=()):
+        hidden_prefixes = tuple(
+            prefix for part, prefix in sujets_2026.PROMPT_PREFIXES.items() if part not in published_2026
+        )
         mapping = {}
         claimed = set()
         incoming_keys = {data.content_key for data in responses}
@@ -912,7 +919,7 @@ class Command(BaseCommand):
                 "conclusion": data.conclusion,
                 "body": data.body,
                 "body_html": data.body_html,
-                "is_active": publish_2026 or not data.content_key.startswith(sujets_2026.PROMPT_PREFIXES),
+                "is_active": not data.content_key.startswith(hidden_prefixes),
                 "semantic_group": data.semantic_group,
                 "semantic_rationale": data.semantic_rationale,
                 "semantic_owner_id": None,

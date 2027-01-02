@@ -32,21 +32,43 @@ class Sujets2026Tests(TestCase):
         self.manager.force_login(self.admin)
         self.dashboard = reverse("study:administration", query={"tab": "content"})
 
-    def publish(self, enabled):
-        result = self.manager.post(self.dashboard, {"action": "sujets-2026", "publish": "1" if enabled else "0"})
-        self.assertRedirects(result, self.dashboard, fetch_redirect_response=False)
-        self.assertEqual(self.manager.get(self.dashboard).context["sujets_2026"], enabled)
+    def publish(self, enabled, parts=("ee", "eo")):
+        for part in parts:
+            result = self.manager.post(self.dashboard, {
+                "action": "sujets-2026", "part": part, "publish": "1" if enabled else "0",
+            })
+            self.assertRedirects(result, self.dashboard, fetch_redirect_response=False)
 
     def test_only_the_designated_admin_can_publish_the_set(self):
-        self.assertNotContains(self.manager.get(reverse("study:administration")), "2026 Sujets")
-        self.assertContains(self.manager.get(reverse("study:administration"), {"tab": "tests"}), "2026 Sujets")
-        self.assertContains(self.manager.get(self.dashboard), "2026 Sujets")
-        data = {"action": "sujets-2026", "publish": "1"}
+        self.assertNotContains(self.manager.get(reverse("study:administration")), "104 sujets 2026")
+        self.assertContains(self.manager.get(reverse("study:administration"), {"tab": "tests"}), "104 sujets 2026")
+        self.assertContains(self.manager.get(self.dashboard), "33 sujets 2026")
+        data = {"action": "sujets-2026", "part": "ee", "publish": "1"}
         self.assertEqual(self.client.post(self.dashboard, data).status_code, 403)
         self.client.force_login(get_user_model().objects.create_superuser(username="other-admin"))
         self.assertEqual(self.client.post(self.dashboard, data).status_code, 403)
         self.assertEqual(self.manager.post(self.dashboard, {**data, "publish": ["1", "0"]}).status_code, 400)
-        self.assertFalse(self.manager.get(self.dashboard).context["sujets_2026"])
+        for part in ([], "ce", ["eo", "ee"]):
+            self.assertEqual(self.manager.post(self.dashboard, {**data, "part": part}).status_code, 400)
+        self.assertFalse(Prompt.objects.filter(pk__in=[self.oral.pk, self.debate.pk], is_active=True).exists())
+
+    def test_only_the_selected_expression_bank_is_published_across_imports(self):
+        def check(ee, eo):
+            self.assertEqual(WritingSujet.objects.get(pk=self.writing.pk).is_active, ee)
+            for prompt, enabled in ((self.debate, ee), (self.oral, eo)):
+                prompt.refresh_from_db()
+                self.assertEqual((prompt.is_active, prompt.response.is_active), (enabled, enabled))
+            self.assertEqual(Card.objects.active().filter(user=self.user, response=self.oral.response).exists(), eo)
+
+        self.publish(True, ("ee",))
+        check(True, False)
+        call_command("import_content", stdout=StringIO())
+        check(True, False)
+        self.publish(True, ("eo",))
+        self.publish(False, ("ee",))
+        check(False, True)
+        call_command("import_content", stdout=StringIO())
+        check(False, True)
 
     def test_publication_changes_themed_study_and_simulation_without_a_restart(self):
         tasks = [

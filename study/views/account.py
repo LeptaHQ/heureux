@@ -27,7 +27,7 @@ from django.views.decorators.http import require_GET, require_POST, require_http
 from study.accounts import github_copilot
 from study.accounts.permissions import ACCOUNT_ADMIN_USERNAME, is_account_admin
 from study.accounts.usage import LearnerUsage, study_usage
-from study.catalogue.publication import publish_sujets_2026, sujets_2026_published
+from study.catalogue.publication import publish_sujets_2026, sujets_2026_summary
 from study.db.querysets import custom_comprehension_tests
 from study.accounts.services import (
     authenticate_with_throttle,
@@ -52,6 +52,7 @@ from ..models import (
     CardState,
     ComprehensionAnswer,
     ComprehensionAttempt,
+    ComprehensionMode,
     ComprehensionQuestionOverride,
     ComprehensionQuestionStudy,
     ComprehensionTestCompletion,
@@ -122,6 +123,33 @@ def _admin_overview(request, learners, days, query):
     }
 
 
+def _admin_publications():
+    banks = {
+        row["mode"]: row for row in custom_comprehension_tests().order_by().values("mode").annotate(
+            total=Count("pk"), published=Count("pk", filter=Q(is_published=True)),
+        )
+    }
+    publications = []
+    for code, label, icon, mode in (
+        ("co", "Compréhension orale", "headphones", ComprehensionMode.ORALE),
+        ("ce", "Compréhension écrite", "book-open", ComprehensionMode.ECRITE),
+    ):
+        bank = banks.get(mode)
+        publications.append({
+            "code": code, "label": label, "icon": icon, "mode": mode,
+            "total": bank["total"] if bank else 0, "available": bool(bank),
+            "published": bool(bank and bank["published"]),
+        })
+    for part, label, icon, tasks in (
+        ("ee", "Expression écrite", "pen-line", "EE2 et EE3"),
+        ("eo", "Expression orale", "microphone", "EO2"),
+    ):
+        publications.append({
+            "code": part, "label": label, "icon": icon, "tasks": tasks, **sujets_2026_summary(part),
+        })
+    return publications
+
+
 @never_cache
 @sensitive_post_parameters("pin", "pin_confirm")
 @require_http_methods(["GET", "POST"])
@@ -129,9 +157,10 @@ def administration(request, learner_id=None):
     if not is_account_admin(request.user):
         raise PermissionDenied
     if learner_id is None and request.method == "POST" and request.POST.get("action") == "sujets-2026":
-        if request.POST.getlist("publish") not in (["0"], ["1"]):
+        parts = request.POST.getlist("part")
+        if parts not in (["ee"], ["eo"]) or request.POST.getlist("publish") not in (["0"], ["1"]):
             return HttpResponseBadRequest("Publication invalide.")
-        if not publish_sujets_2026(request.POST["publish"] == "1"):
+        if not publish_sujets_2026(parts[0], request.POST["publish"] == "1"):
             messages.error(request, "Importez les sujets 2026 avant de modifier leur publication.")
         return redirect(request.get_full_path())
     learners = get_user_model().objects.exclude(pk=request.user.pk).order_by("username")
@@ -150,13 +179,7 @@ def administration(request, learner_id=None):
         context.update(_admin_overview(request, learners.only("username", "is_active", "last_login"), days, query))
         return render(request, template, context)
     if tab == "content":
-        banks = list(custom_comprehension_tests().order_by("mode").values("mode").annotate(
-            total=Count("pk"), published=Count("pk", filter=Q(is_published=True)),
-        ))
-        context.update(
-            banks=banks, custom_published=any(bank["published"] for bank in banks),
-            sujets_2026=sujets_2026_published(),
-        )
+        context["publications"] = _admin_publications()
         return render(request, template, context)
 
     learner = get_object_or_404(learners.select_related("feature_access"), pk=learner_id) if learner_id is not None else None

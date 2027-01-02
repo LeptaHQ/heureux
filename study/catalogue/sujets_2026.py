@@ -16,7 +16,7 @@ from study.expression.eo.tache_2.dialogues import (
     QUESTION_COUNT, TacheTwoDialogue, parse_tache_two_dialogues,
 )
 
-PROMPT_PREFIXES = ("tache2:2026:", "ee-tache3:2026:")
+PROMPT_PREFIXES = {"eo": "tache2:2026:", "ee": "ee-tache3:2026:"}
 
 
 def _subjects(paths, task, count, fields, themes):

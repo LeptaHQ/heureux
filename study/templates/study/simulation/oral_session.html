@@ -43,6 +43,7 @@
         <button type="button" class="icon-button" id="lv-resume-audio" aria-label="Réactiver le son" title="Réactiver le son" hidden>{% include "study/shared/partials/ui_icon.html" with name="headphones" only %}</button>
         <button type="button" class="icon-button" id="lv-end" aria-label="Terminer la séance" title="Terminer la séance" hidden>{% include "study/shared/partials/ui_icon.html" with name="stop" only %}</button>
       </div>
+      <p class="lv-setup-note" id="lv-screen-warning" role="status" hidden>La mise en veille interrompt la séance. Gardez l’écran allumé.</p>
       <section id="lv-call" hidden aria-label="Échange vocal">
         <p id="lv-mic-signal" class="lv-status"></p>
         <details id="lv-captions" class="lv-captions"><summary>Derniers mots transcrits</summary>
@@ -116,6 +117,6 @@
 {% include "study/expression/partials/subject_progress_script.html" %}
 <script defer src="{% static 'study/js/expression/eo/tache_2/live-evaluation.js' %}?v=28"></script>
 <script defer src="{% static 'study/js/expression/eo/tache_2/live-review.js' %}?v=12"></script>
-<script defer src="{% static 'study/js/expression/eo/tache_2/live.js' %}?v=28"></script>
+<script defer src="{% static 'study/js/expression/eo/tache_2/live.js' %}?v=29"></script>
 {% endif %}
 {% endblock %}

@@ -69,11 +69,36 @@
     by("subject").open = true;
     by("subject-status").append(by("status"));
   }
+  function releaseScreen(s) {
+    const lock = s.screen?.lock;
+    s.screen = null;
+    lock?.release().catch(() => {});
+    show("screen-warning",false);
+  }
+  async function keepScreenAwake(s, retry = true) {
+    if (!navigator.wakeLock) { show("screen-warning",true); return; }
+    const screen = s.screen = {};
+    try {
+      const lock = await navigator.wakeLock.request("screen");
+      // A PIN retry or cancellation can outlive the pending request.
+      if (s.screen !== screen) { await lock.release(); return; }
+      screen.lock = lock;
+      lock.addEventListener("release",() => {
+        if (s.screen !== screen || document.hidden || state() === "draining") return;
+        // A phone can revoke the lock mid-session. Don't loop against a power-saving policy.
+        if (retry) keepScreenAwake(s,false);
+        else show("screen-warning",true);
+      },{once:true});
+    } catch {
+      if (s.screen === screen) show("screen-warning",true);
+    }
+  }
   function finish(s, message, ending = "interrupted") {
     if (!owns(s)) return;
     const started = ["live","draining"].includes(state());
     const elapsed = started ? s.elapsed ?? Math.min(live, Math.max(0,live-left(s))) : 0;
     active = null; clearTimeout(s.timer); clearTimeout(s.watchdog); s.abort.abort();
+    releaseScreen(s);
     s.exchangeGrant = null;
     if (s.audio) s.audio.onstatechange = null;
     cutMic(s); cutSound(s);
@@ -401,11 +426,13 @@
           "Heureux garde le texte et le bilan, pas l’audio. Je confirme : 18 ans ou plus, au Canada ou aux États-Unis.",
         onPrompt:() => {
           clearTimeout(s.watchdog);
+          releaseScreen(s);
           phase("setup","Avant la simulation");
           text("status","");
         },
         onConfirm:() => {
           phase("loading","Ouverture"); text("status","Ouverture de la lecture · micro coupé.");
+          keepScreenAwake(s);
           clearTimeout(s.watchdog);
           s.watchdog = setTimeout(() => finish(s,"La lecture n’a pas pu démarrer. Aucun chronomètre n’a été lancé."),30000);
           s.audio ??= new Audio();
@@ -459,7 +486,7 @@
   };
   document.addEventListener("visibilitychange",() => {
     if (document.hidden && active && !["setup","draining"].includes(state())) {
-      finish(active,"Séance fermée : vous avez quitté l’onglet.");
+      finish(active,"Séance interrompue : écran verrouillé ou onglet quitté.");
     }
   });
   window.addEventListener("pagehide",() => { if (active) finish(active,"Séance fermée."); setup(); });

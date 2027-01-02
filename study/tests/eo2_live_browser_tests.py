@@ -407,6 +407,57 @@ class LiveConversationBrowserMixin:
         expect(self.page.locator("#lv-console #lv-status")).to_be_attached()
         self.assertNotIn("#lv-", self.page.url)
 
+    def test_native_voice_opinion_keeps_screen_awake_until_the_session_ends(self):
+        self.open_live_pilot(opinion=True, subject_args=(self.first.response.prompts.get().pk,))
+        self.page.evaluate("""() => {
+          probe.locks = [];
+          Object.defineProperty(navigator, "wakeLock", {value:{request: async type => {
+            const lock = new EventTarget();
+            lock.type = type;
+            lock.released = false;
+            lock.release = async () => {
+              lock.released = true;
+              lock.dispatchEvent(new Event("release"));
+            };
+            probe.locks.push(lock);
+            return lock;
+          }}});
+        }""")
+        self.start.click()
+        self.assertEqual(self.page.evaluate("probe.locks.length"), 0)
+        self.submit_live_pin()
+        self.finish_prompt()
+        expect(self.page.locator("html")).to_have_attribute("data-handshake", "true")
+        self.page.evaluate("probe.sockets[0].receive({setupComplete:{}})")
+        locks = "probe.locks.map(lock => [lock.type, lock.released])"
+        self.assertEqual(self.page.evaluate(locks), [["screen", False]])
+        self.page.evaluate("probe.locks[0].release()")
+        self.assertEqual(self.page.evaluate(locks), [["screen", True], ["screen", False]])
+        expect(self.page.locator("#lv-screen-warning")).to_be_hidden()
+        self.assertTrue(self.page.evaluate("probe.track.enabled"))
+        self.page.locator("#lv-end").click()
+        self.page.evaluate("probe.sockets[0].onclose({wasClean:true})")
+        self.assertEqual(self.page.evaluate(locks), [["screen", True], ["screen", True]])
+
+    def test_native_voice_denied_screen_lock_warns_and_still_stops_on_tab_exit(self):
+        self.open_live_pilot()
+        self.page.evaluate("""() => Object.defineProperty(navigator, "wakeLock", {
+          value:{request: async () => { throw new DOMException("Denied", "NotAllowedError"); }}
+        })""")
+        self.start_preparation()
+        warning = self.page.locator("#lv-screen-warning")
+        expect(warning).to_be_visible()
+        self.page.locator("#lv-skip").click()
+        expect(self.page.locator("html")).to_have_attribute("data-handshake", "true")
+        self.page.evaluate("""() => {
+          probe.sockets[0].receive({setupComplete:{}});
+          Object.defineProperty(document, "hidden", {value:true});
+          document.dispatchEvent(new Event("visibilitychange"));
+        }""")
+        self.assertEqual(self.page.evaluate("probe.track.readyState"), "ended")
+        expect(warning).to_be_hidden()
+        expect(self.page.locator("#lv-status")).to_contain_text("écran verrouillé ou onglet quitté")
+
     def test_native_voice_suspended_mobile_audio_recovers_and_reports_silent_input(self):
         self.open_live_pilot()
         self.page.clock.install(time="2026-03-16T10:00:00Z")

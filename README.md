@@ -544,6 +544,9 @@ The transcript remains read-only; practice scores are not official TCF results.
 Saved sessions can be reopened or deleted; each oral task keeps its own history.
 
 On a phone, allow microphone access for the site and keep the studio tab open.
+The EO2 and EO3 studios request a screen wake lock from confirmation
+through the end of the session. If the browser cannot keep the screen awake,
+keep it on manually. Locking the phone or switching tabs stops the microphone.
 During a session the studio shows the browser’s input label (when available) and
 whether it receives sound. If the phone suspends audio, tap **Réactiver le son**.
 If there is no input, try the same phrase without Bluetooth to isolate the headset route.

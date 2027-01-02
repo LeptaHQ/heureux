@@ -7,6 +7,7 @@ from dataclasses import replace
 from datetime import timedelta
 from importlib import import_module
 from types import SimpleNamespace
+from unittest.mock import patch
 
 from django.apps import apps
 from django.db import connection
@@ -563,6 +564,37 @@ class EeTacheThreeTitlePageTests(TestCase):
         self.assertEqual(OralStateSnapshot.objects.get().user, self.user)
         for untouched in (meal, reset, draft, later, later_environment):
             self.assertEqual(Response.objects.get(pk=untouched.response_id).body_hash, untouched.response.body_hash)
+
+    def test_saved_answer_is_the_shared_model_after_reimport_only_for_the_selected_revision(self):
+        migration = import_module("study.migrations.0106_publish_saved_ee3_answers")
+        author = factories.make_user("corn")
+        author.is_staff = author.is_superuser = True
+        author.save()
+        prompt = Prompt.objects.get(content_key="ee-tache3:avril:combinaison-10")
+        alias = prompt.response.prompts.filter(is_canonical=False).first()
+        fields = {
+            name: alias.model_content[name].replace(". ", ".\r\n")
+            for name in ("reformulation", "position", "position_claire")
+        }
+        saved = PersonalResponse.objects.create(user=author, response=prompt.response, source_prompt=alias, **fields)
+        other = PersonalResponse.objects.create(user=self.user, response=prompt.response, **fields)
+        changed = PersonalResponse.objects.create(user=author, response=self.prompt.response, **fields)
+        PersonalResponse.objects.update(updated_at=migration.REQUESTED_AT)
+        revisions = {item.response.content_key: migration.revision(item) for item in (saved, changed)}
+        PersonalResponse.objects.filter(pk=changed.pk).update(position_claire=self.prompt.response.position_claire)
+        with patch.object(migration, "REVISIONS", revisions):
+            migration.publish_answers(apps, SimpleNamespace(connection=connection))
+        rows = self.command._import_responses(self.responses, self.themes, self.families)
+        self.command._import_prompts(self.responses, rows, self.themes, self.families)
+
+        self.assertCountEqual(PersonalResponse.objects.all(), [other, changed])
+        for user in (author, factories.make_user()):
+            self.client.force_login(user)
+            for publication in prompt.response.prompts.all():
+                page = self.client.get(prompt_detail_url(publication))
+                self.assertContains(page, "Réponse modèle")
+                self.assertFalse(page.context["response_content"].is_personal)
+                self.assertEqual(self.copied_answer(page), "\n\n".join(fields.values()))
 
     def test_reimport_preserves_identity_private_state_and_historical_snapshots(self):
         response = self.prompt.response
